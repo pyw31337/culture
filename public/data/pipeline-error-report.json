@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-11-28T23:59:54.298Z",
-  "runId": "46201783696",
-  "commit": "23feb73d6a8ab47f3c24b2181266c7e1182be2f2",
+  "generatedAt": "2026-11-30T00:20:33.109Z",
+  "runId": "46325499446",
+  "commit": "67772be36041ccaff06470d92b2f964245be67be",
   "failures": [
     {
       "source": "kopis",
-      "kind": "scraper-failure",
-      "action": "retry-and-retain-on-failure",
-      "blocking": false
-    },
-    {
-      "source": "festival",
       "kind": "scraper-failure",
       "action": "retry-and-retain-on-failure",
       "blocking": false
@@ -18,142 +12,15 @@
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 16,
-    "changedFields": 18,
-    "details": [
-      {
-        "id": "kopis_PF302815",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF302516",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF306113",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF305016",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF304717",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF304086",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF304005",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF301682",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF307284",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF307252",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_말콤_토드_첫_내한공연",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_나는_태어나지_않기로_했다",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_나는_태어나지_않기로_했다",
-        "source": "interpark.json",
-        "field": "synopsis",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_나는_태어나지_않기로_했다",
-        "source": "interpark.json",
-        "field": "description",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_17",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_테오도르_쿠렌치스_유토피아_오케스트라_11_18",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_AKASAKI_1st_WORLD_TOUR_ONIGIRI",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_차이콥스키의_낭만",
-        "source": "interpark.json",
-        "field": "description",
-        "fromSource": "culture-portal",
-        "reason": "same-title-venue-overlapping-date"
-      }
-    ]
+    "changedRecords": 0,
+    "changedFields": 0,
+    "details": []
   },
   "detailCoverage": [
     {
       "source": "kopis",
       "sample": 120,
-      "missingPrice": 0,
+      "missingPrice": 1,
       "missingAge": 1,
       "missingRuntime": 3,
       "policy": "warn-and-report-in-github-fallback"
@@ -161,8 +28,8 @@
     {
       "source": "interpark",
       "sample": 120,
-      "missingPrice": 16,
-      "missingAge": 112,
+      "missingPrice": 13,
+      "missingAge": 110,
       "missingRuntime": 110,
       "policy": "warn-and-report"
     }
