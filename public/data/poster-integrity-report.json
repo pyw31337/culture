@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T10:43:26.523Z",
+  "checkedAt": "2026-12-01T13:46:41.656Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 9738,
-  "verified": 9048,
+  "total": 9735,
+  "verified": 9045,
   "unavailable": 690,
   "pending": 0,
   "recoveredFromAlternate": 4,
