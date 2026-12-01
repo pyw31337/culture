@@ -1,97 +1,5 @@
 [
   {
-    "id": "setec_2256",
-    "title": "2027 대한민국 재테크박람회",
-    "venue": "세텍 제1전시실, 제2전시실",
-    "venueKey": "세텍 제1전시실, 제2전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2026.11.27 ~ 2026.11.28",
-    "image": "/images/posters/setec/setec_2256.webp",
-    "poster": "/images/posters/setec/setec_2256.webp",
-    "backupPoster": "/images/posters/setec/setec_2256.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2256",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.159Z"
-  },
-  {
-    "id": "setec_2305",
-    "title": "38회 플래툰 컨벤션",
-    "venue": "세텍 제3전시실",
-    "venueKey": "세텍 제3전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2026.11.28 ~ 2026.11.29",
-    "image": "/images/posters/setec/setec_2305.webp",
-    "poster": "/images/posters/setec/setec_2305.webp",
-    "backupPoster": "/images/posters/setec/setec_2305.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2305",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.159Z"
-  },
-  {
-    "id": "setec_2313",
-    "title": "솜프리마켓",
-    "venue": "세텍 제1전시실",
-    "venueKey": "세텍 제1전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2026.11.29 ~ 2026.11.29",
-    "image": "/images/posters/setec/setec_2313.webp",
-    "poster": "/images/posters/setec/setec_2313.webp",
-    "backupPoster": "/images/posters/setec/setec_2313.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2313",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.160Z"
-  },
-  {
-    "id": "setec_2312",
-    "title": "스트릿 주짓수 챔피언쉽 서울 오픈",
-    "venue": "세텍 제2전시실",
-    "venueKey": "세텍 제2전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2026.11.29 ~ 2026.11.29",
-    "image": "/images/posters/setec/setec_2312.webp",
-    "poster": "/images/posters/setec/setec_2312.webp",
-    "backupPoster": "/images/posters/setec/setec_2312.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2312",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.160Z"
-  },
-  {
     "id": "setec_2307",
     "title": "궁디팡팡 캣페스타",
     "venue": "세텍 제1전시실, 제2전시실, 제3전시실",
@@ -112,7 +20,30 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.161Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.489Z"
+  },
+  {
+    "id": "setec_2325",
+    "title": "2026 크리스마스 서울펫쇼",
+    "venue": "세텍 제1전시실, 제2전시실, 제3전시실",
+    "venueKey": "세텍 제1전시실, 제2전시실, 제3전시실",
+    "address": "서울 강남구 남부순환로 3104",
+    "lat": 37.4968,
+    "lng": 127.0628,
+    "region": "seoul",
+    "date": "2026.12.11 ~ 2026.12.13",
+    "image": "/images/posters/setec/setec_2325.webp",
+    "poster": "/images/posters/setec/setec_2325.webp",
+    "backupPoster": "/images/posters/setec/setec_2325.webp",
+    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2325",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "02-2222-3811",
+    "website": "https://www.setec.or.kr/",
+    "source": "setec",
+    "dataCollectedAt": "2026-12-01T10:42:15.560Z"
   },
   {
     "id": "setec_2308",
@@ -135,7 +66,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.161Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.560Z"
   },
   {
     "id": "setec_2294",
@@ -158,7 +89,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.161Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   },
   {
     "id": "setec_2264",
@@ -181,7 +112,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.161Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   },
   {
     "id": "setec_2309",
@@ -204,7 +135,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.162Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   },
   {
     "id": "setec_2323",
@@ -227,7 +158,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.163Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   },
   {
     "id": "setec_2297",
@@ -250,7 +181,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.163Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   },
   {
     "id": "setec_2296",
@@ -273,6 +204,6 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-11-27T13:48:00.163Z"
+    "dataCollectedAt": "2026-12-01T10:42:15.561Z"
   }
 ]

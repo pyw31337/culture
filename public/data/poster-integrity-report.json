@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T08:55:58.772Z",
+  "checkedAt": "2026-12-01T10:43:26.523Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 9644,
-  "verified": 8952,
-  "unavailable": 692,
+  "total": 9738,
+  "verified": 9048,
+  "unavailable": 690,
   "pending": 0,
-  "recoveredFromAlternate": 3,
+  "recoveredFromAlternate": 4,
   "unavailableSamples": [
     {
       "id": "class_아르헨티나_탱고_원데이_클래스_오픈",

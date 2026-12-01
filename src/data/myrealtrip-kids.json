@@ -36,18 +36,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_가족투어_서울_가족과_함께_그리스_로마전_도슨트_투어",
-    "title": "[키즈/가족투어/서울] 가족과 함께! 그리스 로마전 도슨트 투어",
-    "date": "수업 시작 10분 전",
-    "venue": "국립중앙박물관 전시관 3층 세계문화관",
-    "price": "24,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/FFk0/qjipEAtzIJ.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3852749",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_키즈_부모분리_국립중앙박물관_그리스로마전_어린이_체험학습_역사_도슨트",
     "title": "[키즈/부모분리] 국립중앙박물관 그리스로마전  어린이 체험학습 역사 도슨트",
     "date": "11시 / 14시",
@@ -55,6 +43,18 @@
     "price": "34,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/gXvh/eO9ELUflqS.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3852748",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_가족투어_서울_가족과_함께_그리스_로마전_도슨트_투어",
+    "title": "[키즈/가족투어/서울] 가족과 함께! 그리스 로마전 도슨트 투어",
+    "date": "수업 시작 10분 전",
+    "venue": "국립중앙박물관 전시관 3층 세계문화관",
+    "price": "24,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/FFk0/qjipEAtzIJ.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3852749",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -108,18 +108,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_사다리세계사_그리스로마_신화_국립중앙박물관_도슨트_투어",
-    "title": "[키즈] [사다리세계사] 그리스로마 신화 국립중앙박물관 도슨트 투어",
-    "date": "수업 전날 오전 10시까지 집결장소가 기재된 안내문자를 담당 선생님이 발송해 드립니다.  (수업 전날 저녁까지 문자가 안오면 꼭 당사로 연락주세요. )",
-    "venue": "국립중앙박물관",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/bmV7/8RC8rUIs6D.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3880376",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_키즈_가족_서울_종로_가족과_함께_경복궁_궁궐_도슨트_투어",
     "title": "[키즈/가족][서울/종로] 가족과 함께 경복궁! 궁궐 도슨트 투어",
     "date": "11시",
@@ -132,25 +120,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_경주_프리미엄_어린이_역사_체험_학습_국립경주박물관_신라_금관_만들기",
-    "title": "[키즈][경주] 프리미엄 어린이 역사 체험 학습: 국립경주박물관&신라 금관 만들기",
-    "date": "10시 / 13시 30분",
-    "venue": "국립경주박물관 내 물품보관함 앞",
-    "price": "55,000원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/14/PuTZ/4D2rn0o0du.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3828720",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_키즈_경기_수원_아이와함께_화성행궁_가이드_역사_투어",
-    "title": "[키즈][경기/수원] [아이와함께] 화성행궁 가이드 역사 투어",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "화성행궁 신풍루 매표소 앞",
-    "price": "22,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/14/Bbx3/iaLPzrZvI8.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/4320612",
+    "id": "kids_키즈_사다리세계사_그리스로마_신화_국립중앙박물관_도슨트_투어",
+    "title": "[키즈] [사다리세계사] 그리스로마 신화 국립중앙박물관 도슨트 투어",
+    "date": "수업 전날 오전 10시까지 집결장소가 기재된 안내문자를 담당 선생님이 발송해 드립니다.  (수업 전날 저녁까지 문자가 안오면 꼭 당사로 연락주세요. )",
+    "venue": "국립중앙박물관",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/bmV7/8RC8rUIs6D.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3880376",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -163,6 +139,18 @@
     "price": "34,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/qdis/6s2HTPVDwH.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3880369",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_경기_수원_아이와함께_화성행궁_가이드_역사_투어",
+    "title": "[키즈][경기/수원] [아이와함께] 화성행궁 가이드 역사 투어",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "화성행궁 신풍루 매표소 앞",
+    "price": "22,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/14/Bbx3/iaLPzrZvI8.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4320612",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -204,18 +192,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_경복궁으로_떠나는_조선_한국사_초등_역사체험",
-    "title": "[키즈] 경복궁으로 떠나는 조선 한국사 초등 역사체험",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "서울시 종로구 효자로 12 국립고궁박물관",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/4BGv/ZaHsLcIujH.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3880359",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_키즈_서울_서대문_서대문형무소_역사관_근현대사_감옥탈출_독립운동사_초등_역사체험",
     "title": "[키즈][서울/서대문] 서대문형무소 역사관 근현대사 감옥탈출 독립운동사 초등 역사체험",
     "date": "예약 확정 후 만나는 시간을 조율합니다.",
@@ -228,6 +204,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_키즈_경복궁으로_떠나는_조선_한국사_초등_역사체험",
+    "title": "[키즈] 경복궁으로 떠나는 조선 한국사 초등 역사체험",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "서울시 종로구 효자로 12 국립고궁박물관",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/4BGv/ZaHsLcIujH.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3880359",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_키즈_경기_수원_화성박물관_화성행궁_어린이_역사투어",
     "title": "[키즈][경기/수원] 화성박물관&화성행궁 어린이 역사투어",
     "date": "상품 상세 페이지를 참고해주세요.",
@@ -235,6 +223,18 @@
     "price": "34,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/01/10/zxuE/dtO7F5cSkT.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/4165703",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_경주_프리미엄_어린이_역사_체험_학습_국립경주박물관_신라_금관_만들기",
+    "title": "[키즈][경주] 프리미엄 어린이 역사 체험 학습: 국립경주박물관&신라 금관 만들기",
+    "date": "10시 / 13시 30분",
+    "venue": "국립경주박물관 내 물품보관함 앞",
+    "price": "55,000원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/14/PuTZ/4D2rn0o0du.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3828720",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -259,18 +259,6 @@
     "price": "34,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/zrOE/tQV9P7NNCP.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885199",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_키즈_겨울방학_얼리버드_예비초_그리스가_로마에게_로마가_그리스에게_국립중앙박물관",
-    "title": "[키즈][겨울방학 얼리버드]예비초 그리스가 로마에게 로마가 그리스에게 - 국립중앙박물관",
-    "date": "오전 11시 / 오후 14시 30분",
-    "venue": "국립중앙박물관",
-    "price": "28,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/12/04/6Etw/MTx6A9Avwu.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3896370",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -336,18 +324,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_여름_체험_국립중앙박물관_술술_세계사2탄_고대_그리스로마_소수정예",
-    "title": "[키즈/여름 체험][국립중앙박물관] 술술 세계사2탄 고대 그리스로마 소수정예",
-    "date": "체험 전 담당 강사님이 안내 메세지 전송드리니 참고 부탁드립니다.",
-    "venue": "▶만남의 장소 : 국립중앙박물관 상설전시관  內 1층 으뜸홀(자세한 안내는 수업전 담당 강사님이 안내드립니다.)",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/zYw4/rtRSGU5jT8.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885197",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_가을_이벤트_키즈_남산_술술샘과_함께하는_남산골_한옥마을_여행",
     "title": "[가을 이벤트 키즈/남산] 술술샘과 함께하는 남산골 한옥마을 여행",
     "date": "예약 확정 후 만나는 시간을 조율합니다.",
@@ -355,6 +331,18 @@
     "price": "34,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/ybKg/1L3ZPd53P6.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885203",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_여름_체험_국립중앙박물관_술술_세계사2탄_고대_그리스로마_소수정예",
+    "title": "[키즈/여름 체험][국립중앙박물관] 술술 세계사2탄 고대 그리스로마 소수정예",
+    "date": "체험 전 담당 강사님이 안내 메세지 전송드리니 참고 부탁드립니다.",
+    "venue": "▶만남의 장소 : 국립중앙박물관 상설전시관  內 1층 으뜸홀(자세한 안내는 수업전 담당 강사님이 안내드립니다.)",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/zYw4/rtRSGU5jT8.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885197",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -516,18 +504,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_서울_달마다_새롭게_10회_과정_한국사_역사체험_탐험대",
-    "title": "[키즈/서울] 달마다 새롭게 10회 과정! 한국사 역사체험 탐험대",
-    "date": "일자 별 투어 시간이 달라 옵션애서 시간을 확인해 주세요.",
-    "venue": "프로그램마다 만나는 장소가 상이하여 상세페이지 확인 부탁드립니다.",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/MHq1/yl6nghMCOv.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3880373",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_일본_스페이스_일일캠프_JAXA츠쿠바우주센터_패밀리투어_츠쿠바엑스포센터_키즈도슨트",
     "title": "일본 스페이스 일일캠프! JAXA츠쿠바우주센터 패밀리투어 & 츠쿠바엑스포센터 키즈도슨트",
     "date": "10:20",
@@ -535,6 +511,18 @@
     "price": "150,000원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/02/13/nPUv/e4t5Dsdy0D.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/4234525",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_서울_달마다_새롭게_10회_과정_한국사_역사체험_탐험대",
+    "title": "[키즈/서울] 달마다 새롭게 10회 과정! 한국사 역사체험 탐험대",
+    "date": "일자 별 투어 시간이 달라 옵션애서 시간을 확인해 주세요.",
+    "venue": "프로그램마다 만나는 장소가 상이하여 상세페이지 확인 부탁드립니다.",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/MHq1/yl6nghMCOv.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3880373",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -552,13 +540,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_세계사시리즈_2탄_국립세계문자박물관에서_역사탐험_떠나요",
-    "title": "[키즈] 세계사시리즈 2탄! 국립세계문자박물관에서 역사탐험 떠나요",
-    "date": "옵션(시간)을 선택할 때, 신청가능한 날짜가 표기되어있습니다! 신청하시기 전에 꼭 확인 해주세요😉",
-    "venue": "국립세계문자박물관 로비",
-    "price": "34,800원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/zmeC/A4LkShLDRX.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3851387",
+    "id": "kids_키즈_서울_종로_서울역사박물관_어린이_초등_한국사_역사체험",
+    "title": "[키즈][서울/종로] 서울역사박물관 어린이 초등 한국사 역사체험",
+    "date": "일자 별 투어 시작 시간이 달라 날짜 선택 후 시간을 확인해 주세요.",
+    "venue": "서울역사박물관 1층 로비",
+    "price": "35,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/y7lx/mmdQiveAMT.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3880370",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -576,13 +564,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_서울_종로_서울역사박물관_어린이_초등_한국사_역사체험",
-    "title": "[키즈][서울/종로] 서울역사박물관 어린이 초등 한국사 역사체험",
-    "date": "일자 별 투어 시작 시간이 달라 날짜 선택 후 시간을 확인해 주세요.",
-    "venue": "서울역사박물관 1층 로비",
-    "price": "35,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/y7lx/mmdQiveAMT.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3880370",
+    "id": "kids_키즈_세계사시리즈_2탄_국립세계문자박물관에서_역사탐험_떠나요",
+    "title": "[키즈] 세계사시리즈 2탄! 국립세계문자박물관에서 역사탐험 떠나요",
+    "date": "옵션(시간)을 선택할 때, 신청가능한 날짜가 표기되어있습니다! 신청하시기 전에 꼭 확인 해주세요😉",
+    "venue": "국립세계문자박물관 로비",
+    "price": "34,800원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/zmeC/A4LkShLDRX.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3851387",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -612,20 +600,8 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_전시_공식_교육프로그램_가우디_아키랩_워커힐_빛의_시어터_NEW",
-    "title": "[키즈][전시 공식 교육프로그램] 가우디 아키랩(워커힐 빛의 시어터)NEW",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "빛의 시어터",
-    "price": "60,000원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/26/fPsT/7TLbbNScfC.jpeg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/7209435",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_키즈_Bright_Dreamer_서울_근교_문화_현장체험_기행문_수업_코스4",
-    "title": "[키즈] Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스4)",
+    "id": "kids_키즈_Bright_Dreamer_서울_근교_문화_현장체험_기행문_수업_코스4_NEW",
+    "title": "[키즈] Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스4)NEW",
     "date": "09:00",
     "venue": "예약 후 집합 장소 사전 조율 예정.",
     "price": "250,000원~",
@@ -648,8 +624,8 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_Bright_Dreamer_서울_근교_문화_현장체험_기행문_수업_코스1",
-    "title": "[키즈] Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스1)",
+    "id": "kids_키즈_Bright_Dreamer_서울_근교_문화_현장체험_기행문_수업_코스1_NEW",
+    "title": "[키즈] Bright Dreamer 서울 근교 문화 현장체험 · 기행문 수업(코스1)NEW",
     "date": "09:00",
     "venue": "광화문 광장\n예약 확정 후 개별 안내 드립니다.",
     "price": "250,000원~",
@@ -720,30 +696,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_키즈_국립중앙박물관_자신만만역사문화교실_그리스로마_초등세계사_체험학습NEW",
-    "title": "[키즈][국립중앙박물관] 자신만만역사문화교실 그리스로마 초등세계사 체험학습NEW",
-    "date": "10:30",
-    "venue": "국립중앙박물관",
-    "price": "32,000원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/11/9i67/8WutqY5pOg.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/6397888",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_키즈_서울_용산_함께늘봄_국립중앙박물관_그리스로마_가족_어린이_도슨트NEW",
-    "title": "[키즈][서울/용산] 함께늘봄 국립중앙박물관 그리스로마 가족/어린이 도슨트NEW",
-    "date": "구매 시 시작시간을 선택할 수 있습니다. 구매 후 안내사항을 톡으로 전달드립니다.",
-    "venue": "국립중앙박물관",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/30/oDgo/UpiER48xpm.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/4410607",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_키즈_전시_공식_교육프로그램_이집트_문명탐험대_예술의전당_NEW",
     "title": "[키즈][전시 공식 교육프로그램]이집트 문명탐험대(예술의전당)NEW",
     "date": "상품 상세 페이지를 참고해주세요.",
@@ -768,12 +720,36 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_키즈_국립중앙박물관_자신만만역사문화교실_그리스로마_초등세계사_체험학습NEW",
+    "title": "[키즈][국립중앙박물관] 자신만만역사문화교실 그리스로마 초등세계사 체험학습NEW",
+    "date": "10:30",
+    "venue": "국립중앙박물관",
+    "price": "32,000원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/09/11/9i67/8WutqY5pOg.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/6397888",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_키즈_서울_용산_함께늘봄_국립중앙박물관_그리스로마_가족_어린이_도슨트NEW",
+    "title": "[키즈][서울/용산] 함께늘봄 국립중앙박물관 그리스로마 가족/어린이 도슨트NEW",
+    "date": "구매 시 시작시간을 선택할 수 있습니다. 구매 후 안내사항을 톡으로 전달드립니다.",
+    "venue": "국립중앙박물관",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/30/oDgo/UpiER48xpm.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4410607",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_방학특가_국립고궁박물관에서_조선시대로_떠나는_역사_시간여행_조선의_궁궐과_왕실이야기",
     "title": "[방학특가]국립고궁박물관에서 조선시대로 떠나는 역사 시간여행! | 조선의 궁궐과 왕실이야기",
     "date": "날짜에 따라 열려있는 수업시간이 다르니 신청 전에 꼭 확인해주세요!",
     "venue": "국립고궁박물관 (경복궁역 5번출구에 위치) 내부 2층 스크린 앞",
     "price": "29,900원~",
-    "image": "",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/IGH3/bPUJ8gTUln.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3851384",
     "genre": "kids",
     "source": "myrealtrip",
@@ -936,6 +912,42 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_라라클래스_6_8세_추천_대한독립만세_우리도_함께_외쳐봐요_서대문형무소역사관",
+    "title": "[라라클래스] 6-8세 추천! 대한독립만세! 우리도 함께 외쳐봐요! - 서대문형무소역사관",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "서대문형무소역사관 정문 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/5GC1/1OefmWhpbX.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885316",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_라라클래스_국립중앙박물관_선사시대_미취학_Premium_역사탐험대_Season3",
+    "title": "[라라클래스] 국립중앙박물관 선사시대 미취학 \"Premium\" 역사탐험대 Season3",
+    "date": "상품 상세페이지 참고해 주세요",
+    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/25/wNry/8lxvcKY9UE.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3924482",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_라라클래스_초등_고학년_전용_대한민국_근현대사_보물찾기_역사탐험대_대한민국역사박물관",
+    "title": "[라라클래스] 초등 고학년 전용! 대한민국 근현대사 보물찾기 역사탐험대 -대한민국역사박물관",
+    "date": "상품 상세페이지를 참고해 주세요",
+    "venue": "대한민국역사박물관 1층 안내데스크 앞 집결",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/LHF5/U3VXkmYbZK.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885278",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_역사와답사_공쌤과_불국사_석굴암_놀이터에서_놀_사람_손",
     "title": "[역사와답사] 공쌤과 불국사,석굴암 놀이터에서 놀 사람 손!",
     "date": "오전: 09시 석굴암에서 만나요 🙋🏼‍♂️ 오후: 13시  불국사에서 만나요 🙋🏼‍♂️",
@@ -984,37 +996,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_라라클래스_6_8세_추천_대한독립만세_우리도_함께_외쳐봐요_서대문형무소역사관",
-    "title": "[라라클래스] 6-8세 추천! 대한독립만세! 우리도 함께 외쳐봐요! - 서대문형무소역사관",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "서대문형무소역사관 정문 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/5GC1/1OefmWhpbX.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885316",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_국립중앙박물관_선사시대_미취학_Premium_역사탐험대_Season3",
-    "title": "[라라클래스] 국립중앙박물관 선사시대 미취학 \"Premium\" 역사탐험대 Season3",
-    "date": "상품 상세페이지 참고해 주세요",
-    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/25/wNry/8lxvcKY9UE.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3924482",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_초등_고학년_전용_대한민국_근현대사_보물찾기_역사탐험대_대한민국역사박물관",
-    "title": "[라라클래스] 초등 고학년 전용! 대한민국 근현대사 보물찾기 역사탐험대 -대한민국역사박물관",
-    "date": "상품 상세페이지를 참고해 주세요",
-    "venue": "대한민국역사박물관 1층 안내데스크 앞 집결",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/LHF5/U3VXkmYbZK.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885278",
+    "id": "kids_국립중앙박물관_도슨트_수업으로_배우는_선사_조선_4회_한국사_정복_투어",
+    "title": "국립중앙박물관 도슨트 수업으로 배우는 선사~조선 4회 한국사 정복 투어",
+    "date": "일자 별 투어 시작 시간이 달라 날짜 선택 후 시간을 확인해 주세요.",
+    "venue": "국립중앙박물관",
+    "price": "34,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/06/18/jKaj/tsc5GHmyKc.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4631815",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1056,6 +1044,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_라라클래스_미취학_전용_고려시대_보물찾기_역사탐험대_국립중앙박물관",
+    "title": "[라라클래스] 미취학 전용! 고려시대 보물찾기 역사탐험대 - 국립중앙박물관",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/p0zf/2XfjeqGtxK.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885295",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_가족체험_서울_국립중앙박물관_가족과_함께_최고의_박물관_역사_도슨트",
     "title": "[가족체험][서울/국립중앙박물관] 가족과 함께!  최고의 박물관 역사 도슨트",
     "date": "토, 일 15시",
@@ -1063,6 +1063,18 @@
     "price": "24,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/15/djpP/YIC9AKakCa.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3852750",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_라라클래스_8_10세_추천_유관순부터_8_15광복까지_서대문형무소역사관",
+    "title": "[라라클래스] 8-10세 추천! 유관순부터 8.15광복까지 - 서대문형무소역사관",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "서대문형무소역사관 정문 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/7v4d/CJSfcJUOm4.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885315",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1080,6 +1092,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_방학특가_온가족이_함께하는_국립중앙박물관_도슨트_전연령_투어",
+    "title": "[방학특가]온가족이 함께하는 국립중앙박물관 도슨트 | 전연령 투어",
+    "date": "날짜별로 수업 시간이 상이하니, 신청 시 수업 시간을 잘 확인해주세요 :)",
+    "venue": "국립중앙박물관",
+    "price": "25,800원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/05/30/9ygJ/kwUPR59XFJ.jpeg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4584395",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_서울_종로_가족체험_술술_풀리는_창경궁_별빛_나들이_with_청사초롱",
     "title": "[서울/종로 가족체험] 술술 풀리는 창경궁 별빛 나들이 with 청사초롱",
     "date": "18:20",
@@ -1092,13 +1116,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_국립중앙박물관_도슨트_수업으로_배우는_선사_조선_4회_한국사_정복_투어",
-    "title": "국립중앙박물관 도슨트 수업으로 배우는 선사~조선 4회 한국사 정복 투어",
-    "date": "일자 별 투어 시작 시간이 달라 날짜 선택 후 시간을 확인해 주세요.",
-    "venue": "국립중앙박물관",
-    "price": "34,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/06/18/jKaj/tsc5GHmyKc.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/4631815",
+    "id": "kids_라라클래스_미취학_전용_조선시대_보물찾기_역사탐험대_국립중앙박물관",
+    "title": "[라라클래스] 미취학 전용! 조선시대 보물찾기 역사탐험대 - 국립중앙박물관",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/AXvQ/vLtsHAXKfP.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885268",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1128,13 +1152,13 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_라라클래스_미취학_전용_고려시대_보물찾기_역사탐험대_국립중앙박물관",
-    "title": "[라라클래스] 미취학 전용! 고려시대 보물찾기 역사탐험대 - 국립중앙박물관",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/p0zf/2XfjeqGtxK.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885295",
+    "id": "kids_사방신과_함께하는_경복궁_대모험_보호자_1인_무료",
+    "title": "사방신과 함께하는 경복궁 대모험(보호자 1인 무료)",
+    "date": "14:50",
+    "venue": "경복궁 입장권 제출하는 입구로 들어오자마자 좌측 물품보관소 앞",
+    "price": "49,000원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/09/24/byiT/tvu6xdGlxe.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4899130",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1152,30 +1176,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_사방신과_함께하는_경복궁_대모험_보호자_1인_무료",
-    "title": "사방신과 함께하는 경복궁 대모험(보호자 1인 무료)",
-    "date": "14:50",
-    "venue": "경복궁 입장권 제출하는 입구로 들어오자마자 좌측 물품보관소 앞",
-    "price": "49,000원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/09/24/byiT/tvu6xdGlxe.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/4899130",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_8_10세_추천_유관순부터_8_15광복까지_서대문형무소역사관",
-    "title": "[라라클래스] 8-10세 추천! 유관순부터 8.15광복까지 - 서대문형무소역사관",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "서대문형무소역사관 정문 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/7v4d/CJSfcJUOm4.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885315",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_서울_가이드투어_가족궁궐야행_창경궁_조선역사기행_아이와_함께",
     "title": "[서울/가이드투어/가족궁궐야행] 창경궁 조선역사기행(아이와 함께)",
     "date": "행사 시작 10분전",
@@ -1183,18 +1183,6 @@
     "price": "13,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/05/07/BzqD/DI4OkpZn4I.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/4477705",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_미취학_전용_조선시대_보물찾기_역사탐험대_국립중앙박물관",
-    "title": "[라라클래스] 미취학 전용! 조선시대 보물찾기 역사탐험대 - 국립중앙박물관",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/AXvQ/vLtsHAXKfP.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885268",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1236,6 +1224,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_라라클래스_국립중앙박물관_삼국시대_미취학_Premium_역사탐험대_Season3",
+    "title": "[라라클래스] 국립중앙박물관 삼국시대 미취학 \"Premium\" 역사탐험대 Season3",
+    "date": "상품 상세페이지 참고해 주세요",
+    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/25/eh2t/9yqbPaolUm.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3924480",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_라라클래스_경복궁_미취학_역사탐험대_세종대왕의_하루_따라가기_6_8세",
     "title": "[라라클래스] 경복궁 미취학 역사탐험대 - 세종대왕의 하루 따라가기  (6-8세)",
     "date": "상품 상세 페이지를 참고해주세요.",
@@ -1260,18 +1260,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_라라클래스_창덕궁_Premium_초등_역사탐험대_Season_2_8_13세",
-    "title": "[라라클래스] 창덕궁 \"Premium\" 초등 역사탐험대 Season 2 (8-13세)",
-    "date": "상세페이지 확인해주세요",
-    "venue": "창덕궁",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/Nv6u/2zaoi5AkJ1.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885256",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_서울_중구_별빛달빛_덕수궁_야행",
     "title": "[서울/중구] 별빛달빛 덕수궁 야행",
     "date": "동절기(10월~3월) - 평일 : 19:00~20:40 - 주말 및 공휴일     오전 11:00~12:40    오후 15:00~16:40    야간 18:00~19:40 하절기(4월~9월) - 평일 : 19:00~20:40 - 주말 및 공휴일     오전 11:00~12:40    오후 15:00~16:40    야간 18:30~20:10",
@@ -1279,18 +1267,6 @@
     "price": "12,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/rvvV/nOcCov2rER.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3886107",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_국립중앙박물관_삼국시대_미취학_Premium_역사탐험대_Season3",
-    "title": "[라라클래스] 국립중앙박물관 삼국시대 미취학 \"Premium\" 역사탐험대 Season3",
-    "date": "상품 상세페이지 참고해 주세요",
-    "venue": "국립중앙박물관 상설전시관 검사대 통과후 좌측계단 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/03/25/eh2t/9yqbPaolUm.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3924480",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1368,6 +1344,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_라라클래스_허준박물관_의학탐험대_미취학_전용_밥이_왜_보약이_되는지_알아보러가요",
+    "title": "[라라클래스] 허준박물관 의학탐험대 미취학 전용! 밥이 왜 보약이 되는지 알아보러가요!",
+    "date": "오전 10시 50분, 오후 13시 50분",
+    "venue": "허준 박물관",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/04/11/WLYS/Sk0F7jS9f8.png?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/4439409",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_서울_종로_별빛달빛_창경궁_야행",
     "title": "[서울/종로] 별빛달빛 창경궁 야행",
     "date": "동절기(10월~3월) - 평일 : 19:00~20:40 - 주말 및 공휴일  오전 : 11:00~12:40 오후 : 15:00~16:40 야간 : 18:00~19:40 하절기(4월~9월) - 평일 : 19:00~20:40 - 주말 및 공휴일  오전 : 11:00~12:40 오후 : 15:00~16:40 야간 : 18:30~20:10",
@@ -1404,6 +1392,18 @@
     "status": "OPEN"
   },
   {
+    "id": "kids_서울공예박물관_SEASON2_미취학_공예복원단_알록달록_자개_빛의_비밀NEW",
+    "title": "[서울공예박물관] SEASON2 미취학 공예복원단 – 알록달록 자개 빛의 비밀NEW",
+    "date": "오전 10시 50분, 오후 13시 50분",
+    "venue": "서울공예박물관",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/05/PKwF/THBCnyu8HK.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/5815625",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
     "id": "kids_라라클래스_서대문자연사박물관_초등_다윈_진화탐험대_생물들의_진화한_모습을_조사하자",
     "title": "[라라클래스] 서대문자연사박물관 초등 다윈 진화탐험대, 생물들의 진화한 모습을 조사하자!",
     "date": "상품 상세 페이지를 참고해주세요.",
@@ -1411,18 +1411,6 @@
     "price": "59,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/1hvR/2FpLmcdFwe.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885298",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_서울공예박물관_SEASON2_미취학_공예복원단_알록달록_자개_빛의_비밀",
-    "title": "[서울공예박물관] SEASON2 미취학 공예복원단 – 알록달록 자개 빛의 비밀",
-    "date": "오전 10시 50분, 오후 13시 50분",
-    "venue": "서울공예박물관",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/05/PKwF/THBCnyu8HK.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/5815625",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1468,7 +1456,7 @@
     "title": "[라라클래스] 화폐박물관 시즌2 미취학 경제탐험대 -  화폐경제로 배우는 수감각",
     "date": "오전 10시 50분, 오후 13시 50분",
     "venue": "한국은행 화폐박물관",
-    "price": "59,000원~",
+    "price": "59,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/03/18/jAfC/KQmwqBKblB.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/4958243",
     "genre": "kids",
@@ -1483,30 +1471,6 @@
     "price": "59,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/IdlW/BTs9rQpGgG.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885292",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_서대문자연사박물관_미취학_공룡탐험대_땅_속에_묻힌_공룡을_찾아라",
-    "title": "[라라클래스] 서대문자연사박물관 미취학 공룡탐험대, 땅 속에 묻힌 공룡을 찾아라!",
-    "date": "상품 상세 페이지를 참고해주세요.",
-    "venue": "서대문자연사박물관 매표소 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/3wlQ/wE7v33NfuD.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885299",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
-    "id": "kids_라라클래스_허준박물관_의학탐험대_미취학_전용_밥이_왜_보약이_되는지_알아보러가요",
-    "title": "[라라클래스] 허준박물관 의학탐험대 미취학 전용! 밥이 왜 보약이 되는지 알아보러가요!",
-    "date": "오전 10시 50분, 오후 13시 50분",
-    "venue": "허준 박물관",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/04/11/WLYS/Sk0F7jS9f8.png?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/4439409",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1531,6 +1495,18 @@
     "price": "59,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/EXsJ/j011ZV7soq.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885312",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_라라클래스_서대문자연사박물관_미취학_공룡탐험대_땅_속에_묻힌_공룡을_찾아라",
+    "title": "[라라클래스] 서대문자연사박물관 미취학 공룡탐험대, 땅 속에 묻힌 공룡을 찾아라!",
+    "date": "상품 상세 페이지를 참고해주세요.",
+    "venue": "서대문자연사박물관 매표소 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/3wlQ/wE7v33NfuD.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885299",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1608,18 +1584,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_라라클래스_국립민속박물관_세계유산_초등고학년_역사탐험대_세계에서_인정받은_민속_문화",
-    "title": "[라라클래스] 국립민속박물관 세계유산 초등고학년 역사탐험대! 세계에서 인정받은 민속 문화",
-    "date": "상품 상세페이지를 참고해 주세요",
-    "venue": "국립민속박물관 안내데스크 앞",
-    "price": "59,900원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/3B5A/wHLhpJNebx.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/3885301",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_라라클래스_창덕궁_Premium_미취학_역사탐험대_Season_2_6_8세",
     "title": "[라라클래스] 창덕궁 \"Premium\" 미취학 역사탐험대 Season 2 (6-8세)",
     "date": "토요일  오전 10시30분 / 오후 1시 30분",
@@ -1627,6 +1591,18 @@
     "price": "59,900원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/12/13/n4lV/2XMco9oEKw.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3924490",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_라라클래스_국립민속박물관_세계유산_초등고학년_역사탐험대_세계에서_인정받은_민속_문화",
+    "title": "[라라클래스] 국립민속박물관 세계유산 초등고학년 역사탐험대! 세계에서 인정받은 민속 문화",
+    "date": "상품 상세페이지를 참고해 주세요",
+    "venue": "국립민속박물관 안내데스크 앞",
+    "price": "59,900원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/3B5A/wHLhpJNebx.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/3885301",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"
@@ -1692,18 +1668,6 @@
     "status": "OPEN"
   },
   {
-    "id": "kids_시뇨리아_광장_그리스_신화_투어_어린이_특화_영어_가이드_NEW",
-    "title": "시뇨리아 광장 그리스 신화 투어 (어린이 특화, 영어 가이드)NEW",
-    "date": "선택하신 옵션에 따라 만나는 시간이 달라질 수 있으니, 반드시 바우처에 안내된 시간을 확인해주세요.",
-    "venue": "넵투누스 분수 (Fontana del Nettuno)",
-    "price": "68,835원~",
-    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/10/07/QiGD/AybJmlpFZh.jpg?width=720&quality=80",
-    "link": "https://experiences.myrealtrip.com/products/7269411",
-    "genre": "kids",
-    "source": "myrealtrip",
-    "status": "OPEN"
-  },
-  {
     "id": "kids_서울_렛츠고_역사탐험대_월_1_2회_박물관_답사_소셜클럽",
     "title": "[서울] 렛츠고 역사탐험대, 월 1~2회 박물관 답사 소셜클럽",
     "date": "- 예약시 매달 진행을 희망하는 요일과 시간을 기재해주시면 전화상담을 통해 일정을 확정합니다.",
@@ -1711,6 +1675,18 @@
     "price": "210,000원~",
     "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/27/TlZP/TwKGazJq33.jpg?width=720&quality=80",
     "link": "https://experiences.myrealtrip.com/products/3885155",
+    "genre": "kids",
+    "source": "myrealtrip",
+    "status": "OPEN"
+  },
+  {
+    "id": "kids_시뇨리아_광장_그리스_신화_투어_어린이_특화_영어_가이드_NEW",
+    "title": "시뇨리아 광장 그리스 신화 투어 (어린이 특화, 영어 가이드)NEW",
+    "date": "선택하신 옵션에 따라 만나는 시간이 달라질 수 있으니, 반드시 바우처에 안내된 시간을 확인해주세요.",
+    "venue": "넵투누스 분수 (Fontana del Nettuno)",
+    "price": "68,835원~",
+    "image": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/10/07/QiGD/AybJmlpFZh.jpg?width=720&quality=80",
+    "link": "https://experiences.myrealtrip.com/products/7269411",
     "genre": "kids",
     "source": "myrealtrip",
     "status": "OPEN"

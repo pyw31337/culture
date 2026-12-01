@@ -21873,9 +21873,9 @@
     "amenities": [
       "장애인 경사로"
     ],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "기타(비공연장) · 장애인 경사로"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장) · 휠체어 경사로 설치"
   },
   "홍대 인사이터 홈": {
     "name": "홍대 인사이터 홈",
@@ -25151,8 +25151,8 @@
     "phone": "032-427-8401",
     "homepage": "https://www.incheon.go.kr/art/index",
     "facilityType": "공공(문예회관)",
-    "seatScale": "2236",
-    "theaterCount": "5",
+    "seatScale": "2286",
+    "theaterCount": "6",
     "openedAt": "1994",
     "amenities": [
       "놀이방",
@@ -34157,8 +34157,8 @@
     "phone": "032-760-1000",
     "homepage": "http://www.inartplatform.kr",
     "facilityType": "공공(기타)",
-    "seatScale": "30",
-    "theaterCount": "1",
+    "seatScale": "70",
+    "theaterCount": "2",
     "openedAt": "2009",
     "amenities": [
       "카페",
@@ -35628,7 +35628,17 @@
     "lat": 37.1745712,
     "lng": 127.3957023,
     "district": "용인시",
-    "homepage": "http://cafe.naver.com/parnell"
+    "homepage": "http://cafe.naver.com/parnell",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 카페"
   },
   "창창": {
     "name": "창창",
@@ -62630,9 +62640,9 @@
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로)"
   },
   "더 서울라이티움 (갤러리아포레)": {
     "name": "더 서울라이티움 (갤러리아포레)",
@@ -63918,15 +63928,15 @@
     "lng": 126.896507,
     "district": "영등포구",
     "phone": "070-1369-1992",
+    "homepage": "https://forrestlive.com/",
     "facilityType": "기타(비공연장)",
-    "seatScale": "0",
+    "seatScale": "65",
     "theaterCount": "1",
-    "openedAt": "2026",
+    "openedAt": "2025",
     "amenities": [],
     "parking": "주차장: N",
     "restrooms": "",
-    "facilities": "시설 특성: 기타(비공연장)",
-    "homepage": "https://forrestlive.com/"
+    "facilities": "시설 특성: 기타(비공연장)"
   },
   "안산문화예술의전당": {
     "name": "안산문화예술의전당",
@@ -69685,10 +69695,19 @@
   },
   "공간523": {
     "name": "공간523",
-    "address": "부산광역시 사상구 강변대로532번길 94",
+    "address": "부산광역시 사상구 강변대로532번길 94 (엄궁동)",
     "lat": 35.1302123,
     "lng": 128.9692218,
-    "district": ""
+    "district": "",
+    "homepage": "https://blog.naver.com/gonggan_523",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "호텔스카이파크 킹스타운 동대문점": {
     "name": "호텔스카이파크 킹스타운 동대문점",
@@ -69934,10 +69953,18 @@
   },
   "ASSA 아트홀": {
     "name": "ASSA 아트홀",
-    "address": "서울특별시 강서구 마곡중앙8로3길 31",
+    "address": "서울특별시 강서구 마곡중앙8로3길 31 (마곡동)",
     "lat": 37.5637901,
     "lng": 126.8367423,
-    "district": "강서구"
+    "district": "강서구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "플랫폼 엘": {
     "name": "플랫폼 엘",
@@ -70075,9 +70102,9 @@
       "장애인 화장실",
       "엘리베이터"
     ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(기타) · 장애인 주차, 장애인 화장실, 엘리베이터"
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(기타) · 장애인 엘리베이터 운행"
   },
   "서경대학교 문예관": {
     "name": "서경대학교 문예관",
@@ -72968,10 +72995,18 @@
   },
   "카페 언엔드": {
     "name": "카페 언엔드",
-    "address": "경상남도 김해시 대청계곡길 47",
+    "address": "경상남도 김해시 대청계곡길 47 (대청동)",
     "lat": 35.1848998,
     "lng": 128.7889052,
-    "district": ""
+    "district": "",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
   },
   "노적봉관광안내소 [목포]": {
     "name": "노적봉관광안내소 [목포]",
@@ -73195,10 +73230,22 @@
   },
   "중앙청소년문화의집": {
     "name": "중앙청소년문화의집",
-    "address": "강원도 원주시 중앙로 89",
+    "address": "강원도 원주시 중앙로 89 (중앙동)",
     "lat": 37.3489059,
     "lng": 127.95101010000008,
-    "district": ""
+    "district": "",
+    "phone": "033-734-3688",
+    "homepage": "http://www.wjyc.or.kr/",
+    "facilityType": "공공(기타)",
+    "seatScale": "164",
+    "theaterCount": "2",
+    "openedAt": "2010",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타) · 편의시설: 카페"
   },
   "기사문 해수욕장": {
     "name": "기사문 해수욕장",
@@ -73889,7 +73936,15 @@
     "district": "용인시",
     "lat": 37.17457149863809,
     "lng": 127.39570215481285,
-    "homepage": "http://cafe.naver.com/parnell"
+    "homepage": "http://cafe.naver.com/parnell",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 카페"
   },
   "해당공연 공연장 - 인천": {
     "name": "해당공연 공연장 - 인천",
@@ -83413,7 +83468,7 @@
   },
   "삼호종합문화체육센터": {
     "name": "삼호종합문화체육센터",
-    "address": "전라남도 영암군 삼호읍 방아제로 66",
+    "address": "전남광주통합특별시 영암군 삼호읍 방아제로 66",
     "lat": 34.7534998,
     "lng": 126.4701999,
     "district": "",
@@ -83422,9 +83477,9 @@
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(기타)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타)"
   },
   "부산학생예술문화회관 대극장": {
     "name": "부산학생예술문화회관 대극장",
@@ -83882,9 +83937,9 @@
     "amenities": [
       "장애인 주차"
     ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(기타) · 장애인 주차"
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타)"
   },
   "갤러리진선": {
     "name": "갤러리진선",
@@ -85690,7 +85745,7 @@
   },
   "나주문화예술회관": {
     "name": "나주문화예술회관",
-    "address": "전라남도 나주시 예향로 4137 (송월동)",
+    "address": "전남광주통합특별시 나주시 예향로 4137 (송월동)",
     "lat": 35.0224762,
     "lng": 126.71239530000003,
     "district": "",
@@ -89871,7 +89926,9 @@
     "theaterCount": "1",
     "parking": "N",
     "restrooms": "장애인 화장실, 수유실",
-    "facilities": "기타(비공연장)"
+    "facilities": "기타(비공연장)",
+    "homepage": "https://forrestlive.com/",
+    "openedAt": "2025"
   },
   "안산문화예술의전당 (달맞이극장)": {
     "name": "안산문화예술의전당 (달맞이극장)",
@@ -90607,7 +90664,15 @@
     "district": "용인시",
     "lat": 37.17457149863809,
     "lng": 127.39570215481285,
-    "homepage": "http://cafe.naver.com/parnell"
+    "homepage": "http://cafe.naver.com/parnell",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 카페"
   },
   "김해문화의전당 (누리홀)": {
     "name": "김해문화의전당 (누리홀)",
@@ -110171,8 +110236,10 @@
   },
   "베타레저": {
     "name": "베타레저",
-    "address": "정보 없음",
-    "district": ""
+    "address": "서울특별시 광진구 강변북로 2326, 2호(자양동, 뚝섬제방 윈드서핑장)",
+    "district": "광진구",
+    "lat": 37.5385,
+    "lng": 127.0824
   },
   "풍경으로의 건축 김용관": {
     "name": "풍경으로의 건축 김용관",
@@ -120039,7 +120106,13 @@
     "address": "정보 없음",
     "district": "",
     "lat": 37.369613,
-    "lng": 126.72345
+    "lng": 126.72345,
+    "homepage": "https://www.siheung.go.kr/sac/main.do",
+    "facilityType": "공공(기타)",
+    "seatScale": "1014",
+    "theaterCount": "2",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 공공(기타)"
   },
   "H1 CLUB": {
     "name": "H1 CLUB",
@@ -120864,6 +120937,7 @@
     "lat": 37.57212,
     "lng": 126.961099,
     "district": "종로구",
+    "phone": "070-1369-1992",
     "homepage": "https://forrestlive.com/",
     "facilityType": "민간(대학로 외)",
     "seatScale": "120",
@@ -124933,6 +125007,246 @@
   "서울레저파크": {
     "name": "서울레저파크",
     "address": "정보 없음",
+    "district": ""
+  },
+  "findemich (핀더미히)": {
+    "name": "findemich (핀더미히)",
+    "address": "인천광역시 제물포구 신포로31번길 47 (관동2가)",
+    "lat": 37.472655,
+    "lng": 126.623106,
+    "district": "",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "KBS대구방송총국": {
+    "name": "KBS대구방송총국",
+    "address": "대구광역시 수성구 달구벌대로496길 30(범어동)",
+    "lat": 35.8560303,
+    "lng": 128.632732,
+    "district": "",
+    "phone": "053-757-7100",
+    "homepage": "https://daegu.kbs.co.kr/index.html",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "오드아워": {
+    "name": "오드아워",
+    "address": "서울특별시 광진구 자양로41길 24 (구의동)",
+    "lat": 37.550373,
+    "lng": 127.089321,
+    "district": "광진구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "트리라이크스워터": {
+    "name": "트리라이크스워터",
+    "address": "서울특별시 중구 퇴계로41길 48 (인현동2가)",
+    "lat": 37.563893,
+    "lng": 126.996095,
+    "district": "중구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "페어링": {
+    "name": "페어링",
+    "address": "서울특별시 종로구 대학로14길 24 (혜화동)",
+    "lat": 37.584404,
+    "lng": 127.002679,
+    "district": "종로구",
+    "homepage": "https://www.instagram.com/pairing.seoul",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "쇠부리체육센터": {
+    "name": "쇠부리체육센터",
+    "address": "울산광역시 북구 천곡남로 86 (천곡동)",
+    "lat": 35.636291,
+    "lng": 129.334607,
+    "district": "",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "233",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "칼디커피": {
+    "name": "칼디커피",
+    "address": "서울특별시 마포구 와우산로29길 54 (서교동)",
+    "lat": 37.5559664,
+    "lng": 126.9272959,
+    "district": "마포구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "김해탄소중립체험관": {
+    "name": "김해탄소중립체험관",
+    "address": "경상남도 김해시 부곡로 33",
+    "district": "",
+    "lat": 35.2073258,
+    "lng": 128.796256
+  },
+  "울산안전체험관": {
+    "name": "울산안전체험관",
+    "address": "울산광역시 북구 산하중앙2로 87-33",
+    "district": "",
+    "lat": 35.6176958,
+    "lng": 129.4403174
+  },
+  "완주군어린이안전교육종합체험관": {
+    "name": "완주군어린이안전교육종합체험관",
+    "address": "전북특별자치도 완주군 고산면 대아저수로 416",
+    "district": "",
+    "lat": 35.9887381,
+    "lng": 127.2613168
+  },
+  "칠갑산천문대스타파크": {
+    "name": "칠갑산천문대스타파크",
+    "address": "충청남도 청양군 정산면 한티고개길 178-46",
+    "district": "",
+    "lat": 36.4337662,
+    "lng": 126.8898695
+  },
+  "고흥분청문화박물관 어린이체험관": {
+    "name": "고흥분청문화박물관 어린이체험관",
+    "address": "전남광주통합특별시 고흥군 두원면 분청문화박물관길 99 고흥분청문화박물관",
+    "district": "",
+    "lat": 34.6278242,
+    "lng": 127.3244711
+  },
+  "피오리움": {
+    "name": "피오리움",
+    "address": "전북특별자치도 남원시 소리길 50",
+    "district": "",
+    "lat": 35.4017089,
+    "lng": 127.3839615
+  },
+  "증평좌구산천문대": {
+    "name": "증평좌구산천문대",
+    "address": "충청북도 증평군 증평읍 솟점말길 187",
+    "district": "",
+    "lat": 36.7037034,
+    "lng": 127.6530963
+  },
+  "신안군 세계유산 등재기념 갯벌박물관": {
+    "name": "신안군 세계유산 등재기념 갯벌박물관",
+    "address": "전남광주통합특별시 신안군 증도면 지도증도로 1766-4",
+    "district": "",
+    "lat": 34.9644878,
+    "lng": 126.136446
+  },
+  "남원시천문과학관": {
+    "name": "남원시천문과학관",
+    "address": "전북특별자치도 남원시 양림길 48-63",
+    "district": "",
+    "lat": 35.399194,
+    "lng": 127.3873883
+  },
+  "민물고기생태체험관": {
+    "name": "민물고기생태체험관",
+    "address": "경상북도 울진군 근남면 불영계곡로 3532",
+    "district": "",
+    "lat": 36.9666007,
+    "lng": 129.3810019
+  },
+  "짚풀생활사박물관": {
+    "name": "짚풀생활사박물관",
+    "address": "서울특별시 종로구 성균관로4길 45 짚풀생활사박물관",
+    "district": "종로구",
+    "lat": 37.5848996,
+    "lng": 126.9998557
+  },
+  "을숙도생태공원낙동강하구에코센터": {
+    "name": "을숙도생태공원낙동강하구에코센터",
+    "address": "부산광역시 사하구 낙동남로 1240",
+    "district": "",
+    "lat": 35.1044913,
+    "lng": 128.9459807
+  },
+  "제주특별자치도립미술관": {
+    "name": "제주특별자치도립미술관",
+    "address": "제주특별자치도 제주시 1100로 2894-78",
+    "district": "",
+    "lat": 33.45255,
+    "lng": 126.4896861
+  },
+  "경기북부청소년성문화센터": {
+    "name": "경기북부청소년성문화센터",
+    "address": "경기도 파주시 탄현면 얼음실로 40 경기영어마을파주캠프",
+    "district": "파주시",
+    "lat": 37.7854977,
+    "lng": 126.7005839
+  },
+  "곡성섬진강천문대": {
+    "name": "곡성섬진강천문대",
+    "address": "전남광주통합특별시 구례군 구례읍 섬진강로 1234",
+    "district": "",
+    "lat": 35.2266289,
+    "lng": 127.369166
+  },
+  "동강생태공원생태정보관": {
+    "name": "동강생태공원생태정보관",
+    "address": "강원특별자치도 영월군 영월읍 동강로 716",
+    "district": "",
+    "lat": 37.2279347,
+    "lng": 128.5055409
+  },
+  "페인터즈": {
+    "name": "페인터즈",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "추억의 달동네": {
+    "name": "추억의 달동네",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "플레이버스": {
+    "name": "플레이버스",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "퍼시픽 마리나 요트": {
+    "name": "퍼시픽 마리나 요트",
+    "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
     "district": ""
   }
 }
