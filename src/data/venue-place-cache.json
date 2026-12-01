@@ -16057,7 +16057,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-01T16:26:28.879Z",
+    "checkedAt": "2026-12-01T20:26:29.398Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -16183,7 +16183,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-01T16:26:28.879Z",
+    "checkedAt": "2026-12-01T20:26:29.398Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -23668,24 +23668,6 @@
     "query": "전북투어패스 전북 전주시",
     "reason": "name=1.00, address=1.00, distance=5m"
   },
-  "venue_정선아리랑센터_1dxexsf": {
-    "venueId": "venue_정선아리랑센터_1dxexsf",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "https://www.instagram.com/jacf_kr?igsh=MXNhcXQ0b2t5em5sbg%3D%3D&utm_source=qr",
-    "officialName": "정선아리랑센터",
-    "roadAddressName": "강원특별자치도 정선군 정선읍 애산로 51",
-    "addressName": "강원특별자치도 정선군 정선읍 애산리 560",
-    "lat": 37.3763706,
-    "lng": 128.6713131,
-    "url": "https://www.instagram.com/jacf_kr?igsh=MXNhcXQ0b2t5em5sbg%3D%3D&utm_source=qr",
-    "categoryName": "문화,예술>문화시설",
-    "confidence": 1,
-    "matchedAt": "2026-11-16T14:14:05.100Z",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "정선아리랑센터 강원 정선군",
-    "reason": "name=1.00, address=1.00, distance=20m"
-  },
   "venue_제주러브랜드_rgf3u6": {
     "venueId": "venue_제주러브랜드_rgf3u6",
     "status": "matched",
@@ -28904,23 +28886,6 @@
     "checkedAt": "2026-11-19T10:54:49.202Z",
     "query": "군포시평생학습원 경기 군포시",
     "reason": "name=1.00, address=1.00, distance=1m"
-  },
-  "venue_금산다락원생명의집_1od1eld": {
-    "venueId": "venue_금산다락원생명의집_1od1eld",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "<b>금산다락원생명의집</b>:충청남도 금산군 금산읍 금산로 1559",
-    "officialName": "금산다락원생명의집",
-    "roadAddressName": "충청남도 금산군 금산읍 금산로 1559",
-    "addressName": "충청남도 금산군 금산읍 중도리 203-1",
-    "lat": 36.1129197,
-    "lng": 127.4916525,
-    "categoryName": "문화,예술>공연장",
-    "confidence": 1,
-    "matchedAt": "2026-11-19T10:54:49.202Z",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "금산다락원 생명의집 충청남도 금산군",
-    "reason": "name=1.00, address=1.00, distance=53m"
   },
   "venue_김포한강괜찮은홀_1cno5cx": {
     "venueId": "venue_김포한강괜찮은홀_1cno5cx",
@@ -34477,25 +34442,6 @@
     "query": "서초문화예술회관 서울 서초구",
     "reason": "name=1.00, address=1.00, distance=5m"
   },
-  "venue_세종뮤지엄갤러리_1gdglu1": {
-    "venueId": "venue_세종뮤지엄갤러리_1gdglu1",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "360079374",
-    "officialName": "세종뮤지엄갤러리",
-    "roadAddressName": "서울 광진구 능동로 209",
-    "addressName": "서울 광진구 군자동 98",
-    "lat": 37.5509381516066,
-    "lng": 127.075479813493,
-    "phone": "02-3408-4162",
-    "url": "http://place.map.kakao.com/360079374",
-    "categoryName": "문화,예술 > 문화시설 > 전시관",
-    "confidence": 0.967,
-    "matchedAt": "2026-11-19T14:22:00.795Z",
-    "checkedAt": "2026-11-19T14:22:00.795Z",
-    "query": "세종뮤지엄갤러리 서울 광진구",
-    "reason": "name=1.00, address=1.00, distance=216m"
-  },
   "venue_송파청년아티스트센터1층_6cjarn": {
     "venueId": "venue_송파청년아티스트센터1층_6cjarn",
     "status": "not_found",
@@ -37735,25 +37681,6 @@
     "matchedAt": "2026-11-19T14:22:00.795Z",
     "checkedAt": "2026-11-19T14:22:00.795Z",
     "query": "띠아트뮤지엄 홍대 서울 마포구",
-    "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_라브리애_1hfh3b0": {
-    "venueId": "venue_라브리애_1hfh3b0",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "795331721",
-    "officialName": "라브리애",
-    "roadAddressName": "경남 진주시 금산면 월아산로 1539-1",
-    "addressName": "경남 진주시 금산면 용아리 533-2",
-    "lat": 35.19712961368036,
-    "lng": 128.16464089721651,
-    "phone": "055-758-0544",
-    "url": "http://place.map.kakao.com/795331721",
-    "categoryName": "음식점 > 카페",
-    "confidence": 1,
-    "matchedAt": "2026-11-19T14:22:00.795Z",
-    "checkedAt": "2026-11-19T14:22:00.795Z",
-    "query": "라브리애 경남 진주시",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
   "venue_라움아트센터_ymxads": {
@@ -47212,25 +47139,6 @@
     "checkedAt": "2026-11-20T09:53:15.188Z",
     "query": "엑스코상상체험키즈월드 대구 북구",
     "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_엔아트센터_4zz3cr": {
-    "venueId": "venue_엔아트센터_4zz3cr",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "759929707",
-    "officialName": "엔아트센터",
-    "roadAddressName": "서울 강북구 도봉로 214",
-    "addressName": "서울 강북구 미아동 196",
-    "lat": 37.62797264898944,
-    "lng": 127.02596678314464,
-    "phone": "02-945-5901",
-    "url": "http://place.map.kakao.com/759929707",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-20T09:53:15.188Z",
-    "checkedAt": "2026-11-20T09:53:15.188Z",
-    "query": "엔아트센터 서울 강북구",
-    "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_엘레베이터사이_7y1eqk": {
     "venueId": "venue_엘레베이터사이_7y1eqk",
@@ -57492,25 +57400,6 @@
     "query": "크레이지라이더 크레이지라이더",
     "reason": "name=1.00, address=0.00, distance=unknown"
   },
-  "venue_문경문화예술회관_e4jq0c": {
-    "venueId": "venue_문경문화예술회관_e4jq0c",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "12486440",
-    "officialName": "문경문화예술회관",
-    "roadAddressName": "경북 문경시 신흥로 85",
-    "addressName": "경북 문경시 점촌동 118",
-    "lat": 36.5900504653767,
-    "lng": 128.197776452525,
-    "phone": "054-550-8395",
-    "url": "http://place.map.kakao.com/12486440",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-23T16:28:35.832Z",
-    "checkedAt": "2026-11-23T16:28:35.832Z",
-    "query": "문경문화예술회관 경북 문경시",
-    "reason": "name=1.00, address=0.88, distance=28m"
-  },
   "venue_ingahee_2j57u7": {
     "venueId": "venue_ingahee_2j57u7",
     "status": "needs_review",
@@ -61534,25 +61423,6 @@
     "checkedAt": "2026-12-01T16:26:28.879Z",
     "query": "두리춤터 서울 서초구",
     "reason": "name=1.00, address=0.88, distance=5m"
-  },
-  "venue_반포심산아트홀_zqk2qo": {
-    "venueId": "venue_반포심산아트홀_zqk2qo",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1585098708",
-    "officialName": "반포심산아트홀",
-    "roadAddressName": "서울 서초구 사평대로 55",
-    "addressName": "서울 서초구 반포동 114-3",
-    "lat": 37.4990831670841,
-    "lng": 126.991608852695,
-    "phone": "02-3477-2862",
-    "url": "http://place.map.kakao.com/1585098708",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.925,
-    "matchedAt": "2026-12-01T16:26:28.879Z",
-    "checkedAt": "2026-12-01T16:26:28.879Z",
-    "query": "반포심산아트홀 서울 서초구",
-    "reason": "name=1.00, address=0.88, distance=100m"
   },
   "venue_중앙청소년문화의집_1elf5d9": {
     "venueId": "venue_중앙청소년문화의집_1elf5d9",
