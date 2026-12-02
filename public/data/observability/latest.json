@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261202T073302Z",
-  "observed_at": "2026-12-02T07:33:02.671348+00:00",
+  "run_id": "culture-20261202T150844Z",
+  "observed_at": "2026-12-02T15:08:44.850174+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar",
   "stages": {
