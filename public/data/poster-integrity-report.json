@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-01T20:26:47.490Z",
+  "checkedAt": "2026-12-02T17:04:11.044Z",
   "policy": "verified-local-poster-or-exclude",
   "total": 9693,
   "verified": 9003,
@@ -84,7 +84,7 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/431095730b444aa9b1e809b3d388fe31.jpg",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c19a819852464f428732e7c4a42219b8.jpg"
       ],
-      "failure": "http-403, http-403"
+      "failure": "socket hang up, http-403"
     },
     {
       "id": "class_온라인_MBTI_form_Q검사_및_해석상담",
@@ -93,7 +93,7 @@
       "candidates": [
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a466b36b71434353a9ed3f78a8a51475.jpg"
       ],
-      "failure": "http-403"
+      "failure": "timeout of 14000ms exceeded"
     },
     {
       "id": "movie_비스트헌터_배틀정글",
@@ -135,7 +135,7 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1f32954ab62e4a7c9a0f9a902f2e4528.jpg",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/57bbf83fa5bb46c9a2ae1e5688781092.jpg"
       ],
-      "failure": "http-403, http-403, http-403"
+      "failure": "http-403, socket hang up, http-403"
     },
     {
       "id": "class_실생활에_필요한_세정제_향기소품_만들기",
@@ -160,7 +160,7 @@
       "candidates": [
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/95eec9de21d84d678d0f347047739eef.jpg"
       ],
-      "failure": "http-403"
+      "failure": "socket hang up"
     },
     {
       "id": "class_퍼스널컬러_진단으로_매력찾기_이미지컨설팅",
@@ -176,7 +176,7 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7b592c04d45b4982ae4ac10732dc1adb.jpg",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4bcd13f9869b43b8ba7829c9f8ee73fd.jpg"
       ],
-      "failure": "http-403, http-403, http-403"
+      "failure": "timeout of 14000ms exceeded, http-403, http-403"
     },
     {
       "id": "movie_극장판_사랑과_전쟁_첼로마크",
@@ -238,7 +238,7 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b0cc18cec83641f38b9c4a4832476c25.jpg",
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2fc1e882bbfd408e82f7eaf4ef97685c.jpg"
       ],
-      "failure": "http-403, http-403, http-403"
+      "failure": "socket hang up, http-403, http-403"
     },
     {
       "id": "class_플랜트_레터랙_만들기",
