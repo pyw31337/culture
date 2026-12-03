@@ -1,13 +1,13 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261202T150844Z",
-  "observed_at": "2026-12-02T15:08:44.850174+00:00",
+  "run_id": "culture-20261203T193112Z",
+  "observed_at": "2026-12-03T19:31:12.757819+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar",
   "stages": {
     "collect": {
       "status": "success",
-      "ok": 8518,
+      "ok": 8945,
       "artifact": true
     },
     "analyze": {
@@ -16,16 +16,16 @@
     },
     "quality": {
       "status": "degraded",
-      "quality_issue_count": 245,
+      "quality_issue_count": 279,
       "blocking_issue_count": 0,
       "warning_counts": {
         "bracketLocationMismatchCount": 4,
-        "unknownPriceCount": 93,
+        "unknownPriceCount": 125,
         "invalidDateCount": 2,
-        "outOfSeasonCount": 146
+        "outOfSeasonCount": 148
       },
-      "checked_at": "2026-12-01T20:26:44.953Z",
-      "checked_item_count": 8518
+      "checked_at": "2026-12-03T16:27:10.337Z",
+      "checked_item_count": 8945
     },
     "publish": {
       "status": "success",
@@ -33,10 +33,10 @@
     }
   },
   "counts": {
-    "records": 8518
+    "records": 8945
   },
   "artifacts": {
-    "calendar": "4c00d962175ba800a10f0deebfe00a01796378be0e4f39e3bf23f92993d0f143"
+    "calendar": "6f1c759253039ccd08ee375967ed49e1eb6c1cb33f1f01b809a00f016d3ef3a2"
   },
   "note": "Persisted CultureFlow calendar snapshot."
 }
