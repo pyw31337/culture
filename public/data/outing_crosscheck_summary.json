@@ -1,6 +1,6 @@
 {
   "schema": "lets.tier2_outing_crosscheck.v1",
-  "generated_at": "2026-12-03T10:02:05.252490+09:00",
+  "generated_at": "2026-12-03T22:05:58.131554+09:00",
   "summary": {
     "total_candidates_validated": 62,
     "by_source": {
@@ -9,8 +9,8 @@
       "tourapi": 2,
       "camp_gocamping": 20
     },
-    "coordinate_verified_count": 41,
-    "metro_facility_matched_count": 41,
+    "coordinate_verified_count": 42,
+    "metro_facility_matched_count": 42,
     "seoul_metro_facilities_live_rows": 2808,
     "kma_regions_fetched": [
       "구로/서울",
@@ -632,7 +632,7 @@
       "venue": "서울특별시 노원구 마들로5가길 66-107 (월계동) 초안산캠핑장",
       "date_range": "운영: 봄,여름,가을,겨울",
       "target_age": "가족/아이 동반 (반려동물 불가/미확인)",
-      "fee_info": "{'min': 25000, 'max': 100000, 'text': '2.5만~10만원대', 'basis': '후기 언급 1박 요금', 'grade': 'MENTION', 'url': 'https://travel.hellopixy.com/26', 'checked_at': '2026-11-05', 'tiers': [['site', 25000, 30000, 0], ['glamp', 100000, 100000, 0]]}원",
+      "fee_info": "{'min': 20000, 'max': 300000, 'text': '2만~30만원', 'basis': '운영자 홈페이지 1박 요금', 'grade': 'OPERATOR', 'url': 'https://reservation.nowonsc.kr/leisure/community_use?cate1=3', 'checked_at': '2026-12-02T07:53:22.502Z', 'tiers': [['site', 20000, 30000, 0], ['glamp', 100000, 100000, 0], ['lodge', 300000, 300000, 1]]}원",
       "is_free": false,
       "lat": 37.627745,
       "lng": 127.056822,
@@ -736,7 +736,7 @@
       "venue": "서울특별시 은평구 통일로 1053 (진관동)",
       "date_range": "운영: 봄,여름,가을,겨울",
       "target_age": "가족/아이 동반 (반려동물 불가/미확인)",
-      "fee_info": "{'min': 53900, 'max': 100100, 'text': '5.4만~10만원', 'basis': '운영자 홈페이지 1박 요금', 'grade': 'OPERATOR', 'url': 'https://www.efmc.or.kr/fmcs/30', 'checked_at': '2026-10-20T01:33:20.843Z', 'tiers': [['site', 53900, 70000, 1], ['glamp', 90000, 100000, 0]]}원",
+      "fee_info": "{'min': 53900, 'max': 100100, 'text': '5.4만~10만원', 'basis': '운영자 홈페이지 1박 요금', 'grade': 'OPERATOR', 'url': 'https://www.efmc.or.kr/fmcs/30', 'checked_at': '2026-12-02T07:54:13.392Z', 'tiers': [['site', 53900, 70000, 1], ['glamp', 90000, 100000, 0]]}원",
       "is_free": false,
       "lat": 37.635912,
       "lng": 126.915822,
@@ -1248,7 +1248,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-0-63329",
+      "source_id": "seoul-ev-0-98809",
       "kind": "culture_event",
       "title": "앰비규어스댄스컴퍼니 [세 개의 심장]",
       "category": "무용",
@@ -1262,7 +1262,7 @@
       "lng": 127.028078834421,
       "url": "https://www.instagram.com/amdaco/",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-0-63329",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-0-98809",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1301,7 +1301,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-1-85355",
+      "source_id": "seoul-ev-1-21243",
       "kind": "culture_event",
       "title": "[도암 키즈 아카데미] 2027 DOAM WINTER KIDS ART CAMP: 겨울을 바라보는 세 가지 시선",
       "category": "교육/체험",
@@ -1315,7 +1315,7 @@
       "lng": 126.96904312496109,
       "url": "https://doam.me/Academy_Program_Information/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175399418&t=board",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-1-85355",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-1-21243",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1353,7 +1353,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-2-34869",
+      "source_id": "seoul-ev-2-58114",
       "kind": "culture_event",
       "title": "2026 제야의 종 타종행사",
       "category": "축제-시민화합",
@@ -1367,7 +1367,7 @@
       "lng": 126.983677617361,
       "url": "https://www.winta.co.kr/program-festivals#festival-3",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-2-34869",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-2-58114",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1405,7 +1405,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-3-71013",
+      "source_id": "seoul-ev-3-95623",
       "kind": "culture_event",
       "title": "귀를 기울이면 필름 콘서트",
       "category": "클래식",
@@ -1419,7 +1419,7 @@
       "lng": 127.104446890835,
       "url": "https://whisperoftheheart-filmconcert.com/kr/",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-3-71013",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-3-95623",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1458,7 +1458,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-7-4337",
+      "source_id": "seoul-ev-7-92743",
       "kind": "culture_event",
       "title": "2026 송년음악회 [One Voice, One Dream]",
       "category": "국악",
@@ -1472,7 +1472,7 @@
       "lng": 127.009818464555,
       "url": "http://worldpansori.com/?wHuLfc4e",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-7-4337",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-7-92743",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1510,7 +1510,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-8-45512",
+      "source_id": "seoul-ev-8-27162",
       "kind": "culture_event",
       "title": "연극 [안녕, 피터팬]",
       "category": "연극",
@@ -1524,7 +1524,7 @@
       "lng": 127.004021190026,
       "url": "https://ticket.yes24.com/perf/61332",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-8-45512",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-8-27162",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1562,7 +1562,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-11-28676",
+      "source_id": "seoul-ev-11-77043",
       "kind": "culture_event",
       "title": "동물의 사육제에 초대받은 하피스트",
       "category": "클래식",
@@ -1576,7 +1576,7 @@
       "lng": 126.924892738645,
       "url": "https://blog.naver.com/handawoori/224476016853",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-11-28676",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-11-77043",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1614,7 +1614,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-12-9937",
+      "source_id": "seoul-ev-12-17504",
       "kind": "culture_event",
       "title": "첩첩산맥 : 소리의 지형도",
       "category": "국악",
@@ -1628,7 +1628,7 @@
       "lng": 127.009818464555,
       "url": "https://nol.yanolja.com/ticket/products/26016679",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-12-9937",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-12-17504",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1666,7 +1666,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-13-58690",
+      "source_id": "seoul-ev-13-87846",
       "kind": "culture_event",
       "title": "[서초문화재단] 2026서리풀 어울림 콘서트 [바이올리니스트 김지선의 Dia:logue-graph]",
       "category": "클래식",
@@ -1680,7 +1680,7 @@
       "lng": 126.99165409240258,
       "url": "https://www.seochocf.or.kr/site/main/seocho/show/view?show_idx=1020",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-13-58690",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-13-87846",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1718,7 +1718,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-14-99395",
+      "source_id": "seoul-ev-14-92686",
       "kind": "culture_event",
       "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
       "category": "콘서트",
@@ -1732,7 +1732,7 @@
       "lng": 126.900109255921,
       "url": "https://tickets.interpark.com/goods/26010060",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-14-99395",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-14-92686",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -1771,7 +1771,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-15-79369",
+      "source_id": "seoul-ev-15-13417",
       "kind": "culture_event",
       "title": "기미르 개인전 [변온 비늘 근처] 한반도 토종&해양 파충류 세밀화",
       "category": "전시/미술",
@@ -1785,7 +1785,7 @@
       "lng": 126.964724177276,
       "url": "https://m.blog.naver.com/mir_gallery/224448254555",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-15-79369",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-15-13417",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1823,7 +1823,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-17-97007",
+      "source_id": "seoul-ev-17-75762",
       "kind": "culture_event",
       "title": "[미래한강본부] 2026 한강페스티벌-겨울 [Hangang River Festival-Winter]",
       "category": "축제-기타",
@@ -1837,7 +1837,7 @@
       "lng": 126.93522205907573,
       "url": "https://www.seoul.go.kr/festa/hangang/",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-17-97007",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-17-75762",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1875,7 +1875,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-19-75496",
+      "source_id": "seoul-ev-18-52501",
       "kind": "culture_event",
       "title": "[백범김구기념관] 중학생 진로(학예사) 체험프로그램 [나도 박물관 사람!]",
       "category": "교육/체험",
@@ -1889,7 +1889,7 @@
       "lng": 126.959253034196,
       "url": "https://www.kimkoomuseum.org/inf/inf_1_view.asp?BoardDiv=Notice&Idx=5302",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-19-75496",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-18-52501",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1928,7 +1928,59 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-21-60400",
+      "source_id": "seoul-ev-20-98961",
+      "kind": "culture_event",
+      "title": "장들레 X 루카마이너 [겨울 소품집]",
+      "category": "콘서트",
+      "region_label": "서울특별시 종로구",
+      "venue": "아트센터 림 아트홀",
+      "date_range": "2026-12-19~2026-12-19",
+      "target_age": "누구나",
+      "fee_info": "전석 66,000원(자유석)",
+      "is_free": false,
+      "lat": 37.5790919031737,
+      "lng": 126.982040842138,
+      "url": "https://artcenterlim.co.kr/programs/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176114766&t=board",
+      "validation": {
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-20-98961",
+        "coordinate_verified_capital_area": true,
+        "vacancy_guessed": false,
+        "price_status": "price_noted"
+      },
+      "nearest_metro": {
+        "station_name": "안국",
+        "lines": [
+          "03호선"
+        ],
+        "distance_km": 0.42,
+        "elevator_count_observed": 12,
+        "stroller_accessible_note": "엘리베이터/승강기 12기 관측(정상 10기)"
+      },
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "data.seoul.go.kr/OA-15486",
+      "source_id": "seoul-ev-24-72842",
       "kind": "culture_event",
       "title": "[서울역사박물관] 기증유물 특별전 《사대부본색 정원용》",
       "category": "전시/미술",
@@ -1942,7 +1994,7 @@
       "lng": 126.97052372473162,
       "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261130195341129&ctgCd=&showSummaryYn=N",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-21-60400",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-24-72842",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -1980,7 +2032,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-23-65673",
+      "source_id": "seoul-ev-27-53002",
       "kind": "culture_event",
       "title": "[마포문화재단] 2026 M 송년발레 [호두까기 인형]",
       "category": "무용",
@@ -1994,7 +2046,7 @@
       "lng": 126.9455874749264,
       "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2705&page=1",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-23-65673",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-27-53002",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -2032,7 +2084,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-27-30215",
+      "source_id": "seoul-ev-31-90692",
       "kind": "culture_event",
       "title": "힙합 뮤지컬 [킬링 맥벌스]",
       "category": "뮤지컬/오페라",
@@ -2046,7 +2098,7 @@
       "lng": 127.003205541939,
       "url": "https://nol.yanolja.com/ticket/products/26016385",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-27-30215",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-31-90692",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -2084,7 +2136,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-29-51920",
+      "source_id": "seoul-ev-33-534",
       "kind": "culture_event",
       "title": "[세종문화회관] 2026 유니버설발레단 [호두까기인형]",
       "category": "무용",
@@ -2098,7 +2150,7 @@
       "lng": 126.97577534746529,
       "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37726&menuNo=200320#none",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-29-51920",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-33-534",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -2136,7 +2188,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-31-98168",
+      "source_id": "seoul-ev-35-71107",
       "kind": "culture_event",
       "title": "[쿼드, 연극의 질문들] 서안화차",
       "category": "연극",
@@ -2150,7 +2202,7 @@
       "lng": 127.00371665858,
       "url": "https://www.quad.or.kr/product/performance/1279",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-31-98168",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-35-71107",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "price_noted"
@@ -2188,7 +2240,7 @@
     },
     {
       "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-32-44609",
+      "source_id": "seoul-ev-36-39129",
       "kind": "culture_event",
       "title": "제51회 대한민국전승공예대전",
       "category": "전시/미술",
@@ -2202,7 +2254,7 @@
       "lng": 127.044624837573,
       "url": "http://www.kpicaa.co.kr/event2/notice-e2/?mode=view&board_pid=50",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-32-44609",
+        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-36-39129",
         "coordinate_verified_capital_area": true,
         "vacancy_guessed": false,
         "price_status": "verified_free"
@@ -2240,25 +2292,71 @@
       }
     },
     {
-      "source": "data.seoul.go.kr/OA-15486",
-      "source_id": "seoul-ev-33-91533",
-      "kind": "culture_event",
-      "title": "2026 제11회 서화·공예 명장대전",
-      "category": "전시/미술",
-      "region_label": "서울특별시 종로구",
-      "venue": "한국미술관 3층",
-      "date_range": "2026-12-16~2026-12-21",
-      "target_age": "누구나",
-      "fee_info": "무료",
-      "is_free": true,
+      "source": "kopis.or.kr",
+      "source_id": "PF308136",
+      "kind": "performance",
+      "title": "제5회 제이라이크댄스 정기공연: ODYSSEY",
+      "category": "대중무용",
+      "region_label": "경기 (경기도)",
+      "venue": "고양어울림누리",
+      "date_range": "2026.12.16 ~ 2026.12.16",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
       "lat": null,
-      "lng": 126.987230558854,
-      "url": "https://www.kiroart.or.kr/",
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308136",
       "validation": {
-        "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-33-91533",
+        "source_key": "kopis.or.kr:PF308136",
         "coordinate_verified_capital_area": false,
         "vacancy_guessed": false,
-        "price_status": "verified_free"
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308099",
+      "kind": "performance",
+      "title": "제28회 창단 20주년 기념 소사필하모닉오케스트라 정기연주회 [부천]",
+      "category": "서양음악(클래식)",
+      "region_label": "경기 (경기도)",
+      "venue": "부천아트센터",
+      "date_range": "2026.12.17 ~ 2026.12.17",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308099",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308099",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
       },
       "nearest_metro": null,
       "weather_forecast": {
@@ -2690,22 +2788,22 @@
     },
     {
       "source": "kopis.or.kr",
-      "source_id": "PF307619",
+      "source_id": "PF308154",
       "kind": "performance",
-      "title": "경기청년예술기회무대, 혼례잔치 [수원]",
-      "category": "연극",
-      "region_label": "경기 (경기도)",
-      "venue": "경기아트센터(구. 경기도문화의전당)",
-      "date_range": "2026.12.17 ~ 2026.12.18",
+      "title": "장예림 판소리 발표회 Vol. 1, 초지일관",
+      "category": "한국음악(국악)",
+      "region_label": "서울 (서울특별시)",
+      "venue": "국립국악원",
+      "date_range": "2026.12.11 ~ 2026.12.11",
       "target_age": "공연 상세 확인",
       "fee_info": "예매처 확인(미상)",
       "is_free": false,
       "prfstate": "공연예정",
       "lat": null,
       "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307619",
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308154",
       "validation": {
-        "source_key": "kopis.or.kr:PF307619",
+        "source_key": "kopis.or.kr:PF308154",
         "coordinate_verified_capital_area": false,
         "vacancy_guessed": false,
         "price_status": "unknown"
@@ -2735,12 +2833,147 @@
     },
     {
       "source": "kopis.or.kr",
-      "source_id": "PF307555",
+      "source_id": "PF308134",
       "kind": "performance",
-      "title": "피노키오 [부천]",
-      "category": "뮤지컬",
-      "region_label": "경기 (경기도)",
-      "venue": "현대백화점 문화홀 [중동]",
+      "title": "테너 김동현 독창회",
+      "category": "서양음악(클래식)",
+      "region_label": "서울 (서울특별시)",
+      "venue": "대학로 이음센터(한국장애인문화예술원)",
+      "date_range": "2026.12.10 ~ 2026.12.10",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308134",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308134",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308133",
+      "kind": "performance",
+      "title": "우리가 머물렀던 그 터미널 [대학로]",
+      "category": "연극",
+      "region_label": "서울 (서울특별시)",
+      "venue": "피카소소극장",
+      "date_range": "2026.12.19 ~ 2026.12.20",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308133",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308133",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308132",
+      "kind": "performance",
+      "title": "두리춤터 우수작가전, 김시원: FIGHT CLUB",
+      "category": "무용(서양/한국무용)",
+      "region_label": "서울 (서울특별시)",
+      "venue": "두리춤터",
+      "date_range": "2026.12.17 ~ 2026.12.17",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308132",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308132",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308131",
+      "kind": "performance",
+      "title": "낭독극, 체크포인트",
+      "category": "연극",
+      "region_label": "서울 (서울특별시)",
+      "venue": "설렘아트홀",
       "date_range": "2026.12.20 ~ 2026.12.20",
       "target_age": "공연 상세 확인",
       "fee_info": "예매처 확인(미상)",
@@ -2748,9 +2981,9 @@
       "prfstate": "공연예정",
       "lat": null,
       "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307555",
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308131",
       "validation": {
-        "source_key": "kopis.or.kr:PF307555",
+        "source_key": "kopis.or.kr:PF308131",
         "coordinate_verified_capital_area": false,
         "vacancy_guessed": false,
         "price_status": "unknown"
@@ -2780,337 +3013,22 @@
     },
     {
       "source": "kopis.or.kr",
-      "source_id": "PF307554",
+      "source_id": "PF308127",
       "kind": "performance",
-      "title": "신데렐라 [부천]",
-      "category": "뮤지컬",
-      "region_label": "경기 (경기도)",
-      "venue": "현대백화점 문화홀 [중동]",
-      "date_range": "2026.12.19 ~ 2026.12.19",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307554",
-      "validation": {
-        "source_key": "kopis.or.kr:PF307554",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF307542",
-      "kind": "performance",
-      "title": "내가 만난 유럽, 나의 유럽 일지, 오스트리아편: 크리스마스 인 비엔나: 화려한 밤, 거룩한 밤 [파주]",
-      "category": "서양음악(클래식)",
-      "region_label": "경기 (경기도)",
-      "venue": "갤러리 지노(ZINO)",
-      "date_range": "2026.12.12 ~ 2026.12.12",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307542",
-      "validation": {
-        "source_key": "kopis.or.kr:PF307542",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308055",
-      "kind": "performance",
-      "title": "A Winter Letter from Pittsburgh",
-      "category": "서양음악(클래식)",
-      "region_label": "서울 (서울특별시)",
-      "venue": "콘서트홀 나누",
-      "date_range": "2026.12.22 ~ 2026.12.22",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308055",
-      "validation": {
-        "source_key": "kopis.or.kr:PF308055",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308052",
-      "kind": "performance",
-      "title": "브로드웨이 블루스",
-      "category": "연극",
-      "region_label": "서울 (서울특별시)",
-      "venue": "ttcc room(테이크 더 커튼콜)",
-      "date_range": "2026.12.08 ~ 2027.01.11",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308052",
-      "validation": {
-        "source_key": "kopis.or.kr:PF308052",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308047",
-      "kind": "performance",
-      "title": "작곡가 이수인 기념음악회: 그리운 아버지, 영원한 노래",
-      "category": "서양음악(클래식)",
-      "region_label": "서울 (서울특별시)",
-      "venue": "영산아트홀",
-      "date_range": "2026.12.04 ~ 2026.12.04",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308047",
-      "validation": {
-        "source_key": "kopis.or.kr:PF308047",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308046",
-      "kind": "performance",
-      "title": "작가의 서재 [대학로 (앵콜) ]",
-      "category": "연극",
-      "region_label": "서울 (서울특별시)",
-      "venue": "미마지아트센터",
-      "date_range": "2026.12.15 ~ 2026.12.20",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308046",
-      "validation": {
-        "source_key": "kopis.or.kr:PF308046",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308044",
-      "kind": "performance",
-      "title": "박소현의 출간기념 북콘서트, 미술관을 다시 찾은 클래식: 명화와 함께 듣는 클래식 이야기",
-      "category": "서양음악(클래식)",
-      "region_label": "서울 (서울특별시)",
-      "venue": "음악의집",
-      "date_range": "2026.12.13 ~ 2026.12.13",
-      "target_age": "공연 상세 확인",
-      "fee_info": "예매처 확인(미상)",
-      "is_free": false,
-      "prfstate": "공연예정",
-      "lat": null,
-      "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308044",
-      "validation": {
-        "source_key": "kopis.or.kr:PF308044",
-        "coordinate_verified_capital_area": false,
-        "vacancy_guessed": false,
-        "price_status": "unknown"
-      },
-      "nearest_metro": null,
-      "weather_forecast": {
-        "grid": "구로/서울",
-        "base_date": "20261203",
-        "base_time": "0500",
-        "daily": [
-          {
-            "date": "20261203",
-            "temp_min": 5.0,
-            "temp_max": 13.0,
-            "rain_prob_max_pct": 30,
-            "precipitation_alert": false
-          },
-          {
-            "date": "20261204",
-            "temp_min": 3.0,
-            "temp_max": 6.0,
-            "rain_prob_max_pct": 0,
-            "precipitation_alert": false
-          }
-        ]
-      }
-    },
-    {
-      "source": "kopis.or.kr",
-      "source_id": "PF308041",
-      "kind": "performance",
-      "title": "HIDDEN TRACKS",
+      "title": "Lacuna (라쿠나) EP anemoia 발매 기념 쇼케이스",
       "category": "대중음악",
       "region_label": "서울 (서울특별시)",
-      "venue": "후케즈",
-      "date_range": "2026.12.13 ~ 2026.12.13",
+      "venue": "RMaC컨벤션센터(알맥컨벤션센터)",
+      "date_range": "2026.12.07 ~ 2026.12.07",
       "target_age": "공연 상세 확인",
       "fee_info": "예매처 확인(미상)",
       "is_free": false,
       "prfstate": "공연예정",
       "lat": null,
       "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308041",
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308127",
       "validation": {
-        "source_key": "kopis.or.kr:PF308041",
+        "source_key": "kopis.or.kr:PF308127",
         "coordinate_verified_capital_area": false,
         "vacancy_guessed": false,
         "price_status": "unknown"
@@ -3140,12 +3058,102 @@
     },
     {
       "source": "kopis.or.kr",
-      "source_id": "PF308037",
+      "source_id": "PF308126",
       "kind": "performance",
-      "title": "제6회 앙상블 쉼표 정기연주회",
-      "category": "서양음악(클래식)",
+      "title": "죽음에 대한 자기결정권",
+      "category": "연극",
       "region_label": "서울 (서울특별시)",
-      "venue": "예술의전당 [서울]",
+      "venue": "소극장 혜화당 (구. 까망소극장)",
+      "date_range": "2026.12.16 ~ 2026.12.20",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308126",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308126",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308123",
+      "kind": "performance",
+      "title": "베이비스 콘서트 (Babys Concert) : Miracles in December",
+      "category": "대중음악",
+      "region_label": "서울 (서울특별시)",
+      "venue": "K-POP STAGE (구. 윤형빈소극장 [홍대] )",
+      "date_range": "2026.12.13 ~ 2026.12.13",
+      "target_age": "공연 상세 확인",
+      "fee_info": "예매처 확인(미상)",
+      "is_free": false,
+      "prfstate": "공연예정",
+      "lat": null,
+      "lng": null,
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308123",
+      "validation": {
+        "source_key": "kopis.or.kr:PF308123",
+        "coordinate_verified_capital_area": false,
+        "vacancy_guessed": false,
+        "price_status": "unknown"
+      },
+      "nearest_metro": null,
+      "weather_forecast": {
+        "grid": "구로/서울",
+        "base_date": "20261203",
+        "base_time": "0500",
+        "daily": [
+          {
+            "date": "20261203",
+            "temp_min": 5.0,
+            "temp_max": 13.0,
+            "rain_prob_max_pct": 30,
+            "precipitation_alert": false
+          },
+          {
+            "date": "20261204",
+            "temp_min": 3.0,
+            "temp_max": 6.0,
+            "rain_prob_max_pct": 0,
+            "precipitation_alert": false
+          }
+        ]
+      }
+    },
+    {
+      "source": "kopis.or.kr",
+      "source_id": "PF308121",
+      "kind": "performance",
+      "title": "Kiss & Ride: Give & Groove",
+      "category": "대중음악",
+      "region_label": "서울 (서울특별시)",
+      "venue": "현대카드 언더스테이지",
       "date_range": "2026.12.26 ~ 2026.12.26",
       "target_age": "공연 상세 확인",
       "fee_info": "예매처 확인(미상)",
@@ -3153,9 +3161,9 @@
       "prfstate": "공연예정",
       "lat": null,
       "lng": null,
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308037",
+      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308121",
       "validation": {
-        "source_key": "kopis.or.kr:PF308037",
+        "source_key": "kopis.or.kr:PF308121",
         "coordinate_verified_capital_area": false,
         "vacancy_guessed": false,
         "price_status": "unknown"

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T10:45:24.382Z",
+  "checkedAt": "2026-12-03T13:45:26.475Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 9159,
-  "verified": 8494,
-  "unavailable": 665,
+  "total": 9143,
+  "verified": 8479,
+  "unavailable": 664,
   "pending": 0,
-  "recoveredFromAlternate": 190,
+  "recoveredFromAlternate": 189,
   "unavailableSamples": [
     {
       "id": "class_라틴댄스_바차타_신규체험_만원이벤트_1일",
@@ -577,6 +577,15 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_OPERA_나는_전남광주에_산다_수상한_맛집_광산문화예술회관_20261216",
+      "title": "OPERA <나는 전남광주에 산다! : 수상한 맛집>",
+      "source": "remote",
+      "candidates": [
+        "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/0c3fa0ec622c46f3a7fba11dbc0e4f1a.png"
+      ],
+      "failure": "Input buffer contains unsupported image format"
+    },
+    {
       "id": "class_내_마음을_알고_싶어요_MMPI_2",
       "title": "내 마음을 알고 싶어요(MMPI-2)",
       "source": "remote",
@@ -598,15 +607,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d0aa41dacb144fb597c1ae75ad3e0302.jpeg"
       ],
       "failure": "http-403, http-403"
-    },
-    {
-      "id": "perf_OPERA_나는_전남광주에_산다_수상한_맛집_광주_광산문화예술회관_20261216",
-      "title": "OPERA <나는 전남광주에 산다! : 수상한 맛집>",
-      "source": "remote",
-      "candidates": [
-        "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/0c3fa0ec622c46f3a7fba11dbc0e4f1a.png"
-      ],
-      "failure": "Input buffer contains unsupported image format"
     },
     {
       "id": "class_대기구_필라테스_자유수강권",
