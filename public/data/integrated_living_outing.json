@@ -1,6 +1,6 @@
 {
   "schema": "cultureflow.integrated_living_outing.v1",
-  "generated_at": "2026-12-03T10:02:09.481579+09:00",
+  "generated_at": "2026-12-03T13:13:45.854825+09:00",
   "totals": {
     "culture_catalog_performances": 8518,
     "tier2_validated_candidates": 62,
@@ -36,7 +36,7 @@
     "구로/서울": {
       "rain_alert": false,
       "rain_prob_max_pct": 30,
-      "weather_mode": "야외·실내 병행 쾌적",
+      "weather_mode": "야외·실내 후보 확인",
       "validated_candidates_count": 52,
       "indoor_count": 30,
       "free_count": 8,
@@ -142,7 +142,7 @@
     "파주": {
       "rain_alert": false,
       "rain_prob_max_pct": 30,
-      "weather_mode": "야외·실내 병행 쾌적",
+      "weather_mode": "야외·실내 후보 확인",
       "validated_candidates_count": 10,
       "indoor_count": 1,
       "free_count": 0,
@@ -248,7 +248,7 @@
     "김포": {
       "rain_alert": false,
       "rain_prob_max_pct": 30,
-      "weather_mode": "야외·실내 병행 쾌적",
+      "weather_mode": "야외·실내 후보 확인",
       "validated_candidates_count": 0,
       "indoor_count": 0,
       "free_count": 0,
