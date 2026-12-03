@@ -4,6 +4,8 @@ Metro live facilities (2,808), and KMA 3-day living-hub forecasts into regional 
 from __future__ import annotations
 
 import json
+import sys
+import tempfile
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -31,6 +33,9 @@ def main() -> int:
     perfs = perf_doc if isinstance(perf_doc, list) else (perf_doc.get("items") or [])
     outing_doc = _load(ROOT / "public" / "data" / "outing_crosscheck_summary.json", {})
     candidates = outing_doc.get("items") or []
+    if not perfs or not candidates:
+        print("공연 또는 교차검증 후보 원장이 없어 기존 나들이 분석을 보존합니다.", file=sys.stderr)
+        return 2
     kma_doc = _load(DEV_ROOT / "cctv" / "data" / "kma_weekend_crosscheck.json", {})
     metro_doc = _load(DEV_ROOT / "metro" / "public" / "data" / "live_facilities_status.json", {})
 
@@ -45,8 +50,9 @@ def main() -> int:
         prefix = "서울" if "서울" in hub else hub
         fc = kma_regions.get(hub) or {}
         daily = fc.get("daily") or []
-        rain_alert = any(bool(d.get("precipitation_alert")) for d in daily)
-        max_rain = max((int(d.get("rain_prob_max_pct") or 0) for d in daily), default=0)
+        rain_alert = any(bool(d.get("precipitation_alert")) for d in daily) if daily else None
+        rain_probs = [d["rain_prob_max_pct"] for d in daily if type(d.get("rain_prob_max_pct")) is int]
+        max_rain = max(rain_probs, default=None)
 
         scored = []
         for item in candidates:
@@ -88,7 +94,7 @@ def main() -> int:
         region_guides[hub] = {
             "rain_alert": rain_alert,
             "rain_prob_max_pct": max_rain,
-            "weather_mode": "우천 대비 실내 우선 추천" if rain_alert else "야외·실내 병행 쾌적",
+            "weather_mode": "예보 확인 필요" if rain_alert is None else ("우천 대비 실내 우선 추천" if rain_alert else "야외·실내 후보 확인"),
             "validated_candidates_count": len(scored),
             "indoor_count": sum(1 for x in scored if x["is_indoor"]),
             "free_count": sum(1 for x in scored if x["is_free"] is True),
@@ -110,13 +116,11 @@ def main() -> int:
         "living_hub_recommendations": region_guides,
     }
 
-    for target in (
-        ROOT / "public" / "data" / "integrated_living_outing.json",
-        DEV_ROOT / "calendar" / "public-vite" / "data" / "integrated_living_outing.json",
-        DEV_ROOT / "family_os_web" / "data" / "v3" / "integrated_living_outing.json",
-    ):
-        if target.parent.exists():
-            target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    target = ROOT / "public" / "data" / "integrated_living_outing.json"
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent, delete=False) as output:
+        json.dump(payload, output, ensure_ascii=False, indent=2)
+        output.write("\n")
+    Path(output.name).replace(target)
 
     print(f"[OK] integrated_living_outing.json: perfs={len(perfs)}, validated={len(candidates)}, hubs={len(region_guides)}")
     return 0
