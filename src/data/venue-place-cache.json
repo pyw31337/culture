@@ -16057,7 +16057,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-02T10:40:05.561Z",
+    "checkedAt": "2026-12-03T10:43:13.018Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -16183,7 +16183,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-02T10:40:05.561Z",
+    "checkedAt": "2026-12-03T10:43:13.018Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -25190,25 +25190,6 @@
     "query": "카멜리아힐 제주 서귀포시",
     "reason": "name=1.00, address=1.00, distance=27m"
   },
-  "venue_카페플레이리스트_1lulyz3": {
-    "venueId": "venue_카페플레이리스트_1lulyz3",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "629097987",
-    "officialName": "플레이리스트카페",
-    "roadAddressName": "서울 중랑구 봉우재로2길 3",
-    "addressName": "서울 중랑구 면목동 192-65",
-    "lat": 37.589246493088936,
-    "lng": 127.07433188941569,
-    "phone": "02-494-5222",
-    "url": "http://place.map.kakao.com/629097987",
-    "categoryName": "음식점 > 카페",
-    "confidence": 1,
-    "matchedAt": "2026-11-16T14:14:05.100Z",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "카페 플레이리스트 서울 중랑구",
-    "reason": "name=1.00, address=1.00, distance=2m"
-  },
   "venue_코끼리방울_51wdog": {
     "venueId": "venue_코끼리방울_51wdog",
     "status": "matched",
@@ -31786,15 +31767,6 @@
     "query": "TOUCH FIVE 전용관 서울 용산구",
     "reason": "no candidates returned"
   },
-  "venue_ttccroom테이크더커튼콜_uegikn": {
-    "venueId": "venue_ttccroom테이크더커튼콜_uegikn",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "ttcc room 테이크 더 커튼콜 서울 중구",
-    "reason": "no candidates returned"
-  },
   "venue_ux스튜디오서울_qe3s58": {
     "venueId": "venue_ux스튜디오서울_qe3s58",
     "status": "matched",
@@ -32324,15 +32296,6 @@
     "checkedAt": "2026-11-19T10:54:49.202Z",
     "query": "갤러리 지우헌 서울 종로구",
     "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_갤러리제이원서울12f_j3kdku": {
-    "venueId": "venue_갤러리제이원서울12f_j3kdku",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "갤러리제이원 서울 1,2F 서울 종로구",
-    "reason": "no candidates returned"
   },
   "venue_갤러리티_dvynsq": {
     "venueId": "venue_갤러리티_dvynsq",
@@ -45427,24 +45390,6 @@
     "query": "신한대학교 벧엘관 경기 의정부시",
     "reason": "name=0.57, address=1.00, distance=0m"
   },
-  "venue_실크테라카페_xerqnp": {
-    "venueId": "venue_실크테라카페_xerqnp",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://blog.naver.com/silktela",
-    "officialName": "실크테라 문산본점",
-    "roadAddressName": "경상남도 진주시 문산읍 월아산로996번길 40 SILKTELA",
-    "addressName": "경상남도 진주시 문산읍 삼곡리 1671-3 SILKTELA",
-    "lat": 35.1600242,
-    "lng": 128.16853,
-    "url": "https://blog.naver.com/silktela",
-    "categoryName": "제조업>빵류제조",
-    "confidence": 0.658,
-    "matchedAt": "",
-    "checkedAt": "2026-11-20T09:53:15.188Z",
-    "query": "실크테라카페 경남 진주시",
-    "reason": "name=0.40, address=0.88, distance=0m"
-  },
   "venue_실학박물관_k5p6m8": {
     "venueId": "venue_실학박물관_k5p6m8",
     "status": "matched",
@@ -56072,25 +56017,6 @@
     "query": "함양목재문화체험장 경남 함양군",
     "reason": "name=1.00, address=0.88, distance=4m"
   },
-  "venue_함양문화예술회관_1w0dt9s": {
-    "venueId": "venue_함양문화예술회관_1w0dt9s",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "17750593",
-    "officialName": "함양문화예술회관",
-    "roadAddressName": "경남 함양군 함양읍 필봉산길 55",
-    "addressName": "경남 함양군 함양읍 교산리 1044",
-    "lat": 35.524762668304,
-    "lng": 127.722243893125,
-    "phone": "055-960-6710",
-    "url": "http://place.map.kakao.com/17750593",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-11-20T20:28:58.587Z",
-    "checkedAt": "2026-11-20T20:28:58.587Z",
-    "query": "함양문화예술회관 경남 함양군",
-    "reason": "name=1.00, address=1.00, distance=35m"
-  },
   "venue_합덕제생태관광체험센터_z6lfvf": {
     "venueId": "venue_합덕제생태관광체험센터_z6lfvf",
     "status": "matched",
@@ -57101,24 +57027,6 @@
     "checkedAt": "2026-11-20T20:28:58.587Z",
     "query": "힐링파크 비체올린 서울 영등포구",
     "reason": "no candidates returned"
-  },
-  "venue_부암아트홀_1j71qjs": {
-    "venueId": "venue_부암아트홀_1j71qjs",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1054661138",
-    "officialName": "부암아트홀",
-    "roadAddressName": "서울 종로구 자하문로 242",
-    "addressName": "서울 종로구 부암동 208-71",
-    "lat": 37.595736268107,
-    "lng": 126.964114903198,
-    "url": "http://place.map.kakao.com/1054661138",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-21T08:31:18.895Z",
-    "checkedAt": "2026-11-21T08:31:18.895Z",
-    "query": "부암아트홀 서울 종로구",
-    "reason": "name=1.00, address=0.88, distance=5m"
   },
   "venue_hq광안_17iz57y": {
     "venueId": "venue_hq광안_17iz57y",
@@ -58622,23 +58530,6 @@
     "query": "백범김구기념관 교육장 및 수장고 서울 용산구",
     "reason": "no candidates returned"
   },
-  "venue_벡스코누리마루_lxnn06": {
-    "venueId": "venue_벡스코누리마루_lxnn06",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>누리마루</b>엔터테인먼트:부산광역시 해운대구 센텀1로 28 WBC더팰리스 101동 3301호",
-    "officialName": "누리마루엔터테인먼트",
-    "roadAddressName": "부산광역시 해운대구 센텀1로 28 WBC더팰리스 101동 3301호",
-    "addressName": "부산광역시 해운대구 우동 1523 WBC더팰리스 101동 3301호",
-    "lat": 35.1657275,
-    "lng": 129.1309601,
-    "categoryName": "엔터테인먼트>연예기획사",
-    "confidence": 0.4138,
-    "matchedAt": "",
-    "checkedAt": "2026-11-26T16:27:42.359Z",
-    "query": "벡스코 누리마루 부산 해운대구",
-    "reason": "name=0.31, address=0.55, distance=601m"
-  },
   "venue_보령문화예술회관_1e9s6lt": {
     "venueId": "venue_보령문화예술회관_1e9s6lt",
     "status": "matched",
@@ -58796,15 +58687,6 @@
     "checkedAt": "2026-11-26T16:27:42.359Z",
     "query": "작은극장 다함 대전 동구",
     "reason": "name=1.00, address=0.88, distance=4m"
-  },
-  "venue_중랑구립정보도서관4층강당_1u6fo4s": {
-    "venueId": "venue_중랑구립정보도서관4층강당_1u6fo4s",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-26T16:27:42.359Z",
-    "query": "중랑구립정보도서관 4층 강당 서울 중랑구",
-    "reason": "no candidates returned"
   },
   "venue_진천종합사회복지관_1plkquc": {
     "venueId": "venue_진천종합사회복지관_1plkquc",
@@ -59045,24 +58927,6 @@
     "checkedAt": "2026-11-27T16:26:59.993Z",
     "query": "영월군문화예술회관 강원 영월군",
     "reason": "name=0.89, address=1.00, distance=34m"
-  },
-  "venue_jcc크리에이티브센터스튜디오_bmah3c": {
-    "venueId": "venue_jcc크리에이티브센터스튜디오_bmah3c",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "471210886",
-    "officialName": "JCC아트센터 크리에이티브스튜디오",
-    "roadAddressName": "서울 종로구 창경궁로35길 29",
-    "addressName": "서울 종로구 혜화동 53-21",
-    "lat": 37.5871831839322,
-    "lng": 127.001886268369,
-    "url": "http://place.map.kakao.com/471210886",
-    "categoryName": "문화,예술 > 문화시설",
-    "confidence": 0.9375,
-    "matchedAt": "2026-11-27T16:26:59.993Z",
-    "checkedAt": "2026-11-27T16:26:59.993Z",
-    "query": "JCC크리에이티브센터 스튜디오 서울 종로구",
-    "reason": "name=0.88, address=1.00, distance=0m"
   },
   "venue_갤러리지노zino_1wxgupz": {
     "venueId": "venue_갤러리지노zino_1wxgupz",
@@ -61691,5 +61555,61 @@
     "checkedAt": "2026-12-01T16:26:28.879Z",
     "query": "파주 솔가람아트홀 경기 파주시",
     "reason": "name=0.75, address=1.00, distance=0m"
+  },
+  "venue_성남아트센터오페라하우스_3zh347": {
+    "venueId": "venue_성남아트센터오페라하우스_3zh347",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "26303946",
+    "officialName": "성남아트센터 오페라하우스",
+    "roadAddressName": "경기 성남시 분당구 성남대로 808",
+    "addressName": "경기 성남시 분당구 야탑동 757",
+    "lat": 37.4029417297631,
+    "lng": 127.130540177642,
+    "phone": "031-783-8000",
+    "url": "http://place.map.kakao.com/26303946",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 1,
+    "matchedAt": "2026-12-03T10:43:13.018Z",
+    "checkedAt": "2026-12-03T10:43:13.018Z",
+    "query": "성남아트센터 오페라하우스 경기 성남시",
+    "reason": "name=1.00, address=1.00, distance=0m"
+  },
+  "venue_부암아트홀_1wygzji": {
+    "venueId": "venue_부암아트홀_1wygzji",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1054661138",
+    "officialName": "부암아트홀",
+    "roadAddressName": "서울 종로구 자하문로 242",
+    "addressName": "서울 종로구 부암동 208-71",
+    "lat": 37.595736268107,
+    "lng": 126.964114903198,
+    "url": "http://place.map.kakao.com/1054661138",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 1,
+    "matchedAt": "2026-12-03T10:43:13.018Z",
+    "checkedAt": "2026-12-03T10:43:13.018Z",
+    "query": "부암아트홀 서울 종로구",
+    "reason": "name=1.00, address=1.00, distance=5m"
+  },
+  "venue_성남성남아트센터_3zh347": {
+    "venueId": "venue_성남성남아트센터_3zh347",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "7940504",
+    "officialName": "성남아트센터",
+    "roadAddressName": "경기 성남시 분당구 성남대로 808",
+    "addressName": "경기 성남시 분당구 야탑동 757",
+    "lat": 37.40288359621435,
+    "lng": 127.13096361465827,
+    "phone": "031-783-8000",
+    "url": "http://place.map.kakao.com/7940504",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 1,
+    "matchedAt": "2026-12-03T10:43:13.018Z",
+    "checkedAt": "2026-12-03T10:43:13.018Z",
+    "query": "성남 성남아트센터 경기 성남시",
+    "reason": "name=1.00, address=1.00, distance=0m"
   }
 }

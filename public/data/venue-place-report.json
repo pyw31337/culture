@@ -1,19 +1,251 @@
 {
-  "checkedAt": "2026-12-03T04:42:27.706Z",
+  "checkedAt": "2026-12-03T10:45:17.537Z",
   "status": "warn",
-  "venueCount": 4129,
-  "matchedCount": 2251,
-  "highConfidenceMatchCount": 1736,
+  "venueCount": 4248,
+  "matchedCount": 2229,
+  "highConfidenceMatchCount": 1719,
   "needsReviewCount": 20,
-  "notFoundCount": 760,
-  "pendingLookupCount": 5,
-  "insufficientIdentityCount": 309,
+  "notFoundCount": 700,
+  "pendingLookupCount": 212,
+  "insufficientIdentityCount": 322,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
     "naver"
   ],
   "queue": [
+    {
+      "venueId": "venue_갤러리그라프_om7yob",
+      "officialName": "갤러리 그라프",
+      "address": "갤러리 그라프",
+      "query": "갤러리 그라프 갤러리 그라프",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "유희의 시학(The Poetics of Play) 다미앙 카반, 주진스"
+      ]
+    },
+    {
+      "venueId": "venue_곤지암리조트아이원렌탈샵_121bd28",
+      "officialName": "곤지암리조트 아이원렌탈샵",
+      "address": "곤지암리조트 아이원렌탈샵",
+      "query": "곤지암리조트 아이원렌탈샵 곤지암리조트 아이원렌탈샵",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "곤지암리조트 아이원렌탈샵 프리미엄 ONE 패키지"
+      ]
+    },
+    {
+      "venueId": "venue_구립구산동도서관마을_1yfczv",
+      "officialName": "구립구산동도서관마을",
+      "address": "구립구산동도서관마을",
+      "query": "구립구산동도서관마을 구립구산동도서관마을",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "12월의 선율: 은평심포니 오케스트라와 함께하는 송년 음악회"
+      ]
+    },
+    {
+      "venueId": "venue_담양오랑쥬마을_1jqieb7",
+      "officialName": "담양 오랑쥬마을",
+      "address": "담양 오랑쥬마을",
+      "query": "담양 오랑쥬마을 담양 오랑쥬마을",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "담양오랑쥬마을 테마파크 눈썰매장"
+      ]
+    },
+    {
+      "venueId": "venue_서울문화행사_ghi1ia",
+      "officialName": "서울 문화행사",
+      "address": "서울 문화행사",
+      "query": "서울 문화행사 서울 문화행사",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "책두레 서비스 신청 온라인 운영"
+      ]
+    },
+    {
+      "venueId": "venue_서울도시건축전시관_17uf13m",
+      "officialName": "서울도시건축전시관",
+      "address": "서울도시건축전시관",
+      "query": "서울도시건축전시관 서울도시건축전시관",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "BIG 기획전 [MATERIALISM]"
+      ]
+    },
+    {
+      "venueId": "venue_서울디자인창업센터_1eocdqd",
+      "officialName": "서울디자인창업센터",
+      "address": "서울디자인창업센터",
+      "query": "서울디자인창업센터 서울디자인창업센터",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "서울디자인런 2026 - 돈 없이도 줄 세우는 브랜드의 비밀"
+      ]
+    },
+    {
+      "venueId": "venue_여의도한강공원_mclq3b",
+      "officialName": "여의도 한강공원",
+      "address": "여의도 한강공원",
+      "query": "여의도 한강공원 여의도 한강공원",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 한강페스티벌-겨울 [Hangang River Festival-Winter]"
+      ]
+    },
+    {
+      "venueId": "venue_유한양행윌로우하우스_a5bx7h",
+      "officialName": "유한양행 윌로우하우스",
+      "address": "유한양행 윌로우하우스",
+      "query": "유한양행 윌로우하우스 유한양행 윌로우하우스",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "동작구 주민 재능기부 콘서트"
+      ]
+    },
+    {
+      "venueId": "venue_이한열기념관_11wo1zd",
+      "officialName": "이한열기념관",
+      "address": "이한열기념관",
+      "query": "이한열기념관 이한열기념관",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "공간지원 전시 [생존자의 방] survivors’ room"
+      ]
+    },
+    {
+      "venueId": "venue_토이캐슬뮤지엄_rxym5r",
+      "officialName": "토이캐슬뮤지엄",
+      "address": "토이캐슬뮤지엄",
+      "query": "토이캐슬뮤지엄 토이캐슬뮤지엄",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "토이캐슬 뮤지엄&amp;갤러리 카페 이용권"
+      ]
+    },
+    {
+      "venueId": "venue_포토티켓_1q2w7uo",
+      "officialName": "포토티켓",
+      "address": "seoul 포토티켓",
+      "query": "포토티켓 seoul 포토티켓",
+      "priority": 908,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026시즌 불꽃파이터즈 시빌워 X 레어온"
+      ]
+    },
+    {
+      "venueId": "venue_rmac컨벤션센터알맥컨벤션센터_공연장_0t9l8u",
+      "officialName": "RMaC컨벤션센터 알맥컨벤션센터) (공연장",
+      "address": "etc RMaC컨벤션센터 알맥컨벤션센터) (공연장",
+      "query": "RMaC컨벤션센터 알맥컨벤션센터) etc rmac컨벤션센터",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "Lacuna (라쿠나) EP anemoia 발매 기념 쇼케이스"
+      ]
+    },
+    {
+      "venueId": "venue_광양프런티어밸리3차515호_l8wpor",
+      "officialName": "광양프런티어밸리 3차 515호",
+      "address": "etc 광양프런티어밸리 3차 515호",
+      "query": "광양프런티어밸리 3차 515호 etc 광양프런티어밸리",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "오페라 침묵속에서 시간을 듣다 Genopsy #5 MACHINATURE"
+      ]
+    },
     {
       "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
       "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
@@ -27,6 +259,66 @@
       ],
       "sampleTitles": [
         "나만의 아트토이 만들기 원데이 클래스"
+      ]
+    },
+    {
+      "venueId": "venue_놀숲_1mhip1y",
+      "officialName": "놀숲",
+      "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
+      "query": "놀숲 부산 수영구",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "놀숲 수원역점 ★ 프리미엄 만화카페"
+      ]
+    },
+    {
+      "venueId": "venue_아늑호텔부천상동_1ngsv28",
+      "officialName": "아늑 호텔 부천 상동",
+      "address": "아늑 호텔 부천 상동",
+      "query": "아늑 호텔 부천 상동 아늑 호텔",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "아늑 호텔 도심 속 웰니스 순환, 루프 사우나"
+      ]
+    },
+    {
+      "venueId": "venue_오스코상상체험키즈월드_1el8mi9",
+      "officialName": "오스코 상상체험 키즈월드",
+      "address": "오스코 상상체험 키즈월드",
+      "query": "오스코 상상체험 키즈월드 오스코 상상체험",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "청주 오스코 상상체험 키즈월드"
+      ]
+    },
+    {
+      "venueId": "venue_카페울라럭키가든_1mhip1y",
+      "officialName": "카페울라 럭키가든",
+      "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
+      "query": "카페울라 럭키가든 부산 수영구",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "카페울라 럭키가든 입장권+음료이용권 PKG"
       ]
     },
     {
@@ -45,46 +337,1516 @@
       ]
     },
     {
-      "venueId": "venue_성남아트센터오페라하우스_3zh347",
-      "officialName": "성남아트센터 오페라하우스",
-      "address": "경기 성남시 분당구 성남대로 808",
-      "query": "성남아트센터 오페라하우스 경기 성남시",
+      "venueId": "venue_환희컵박물관_1mhip1y",
+      "officialName": "환희컵 박물관",
+      "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
+      "query": "환희컵 박물관 부산 수영구",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "환희컵 박물관_환타지컵 박물관+장길환 미술관"
+      ]
+    },
+    {
+      "venueId": "venue_서울크루즈여의도유람선터미널_mzmbk7",
+      "officialName": "서울크루즈 여의도유람선터미널",
+      "address": "서울 영등포구 여의도한강공원길 231",
+      "query": "서울크루즈 여의도유람선터미널 서울 영등포구",
+      "priority": 96,
+      "performanceCount": 12,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "불꽃 투어 크루즈 (여의도 터미널 출발)",
+        "해맞이 크루즈 (여의도 터미널 출발)",
+        "[서울크루즈] 해맞이 크루즈 (여의도 터미널 출발)"
+      ]
+    },
+    {
+      "venueId": "venue_서울시립과학관_rwjjzd",
+      "officialName": "서울시립과학관",
+      "address": "서울특별시 노원구 한글비석로 160",
+      "query": "서울시립과학관 서울 노원구",
+      "priority": 56,
+      "performanceCount": 7,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "MarsQuake! 미스터리 실험실",
+        "2026 과학테마교실",
+        "2026 이공계 특화 진로 탐색"
+      ]
+    },
+    {
+      "venueId": "venue_서울도서관_1780tpn",
+      "officialName": "서울도서관",
+      "address": "서울특별시 중구 세종대로 110",
+      "query": "서울도서관 서울 중구",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 서울도서관 송년라디오",
+        "12월 작가힙톡(Hip-Talk) - (김지수) 극한 생존 시대를 사는 마음의 기술, 의젓함",
+        "12월 작가힙톡(Hip-Talk) - (희정) 어떻게 떠나고, 어떻게 기억될 것인가"
+      ]
+    },
+    {
+      "venueId": "venue_서울시립미술아카이브_0yr854",
+      "officialName": "서울시립 미술아카이브",
+      "address": "서울특별시 종로구 평창문화로 101",
+      "query": "서울시립 미술아카이브 서울 종로구",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "개도치 판화 공방",
+        "진로 탐색 [아하, 아카이브!]",
+        "소장자료 기획전 [오윤]"
+      ]
+    },
+    {
+      "venueId": "venue_서울시립북서울미술관_7lui6m",
+      "officialName": "서울시립 북서울미술관",
+      "address": "서울특별시 노원구 동일로 1238",
+      "query": "서울시립 북서울미술관 서울 노원구",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "《권병준: 내 마음속에 너는》 연계 〈미술관 학습 꾸러미〉",
+        "유휴공간 전시 《보편타당한 당신 - 심이다은》",
+        "권병준: 내 마음속에 너는"
+      ]
+    },
+    {
+      "venueId": "venue_서울아트책보고_oa3pot",
+      "officialName": "서울아트책보고",
+      "address": "서울특별시 구로구 경인로 430",
+      "query": "서울아트책보고 서울 구로구",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "기획전시 《아트북 광장》",
+        "기획전시 《아트북그라피: 예술과 출판이 교차하는 지형》",
+        "열람실 수장고 큐레이션 [하나의 이야기, 천의 얼굴 One Story, a Thousand Faces]"
+      ]
+    },
+    {
+      "venueId": "venue_서울새활용플라자_1awc2za",
+      "officialName": "서울새활용플라자",
+      "address": "서울특별시 성동구 자동차시장길 49",
+      "query": "서울새활용플라자 서울 성동구",
+      "priority": 32,
+      "performanceCount": 4,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "장난감 기부, 나눔 체험",
+        "2025 [Now for Zero-Waste Vol.2 : 새로제로] 展",
+        "SUP 시민참여 프로그램 [자원순환 이야기]"
+      ]
+    },
+    {
+      "venueId": "venue_서울시립사진미술관_1wqenro",
+      "officialName": "서울시립 사진미술관",
+      "address": "서울 도봉구 마들로13길 68 (창동)서울시립 사진미술관",
+      "query": "서울시립 사진미술관 서울 도봉구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
+        "확산의 물결",
+        "서울시립 사진미술관"
+      ]
+    },
+    {
+      "venueId": "venue_서울시립서서울미술관_18kfz93",
+      "officialName": "서울시립 서서울미술관",
+      "address": "서울 금천구 시흥대로79길 65 (독산동)서울시립 서서울미술관",
+      "query": "서울시립 서서울미술관 서울 금천구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "뉴미디어 국제전 《셰자드 다우드: 미래의 기억》",
+        "2026 서서울미술관 뉴미디어 신진작가전 《탈피하지 못하는 뱀은》",
+        "서울시립 서서울미술관"
+      ]
+    },
+    {
+      "venueId": "venue_서울시어울림플라자_11vj1tb",
+      "officialName": "서울시어울림플라자",
+      "address": "서울특별시 강서구 공항대로 489",
+      "query": "서울시어울림플라자 서울 강서구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "문화예술 북토크 《마주 바라보기》",
+        "문화예술관 11~12월 문화예술 프로그램",
+        "문화예술관 10~12월 문화예술 프로그램"
+      ]
+    },
+    {
+      "venueId": "venue_서울식물원_82qsyu",
+      "officialName": "서울식물원",
+      "address": "서울특별시 강서구 마곡동로 161",
+      "query": "서울식물원 서울 강서구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 서울식물원 기획전시 《다정한 균형: 서로를 비추는》 연계 어린이(가족) 대상 자율감상 프로그램 [마주 봄, 서로 봄: 식물원을 비추는 작품들]",
+        "2026 서울식물원 기획전시 《다정한 균형: 서로를 비추는》 연계 상설 프로그램 [사이를 잇는]",
+        "2026 서울식물원 기획전시 《다정한 균형: 서로를 비추는》"
+      ]
+    },
+    {
+      "venueId": "venue_소노델피노인피니티풀_1iuaoz2",
+      "officialName": "소노 델피노 인피니티풀",
+      "address": "강원도 고성군 토성면 미시령옛길 1153",
+      "query": "소노 델피노 인피니티풀 강원 고성군",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "소노 델피노 온천사우나 세트권(~26.12.31)",
+        "소노 델피노 인피니티풀 종일권(~27/03/01)",
+        "소노 델피노 미니골프&amp;파크골프 (~27.02.28)"
+      ]
+    },
+    {
+      "venueId": "venue_서울클래시카서울_avbslb",
+      "officialName": "클래시카 서울",
+      "address": "서울특별시 서초구 반포대로30길 32 (서초동)",
+      "query": "클래시카 서울 서울 서초구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "트리오 트레 Trio Très <December Serenade>",
+        "도연수 피아노 리사이틀",
+        "트리오 트레, December Serenade"
+      ]
+    },
+    {
+      "venueId": "venue_강북문화예술회관_15yufgf",
+      "officialName": "강북문화예술회관",
+      "address": "서울특별시 강북구 삼각산로 85 (수유동)",
+      "query": "강북문화예술회관 서울 강북구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "기획전시 그대의 문으로 나를 데려가주오 | 아카이빙 매거진 《바라본다》 마지막 순회전시",
+        "전주대사습 뎐"
+      ]
+    },
+    {
+      "venueId": "venue_광주광주예술의전당_1d62rog",
+      "officialName": "광주예술의전당",
+      "address": "광주 북구 북문대로 60",
+      "query": "광주예술의전당 광주 북구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "구소현 피아노 독주회",
+        "GUMMY Tour Concert 2026 〈LOVE〉-광주"
+      ]
+    },
+    {
+      "venueId": "venue_경기남양주체육문화센터_yqo88h",
+      "officialName": "남양주체육문화센터",
+      "address": "경기도 남양주시 다산지금로 91 (이패동)",
+      "query": "남양주체육문화센터 경기 남양주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026년 남양주시립예술단 송년음악회",
+        "남양주시립예술단 송년음악회"
+      ]
+    },
+    {
+      "venueId": "venue_노들섬복합문화공간_nf0gdn",
+      "officialName": "노들섬 복합문화공간",
+      "address": "서울특별시 용산구 양녕로 445",
+      "query": "노들섬 복합문화공간 서울 용산구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 서울거리공연 구석구석라이브",
+        "2026 신당창작아케이드 [어쩌다 마주친 공예 in 노들섬]"
+      ]
+    },
+    {
+      "venueId": "venue_대학로극장쿼드_mn90u8",
+      "officialName": "대학로극장 쿼드",
+      "address": "서울 종로구 동숭길 122 서울문화재단 대학로센터 B2",
+      "query": "대학로극장 쿼드 서울 종로구",
       "priority": 16,
       "performanceCount": 2,
       "reviewFlags": [
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "이은결 30주년 〈ONE OF ONE〉- 성남",
-        "크리스마스 발레 〈호두까기 인형〉"
+        "화염",
+        "서안화차"
       ]
     },
     {
-      "venueId": "venue_부암아트홀_1wygzji",
-      "officialName": "부암아트홀",
-      "address": "서울특별시 종로구 자하문로 242",
-      "query": "부암아트홀 서울 종로구",
+      "venueId": "venue_서울서울돈화문국악당_4bvuf5",
+      "officialName": "서울 | 서울돈화문국악당",
+      "address": "서울특별시 종로구 율곡로 102 - 0",
+      "query": "서울 | 서울돈화문국악당 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "김빛나 작곡·아쟁발표회 Meta-message Ⅲ <시간이력지도 TIME GRAPH>",
+        "성연영 열 번째 해금 독주회: 연영演英; 꽃을 피우다"
+      ]
+    },
+    {
+      "venueId": "venue_서울기록원_12m9f68",
+      "officialName": "서울기록원",
+      "address": "서울특별시 은평구 통일로62길 7",
+      "query": "서울기록원 서울 은평구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "예술가들이 기록한 도시",
+        "전시 [어느 도시의 탑승록]"
+      ]
+    },
+    {
+      "venueId": "venue_서울남산국악당_1i52gry",
+      "officialName": "서울남산국악당",
+      "address": "서울특별시 중구 퇴계로34길 28 서울남산국악당",
+      "query": "서울남산국악당 서울 중구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 서울 한국춤 페스티벌",
+        "명가월륜: 만월"
+      ]
+    },
+    {
+      "venueId": "venue_서울서울문화예술교육센터은평_sslkrn",
+      "officialName": "서울문화예술교육센터 은평 서울무용창작센터",
+      "address": "서울특별시 은평구 수색로 322-2",
+      "query": "서울문화예술교육센터 은평 서울무용창작센터 서울 은평구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "고스트 그룹: 코끼리를 보았다",
+        "고스트 그룹: 코끼리를 보았다"
+      ]
+    },
+    {
+      "venueId": "venue_서울우리소리박물관_1i9dcmm",
+      "officialName": "서울우리소리박물관",
+      "address": "서울특별시 종로구 율곡로 96",
+      "query": "서울우리소리박물관 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 자율학습 프로그램 [우리소리 친구들]",
+        "2026 서울우리소리박물관 기획전 [다시, 아리랑]"
+      ]
+    },
+    {
+      "venueId": "venue_설렘아트홀_lxyhid",
+      "officialName": "설렘아트홀",
+      "address": "서울 광진구 능동로19길 23",
+      "query": "설렘아트홀 서울 광진구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "낭독극, 체크포인트",
+        "오늘의 운세 수배중"
+      ]
+    },
+    {
+      "venueId": "venue_서울성북마을극장_j6pq5n",
+      "officialName": "성북마을극장",
+      "address": "서울특별시 성북구 동소문로20다길 10 (동선동1가)",
+      "query": "성북마을극장 서울 성북구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "미호제작소 사계절여행연극시리즈 ＃겨울 “Merry Christmas in Prague”",
+        "미호제작소 사계절여행연극시리즈 #겨울: Merry Christmas in Prague"
+      ]
+    },
+    {
+      "venueId": "venue_성북미디어문화마루꿈빛극장_icox5s",
+      "officialName": "성북미디어문화마루 꿈빛극장",
+      "address": "서울특별시 성북구 길음로7길 20 (길음동)",
+      "query": "성북미디어문화마루 꿈빛극장 서울 성북구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "소란: 눈이 부신 우리",
+        "꿈빛극장 기획공연 윈터콘서트 [소란: 눈이 부신 우리]"
+      ]
+    },
+    {
+      "venueId": "venue_소다아트홀_b8t40n",
+      "officialName": "소다아트홀",
+      "address": "경기도 김포시 김포한강9로75번길 180 (구래동, 두원타워)",
+      "query": "소다아트홀 경기 김포시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "제1회 꿈의 마을 캐롤 대회 [김포]",
+        "누가 내 머리에 똥 쌌어? [김포]"
+      ]
+    },
+    {
+      "venueId": "venue_아트센터림_11xtf2r",
+      "officialName": "아트센터림",
+      "address": "서울특별시 종로구 율곡로3길 77 (소격동)",
+      "query": "아트센터림 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "장들레 x 루카마이너: 겨울소품집",
+        "장들레 X 루카마이너 [겨울 소품집]"
+      ]
+    },
+    {
+      "venueId": "venue_서울업스테이지upstage_11zvuso",
+      "officialName": "업스테이지 UP Stage",
+      "address": "경기 용인시 수지구 광교중앙로 338",
+      "query": "업스테이지 UP Stage 경기 용인시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "휴먼 가족 코미디극, 공부의 신",
+        "공부의 신"
+      ]
+    },
+    {
+      "venueId": "venue_운현궁_1iiwv2k",
+      "officialName": "운현궁",
+      "address": "서울 종로구 삼일대로 464",
+      "query": "운현궁 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 기획전시 [단청, 칠하다 : 전통에서 오늘을 잇다]",
+        "서울 윈터페스타 X 서울 운현궁 [운현궁 맞춤형 다도 원데이 클래스]"
+      ]
+    },
+    {
+      "venueId": "venue_제주제주아트센터_wwd1xj",
+      "officialName": "제주 | 제주아트센터",
+      "address": "제주특별자치도 제주시 한라대학로 38",
+      "query": "제주 | 제주아트센터 제주 제주시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "신기환 도슨트와 함께하는 미술관 음악여행 vol.2, 낭만과 현대의 열정",
+        "제주아트센터 x 제주예술단 x 서귀포합창단 공동기획: 송년음악회"
+      ]
+    },
+    {
+      "venueId": "venue_중랑아트센터_glqn73",
+      "officialName": "중랑아트센터",
+      "address": "서울특별시 중랑구 망우로 353 이노시티 C동 B2F",
+      "query": "중랑아트센터 서울 중랑구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 중랑아트센터 [나대기 예술아카데미] 12월 프로그램",
+        "미디어 체험전 [반짝 깜빡 사르르]"
+      ]
+    },
+    {
+      "venueId": "venue_청와대사랑채_100hgx1",
+      "officialName": "청와대 사랑채",
+      "address": "서울특별시 종로구 효자로13길 45",
+      "query": "청와대 사랑채 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 청와대 사랑채 국민화합 체험형 문화프로그램 [배우와 함께하는 참여형 전시 투어]",
+        "팔색찬란 - K로 가득한 지역"
+      ]
+    },
+    {
+      "venueId": "venue_경기평택시북부문예회관_1k5i7t4",
+      "officialName": "평택시북부문예회관",
+      "address": "경기도 평택시 경기대로 1366 (서정동)",
+      "query": "평택시북부문예회관 경기 평택시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 제작공연 시리즈 名作 5. L.P Concert : 사랑과 평화 & 다섯손가락",
+        "렛잇고3 [평택 북부]"
+      ]
+    },
+    {
+      "venueId": "venue_한강플플_nh078k",
+      "officialName": "한강플플",
+      "address": "서울 광진구 강변북로 2202",
+      "query": "한강플플 서울 광진구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "국민대학교 회화전공 전시 《되-됨》",
+        "2026 한강플플 크리스마스 캔디케인"
+      ]
+    },
+    {
+      "venueId": "venue_경기한국만화박물관_7r6a24",
+      "officialName": "한국만화박물관",
+      "address": "경기도 부천시 길주로 1 (상동)",
+      "query": "한국만화박물관 경기 부천시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "꿈을 그리는 스튜디오",
+        "한국만화박물관 입장권"
+      ]
+    },
+    {
+      "venueId": "venue_63스퀘어_wtxoox",
+      "officialName": "63스퀘어",
+      "address": "서울특별시 영등포구 63로 50",
+      "query": "63스퀘어 서울 영등포구",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "얼기설기"
+        "세계적인 AI 미디어 아티스트 [레픽 아나돌의 최초 상설전시]"
       ]
     },
     {
-      "venueId": "venue_성남성남아트센터_3zh347",
-      "officialName": "성남 성남아트센터",
-      "address": "경기 성남시 분당구 성남대로 808",
-      "query": "성남 성남아트센터 경기 성남시",
+      "venueId": "venue_g스페이스홀지스페이스홀_1pwt7fi",
+      "officialName": "G스페이스홀 지스페이스홀)",
+      "address": "서울특별시 마포구 포은로 14 (합정동)",
+      "query": "G스페이스홀 지스페이스홀) 서울 마포구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "김결의 크리스마스 우편함"
+      ]
+    },
+    {
+      "venueId": "venue_tincthisisnotachurch구명성교회_tinc_14a12p4",
+      "officialName": "TINC This is Not a Church 구. 명성교회) (TINC",
+      "address": "서울특별시 성북구 동소문로10길 34-16 (삼선동4가)",
+      "query": "TINC This is Not a Church 구. 명성교회) 서울 성북구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "모므로살롱, 대기실"
+      ]
+    },
+    {
+      "venueId": "venue_ttccroom테이크더커튼콜_ttccroom_uegikn",
+      "officialName": "ttcc room 테이크 더 커튼콜) (ttcc room",
+      "address": "서울특별시 중구 동호로30길 30 (장충동2가)",
+      "query": "ttcc room 테이크 더 커튼콜) 서울 중구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "브로드웨이 블루스"
+      ]
+    },
+    {
+      "venueId": "venue_강남구강남대로146길_1txyuun",
+      "officialName": "강남구 강남대로146길",
+      "address": "서울 강남구 강남대로146길 41",
+      "query": "강남구 강남대로146길 서울 강남구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 GEMBROS HOLIDAY 홀리데이 주얼리 팝업"
+      ]
+    },
+    {
+      "venueId": "venue_갤러리딜라이트_1sgs8nf",
+      "officialName": "갤러리 딜라이트",
+      "address": "서울특별시 종로구 자하문로40가길 21",
+      "query": "갤러리 딜라이트 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "기미르 개인전 [변온 비늘 근처] 한반도 토종&해양 파충류 세밀화"
+      ]
+    },
+    {
+      "venueId": "venue_경기kbs수원아트홀_jdljgq",
+      "officialName": "경기 | KBS 수원아트홀",
+      "address": "경기도 수원시 팔달구 인계로 123 (인계동)",
+      "query": "경기 | KBS 수원아트홀 경기 수원시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "크리스마스 대소동"
+      ]
+    },
+    {
+      "venueId": "venue_경기부천아트센터_106zwen",
+      "officialName": "경기 | 부천아트센터",
+      "address": "경기 부천시 원미구 소향로 165",
+      "query": "경기 | 부천아트센터 경기 부천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "BAC 재즈 시리즈: 강재훈 트리오"
+      ]
+    },
+    {
+      "venueId": "venue_경기용인시문화예술회관처인홀_gt1y5r",
+      "officialName": "경기 | 용인시문화예술회관 처인홀",
+      "address": "경기 용인시문화예술회관 처인홀",
+      "query": "경기 | 용인시문화예술회관 처인홀 경기 용인시문화예술회관",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "최소빈발레단, 호두까기인형"
+      ]
+    },
+    {
+      "venueId": "venue_경기운정주민자치센터_5corsr",
+      "officialName": "경기 | 운정주민자치센터",
+      "address": "경기 파주시 와석순환로 415",
+      "query": "경기 | 운정주민자치센터 경기 파주시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "파주윈드오케스트라와 함께하는 송년 음악회"
+      ]
+    },
+    {
+      "venueId": "venue_경상북도상주시낙동면낙동1길116낙동강역사이야기관_hc6ntp",
+      "officialName": "경상북도 상주시 낙동면 낙동1길 116 낙동강 역사이야기관",
+      "address": "경상북도 상주시 삼백로 323 (복룡동) 태평성대 경상감영공원",
+      "query": "경상북도 상주시 낙동면 낙동1길 116 낙동강 역사이야기관 경북 상주시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "상주곶감축제"
+      ]
+    },
+    {
+      "venueId": "venue_경운박물관_1bie0jo",
+      "officialName": "경운박물관",
+      "address": "서울특별시 강남구 삼성로 29 경기여고 100주년기념관 1층",
+      "query": "경운박물관 서울 강남구",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "성남아트센터"
+        "2026 가을 기획전 [아름다운 기증, 소중한 모음Ⅴ]"
+      ]
+    },
+    {
+      "venueId": "venue_경주예술의전당대공연장화랑홀_nm92yj",
+      "officialName": "경주예술의전당 대공연장 화랑홀",
+      "address": "경북 경주예술의전당 대공연장(화랑홀)",
+      "query": "경주예술의전당 대공연장 화랑홀 경북 경주예술의전당",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "한스짐머 영화음악 콘서트 with 고훈정X이벼리"
+      ]
+    },
+    {
+      "venueId": "venue_고강선사유적체험관_9fein1",
+      "officialName": "고강선사유적체험관",
+      "address": "경기도 부천시 오정구 고리울로8번길 77",
+      "query": "고강선사유적체험관 경기 부천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "고강선사유적체험관"
+      ]
+    },
+    {
+      "venueId": "venue_공평도시유적전시관_12hzht0",
+      "officialName": "공평도시유적전시관",
+      "address": "서울특별시 종로구 우정국로 26",
+      "query": "공평도시유적전시관 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "태화관_시간을 잇는 공간"
+      ]
+    },
+    {
+      "venueId": "venue_광주광산문화예술회관_yhuvk1",
+      "officialName": "광주 | 광산문화예술회관",
+      "address": "전남광주통합특별시 광산구 광산로68번길 13 (송정동)",
+      "query": "광주 | 광산문화예술회관 전남광주통합특별시 광산구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "OPERA <나는 전남광주에 산다! : 수상한 맛집>"
+      ]
+    },
+    {
+      "venueId": "venue_광주김치박물관광주김치타운_e7gj0j",
+      "officialName": "광주김치박물관 광주김치타운",
+      "address": "전남광주통합특별시 남구 김치로 60",
+      "query": "광주김치박물관 광주김치타운 전남광주통합특별시 남구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "광주김치박물관(광주김치타운)"
+      ]
+    },
+    {
+      "venueId": "venue_구립증산도서관_11tnniw",
+      "officialName": "구립증산도서관",
+      "address": "서울 은평구 증산로5길 6",
+      "query": "구립증산도서관 서울 은평구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "개관 연장 가족 프로그램 [반짝반짝 크리스마스 겨울밤]"
+      ]
+    },
+    {
+      "venueId": "venue_구미시문화예술회관_6aal1l",
+      "officialName": "구미시문화예술회관",
+      "address": "경북 구미시문화예술회관 대공연장",
+      "query": "구미시문화예술회관 경북 구미시문화예술회관",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "월드미션콰이어 제13회 정기연주회"
+      ]
+    },
+    {
+      "venueId": "venue_구포어린이교통공원_t1ttha",
+      "officialName": "구포어린이교통공원",
+      "address": "부산광역시 북구 낙동북로 687",
+      "query": "구포어린이교통공원 부산 북구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "구포어린이교통공원"
+      ]
+    },
+    {
+      "venueId": "venue_국가무형유산전수교육관_1dt4oxt",
+      "officialName": "국가무형유산전수교육관",
+      "address": "서울특별시 강남구 봉은사로 406",
+      "query": "국가무형유산전수교육관 서울 강남구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "제51회 대한민국전승공예대전"
+      ]
+    },
+    {
+      "venueId": "venue_국립조세박물관_s8v6fg",
+      "officialName": "국립조세박물관",
+      "address": "세종특별자치시 국세청로 8-14",
+      "query": "국립조세박물관 세종특별자치시 국세청로",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "국립조세박물관"
+      ]
+    },
+    {
+      "venueId": "venue_국립한국자생식물원_13855sx",
+      "officialName": "국립한국자생식물원",
+      "address": "강원특별자치도 평창군 대관령면 비안길 150-3",
+      "query": "국립한국자생식물원 강원 평창군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "국립한국자생식물원"
+      ]
+    },
+    {
+      "venueId": "venue_군산예술의전당_1a1hsin",
+      "officialName": "군산예술의전당",
+      "address": "전북 군산예술의전당 대공연장",
+      "query": "군산예술의전당 전북 군산예술의전당",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "유니버설발레단 호두까기 인형"
+      ]
+    },
+    {
+      "venueId": "venue_군위삼국유사교육문화회관공연장_19ysl5j",
+      "officialName": "군위 삼국유사교육문화회관 공연장",
+      "address": "경상북도 군위군 군위읍 군청로 158",
+      "query": "군위 삼국유사교육문화회관 공연장 경북 군위군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "삼국유사교육문화회관 송년콘서트 [군위]"
+      ]
+    },
+    {
+      "venueId": "venue_극장봄봄소극장_극장봄_jtkq92",
+      "officialName": "극장 봄 봄소극장) (극장 봄",
+      "address": "서울 성북구 삼선교로 14",
+      "query": "극장 봄 봄소극장) 서울 성북구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "영자의 전성시대"
+      ]
+    },
+    {
+      "venueId": "venue_금산다락원생명의집_1od1eld",
+      "officialName": "금산다락원 생명의집",
+      "address": "충남 금산군 금산읍 금산로 1559",
+      "query": "금산다락원 생명의집 충남 금산군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "파리나무십자가 소년합창단 내한공연 [금산]"
+      ]
+    },
+    {
+      "venueId": "venue_금잔커피앤디저트_1k7xii",
+      "officialName": "금잔커피앤디저트",
+      "address": "경기도 화성시 병점구 세자로 465 (안녕동)",
+      "query": "금잔커피앤디저트 경기 화성시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "임다운 라이브 팬 콘서트: 두 번째, 계속되는 우리들의 동행 [화성]"
+      ]
+    },
+    {
+      "venueId": "venue_김제문화예술회관_1bxoogx",
+      "officialName": "김제문화예술회관",
+      "address": "전북특별자치도 김제시 성산길 20",
+      "query": "김제문화예술회관 전북 김제시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "최백호 송년 콘서트 [김제]"
+      ]
+    },
+    {
+      "venueId": "venue_김해분청도자박물관_1n9oa73",
+      "officialName": "김해분청도자박물관",
+      "address": "경상남도 김해시 진례면 분청로 17",
+      "query": "김해분청도자박물관 경남 김해시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "김해분청도자박물관"
+      ]
+    },
+    {
+      "venueId": "venue_김해서부문화센터하늬홀_p65pp8",
+      "officialName": "김해서부문화센터 하늬홀",
+      "address": "경남 김해서부문화센터 하늬홀",
+      "query": "김해서부문화센터 하늬홀 경남 김해서부문화센터",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "에델현악사중주단 정기연주회: 죽음을 바라보는 세가지 시선"
+      ]
+    },
+    {
+      "venueId": "venue_김해천문대_rafb5r",
+      "officialName": "김해천문대",
+      "address": "경상남도 김해시 가야테마길 254",
+      "query": "김해천문대 경남 김해시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "김해천문대"
+      ]
+    },
+    {
+      "venueId": "venue_김희수아트센터_jn8ati",
+      "officialName": "김희수아트센터",
+      "address": "서울특별시 동대문구 홍릉로 118 (청량리동)",
+      "query": "김희수아트센터 서울 동대문구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "스탠드업 × 꼭두각시 - 오래된 코미디와 요즘 코미디"
+      ]
+    },
+    {
+      "venueId": "venue_남구화합로_175u87i",
+      "officialName": "남구 화합로",
+      "address": "울산 남구 화합로 185",
+      "query": "남구 화합로 울산 남구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "울산 업스퀘어 픽트리 캐릭터 팝업"
+      ]
+    },
+    {
+      "venueId": "venue_남산골한옥마을_1984hlb",
+      "officialName": "남산골한옥마을",
+      "address": "서울 중구 퇴계로34길 28",
+      "query": "남산골한옥마을 서울 중구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 남산골 야간 방탈출 [1999 야간 순찰 일지: 사라진 선비의 노래] (~12/13 연장)"
+      ]
+    },
+    {
+      "venueId": "venue_노화랑_1uhijio",
+      "officialName": "노화랑",
+      "address": "서울 종로구 인사동길 54",
+      "query": "노화랑 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "최병철 개인전 [숲은 빛나고 있다.]"
+      ]
+    },
+    {
+      "venueId": "venue_녹색에너지체험관대구_136n27k",
+      "officialName": "녹색에너지체험관 대구",
+      "address": "대구광역시 달서구 성서공단로 52",
+      "query": "녹색에너지체험관 대구 대구 달서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "녹색에너지체험관 대구"
+      ]
+    },
+    {
+      "venueId": "venue_대구대구콘서트하우스로비및야외_13pbbk4",
+      "officialName": "대구 | 대구콘서트하우스 로비 및 야외",
+      "address": "대구 대구콘서트하우스 로비 및 야외",
+      "query": "대구 | 대구콘서트하우스 로비 및 야외 대구 대구콘서트하우스",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "클래식 오아시스, 인터미션: ＃선물"
+      ]
+    },
+    {
+      "venueId": "venue_대아수목원_1oimizm",
+      "officialName": "대아수목원",
+      "address": "전북특별자치도 완주군 동상면 대아수목로 94-34",
+      "query": "대아수목원 전북 완주군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "대아수목원"
+      ]
+    },
+    {
+      "venueId": "venue_대전국립중앙과학관_16c8fsg",
+      "officialName": "대전 | 국립중앙과학관",
+      "address": "대전 유성구 대덕대로 481",
+      "query": "대전 | 국립중앙과학관 대전 유성구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 K-뮤지엄 지역 순회 전시 및 투어 지원사업 <우주, 보이지 않는 것을 구성하는 방식 II>"
+      ]
+    },
+    {
+      "venueId": "venue_대전대전시립연정국악원작은마당_1sqj9i",
+      "officialName": "대전 | 대전시립연정국악원 작은마당",
+      "address": "대전 서구 둔산대로 135",
+      "query": "대전 | 대전시립연정국악원 작은마당 대전 서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "제5회 케이챔버오케스트라 정기연주회: 송년음악회"
+      ]
+    },
+    {
+      "venueId": "venue_대전119시민체험센터_kitm73",
+      "officialName": "대전119시민체험센터",
+      "address": "대전광역시 서구 복수서로 63",
+      "query": "대전119시민체험센터 대전 서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "대전119시민체험센터"
+      ]
+    },
+    {
+      "venueId": "venue_대전시민천문대_49a1ny",
+      "officialName": "대전시민천문대",
+      "address": "대전광역시 유성구 과학로 213-48",
+      "query": "대전시민천문대 대전 유성구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "대전시민천문대"
+      ]
+    },
+    {
+      "venueId": "venue_대학로이음센터한국장애인문화예술원_이음홀_g0gqdj",
+      "officialName": "대학로 이음센터 한국장애인문화예술원) (이음홀",
+      "address": "서울 종로구 대학로 112",
+      "query": "대학로 이음센터 한국장애인문화예술원) 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "테너 김동현 독창회"
+      ]
+    },
+    {
+      "venueId": "venue_대학로스타릿홀_1wsvm2v",
+      "officialName": "대학로스타릿홀",
+      "address": "서울 종로구 대학로8가길 111 지하층",
+      "query": "대학로스타릿홀 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "대학로1등 판타지코믹연극 [타임]"
+      ]
+    },
+    {
+      "venueId": "venue_동덕여자대학교백주년기념관_1nsgmmg",
+      "officialName": "동덕여자대학교 백주년기념관",
+      "address": "서울특별시 성북구 화랑로13길 59",
+      "query": "동덕여자대학교 백주년기념관 서울 성북구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 세대같이 한마당"
+      ]
+    },
+    {
+      "venueId": "venue_또봇정크아트_66wuc4",
+      "officialName": "또봇정크아트",
+      "address": "경북 경주시 경감로 614",
+      "query": "또봇정크아트 경북 경주시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "또봇정크아트(APEC 기념공원 이용권 포함)"
+      ]
+    },
+    {
+      "venueId": "venue_롯데마트행복을주는가족극장_1p4t7gm",
+      "officialName": "롯데마트 행복을 주는 가족극장",
+      "address": "전남광주통합특별시 서구 금화로 240 (풍암동)",
+      "query": "롯데마트 행복을 주는 가족극장 전남광주통합특별시 서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "크리스마스 캐롤 스크루지"
+      ]
+    },
+    {
+      "venueId": "venue_매직라이브펍_o9aqpq",
+      "officialName": "매직라이브펍",
+      "address": "서울 종로구 창경궁로26길 41-3",
+      "query": "매직라이브펍 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "매직 라이브 펍 [대학로]"
+      ]
+    },
+    {
+      "venueId": "venue_메시지룸_0dxucd",
+      "officialName": "메시지룸",
+      "address": "서울특별시 성동구 독서당로 191 (옥수동, 옥수동극동아파트)",
+      "query": "메시지룸 서울 성동구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "모아모아 프로덕션, 황혜영: Beyond the Gaze"
+      ]
+    },
+    {
+      "venueId": "venue_목포생활도자박물관_1f38cv8",
+      "officialName": "목포생활도자박물관",
+      "address": "전남광주통합특별시 목포시 남농로 117",
+      "query": "목포생활도자박물관 전남광주통합특별시 목포시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "목포생활도자박물관"
+      ]
+    },
+    {
+      "venueId": "venue_무안승달문화예술회관_1cv5wce",
+      "officialName": "무안승달문화예술회관",
+      "address": "전라남도 무안군 창포로 8",
+      "query": "무안승달문화예술회관 전남 무안군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "품바 ZERO (품바 제로) [무안]"
+      ]
+    },
+    {
+      "venueId": "venue_문경문화예술회관문희아트홀_e4jq0c",
+      "officialName": "문경문화예술회관 문희아트홀",
+      "address": "경상북도 문경시 신흥로 85 (점촌동)",
+      "query": "문경문화예술회관 문희아트홀 경북 문경시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "크로키키 브라더스 [문경]"
+      ]
+    },
+    {
+      "venueId": "venue_미림아트_bf34qs",
+      "officialName": "미림아트",
+      "address": "서울시 종로구 인사동길 11-1 미림아트센터 3F",
+      "query": "미림아트 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "정지현 개인전 《느린 기도 | SLOW PRAYER》"
+      ]
+    },
+    {
+      "venueId": "venue_박선장요트투어_1mhip1y",
+      "officialName": "박선장 요트투어",
+      "address": "부산 수영구 광안해변로 54번길 222 광안리해양레포츠센터",
+      "query": "박선장 요트투어 부산 수영구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "박선장 요트투어 퍼블릭/커플/프라이빗"
+      ]
+    },
+    {
+      "venueId": "venue_발산역1번출구앞광장_1ofjkfv",
+      "officialName": "발산역 1번출구 앞 광장",
+      "address": "서울 강서구 마곡동 797-5",
+      "query": "발산역 1번출구 앞 광장 서울 강서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 마곡위시빌리지"
+      ]
+    },
+    {
+      "venueId": "venue_백범김구기념관_wyacyx",
+      "officialName": "백범김구기념관",
+      "address": "서울특별시 용산구 임정로 26",
+      "query": "백범김구기념관 서울 용산구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "중학생 진로(학예사) 체험프로그램 [나도 박물관 사람!]"
+      ]
+    },
+    {
+      "venueId": "venue_버드나무예술창고공연장_xs80xl",
+      "officialName": "버드나무 예술창고 공연장",
+      "address": "강원특별자치도 양구군 양구읍 중심로 110-2",
+      "query": "버드나무 예술창고 공연장 강원 양구군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "찾아가는 낭만보이스 성우씨어터 [양구]"
+      ]
+    },
+    {
+      "venueId": "venue_보신각_1xtlzng",
+      "officialName": "보신각",
+      "address": "서울특별시 종로구 종로 54",
+      "query": "보신각 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2026 제야의 종 타종행사"
+      ]
+    },
+    {
+      "venueId": "venue_부산호텔농심_4h7lq3",
+      "officialName": "부산 | 호텔 농심",
+      "address": "부산광역시 동래구 금강공원로20번길 23 (온천동)",
+      "query": "부산 | 호텔 농심 부산 동래구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "더 가든 음악회, 겨울밤을 물들이는 따뜻한 목소리 (Warm Voices of Winter)"
+      ]
+    },
+    {
+      "venueId": "venue_부산부산진구부전동중앙대로지하730서면역_gasgfu",
+      "officialName": "부산 부산진구 부전동 중앙대로 지하 730 서면역",
+      "address": "부산 부산진구 부전동 227-2",
+      "query": "부산 부산진구 부전동 중앙대로 지하 730 서면역 부산 부산진구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "부산 삼정타워 11층 픽트리 캐릭터 팝업"
+      ]
+    },
+    {
+      "venueId": "venue_부산사직실내체육관_py3gan",
+      "officialName": "부산 사직실내체육관",
+      "address": "부산 동래구 사직로 55-32",
+      "query": "부산 사직실내체육관 부산 동래구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "부산KCC vs 나가사키 벨카"
+      ]
+    },
+    {
+      "venueId": "venue_부안예술회관공연장_n1tmqd",
+      "officialName": "부안예술회관 공연장",
+      "address": "전북특별자치도 부안군 부안읍 예술회관길 11",
+      "query": "부안예술회관 공연장 전북 부안군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "양방언 초원의 바람: 초원을 스치는 바람처럼, 전통과 현대가 하나가 되다 [부안]"
       ]
     }
   ],
@@ -219,6 +1981,23 @@
       ]
     },
     {
+      "venueId": "venue_경기성남시_i0baxl",
+      "officialName": "경기 성남시",
+      "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
+      "query": "경기 성남시 경기 성남시",
+      "priority": 40,
+      "performanceCount": 5,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
+        "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
+        "<뮤지컬> 다이노 - 성남 (26/12/25)"
+      ]
+    },
+    {
       "venueId": "venue_경북_1gzqc36",
       "officialName": "경북 ·",
       "address": "경북 ·",
@@ -254,23 +2033,6 @@
         "라탄 원데이클래스",
         "나만의 특별한 향 만들기, 스튜디오 유랑 향수 원데이 클래스",
         "<여행의 기억, 선물이 되는 시간> 작은선물만들기 원데이클래스 _재봉틀"
-      ]
-    },
-    {
-      "venueId": "venue_경기성남시_i0baxl",
-      "officialName": "경기 성남시",
-      "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
-      "query": "경기 성남시 경기 성남시",
-      "priority": 32,
-      "performanceCount": 4,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
-        "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
-        "<뮤지컬> 다이노 - 성남 (26/12/25)"
       ]
     },
     {
@@ -552,23 +2314,6 @@
       ]
     },
     {
-      "venueId": "venue_서울중구_ritslf",
-      "officialName": "서울 중구",
-      "address": "서울 중구 을지로 281",
-      "query": "서울 중구 서울 중구",
-      "priority": 24,
-      "performanceCount": 3,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<행사> 서울라이트 DDP 2026 겨울(26/12/11 ~ 27/01/31)",
-        "<행사> SEOULCon 서울콘 2026(26/12/29 ~ 27/01/01)",
-        "DDP 건축투어 2026"
-      ]
-    },
-    {
       "venueId": "venue_울산북구_vy14yz",
       "officialName": "울산 북구",
       "address": "울산 북구 산업로 1010 (연암동, 북구청)",
@@ -649,6 +2394,22 @@
       "sampleTitles": [
         "<뮤지컬> 매직크리스마스 (26/12/03 ~ 26/12/05)",
         "<뮤지컬> 알라딘과 요술램프 - 부천 (26/12/25 ~ 26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_경기수원시_jdljgq",
+      "officialName": "경기 수원시",
+      "address": "경기도 수원시 팔달구 인계로 123 (인계동)",
+      "query": "경기 수원시 경기 수원시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 크리스마스대소동(수원) (26/12/01 ~ 26/12/27)",
+        "<뮤지컬> 사과가쿵(수원) (27/01/02 ~ 27/02/14)"
       ]
     },
     {
@@ -943,6 +2704,22 @@
       ]
     },
     {
+      "venueId": "venue_부산해운대구_2uees5",
+      "officialName": "부산 해운대구",
+      "address": "부산광역시 해운대구 센텀4로 15",
+      "query": "부산 해운대구 부산 해운대구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 키자니아 부산 크리스마스 마켓(26/12/18 ~ 12/27)",
+        "<행사> 키자니아 부산 크리스마스 마켓(26/12/18 ~ 12/27)"
+      ]
+    },
+    {
       "venueId": "venue_부산해운대구_19wi5m6",
       "officialName": "부산 해운대구",
       "address": "부산광역시 해운대구 중동 1411-14 구남로, 해운대해수욕장 일원",
@@ -1041,21 +2818,19 @@
       ]
     },
     {
-      "venueId": "venue_서울강남구압구정로79길59304호_1radxwc",
-      "officialName": "서울 강남구 압구정로79길 59 304호",
-      "address": "서울 강남구 압구정로 165",
-      "query": "서울 강남구 압구정로 165 서울 강남구",
+      "venueId": "venue_서울광진구_nh078k",
+      "officialName": "서울 광진구",
+      "address": "서울 광진구 강변북로 2202",
+      "query": "서울 광진구 서울 광진구",
       "priority": 16,
       "performanceCount": 2,
       "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
         "needs_official_place_lookup",
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "VIS A VIS 팝업",
-        "SITUÉA 팝업"
+        "<행사> 로맨틱 한강 크리스마스 마켓 2026(26/12/24 ~ 12/27)",
+        "<행사> 한강플플 크리스마스 캔디케인(26/12/18 ~ 12/27)"
       ]
     },
     {
@@ -1091,6 +2866,22 @@
       ]
     },
     {
+      "venueId": "venue_서울송파구_cg8mvp",
+      "officialName": "서울 송파구",
+      "address": "서울특별시 송파구 올림픽로 240",
+      "query": "서울 송파구 서울 송파구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<행사> 키자니아 서울 크리스마스 마켓(26/12/18 ~ 12/27)",
+        "<행사> 키자니아 서울 크리스마스 마켓(26/12/18 ~ 12/27)"
+      ]
+    },
+    {
       "venueId": "venue_서울영등포구_1c29dkq",
       "officialName": "서울 영등포구",
       "address": "서울특별시 영등포구 국회대로 596(당산동3가) , 영등포아트홀",
@@ -1123,6 +2914,22 @@
       ]
     },
     {
+      "venueId": "venue_서울종로구_vrczxe",
+      "officialName": "서울 종로구",
+      "address": "서울특별시 종로구 효자동 70-1",
+      "query": "서울 종로구 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<뮤지컬> 빨간모자와 크리스마스 (26/12/02 ~ 26/12/27)",
+        "<연극> 놀부전 (27/01/01 ~ 27/01/31)"
+      ]
+    },
+    {
       "venueId": "venue_서울종로구_xzcys9",
       "officialName": "서울 종로구",
       "address": "서울 종로구 사직로 161",
@@ -1139,9 +2946,9 @@
       ]
     },
     {
-      "venueId": "venue_서울중구_rebon3",
+      "venueId": "venue_서울중구_ritslf",
       "officialName": "서울 중구",
-      "address": "서울특별시 중구 덕수궁길 61",
+      "address": "서울 중구 을지로 281",
       "query": "서울 중구 서울 중구",
       "priority": 16,
       "performanceCount": 2,
@@ -1150,8 +2957,8 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "2026 SeMA 11월 외국어 전시해설",
-        "송수련컬렉션 기증기획전 《관조―추상》"
+        "<행사> 서울라이트 DDP 2026 겨울(26/12/11 ~ 27/01/31)",
+        "<행사> SEOULCon 서울콘 2026(26/12/29 ~ 27/01/01)"
       ]
     },
     {
@@ -1414,6 +3221,39 @@
       ],
       "sampleTitles": [
         "<축제> 2026 레고랜드 크리스마스 'CHRISTMAS AT LEGOLAND'(26/11/20 ~ 12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_강원평창군_1dqjkfk",
+      "officialName": "강원 평창군",
+      "address": "강원특별자치도 평창군 진부면 경강로 3562",
+      "query": "강원 평창군 강원 평창군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "<축제> 평창송어축제 (27/01/01 ~ 27/01/31)"
+      ]
+    },
+    {
+      "venueId": "venue_갤러리그라프_om7yob",
+      "officialName": "갤러리 그라프",
+      "address": "갤러리 그라프",
+      "query": "갤러리 그라프 갤러리 그라프",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "유희의 시학(The Poetics of Play) 다미앙 카반, 주진스"
       ]
     },
     {
@@ -1687,21 +3527,6 @@
       ]
     },
     {
-      "venueId": "venue_경기수원시_jdljgq",
-      "officialName": "경기 수원시",
-      "address": "경기도 수원시 팔달구 인계로 123 (인계동)",
-      "query": "경기 수원시 경기 수원시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 크리스마스대소동(수원) (26/12/01 ~ 26/12/27)"
-      ]
-    },
-    {
       "venueId": "venue_경기수원시_169bwf7",
       "officialName": "경기 수원시",
       "address": "경기도 수원시 팔달구 효원로307번길 20 경기아트센터",
@@ -1957,68 +3782,6 @@
       "sampleTitles": [
         "<축제> 에버랜드 크리스마스 위시(26/11/21 ~ 12/31)"
       ]
-    },
-    {
-      "venueId": "venue_경기의왕시_syc0jp",
-      "officialName": "경기 의왕시",
-      "address": "경기도 의왕시 바라산로 1 롯데프리미엄아울렛의왕점 1층 광장",
-      "query": "경기 의왕시 경기 의왕시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "롯데프리미엄아울렛 의왕점 크리스마스(~26/12/31)"
-      ]
-    },
-    {
-      "venueId": "venue_경기의정부시_1hhwpyi",
-      "officialName": "경기 의정부시",
-      "address": "경기도 의정부시 의정로 1 (의정부동 323)",
-      "query": "경기 의정부시 경기 의정부시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 의정부 (26/12/25)"
-      ]
-    },
-    {
-      "venueId": "venue_경기이천시_1ok4mzz",
-      "officialName": "경기 이천시",
-      "address": "경기 이천시 모가면 사실로 988",
-      "query": "경기 이천시 경기 이천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<행사> 이천 시몬스 테라스 크리스마스 'The STARLIT TERRACE'(26/10/30 ~ 12/27)"
-      ]
-    },
-    {
-      "venueId": "venue_경기이천시_hpv8t8",
-      "officialName": "경기 이천시",
-      "address": "경기 이천시",
-      "query": "경기 이천시 경기 이천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "［경기 이천］ 파밀리에 승마장 승마체험(입장권/승마체험/레슨/재활)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -2028,7 +3791,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-02T10:40:05.561Z",
+      "checkedAt": "2026-12-03T10:43:13.018Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2037,7 +3800,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-02T10:40:05.561Z",
+      "checkedAt": "2026-12-03T10:43:13.018Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2368,15 +4131,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-03T04:42:27.706Z",
+    "checkedAt": "2026-12-03T10:45:17.537Z",
     "status": "warn",
-    "venueCount": 4129,
-    "matchedCount": 2251,
-    "highConfidenceMatchCount": 1736,
+    "venueCount": 4248,
+    "matchedCount": 2229,
+    "highConfidenceMatchCount": 1719,
     "needsReviewCount": 20,
-    "notFoundCount": 760,
-    "pendingLookupCount": 5,
-    "insufficientIdentityCount": 309,
+    "notFoundCount": 700,
+    "pendingLookupCount": 212,
+    "insufficientIdentityCount": 322,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -2385,76 +4148,170 @@
     "staleCacheCount": 0,
     "topQueue": [
       {
-        "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
-        "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
-        "address": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
-        "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
-        "priority": 588,
+        "venueId": "venue_갤러리그라프_om7yob",
+        "officialName": "갤러리 그라프",
+        "address": "갤러리 그라프",
+        "query": "갤러리 그라프 갤러리 그라프",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "유희의 시학(The Poetics of Play) 다미앙 카반, 주진스"
+        ]
+      },
+      {
+        "venueId": "venue_곤지암리조트아이원렌탈샵_121bd28",
+        "officialName": "곤지암리조트 아이원렌탈샵",
+        "address": "곤지암리조트 아이원렌탈샵",
+        "query": "곤지암리조트 아이원렌탈샵 곤지암리조트 아이원렌탈샵",
+        "priority": 908,
         "performanceCount": 1,
         "reviewFlags": [
           "invalid_coordinate",
+          "missing_detailed_address",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "나만의 아트토이 만들기 원데이 클래스"
+          "곤지암리조트 아이원렌탈샵 프리미엄 ONE 패키지"
         ]
       },
       {
-        "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
-        "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
-        "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
-        "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
-        "priority": 588,
+        "venueId": "venue_구립구산동도서관마을_1yfczv",
+        "officialName": "구립구산동도서관마을",
+        "address": "구립구산동도서관마을",
+        "query": "구립구산동도서관마을 구립구산동도서관마을",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "12월의 선율: 은평심포니 오케스트라와 함께하는 송년 음악회"
+        ]
+      },
+      {
+        "venueId": "venue_담양오랑쥬마을_1jqieb7",
+        "officialName": "담양 오랑쥬마을",
+        "address": "담양 오랑쥬마을",
+        "query": "담양 오랑쥬마을 담양 오랑쥬마을",
+        "priority": 908,
         "performanceCount": 1,
         "reviewFlags": [
           "invalid_coordinate",
+          "missing_detailed_address",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "스테인드글라스 썬캐쳐 만들기"
+          "담양오랑쥬마을 테마파크 눈썰매장"
         ]
       },
       {
-        "venueId": "venue_성남아트센터오페라하우스_3zh347",
-        "officialName": "성남아트센터 오페라하우스",
-        "address": "경기 성남시 분당구 성남대로 808",
-        "query": "성남아트센터 오페라하우스 경기 성남시",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "이은결 30주년 〈ONE OF ONE〉- 성남",
-          "크리스마스 발레 〈호두까기 인형〉"
-        ]
-      },
-      {
-        "venueId": "venue_부암아트홀_1wygzji",
-        "officialName": "부암아트홀",
-        "address": "서울특별시 종로구 자하문로 242",
-        "query": "부암아트홀 서울 종로구",
-        "priority": 8,
+        "venueId": "venue_서울문화행사_ghi1ia",
+        "officialName": "서울 문화행사",
+        "address": "서울 문화행사",
+        "query": "서울 문화행사 서울 문화행사",
+        "priority": 908,
         "performanceCount": 1,
         "reviewFlags": [
+          "invalid_coordinate",
+          "missing_detailed_address",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "얼기설기"
+          "책두레 서비스 신청 온라인 운영"
         ]
       },
       {
-        "venueId": "venue_성남성남아트센터_3zh347",
-        "officialName": "성남 성남아트센터",
-        "address": "경기 성남시 분당구 성남대로 808",
-        "query": "성남 성남아트센터 경기 성남시",
-        "priority": 8,
+        "venueId": "venue_서울도시건축전시관_17uf13m",
+        "officialName": "서울도시건축전시관",
+        "address": "서울도시건축전시관",
+        "query": "서울도시건축전시관 서울도시건축전시관",
+        "priority": 908,
         "performanceCount": 1,
         "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "성남아트센터"
+          "BIG 기획전 [MATERIALISM]"
+        ]
+      },
+      {
+        "venueId": "venue_서울디자인창업센터_1eocdqd",
+        "officialName": "서울디자인창업센터",
+        "address": "서울디자인창업센터",
+        "query": "서울디자인창업센터 서울디자인창업센터",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "서울디자인런 2026 - 돈 없이도 줄 세우는 브랜드의 비밀"
+        ]
+      },
+      {
+        "venueId": "venue_여의도한강공원_mclq3b",
+        "officialName": "여의도 한강공원",
+        "address": "여의도 한강공원",
+        "query": "여의도 한강공원 여의도 한강공원",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "2026 한강페스티벌-겨울 [Hangang River Festival-Winter]"
+        ]
+      },
+      {
+        "venueId": "venue_유한양행윌로우하우스_a5bx7h",
+        "officialName": "유한양행 윌로우하우스",
+        "address": "유한양행 윌로우하우스",
+        "query": "유한양행 윌로우하우스 유한양행 윌로우하우스",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "동작구 주민 재능기부 콘서트"
+        ]
+      },
+      {
+        "venueId": "venue_이한열기념관_11wo1zd",
+        "officialName": "이한열기념관",
+        "address": "이한열기념관",
+        "query": "이한열기념관 이한열기념관",
+        "priority": 908,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "missing_detailed_address",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "공간지원 전시 [생존자의 방] survivors’ room"
         ]
       }
     ],
@@ -2589,6 +4446,23 @@
         ]
       },
       {
+        "venueId": "venue_경기성남시_i0baxl",
+        "officialName": "경기 성남시",
+        "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
+        "query": "경기 성남시 경기 성남시",
+        "priority": 40,
+        "performanceCount": 5,
+        "reviewFlags": [
+          "needs_official_place_lookup",
+          "insufficient_place_identity"
+        ],
+        "sampleTitles": [
+          "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
+          "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
+          "<뮤지컬> 다이노 - 성남 (26/12/25)"
+        ]
+      },
+      {
         "venueId": "venue_경북_1gzqc36",
         "officialName": "경북 ·",
         "address": "경북 ·",
@@ -2624,23 +4498,6 @@
           "라탄 원데이클래스",
           "나만의 특별한 향 만들기, 스튜디오 유랑 향수 원데이 클래스",
           "<여행의 기억, 선물이 되는 시간> 작은선물만들기 원데이클래스 _재봉틀"
-        ]
-      },
-      {
-        "venueId": "venue_경기성남시_i0baxl",
-        "officialName": "경기 성남시",
-        "address": "경기도 성남시 분당구 성남대로 808(야탑동) , 성남아트센터",
-        "query": "경기 성남시 경기 성남시",
-        "priority": 32,
-        "performanceCount": 4,
-        "reviewFlags": [
-          "needs_official_place_lookup",
-          "insufficient_place_identity"
-        ],
-        "sampleTitles": [
-          "<뮤지컬> 성냥팔이소녀 - 성남 (26/12/05 ~ 26/12/06)",
-          "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
-          "<뮤지컬> 다이노 - 성남 (26/12/25)"
         ]
       }
     ],
