@@ -71598,9 +71598,9 @@
     "amenities": [
       "장애인 주차"
     ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외) · 장애인 주차"
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "갤러리 오누이": {
     "name": "갤러리 오누이",
@@ -115351,9 +115351,9 @@
       "장애인 주차",
       "장애인 경사로"
     ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외) · 편의점, 장애인 주차, 장애인 경사로"
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외) · 휠체어 경사로 설치 · 편의시설: 편의점"
   },
   "서울 영등포구 당산동3가 170 3층 302호": {
     "name": "서울 영등포구 당산동3가 170 3층 302호",
@@ -125672,5 +125672,55 @@
     "name": "토이캐슬뮤지엄",
     "address": "정보 없음",
     "district": ""
+  },
+  "김수현드라마아트홀": {
+    "name": "김수현드라마아트홀",
+    "address": "충청북도 청주시 상당구 우암산로41번길 21(수동)",
+    "lat": 36.6413094,
+    "lng": 127.4941215,
+    "district": "",
+    "phone": "043-225-9262",
+    "homepage": "http://kimsoohyundrama.org/",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "115",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "카페 인더볼 (inthebowl)": {
+    "name": "카페 인더볼 (inthebowl)",
+    "address": "경기도 용인시 수지구 동천로113번길 22-10 (동천동)",
+    "lat": 37.3353185,
+    "lng": 127.0907505,
+    "district": "용인시",
+    "homepage": "https://www.instagram.com/space_inthebowl",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [
+      "카페",
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 카페"
+  },
+  "온양민속박물관": {
+    "name": "온양민속박물관",
+    "address": "충청남도 아산시 충무로 123 온양민속박물관",
+    "district": "",
+    "lat": 36.7921529,
+    "lng": 127.0061703
+  },
+  "고양가와지볍씨박물관": {
+    "name": "고양가와지볍씨박물관",
+    "address": "경기도 고양시 덕양구 고양대로 1695",
+    "district": "고양시",
+    "lat": 37.6497779,
+    "lng": 126.870086
   }
 }

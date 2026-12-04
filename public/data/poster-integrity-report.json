@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-04T09:52:37.124Z",
+  "checkedAt": "2026-12-04T13:44:55.577Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 9069,
-  "verified": 8405,
-  "unavailable": 664,
+  "total": 9170,
+  "verified": 8508,
+  "unavailable": 662,
   "pending": 0,
   "recoveredFromAlternate": 185,
   "unavailableSamples": [
@@ -163,13 +163,6 @@
     {
       "id": "movie_작전명_나이트폴",
       "title": "작전명 나이트폴",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_피_화",
-      "title": "피 화",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -507,15 +500,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_OPERA_나는_전남광주에_산다_수상한_맛집_광산문화예술회관_20261216",
-      "title": "OPERA <나는 전남광주에 산다! : 수상한 맛집>",
-      "source": "remote",
-      "candidates": [
-        "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/0c3fa0ec622c46f3a7fba11dbc0e4f1a.png"
-      ],
-      "failure": "Input buffer contains unsupported image format"
-    },
-    {
       "id": "class_꽃다발_만들기_플라워_클래스",
       "title": "꽃다발 만들기 플라워 클래스",
       "source": "remote",
@@ -524,6 +508,15 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/66df5abd3b3348e39176ffb920843714.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_OPERA_나는_전남광주에_산다_수상한_맛집_광산문화예술회관_20261216",
+      "title": "OPERA <나는 전남광주에 산다! : 수상한 맛집>",
+      "source": "remote",
+      "candidates": [
+        "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/0c3fa0ec622c46f3a7fba11dbc0e4f1a.png"
+      ],
+      "failure": "Input buffer contains unsupported image format"
     },
     {
       "id": "class_한지공예_한지_하트_조명만들기",
@@ -1095,6 +1088,15 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f110bc75109a4cd7a90012f7a96884f4.jpg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_핫스톤_아로마_테라피요가",
+      "title": "핫스톤 아로마 테라피요가",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ac668b8475484310997fef15dab8f6de.jpg"
+      ],
+      "failure": "http-403"
     }
   ],
   "pendingSamples": []

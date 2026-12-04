@@ -1,48 +1,48 @@
 {
   "schema": "cultureflow.integrated_living_outing.v1",
-  "generated_at": "2026-12-03T22:06:03.205784+09:00",
+  "generated_at": "2026-12-04T22:19:28.589635+09:00",
   "totals": {
-    "culture_catalog_performances": 9036,
-    "tier2_validated_candidates": 62,
+    "culture_catalog_performances": 8946,
+    "tier2_validated_candidates": 60,
     "metro_stations_covered": 241,
     "metro_facilities_total": 2808,
     "kma_regions_active": 4
   },
   "catalog_top_regions": {
-    "seoul": 3726,
-    "gyeonggi": 1823,
-    "busan": 615,
-    "daegu": 302,
+    "seoul": 3682,
+    "gyeonggi": 1811,
+    "busan": 611,
     "jeju": 297,
-    "incheon": 288,
-    "gyeongnam": 260,
+    "daegu": 295,
+    "incheon": 287,
+    "gyeongnam": 257,
     "gyeongbuk": 228,
-    "gangwon": 214,
-    "chungnam": 201
+    "gangwon": 211,
+    "chungnam": 198
   },
   "catalog_top_genres": {
     "class": 1758,
-    "museum": 1288,
-    "classic_tradition": 1270,
-    "concert": 910,
-    "activity": 878,
-    "musical": 873,
-    "exhibition": 662,
-    "play": 519,
+    "museum": 1285,
+    "classic_tradition": 1222,
+    "concert": 904,
+    "activity": 875,
+    "musical": 868,
+    "exhibition": 644,
+    "play": 516,
     "tourism": 392,
-    "basketball": 258
+    "basketball": 256
   },
   "living_hub_recommendations": {
     "구로/서울": {
       "rain_alert": false,
       "rain_prob_max_pct": 30,
       "weather_mode": "야외·실내 후보 확인",
-      "validated_candidates_count": 52,
-      "indoor_count": 25,
+      "validated_candidates_count": 51,
+      "indoor_count": 26,
       "free_count": 7,
       "top_recommendations": [
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-17-75762",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-22-7519",
           "title": "[미래한강본부] 2026 한강페스티벌-겨울 [Hangang River Festival-Winter]",
           "category": "축제-기타",
           "venue": "한강 수상과 4개 한강공원 일대 (여의도, 반포, 뚝섬, 망원한강공원)",
@@ -54,7 +54,7 @@
           "url": "https://www.seoul.go.kr/festa/hangang/"
         },
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-18-52501",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-28-45093",
           "title": "[백범김구기념관] 중학생 진로(학예사) 체험프로그램 [나도 박물관 사람!]",
           "category": "교육/체험",
           "venue": "백범김구기념관 교육장 및 수장고",
@@ -66,7 +66,7 @@
           "url": "https://www.kimkoomuseum.org/inf/inf_1_view.asp?BoardDiv=Notice&Idx=5302"
         },
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-2-58114",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-3-63534",
           "title": "2026 제야의 종 타종행사",
           "category": "축제-시민화합",
           "venue": "서울 보신각 일대",
@@ -78,7 +78,7 @@
           "url": "https://www.winta.co.kr/program-festivals#festival-3"
         },
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-24-72842",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-31-64069",
           "title": "[서울역사박물관] 기증유물 특별전 《사대부본색 정원용》",
           "category": "전시/미술",
           "venue": "서울역사박물관 1층 기획전시실",
@@ -90,7 +90,7 @@
           "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261130195341129&ctgCd=&showSummaryYn=N"
         },
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-15-13417",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-20-97540",
           "title": "기미르 개인전 [변온 비늘 근처] 한반도 토종&해양 파충류 세밀화",
           "category": "전시/미술",
           "venue": "갤러리 딜라이트 1층",
@@ -102,7 +102,7 @@
           "url": "https://m.blog.naver.com/mir_gallery/224448254555"
         },
         {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-14-92686",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-17-52725",
           "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
           "category": "콘서트",
           "venue": "영등포아트홀",
@@ -114,19 +114,7 @@
           "url": "https://tickets.interpark.com/goods/26010060"
         },
         {
-          "source_key": "data.go.kr/TourAPI:3439947",
-          "title": "강남 미디어 윈터페스타",
-          "category": "축제·체험",
-          "venue": "서울특별시 강남구 영동대로 511 (삼성동)",
-          "is_indoor": true,
-          "is_free": null,
-          "nearest_metro": "삼성",
-          "elevator_count": 10,
-          "recommendation_score": 85,
-          "url": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3439947"
-        },
-        {
-          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-3-95623",
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-4-90846",
           "title": "귀를 기울이면 필름 콘서트",
           "category": "클래식",
           "venue": "롯데콘서트홀",
@@ -136,6 +124,18 @@
           "elevator_count": 21,
           "recommendation_score": 85,
           "url": "https://whisperoftheheart-filmconcert.com/kr/"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-27-71245",
+          "title": "장들레 X 루카마이너 [겨울 소품집]",
+          "category": "콘서트",
+          "venue": "아트센터 림 아트홀",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "안국",
+          "elevator_count": 12,
+          "recommendation_score": 85,
+          "url": "https://artcenterlim.co.kr/programs/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176114766&t=board"
         }
       ]
     },
@@ -143,8 +143,8 @@
       "rain_alert": false,
       "rain_prob_max_pct": 30,
       "weather_mode": "야외·실내 후보 확인",
-      "validated_candidates_count": 10,
-      "indoor_count": 1,
+      "validated_candidates_count": 9,
+      "indoor_count": 0,
       "free_count": 0,
       "top_recommendations": [
         {
@@ -255,9 +255,9 @@
       "top_recommendations": []
     },
     "수원": {
-      "rain_alert": true,
-      "rain_prob_max_pct": 60,
-      "weather_mode": "우천 대비 실내 우선 추천",
+      "rain_alert": false,
+      "rain_prob_max_pct": 30,
+      "weather_mode": "야외·실내 후보 확인",
       "validated_candidates_count": 0,
       "indoor_count": 0,
       "free_count": 0,

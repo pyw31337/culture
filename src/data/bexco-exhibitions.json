@@ -20,7 +20,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:10.761Z"
+    "dataCollectedAt": "2026-12-04T13:43:39.796Z"
   },
   {
     "id": "bexco_15795",
@@ -43,7 +43,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:11.370Z"
+    "dataCollectedAt": "2026-12-04T13:43:40.530Z"
   },
   {
     "id": "bexco_15798",
@@ -66,7 +66,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:12.130Z"
+    "dataCollectedAt": "2026-12-04T13:43:41.220Z"
   },
   {
     "id": "bexco_16935",
@@ -89,7 +89,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:12.793Z"
+    "dataCollectedAt": "2026-12-04T13:43:41.922Z"
   },
   {
     "id": "bexco_16385",
@@ -112,7 +112,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:13.562Z"
+    "dataCollectedAt": "2026-12-04T13:43:42.653Z"
   },
   {
     "id": "bexco_16897",
@@ -135,7 +135,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:14.233Z"
+    "dataCollectedAt": "2026-12-04T13:43:43.343Z"
   },
   {
     "id": "bexco_16933",
@@ -158,7 +158,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:14.892Z"
+    "dataCollectedAt": "2026-12-04T13:43:44.081Z"
   },
   {
     "id": "bexco_16382",
@@ -181,6 +181,29 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-03T13:44:16.701Z"
+    "dataCollectedAt": "2026-12-04T13:43:46.034Z"
+  },
+  {
+    "id": "bexco_16387",
+    "title": "2026 비더블류씨 웨딩박람회",
+    "venue": "벡스코 제2전시장 5A홀",
+    "venueKey": "벡스코 제2전시장 5A홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2026.12.11 ~ 2026.12.13",
+    "image": "/images/posters/bexco/bexco_16387.webp",
+    "poster": "/images/posters/bexco/bexco_16387.webp",
+    "backupPoster": "/images/posters/bexco/bexco_16387.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16387",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-04T13:43:46.766Z"
   }
 ]
