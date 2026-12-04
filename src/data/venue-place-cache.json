@@ -15974,7 +15974,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-04T16:26:15.061Z",
+    "checkedAt": "2026-12-04T20:27:24.545Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -16100,7 +16100,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-04T16:26:15.061Z",
+    "checkedAt": "2026-12-04T20:27:24.545Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -54140,25 +54140,6 @@
     "query": "하우스오브미나리마 경기 파주시",
     "reason": "no candidates returned"
   },
-  "venue_하우스오브베르_1sfml4s": {
-    "venueId": "venue_하우스오브베르_1sfml4s",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "619826587",
-    "officialName": "하우스오브베르",
-    "roadAddressName": "부산 수영구 광남로 14",
-    "addressName": "부산 수영구 남천동 11-16",
-    "lat": 35.14409824169092,
-    "lng": 129.11008078147796,
-    "phone": "0507-1386-6777",
-    "url": "http://place.map.kakao.com/619826587",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-20T16:29:35.872Z",
-    "checkedAt": "2026-11-20T16:29:35.872Z",
-    "query": "하우스오브베르 부산 수영구",
-    "reason": "name=1.00, address=0.88, distance=0m"
-  },
   "venue_하이마트음악감상실_1sqlkc1": {
     "venueId": "venue_하이마트음악감상실_1sqlkc1",
     "status": "matched",
@@ -58254,15 +58235,6 @@
     "query": "예림당아트홀 서울 강남구",
     "reason": "name=1.00, address=0.88, distance=14m"
   },
-  "venue_창덕궁집결지확인필수_1gvfc5r": {
-    "venueId": "venue_창덕궁집결지확인필수_1gvfc5r",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-01T10:41:33.838Z",
-    "query": "창덕궁 집결지 확인 필수 서울 종로구",
-    "reason": "no candidates returned"
-  },
   "venue_킨텍스전시홀2전시홀3전시홀4전시홀5_1y52slt": {
     "venueId": "venue_킨텍스전시홀2전시홀3전시홀4전시홀5_1y52slt",
     "status": "not_found",
@@ -60063,25 +60035,6 @@
     "query": "파주 솔가람아트홀 경기 파주시",
     "reason": "name=0.75, address=1.00, distance=0m"
   },
-  "venue_성남아트센터오페라하우스_3zh347": {
-    "venueId": "venue_성남아트센터오페라하우스_3zh347",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "26303946",
-    "officialName": "성남아트센터 오페라하우스",
-    "roadAddressName": "경기 성남시 분당구 성남대로 808",
-    "addressName": "경기 성남시 분당구 야탑동 757",
-    "lat": 37.4029417297631,
-    "lng": 127.130540177642,
-    "phone": "031-783-8000",
-    "url": "http://place.map.kakao.com/26303946",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T10:43:13.018Z",
-    "checkedAt": "2026-12-03T10:43:13.018Z",
-    "query": "성남아트센터 오페라하우스 경기 성남시",
-    "reason": "name=1.00, address=1.00, distance=0m"
-  },
   "venue_부암아트홀_1wygzji": {
     "venueId": "venue_부암아트홀_1wygzji",
     "status": "matched",
@@ -60099,25 +60052,6 @@
     "checkedAt": "2026-12-03T10:43:13.018Z",
     "query": "부암아트홀 서울 종로구",
     "reason": "name=1.00, address=1.00, distance=5m"
-  },
-  "venue_성남성남아트센터_3zh347": {
-    "venueId": "venue_성남성남아트센터_3zh347",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "7940504",
-    "officialName": "성남아트센터",
-    "roadAddressName": "경기 성남시 분당구 성남대로 808",
-    "addressName": "경기 성남시 분당구 야탑동 757",
-    "lat": 37.40288359621435,
-    "lng": 127.13096361465827,
-    "phone": "031-783-8000",
-    "url": "http://place.map.kakao.com/7940504",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T10:43:13.018Z",
-    "checkedAt": "2026-12-03T10:43:13.018Z",
-    "query": "성남 성남아트센터 경기 성남시",
-    "reason": "name=1.00, address=1.00, distance=0m"
   },
   "venue_갤러리그라프_om7yob": {
     "venueId": "venue_갤러리그라프_om7yob",
@@ -61371,23 +61305,6 @@
     "checkedAt": "2026-12-03T13:41:46.374Z",
     "query": "대학로스타릿홀 서울 종로구",
     "reason": "name=1.00, address=0.55, distance=2m"
-  },
-  "venue_동덕여자대학교백주년기념관_1nsgmmg": {
-    "venueId": "venue_동덕여자대학교백주년기념관_1nsgmmg",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "<b>동덕여자대학교백주년기념관</b>:서울특별시 성북구 화랑로13길 59",
-    "officialName": "동덕여자대학교백주년기념관",
-    "roadAddressName": "서울특별시 성북구 화랑로13길 59",
-    "addressName": "서울특별시 성북구 하월곡동 24-5",
-    "lat": 37.605614,
-    "lng": 127.0408863,
-    "categoryName": "대학교>부속건물",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "동덕여자대학교 백주년기념관 서울 성북구",
-    "reason": "name=1.00, address=1.00, distance=5m"
   },
   "venue_또봇정크아트_66wuc4": {
     "venueId": "venue_또봇정크아트_66wuc4",
@@ -63829,15 +63746,6 @@
     "query": "김천시립율곡도서관 율곡홀 경북 김천시",
     "reason": "name=1.00, address=0.88, distance=0m"
   },
-  "venue_논산아트센터_1tm49j3": {
-    "venueId": "venue_논산아트센터_1tm49j3",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-04T16:26:15.061Z",
-    "query": "논산아트센터 충남 논산아트센터(구.",
-    "reason": "no candidates returned"
-  },
   "venue_부산복합문화예술공간merge_1qpolrv": {
     "venueId": "venue_부산복합문화예술공간merge_1qpolrv",
     "status": "matched",
@@ -64056,15 +63964,6 @@
     "matchedAt": "",
     "checkedAt": "2026-12-04T16:26:15.061Z",
     "query": "위치대한민국 부산광역시 동래구 명륜동 명륜로 140 부산 동래구",
-    "reason": "no candidates returned"
-  },
-  "venue_청양문예회관_5cigs6": {
-    "venueId": "venue_청양문예회관_5cigs6",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-04T16:26:15.061Z",
-    "query": "청양문예회관 충남 청양문예회관",
     "reason": "no candidates returned"
   },
   "venue_한성백제박물관_niz0xj": {
