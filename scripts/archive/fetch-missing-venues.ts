@@ -3,7 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import axios from 'axios';
 import cliProgress from 'cli-progress';
-import { requireKakaoRestKey } from './utils/env';
+import { requireKakaoRestKey } from '../utils/env';
 
 // Configuration
 const VENUES_PATH = path.join(process.cwd(), 'src/data/venues.json');

@@ -1,7 +1,7 @@
 
-import { processAndMergePerformances } from '../src/lib/performance-merger';
-import seoulData from '../src/data/seoul-culture.json';
-import { getAllPerformances } from '../src/lib/performance-data';
+import { processAndMergePerformances } from '../../src/lib/performance-merger';
+import seoulData from '../../src/data/seoul-culture.json';
+import { getAllPerformances } from '../../src/lib/performance-data';
 
 // We can't import getAllPerformances directly easily because of path aliases in simple tsx script without proper tsconfig handling sometimes,
 // BUT we can try importing it if tsx handles it.

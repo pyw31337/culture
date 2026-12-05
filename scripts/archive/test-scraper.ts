@@ -1,4 +1,4 @@
-import { fetchPerformances } from '../src/lib/interpark';
+import { fetchPerformances } from '../../src/lib/interpark';
 
 async function test() {
     console.log('Fetching Seoul performances...');

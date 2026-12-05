@@ -1,5 +1,5 @@
 
-import { processImage } from './utils/image-processor';
+import { processImage } from '../utils/image-processor';
 import fs from 'fs';
 import path from 'path';
 

@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { requireEnv } from './utils/env';
+import { requireEnv } from '../utils/env';
 
 async function testKobisOpenApi() {
     const key = requireEnv('KOBIS_API_KEY');

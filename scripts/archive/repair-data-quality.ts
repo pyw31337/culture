@@ -1,8 +1,8 @@
 
 import fs from 'fs';
 import path from 'path';
-import { cleanTitle, cleanGenre, POISON_PATTERNS } from './utils/quality-rules.js';
-import { processImage } from './utils/image-processor.js';
+import { cleanTitle, cleanGenre, POISON_PATTERNS } from '../utils/quality-rules.js';
+import { processImage } from '../utils/image-processor.js';
 
 const DATA_DIR = path.join(process.cwd(), 'src/data');
 const PUBLIC_DIR = path.join(process.cwd(), 'public');

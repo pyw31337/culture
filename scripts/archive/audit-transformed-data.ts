@@ -1,4 +1,4 @@
-import { getAllPerformances } from '../src/lib/performance-data';
+import { getAllPerformances } from '../../src/lib/performance-data';
 import fs from 'fs';
 import path from 'path';
 

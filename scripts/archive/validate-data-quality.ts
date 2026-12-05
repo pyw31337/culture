@@ -1,7 +1,7 @@
 
 import fs from 'fs';
 import path from 'path';
-import { QUALITY_THRESHOLDS, POISON_PATTERNS, isVenueSuspicious, isRegionMismatch } from './utils/quality-rules.js';
+import { QUALITY_THRESHOLDS, POISON_PATTERNS, isVenueSuspicious, isRegionMismatch } from '../utils/quality-rules.js';
 
 const DATA_DIR = path.join(process.cwd(), 'src/data');
 const PUBLIC_DIR = path.join(process.cwd(), 'public');

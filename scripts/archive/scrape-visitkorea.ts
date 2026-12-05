@@ -3,7 +3,7 @@ import axios from 'axios';
 import * as cheerio from 'cheerio';
 import fs from 'fs';
 import path from 'path';
-import { Performance } from '../src/types';
+import { Performance } from '../../src/types';
 import pLimit from 'p-limit';
 
 const DATA_FILE = path.join(process.cwd(), 'src/data/performances.json');

@@ -1,7 +1,7 @@
 
 import fs from 'fs';
 import path from 'path';
-import { requireKakaoRestKey } from './utils/env';
+import { requireKakaoRestKey } from '../utils/env';
 
 // Kakao REST API Key provided previously
 const KAKAO_API_KEY = requireKakaoRestKey();
