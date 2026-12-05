@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
-    "generate-data": "npx tsx scripts/generate-performance-json.ts",
+    "generate-data": "npx tsx scripts/generate-performance-json.ts && node scripts/build-works-registry.mjs",
+    "works:posters": "node scripts/resolve-work-posters.mjs && node scripts/build-works-registry.mjs",
     "generate:thumbs": "node scripts/generate-local-thumbnails.mjs",
     "generate:brand-assets": "node scripts/generate-brand-assets.mjs",
     "prune:posters": "npx tsx scripts/prune-unused-posters.ts",
