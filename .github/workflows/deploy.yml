@@ -66,6 +66,9 @@ jobs:
           export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
           npm ci --prefer-offline --no-audit --fund=false
 
+      - name: Unit tests (core merge/dedupe/id logic)
+        run: npm test
+
       - name: Restore poster media ledger
         env:
           GH_TOKEN: ${{ github.token }}
