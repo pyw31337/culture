@@ -403,6 +403,8 @@ async function scrapeMovies() {
             const item: any = {
                 id: existing?.id || `movie_${slugify(m.title)}`,
                 title: m.title,
+                kobisCode: m.movieCd || existing?.kobisCode || undefined,
+                tmdbId: tmdb?.id || existing?.tmdbId || undefined,
                 date: (rawDate && rawDate.length === 8) 
                     ? `${rawDate.substring(0, 4)}.${rawDate.substring(4, 6)}.${rawDate.substring(6, 8)}.` 
                     : (rawDate && rawDate.length === 4 ? `${rawDate} 예정` : (existing?.date || m.dateRaw || '')),

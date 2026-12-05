@@ -329,6 +329,8 @@ jobs:
           # request succeeds. The repair report records the shortfall while the
           # local Mac run remains strict.
           DETAIL_COMPLETENESS_WARN_SOURCES: interpark,kopis
+          # 요청 작품 포스터 수집(resolve-work-posters.mjs)용 — 저장소 시크릿에서만 주입
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           # Every step below must succeed. A failure now fails the job (red run +
           # GitHub notification + tracking issue) instead of being swallowed with
@@ -352,9 +354,11 @@ jobs:
           run_step "Validate Data Integrity" npx tsx scripts/validate-data-integrity.ts
           run_step "Prune Stale Data" bash -c "npx tsx scripts/prune-expired-data.ts && npx tsx scripts/prune-data.ts"
           run_step "Generate Public Data Artifacts" npm run generate-data
+          run_step "Resolve Requested Work Posters" npm run works:posters
           run_step "Prune Expired Calendar Shards" node scripts/prune-expired-calendar.mjs
           run_step "Auto Repair and Report Pipeline Errors" node scripts/repair-pipeline-errors.mjs
           run_step "Regenerate Repaired Public Data" npm run generate-data
+          run_step "Rebuild Works Registry" node scripts/build-works-registry.mjs
           run_step "Prune Expired Calendar Shards Again" node scripts/prune-expired-calendar.mjs
           run_step "Stabilize Poster Image Cache" bash -c "npm run cache:posters && npm run generate:thumbs && npm run prune:posters && npm run validate:posters"
           run_step "Publish Updated Poster Media Ledger" bash -c "tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs && GH_TOKEN='${{ github.token }}' (gh release view media-ledger >/dev/null 2>&1 || gh release create media-ledger --title 'CultureFlow Media Bundle (rolling)' --notes 'Cached posters & thumbnails stored outside git objects.') && GH_TOKEN='${{ github.token }}' gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber && rm -f /tmp/culture_media_bundle.tar.gz"
