@@ -11,7 +11,7 @@
 
 import * as fs from 'fs';
 import * as path from 'path';
-import { requireKakaoRestKey } from './utils/env';
+import { requireKakaoRestKey } from '../utils/env';
 
 const KAKAO_API_KEY = requireKakaoRestKey();
 const OUTPUT_PATH = path.resolve(process.cwd(), 'src/data/cinemas.json');

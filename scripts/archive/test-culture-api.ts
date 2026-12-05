@@ -1,6 +1,6 @@
 import axios from 'axios';
 import { XMLParser } from 'fast-xml-parser';
-import { requireEnv } from './utils/env';
+import { requireEnv } from '../utils/env';
 
 async function testAPI() {
     const key = requireEnv('KCISA_API_KEY');

@@ -1,7 +1,7 @@
 
-import mommomDataRaw from '../src/data/mommom.json';
+import mommomDataRaw from '../../src/data/mommom.json';
 const mommomData = mommomDataRaw as any[];
-import venueData from '../src/data/venues.json';
+import venueData from '../../src/data/venues.json';
 
 const venues = venueData as Record<string, { address: string }>;
 const BLOCKLIST = ['블루마린 스쿠버 다이브', '광주 조선대학교 해오름관'];

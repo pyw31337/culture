@@ -2,7 +2,7 @@
 import fs from 'fs';
 import path from 'path';
 import { chromium } from 'playwright';
-import { processImage } from './utils/image-processor';
+import { processImage } from '../utils/image-processor';
 import pLimit from 'p-limit';
 
 const OTT_FILE = path.resolve(process.cwd(), 'src/data/ott.json');

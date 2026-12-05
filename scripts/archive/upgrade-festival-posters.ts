@@ -23,7 +23,7 @@ import {
   fetchBestPoster,
   rankPoster,
   readImageSize,
-} from './lib/festival-poster';
+} from '../lib/festival-poster';
 
 const DATA_FILE = path.join(process.cwd(), 'src', 'data', 'festivals.json');
 const PUBLIC_DIR = path.join(process.cwd(), 'public');

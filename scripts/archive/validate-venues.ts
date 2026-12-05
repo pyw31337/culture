@@ -1,5 +1,5 @@
 
-import { VenueNormalizer } from '../src/lib/venue-normalizer';
+import { VenueNormalizer } from '../../src/lib/venue-normalizer';
 
 const testCases = [
     // Existing in Dictionary

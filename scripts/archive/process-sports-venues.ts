@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import axios from 'axios';
 import pLimit from 'p-limit';
-import { requireKakaoRestKey } from './utils/env';
+import { requireKakaoRestKey } from '../utils/env';
 
 const KAKAO_API_KEY = requireKakaoRestKey();
 const DATA_DIR = path.join(process.cwd(), 'src/data');
