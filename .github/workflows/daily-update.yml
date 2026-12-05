@@ -329,6 +329,8 @@ jobs:
           # request succeeds. The repair report records the shortfall while the
           # local Mac run remains strict.
           DETAIL_COMPLETENESS_WARN_SOURCES: interpark,kopis
+          # 요청 작품 포스터 수집(resolve-work-posters.mjs)용 — 저장소 시크릿에서만 주입
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           # Every step below must succeed. A failure now fails the job (red run +
           # GitHub notification + tracking issue) instead of being swallowed with
