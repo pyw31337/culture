@@ -41,6 +41,7 @@ import { getFeaturedPerformances } from '@/lib/performance-filter';
 import { buildCuratedDiscoveryItems, buildPersonalizedRecommendations, DISCOVERY_CONTEXTS } from '@/lib/discovery';
 import { warmPosterImages } from '@/lib/poster-preload';
 import { persistRegionSelection } from '@/lib/region-selection';
+import { buildPosterWarmupItems, buildSearchUrl, resolveDisplayFilteredCount, resolveGenreCounts, resolveTotalItemCount, scopeByCategory } from '@/lib/performance-list-logic';
 
 // Custom Hooks
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -139,12 +140,10 @@ export default function PerformanceList({
         backgroundLoadPriority: savedKeywords.length > 0 || initialQuery.trim() ? 'immediate' : 'deferred',
         loadVenues: shouldLoadVenueData,
     });
-    const scopedPerformances = useMemo(() => {
-        if (!isCategoryPage || !categoryGenreFilter) return allPerformances;
-
-        const allowedGenres = new Set(Array.isArray(categoryGenreFilter) ? categoryGenreFilter : [categoryGenreFilter]);
-        return allPerformances.filter((performance) => allowedGenres.has(performance.genre));
-    }, [allPerformances, categoryGenreFilter, isCategoryPage]);
+    const scopedPerformances = useMemo(
+        () => scopeByCategory(allPerformances, categoryGenreFilter, isCategoryPage),
+        [allPerformances, categoryGenreFilter, isCategoryPage],
+    );
 
     const {
         searchText, setSearchText, searchMode, setSearchMode, searchLocation, setSearchLocation,
@@ -200,37 +199,25 @@ export default function PerformanceList({
     const visibleSearchResults = searchMode === 'keyword' && isSearchDataLoading
         ? []
         : searchResults;
-    const genreCounts = useMemo(() => {
-        // Category pages intentionally keep a scoped item list, so the global
-        // genre navigation should continue to use the build-time aggregate counts.
-        if (isCategoryPage && initialGenreCounts && Object.keys(initialGenreCounts).length > 0) {
-            return initialGenreCounts;
-        }
-
-        if (isDataFullyLoaded) return buildGenreCounts(allPerformances);
-        if (initialGenreCounts && Object.keys(initialGenreCounts).length > 0) return initialGenreCounts;
-        return buildGenreCounts(allPerformances);
-    }, [allPerformances, initialGenreCounts, isCategoryPage, isDataFullyLoaded]);
+    const genreCounts = useMemo(
+        () => resolveGenreCounts({ all: allPerformances, initialGenreCounts, isCategoryPage, isDataFullyLoaded }),
+        [allPerformances, initialGenreCounts, isCategoryPage, isDataFullyLoaded],
+    );
     const availableGenres = useMemo(() => getAvailableGenres(genreCounts), [genreCounts]);
     const genreNavigationItems = useMemo(() => getGenreNavigationItems(genreCounts), [genreCounts]);
-    const totalItemCount = useMemo(() => {
-        if (buildInfo?.itemCount && !isCategoryPage) return buildInfo.itemCount;
-        if (performanceTotal) return performanceTotal;
-        return Object.values(genreCounts).reduce((sum, count) => sum + count, 0);
-    }, [buildInfo?.itemCount, genreCounts, isCategoryPage, performanceTotal]);
+    const totalItemCount = useMemo(
+        () => resolveTotalItemCount({ buildItemCount: buildInfo?.itemCount, performanceTotal, genreCounts, isCategoryPage }),
+        [buildInfo?.itemCount, genreCounts, isCategoryPage, performanceTotal],
+    );
     const availableGenreCount = useMemo(() => {
         return availableGenres.filter((genre) => genre.id !== 'all').length;
     }, [availableGenres]);
     const displayFilteredCount = useMemo(() => {
-        if (isSearchDataLoading) return 0;
         const isDefaultBrowse = !searchText && !searchLocation && selectedRegion === 'all' && selectedDistrict === 'all' && selectedVenue === 'all' && !selectedDateFilter && !selectedPriceTier && discoveryContextId === 'all';
-        if (isCategoryPage && initialFilteredCount && isDefaultBrowse) {
-            return initialFilteredCount;
-        }
-        if (!isCategoryPage && isDefaultBrowse && performanceTotal > filteredPerformances.length) {
-            return performanceTotal;
-        }
-        return filteredPerformances.length;
+        return resolveDisplayFilteredCount({
+            isSearchDataLoading, isDefaultBrowse, isCategoryPage, initialFilteredCount, performanceTotal,
+            filteredLength: filteredPerformances.length,
+        });
     }, [
         discoveryContextId,
         filteredPerformances.length,
@@ -311,21 +298,10 @@ export default function PerformanceList({
         return buildCuratedDiscoveryItems(featured, discoverySignals, 18);
     }, [homeSectionCandidates, discoverySignals]);
 
-    const posterWarmupItems = useMemo(() => {
-        const seen = new Set<string>();
-        const candidates = [
-            ...keywordItems.slice(0, 2),
-            ...personalizedItems.slice(0, 2),
-            ...recommendedItems.slice(0, 2),
-            ...displayPerformances.slice(0, 4),
-        ];
-
-        return candidates.filter((item) => {
-            if (!item?.id || seen.has(item.id)) return false;
-            seen.add(item.id);
-            return true;
-        });
-    }, [displayPerformances, keywordItems, personalizedItems, recommendedItems]);
+    const posterWarmupItems = useMemo(
+        () => buildPosterWarmupItems({ keyword: keywordItems, personalized: personalizedItems, recommended: recommendedItems, display: displayPerformances }),
+        [displayPerformances, keywordItems, personalizedItems, recommendedItems],
+    );
     const posterWarmupKey = useMemo(() => posterWarmupItems.map((item) => item.id).join('|'), [posterWarmupItems]);
 
     useEffect(() => {
@@ -362,21 +338,7 @@ export default function PerformanceList({
         date: DateFilterId | null = selectedDateFilter,
         price: PriceFilterId | null = selectedPriceTier,
     ) => {
-        const path = genre === 'all' ? '/' : `/${genre === 'play' ? 'theater' : genre}`;
-        const params = new URLSearchParams();
-
-        if (q.trim()) params.set('q', q.trim());
-        params.set('mode', mode);
-
-        if (mode === 'location' && loc) {
-            params.set('lat', String(loc.lat));
-            params.set('lng', String(loc.lng));
-            params.set('venue', loc.name);
-        }
-        if (date) params.set('date', date);
-        if (price) params.set('price', price);
-
-        router.push(`${path}?${params.toString()}`);
+        router.push(buildSearchUrl({ query: q, mode, location: loc, genre, date, price }));
     }, [router, selectedGenre, selectedDateFilter, selectedPriceTier]);
 
     // --- Handlers ---
