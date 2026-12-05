@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T00:22:40.593Z",
+  "checkedAt": "2026-12-05T08:28:18.752Z",
   "policy": "verified-local-poster-or-exclude",
   "total": 9071,
-  "verified": 8409,
-  "unavailable": 662,
+  "verified": 8406,
+  "unavailable": 665,
   "pending": 0,
   "recoveredFromAlternate": 182,
   "unavailableSamples": [
@@ -259,6 +259,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3f76de8682064a4eb8d023e35f280910.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "perf_AGF_2026_Google_Play_VIP_Booth_고양시_일산서구_20261203",
+      "title": "AGF 2026 Google Play VIP Booth",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_오일_파스텔화와_여유_한잔_드로잉_클래스",
@@ -636,6 +643,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a8790605d9e34178925e658be737c7c2.jpg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_2026_GEMBROS_HOLIDAY_주얼리_팝업_강남구_강남대로146길_20261201",
+      "title": "2026 GEMBROS HOLIDAY 주얼리 팝업",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_여름맞이_석고방향제_캔들_만들기_원데이_클래스",
@@ -1072,38 +1086,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/576fd16d42c14f549bdcead475ea6944.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "class_스마트키_케이스_원데이클래스",
-      "title": "스마트키 케이스 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c114cb3573a4528abc90d4e7be38015.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/372cf720ea55451aa12005e1834c2641.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8cb68884984045d6a22ffe14a755b3e2.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dd3e5c0b86cb4a66be214d9c87e1211d.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/985f23f2c8f040bdbbd2bc3f1e31b66c.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/20f7225db676457eb7e7e9b9501e0141.JPG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e7553bb07daa4cb0a43ad7782e86bd34.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b7e37e7656d142f09f407088031afd15.JPG"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_쌀_식빵_6종_만들기_베이킹_원데이_클래스",
-      "title": "쌀 식빵 6종 만들기 베이킹 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f81b6187768c4f39bed59fe9d9885f43.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a383a75482cc4601aa1a16964280d4e8.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e538c9440d61483cb798da7f94f7ac46.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1875cf1bec084fa194f67039a08b8807.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0e02526362b944448a9a7caca3e93279.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2284669c8f6343e5a61c4a1095be926c.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e4b2c6ce7fb2480ba211bac5db3d9efb.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
     }
   ],
   "pendingSamples": []
