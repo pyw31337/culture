@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-05T16:26:25.166Z",
+  "checkedAt": "2026-12-05T20:26:47.698Z",
   "status": "warn",
   "venueCount": 4187,
-  "matchedCount": 2346,
-  "highConfidenceMatchCount": 1811,
+  "matchedCount": 2350,
+  "highConfidenceMatchCount": 1814,
   "needsReviewCount": 20,
-  "notFoundCount": 715,
-  "pendingLookupCount": 7,
+  "notFoundCount": 716,
+  "pendingLookupCount": 2,
   "insufficientIdentityCount": 303,
   "lookupReady": true,
   "providersConfigured": [
@@ -42,88 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_국립중앙박물관_175iv6w",
-      "officialName": "국립중앙박물관",
-      "address": "서울 용산구 서빙고로 137",
-      "query": "국립중앙박물관 서울 용산구",
-      "priority": 24,
-      "performanceCount": 3,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "국립중앙박물관 도슨트 수업으로 하루에 정리하는 삼국~조선 한국사",
-        "그리스가 로마에게, 로마가 그리스에게",
-        "케이팝 뮤지컬 〈조선 마법사관 진준〉"
-      ]
-    },
-    {
-      "venueId": "venue_안산문화예술의전당달맞이극장_z82xjv",
-      "officialName": "안산문화예술의전당 달맞이극장",
-      "address": "경기 안산시 단원구 화랑로 312",
-      "query": "안산문화예술의전당 달맞이극장 경기 안산시",
-      "priority": 24,
-      "performanceCount": 3,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "구자범의 겨울 음악회 Melancholy in Christmas",
-        "ASAC 콘서트 [주현미, 가요백년을 노래하다]",
-        "ASAC [쿼드, 연극의 질문들: 이성열_화염]"
-      ]
-    },
-    {
-      "venueId": "venue_창덕궁집결지확인필수_1gvfc5r",
-      "officialName": "창덕궁 집결지 확인 필수",
-      "address": "서울특별시 종로구 율곡로 99",
-      "query": "창덕궁 집결지 확인 필수 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "창덕궁 인문학산책",
-        "세계문화유산 창덕궁"
-      ]
-    },
-    {
-      "venueId": "venue_화성시어린이문화센터_3rbpwv",
-      "officialName": "화성시어린이문화센터",
-      "address": "경기 화성시 봉담읍 동화길 146",
-      "query": "화성시어린이문화센터 경기 화성시",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "화성시어린이문화센터",
-        "이름이 많은 개 [화성]"
-      ]
-    },
-    {
-      "venueId": "venue_대진대학교예술관_107iqin",
-      "officialName": "대진대학교 예술관",
-      "address": "경기 포천시 호국로 1007",
-      "query": "대진대학교 예술관 경기 포천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "대진대학교 연기예술학과, 다 내 아이들"
       ]
     }
   ],
@@ -2065,7 +1983,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-05T16:26:11.548Z",
+      "checkedAt": "2026-12-05T20:26:28.988Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2074,7 +1992,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-05T16:26:11.548Z",
+      "checkedAt": "2026-12-05T20:26:28.988Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2407,14 +2325,14 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-05T16:26:25.166Z",
+    "checkedAt": "2026-12-05T20:26:47.698Z",
     "status": "warn",
     "venueCount": 4187,
-    "matchedCount": 2346,
-    "highConfidenceMatchCount": 1811,
+    "matchedCount": 2350,
+    "highConfidenceMatchCount": 1814,
     "needsReviewCount": 20,
-    "notFoundCount": 715,
-    "pendingLookupCount": 7,
+    "notFoundCount": 716,
+    "pendingLookupCount": 2,
     "insufficientIdentityCount": 303,
     "lookupReady": true,
     "providersConfigured": [
@@ -2451,88 +2369,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_국립중앙박물관_175iv6w",
-        "officialName": "국립중앙박물관",
-        "address": "서울 용산구 서빙고로 137",
-        "query": "국립중앙박물관 서울 용산구",
-        "priority": 24,
-        "performanceCount": 3,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "국립중앙박물관 도슨트 수업으로 하루에 정리하는 삼국~조선 한국사",
-          "그리스가 로마에게, 로마가 그리스에게",
-          "케이팝 뮤지컬 〈조선 마법사관 진준〉"
-        ]
-      },
-      {
-        "venueId": "venue_안산문화예술의전당달맞이극장_z82xjv",
-        "officialName": "안산문화예술의전당 달맞이극장",
-        "address": "경기 안산시 단원구 화랑로 312",
-        "query": "안산문화예술의전당 달맞이극장 경기 안산시",
-        "priority": 24,
-        "performanceCount": 3,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "구자범의 겨울 음악회 Melancholy in Christmas",
-          "ASAC 콘서트 [주현미, 가요백년을 노래하다]",
-          "ASAC [쿼드, 연극의 질문들: 이성열_화염]"
-        ]
-      },
-      {
-        "venueId": "venue_창덕궁집결지확인필수_1gvfc5r",
-        "officialName": "창덕궁 집결지 확인 필수",
-        "address": "서울특별시 종로구 율곡로 99",
-        "query": "창덕궁 집결지 확인 필수 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "창덕궁 인문학산책",
-          "세계문화유산 창덕궁"
-        ]
-      },
-      {
-        "venueId": "venue_화성시어린이문화센터_3rbpwv",
-        "officialName": "화성시어린이문화센터",
-        "address": "경기 화성시 봉담읍 동화길 146",
-        "query": "화성시어린이문화센터 경기 화성시",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "화성시어린이문화센터",
-          "이름이 많은 개 [화성]"
-        ]
-      },
-      {
-        "venueId": "venue_대진대학교예술관_107iqin",
-        "officialName": "대진대학교 예술관",
-        "address": "경기 포천시 호국로 1007",
-        "query": "대진대학교 예술관 경기 포천시",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "대진대학교 연기예술학과, 다 내 아이들"
         ]
       }
     ],
