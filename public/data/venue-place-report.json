@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-06T16:26:22.316Z",
+  "checkedAt": "2026-12-06T20:26:43.892Z",
   "status": "warn",
   "venueCount": 4151,
-  "matchedCount": 2324,
-  "highConfidenceMatchCount": 1793,
+  "matchedCount": 2331,
+  "highConfidenceMatchCount": 1800,
   "needsReviewCount": 20,
-  "notFoundCount": 709,
-  "pendingLookupCount": 11,
+  "notFoundCount": 711,
+  "pendingLookupCount": 2,
   "insufficientIdentityCount": 295,
   "lookupReady": true,
   "providersConfigured": [
@@ -42,147 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_성남아트센터오페라하우스_3zh347",
-      "officialName": "성남아트센터 오페라하우스",
-      "address": "경기 성남시 분당구 성남대로 808",
-      "query": "성남아트센터 오페라하우스 경기 성남시",
-      "priority": 40,
-      "performanceCount": 5,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "성남시립국악단 송년음악회, 기획연주회 조선팝 에볼루션 3",
-        "이은결 30주년 〈ONE OF ONE〉- 성남",
-        "크리스마스 발레 〈호두까기 인형〉"
-      ]
-    },
-    {
-      "venueId": "venue_ckl스테이지_11emp0t",
-      "officialName": "CKL스테이지",
-      "address": "서울 중구 청계천로 40",
-      "query": "CKL스테이지 서울 중구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "뮤지컬 〈담배가게 아가씨〉",
-        "담배가게 아가씨"
-      ]
-    },
-    {
-      "venueId": "venue_무하아트센터_kgsvkw",
-      "officialName": "대학로 무하아트센터",
-      "address": "서울특별시 종로구 이화장길 72",
-      "query": "대학로 무하아트센터 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "썸데이",
-        "썸데이 [대학로]"
-      ]
-    },
-    {
-      "venueId": "venue_밀양아리랑아트센터_1rscjtz",
-      "officialName": "밀양아리랑아트센터",
-      "address": "경남 밀양시 밀양대공원로 112",
-      "query": "밀양아리랑아트센터 경남 밀양시",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "배장흠과 친구들 콘서트 [밀양]",
-        "김현철 & 윤상 & 이현우: TIMELESS Memories 콘서트 [밀양]"
-      ]
-    },
-    {
-      "venueId": "venue_서울문화재단대학로극장쿼드예술청_1a2qfup",
-      "officialName": "서울문화재단 대학로극장 쿼드 예술청",
-      "address": "서울특별시 종로구 동숭길 122(동숭동)",
-      "query": "서울문화재단 대학로극장 쿼드 예술청 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "유월 티-저 낭독회, 팔자구제위원회 & 나쁜 자석",
-        "쿼드, 연극의 질문들: 한태숙, 서안화차"
-      ]
-    },
-    {
-      "venueId": "venue_경기고양아람누리아람음악당_jyjbn5",
-      "officialName": "경기 | 고양아람누리 아람음악당",
-      "address": "경기 고양시 일산동구 중앙로 1286",
-      "query": "경기 | 고양아람누리 아람음악당 경기 고양시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "고양시립합창단 제86회 정기연주회"
-      ]
-    },
-    {
-      "venueId": "venue_반포심산아트홀_zqk2qo",
-      "officialName": "반포심산아트홀",
-      "address": "서울특별시 서초구 사평대로 55 (반포동)",
-      "query": "반포심산아트홀 서울 서초구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "예술로 잇는 동행(洞行) [나눔쳄버오케스트라 콘서트]"
-      ]
-    },
-    {
-      "venueId": "venue_벡스코제2전시장4홀_lxnn06",
-      "officialName": "벡스코 제2전시장 4홀",
-      "address": "부산 해운대구 APEC로 55",
-      "query": "벡스코 제2전시장 4홀 부산 해운대구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026 케이펫페어 부산 시즌 ２"
-      ]
-    },
-    {
-      "venueId": "venue_성남성남아트센터_3zh347",
-      "officialName": "성남 성남아트센터",
-      "address": "경기 성남시 분당구 성남대로 808",
-      "query": "성남 성남아트센터 경기 성남시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "성남아트센터"
       ]
     }
   ],
@@ -2115,7 +1974,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-06T16:26:09.270Z",
+      "checkedAt": "2026-12-06T20:26:25.321Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2124,7 +1983,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-06T16:26:09.270Z",
+      "checkedAt": "2026-12-06T20:26:25.321Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2456,14 +2315,14 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-06T16:26:22.316Z",
+    "checkedAt": "2026-12-06T20:26:43.892Z",
     "status": "warn",
     "venueCount": 4151,
-    "matchedCount": 2324,
-    "highConfidenceMatchCount": 1793,
+    "matchedCount": 2331,
+    "highConfidenceMatchCount": 1800,
     "needsReviewCount": 20,
-    "notFoundCount": 709,
-    "pendingLookupCount": 11,
+    "notFoundCount": 711,
+    "pendingLookupCount": 2,
     "insufficientIdentityCount": 295,
     "lookupReady": true,
     "providersConfigured": [
@@ -2500,133 +2359,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_성남아트센터오페라하우스_3zh347",
-        "officialName": "성남아트센터 오페라하우스",
-        "address": "경기 성남시 분당구 성남대로 808",
-        "query": "성남아트센터 오페라하우스 경기 성남시",
-        "priority": 40,
-        "performanceCount": 5,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "성남시립국악단 송년음악회, 기획연주회 조선팝 에볼루션 3",
-          "이은결 30주년 〈ONE OF ONE〉- 성남",
-          "크리스마스 발레 〈호두까기 인형〉"
-        ]
-      },
-      {
-        "venueId": "venue_ckl스테이지_11emp0t",
-        "officialName": "CKL스테이지",
-        "address": "서울 중구 청계천로 40",
-        "query": "CKL스테이지 서울 중구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "뮤지컬 〈담배가게 아가씨〉",
-          "담배가게 아가씨"
-        ]
-      },
-      {
-        "venueId": "venue_무하아트센터_kgsvkw",
-        "officialName": "대학로 무하아트센터",
-        "address": "서울특별시 종로구 이화장길 72",
-        "query": "대학로 무하아트센터 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "썸데이",
-          "썸데이 [대학로]"
-        ]
-      },
-      {
-        "venueId": "venue_밀양아리랑아트센터_1rscjtz",
-        "officialName": "밀양아리랑아트센터",
-        "address": "경남 밀양시 밀양대공원로 112",
-        "query": "밀양아리랑아트센터 경남 밀양시",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "배장흠과 친구들 콘서트 [밀양]",
-          "김현철 & 윤상 & 이현우: TIMELESS Memories 콘서트 [밀양]"
-        ]
-      },
-      {
-        "venueId": "venue_서울문화재단대학로극장쿼드예술청_1a2qfup",
-        "officialName": "서울문화재단 대학로극장 쿼드 예술청",
-        "address": "서울특별시 종로구 동숭길 122(동숭동)",
-        "query": "서울문화재단 대학로극장 쿼드 예술청 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "유월 티-저 낭독회, 팔자구제위원회 & 나쁜 자석",
-          "쿼드, 연극의 질문들: 한태숙, 서안화차"
-        ]
-      },
-      {
-        "venueId": "venue_경기고양아람누리아람음악당_jyjbn5",
-        "officialName": "경기 | 고양아람누리 아람음악당",
-        "address": "경기 고양시 일산동구 중앙로 1286",
-        "query": "경기 | 고양아람누리 아람음악당 경기 고양시",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "고양시립합창단 제86회 정기연주회"
-        ]
-      },
-      {
-        "venueId": "venue_반포심산아트홀_zqk2qo",
-        "officialName": "반포심산아트홀",
-        "address": "서울특별시 서초구 사평대로 55 (반포동)",
-        "query": "반포심산아트홀 서울 서초구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "예술로 잇는 동행(洞行) [나눔쳄버오케스트라 콘서트]"
-        ]
-      },
-      {
-        "venueId": "venue_벡스코제2전시장4홀_lxnn06",
-        "officialName": "벡스코 제2전시장 4홀",
-        "address": "부산 해운대구 APEC로 55",
-        "query": "벡스코 제2전시장 4홀 부산 해운대구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "2026 케이펫페어 부산 시즌 ２"
         ]
       }
     ],

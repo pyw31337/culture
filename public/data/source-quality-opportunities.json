@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-06T16:26:23.946Z",
+  "checkedAt": "2026-12-06T20:26:45.525Z",
   "status": "pass",
-  "itemCount": 8404,
+  "itemCount": 8405,
   "sourceCount": 27,
   "highOpportunitySourceCount": 0,
   "topSourceOpportunities": [
@@ -241,7 +241,7 @@
   "missingDetailImageCount": 3804,
   "missingCoordinateCount": 884,
   "missingAddressCount": 328,
-  "unknownPriceCount": 1169,
-  "weakDescriptionCount": 3193,
+  "unknownPriceCount": 1170,
+  "weakDescriptionCount": 3192,
   "duplicateSignatureCount": 38
 }
