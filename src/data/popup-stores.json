@@ -1,5 +1,53 @@
 [
   {
+    "id": "popup_19579",
+    "title": "1199 SEOUL POP-UP STORE",
+    "venue": "용산구 이태원동",
+    "venueKey": "서울 용산구 이태원동 57-12",
+    "address": "서울 용산구 이태원동 57-12",
+    "lat": 37.5345024,
+    "lng": 126.9895247,
+    "region": "seoul",
+    "date": "2026.12.04 ~ 2026.12.06",
+    "image": "/images/posters/popups/popup_19579.webp",
+    "poster": "/images/posters/popups/popup_19579.webp",
+    "backupPoster": "/images/posters/popups/popup_19579.webp",
+    "link": "https://popga.co.kr/popup/19579",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "무료",
+    "priceDetail": "무료 (상세내용 참고)",
+    "contact": "02-120",
+    "website": "https://popga.co.kr/",
+    "source": "popup-store",
+    "description": "용산, 1199, 패션 팝업, 이태원 팝업, 월드 팝업 투어, 604SERVICE, 패션",
+    "dataCollectedAt": "2026-12-06T05:04:43.273Z"
+  },
+  {
+    "id": "popup_20087",
+    "title": "12.12-13 CHRISTMAS MARKET in ATELIER LEIVING",
+    "venue": "서대문구 연희동",
+    "venueKey": "서울 서대문구 연희동 128-26",
+    "address": "서울 서대문구 연희동 128-26",
+    "lat": 37.5673867,
+    "lng": 126.9282627,
+    "region": "seoul",
+    "date": "2026.12.12 ~ 2026.12.13",
+    "image": "/images/posters/popups/popup_20087.webp",
+    "poster": "/images/posters/popups/popup_20087.webp",
+    "backupPoster": "/images/posters/popups/popup_20087.webp",
+    "link": "https://popga.co.kr/popup/20087",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "무료",
+    "priceDetail": "무료 (상세내용 참고)",
+    "contact": "02-120",
+    "website": "https://popga.co.kr/",
+    "source": "popup-store",
+    "description": "홍대, 서대문, 플리마켓, 아틀리에 르이빙, 르이빙 서울, 패션, 크리스마스 마켓",
+    "dataCollectedAt": "2026-12-06T05:04:43.315Z"
+  },
+  {
     "id": "popup_20080",
     "title": "[LE ROMAN] OFFLINE CLEARANCE",
     "venue": "마포구 서교동",
@@ -21,7 +69,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "홍대, 르로망, LE ROMAN, 클리어런스, 패션, 패션 팝업, 세일, 의류, 아우터, 홍대 팝업",
-    "dataCollectedAt": "2026-12-04T13:44:13.432Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.315Z"
   },
   {
     "id": "popup_20078",
@@ -45,7 +93,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "용산, 용산 팝업, 하이브 팝업, 하이브 응원봉, 응원봉 팝업, HYBE, 케이팝, 연예인, 사전 예약",
-    "dataCollectedAt": "2026-12-04T13:44:13.467Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.315Z"
   },
   {
     "id": "popup_20079",
@@ -69,7 +117,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "홍대, NCT DREAM, 라인프렌즈, LINE FRIENDS, IPX, COZY Dreamiez, 홍대 팝업, 캐릭터, 굿즈, 케이팝 스퀘어, 연예인, 사전 예약",
-    "dataCollectedAt": "2026-12-04T13:44:13.501Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.315Z"
   },
   {
     "id": "popup_20076",
@@ -93,7 +141,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "성수, 무케렌시아, MUHQUE, 레브릭스, Rebrix, 크리스마스 팝업, 성수 팝업, 리빙 팝업, 리빙, 라이프스타일, 플레이엑스스튜디오, 조명, 버섯 조명, 홈데코, 성수 팝업스토어",
-    "dataCollectedAt": "2026-12-04T13:44:13.536Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.315Z"
   },
   {
     "id": "popup_20062",
@@ -117,7 +165,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "용산, 아이파크몰, MOAE:KU, 40までにしたい10のこと, 당신이라면 여유롭게 안을 수 있어요, 일본 소설 팝업, 콜라보 팝업, 굿즈, 미니 팝업",
-    "dataCollectedAt": "2026-12-04T13:44:13.566Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   },
   {
     "id": "popup_19913",
@@ -141,7 +189,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "성수, 성수 팝업, 스모어 오갓멜로, 스모어오갓멜로, 디저트, F&B, 디저트 팝업, 성수 데이트, 성수 디저트 데이트 추천, 체험형 팝업",
-    "dataCollectedAt": "2026-12-04T13:44:13.606Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   },
   {
     "id": "popup_19630",
@@ -165,7 +213,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "종로, 종로 팝업, 빈폴, 북촌, HANOK OF CURIOSITY, 패션, 체험형 팝업",
-    "dataCollectedAt": "2026-12-04T13:44:13.641Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   },
   {
     "id": "popup_19912",
@@ -189,7 +237,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "잠실, 잠실 팝업, 아웃도어 보이스, Outdoor Voices, 롯데월드몰 팝업, 패션, 스포츠",
-    "dataCollectedAt": "2026-12-04T13:44:13.677Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   },
   {
     "id": "popup_19911",
@@ -213,7 +261,7 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "홍대, NM Girls, NM Girls 팝업, 홍대 팝업, AK플라자 홍대, 캐릭터, 인스타툰, 웹툰, 굿즈, 캐릭터 굿즈, 홍대/신촌",
-    "dataCollectedAt": "2026-12-04T13:44:13.703Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   },
   {
     "id": "popup_19914",
@@ -237,54 +285,6 @@
     "website": "https://popga.co.kr/",
     "source": "popup-store",
     "description": "여의도, 여의도 팝업, 무민, Moomin, 무민 골짜기, 더현대 서울, 캐릭터, 애니메이션, 캐릭터 팝업, 여의도/영등포",
-    "dataCollectedAt": "2026-12-04T13:44:13.733Z"
-  },
-  {
-    "id": "popup_16605",
-    "title": "AGF 2026 Google Play VIP Booth",
-    "venue": "고양시 일산서구",
-    "venueKey": "경기 고양시 일산서구 킨텍스로 217-60",
-    "address": "경기 고양시 일산서구 킨텍스로 217-60",
-    "lat": 37.6689335,
-    "lng": 126.7458028,
-    "region": "gyeonggi",
-    "date": "2026.12.03 ~ 2026.12.06",
-    "image": "/images/posters/popups/popup_16605.webp",
-    "poster": "/images/posters/popups/popup_16605.webp",
-    "backupPoster": "/images/posters/popups/popup_16605.webp",
-    "link": "https://popga.co.kr/popup/16605",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "무료",
-    "priceDetail": "무료 (상세내용 참고)",
-    "contact": "02-120",
-    "website": "https://popga.co.kr/",
-    "source": "popup-store",
-    "description": "일산, 고양, 킨텍스, 일산 팝업, 고양 팝업, 구글플레이, Google Play, 구글플레이 아지트",
-    "dataCollectedAt": "2026-12-04T13:44:13.777Z"
-  },
-  {
-    "id": "popup_19910",
-    "title": "2026 GEMBROS HOLIDAY 주얼리 팝업",
-    "venue": "강남구 강남대로146길",
-    "venueKey": "서울 강남구 강남대로146길 41",
-    "address": "서울 강남구 강남대로146길 41",
-    "lat": 37.5156964,
-    "lng": 127.023431,
-    "region": "seoul",
-    "date": "2026.12.01 ~ 2026.12.31",
-    "image": "/images/posters/popups/popup_19910.webp",
-    "poster": "/images/posters/popups/popup_19910.webp",
-    "backupPoster": "/images/posters/popups/popup_19910.webp",
-    "link": "https://popga.co.kr/popup/19910",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "무료",
-    "priceDetail": "무료 (상세내용 참고)",
-    "contact": "02-120",
-    "website": "https://popga.co.kr/",
-    "source": "popup-store",
-    "description": "강남, 젬브로스, GEMBROS, 주얼리 팝업, 주얼리, 파인 주얼리, 웨딩 주얼리, 홀리데이, 선물, 강남 팝업",
-    "dataCollectedAt": "2026-12-04T13:44:13.778Z"
+    "dataCollectedAt": "2026-12-06T05:04:43.316Z"
   }
 ]

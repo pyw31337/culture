@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-06T00:22:45.502Z",
+  "checkedAt": "2026-12-06T05:05:32.330Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8810,
-  "verified": 8145,
-  "unavailable": 665,
+  "total": 8834,
+  "verified": 8173,
+  "unavailable": 661,
   "pending": 0,
   "recoveredFromAlternate": 170,
   "unavailableSamples": [
@@ -207,13 +207,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_제로_A_D_새로운_시대",
-      "title": "제로 A.D.: 새로운 시대",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_샤로수길_순은_반지_만들기_원데이_클래스_이색_취미",
       "title": "샤로수길 순은 반지 만들기 원데이 클래스 이색 취미",
       "source": "remote",
@@ -255,13 +248,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_AGF_2026_Google_Play_VIP_Booth_고양시_일산서구_20261203",
-      "title": "AGF 2026 Google Play VIP Booth",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_바레_수강권",
       "title": "바레 수강권",
       "source": "remote",
@@ -293,8 +279,8 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "movie_듄_파트_2_특별판",
-      "title": "듄: 파트 2 특별판",
+      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -314,6 +300,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b6cfd9bebac248a3b0ae283c5ca0a00e.png"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "movie_듄_파트_2_특별판",
+      "title": "듄: 파트 2 특별판",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_쓰레빠_안녕_국민직장인_슬리퍼_수제화_가죽공예_클래스",
@@ -406,15 +399,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/bb65068db44a4912bb2c42b4ddbae0f1.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_OPERA_나는_전남광주에_산다_수상한_맛집_광산문화예술회관_20261216",
-      "title": "OPERA <나는 전남광주에 산다! : 수상한 맛집>",
-      "source": "remote",
-      "candidates": [
-        "https://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202611/0c3fa0ec622c46f3a7fba11dbc0e4f1a.png"
-      ],
-      "failure": "Input buffer contains unsupported image format"
     },
     {
       "id": "class_한국무용_기본_60분_클래스_2개월_총_8회",
@@ -614,13 +598,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_2026_GEMBROS_HOLIDAY_주얼리_팝업_강남구_강남대로146길_20261201",
-      "title": "2026 GEMBROS HOLIDAY 주얼리 팝업",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_수채화_원데이_초급반",
@@ -1138,6 +1115,40 @@
       "source": "remote",
       "candidates": [
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a2b0cc33b13f4c529ac7754c18f12d57.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_핸드빌딩_원데이클래스_조물조물_나만의_캐릭터_접시를_만들어요",
+      "title": "핸드빌딩 원데이클래스 / 조물조물 나만의 캐릭터 접시를 만들어요",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9de2ca59bad74da1a65bbb29bf96d31f.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_광주광역시_꽃화병_클래스",
+      "title": "광주광역시 꽃화병 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4ec453244c98403ba258c8ecafdaf33e.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5fb3af7dc2fa4a2889c51d2ee7bbe85b.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b180a416cb2f44b8b49c1510d1b4eb03.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e1c1c6043e5e4befa207581a09cf7e9a.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8cae8ebc3dcf42a1be3717d9a7bc4a60.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/832139ddfa5740b797c9ae6ce5e9f520.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/244fadebed504cb5b8c816f06ea9b422.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6f19b1c081ee4a46acce994f30da48fe.jpeg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_떡만들기원데이",
+      "title": "떡만들기원데이",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e3858391ab7c46bd972c58eb830e863f.jpg"
       ],
       "failure": "http-403"
     }
