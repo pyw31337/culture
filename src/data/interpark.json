@@ -772,352 +772,81 @@
     "lastEnriched": "2026-07-13T04:31:22.012Z"
   },
   {
-    "id": "perf_지브리_영화음악_FESTA_부산",
-    "title": "지브리 영화음악 FESTA - 부산",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26008795_p.gif",
-    "date": "2026.12.05 ~ 2026.12.05",
-    "venue": "부산콘서트홀 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26008795",
-    "region": "부산",
+    "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
+    "title": "알버트 카노 스미트 피아노 리사이틀 (춘천)",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011079_p.gif",
+    "date": "2026.12.06 ~ 2026.12.06",
+    "venue": "춘천문화예술회관",
+    "link": "https://tickets.interpark.com/goods/26011079",
+    "region": "gangwon",
     "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:30.548Z",
+    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF298335_261006_174906.gif",
+    "lastApiEnriched": "2026-11-25T16:19:40.555Z",
     "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "VIP석 100,000원\nR석 80,000원\nS석 60,000원\nA석 50,000원",
+    "price": "R석 30,000원\nS석 20,000원\nA석 10,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
     "priceList": [
       {
-        "label": "VIP석",
-        "price": "100,000원"
-      },
-      {
         "label": "R석",
-        "price": "80,000원"
+        "price": "30,000원"
       },
       {
         "label": "S석",
-        "price": "60,000원"
-      },
-      {
-        "label": "A석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:41.909Z"
-  },
-  {
-    "id": "perf_2026_송년음악회_군포",
-    "title": "2026 송년음악회 - 군포",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014384_p.gif",
-    "date": "2026.12.05 ~ 2026.12.05",
-    "venue": "군포문화예술회관 수리홀",
-    "link": "https://tickets.interpark.com/goods/26014384",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:31.263Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "20,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
         "price": "20,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:42.185Z"
-  },
-  {
-    "id": "perf_크리스마스_지브리_디즈니_OST_콘서트_세종",
-    "title": "크리스마스 지브리 ＆ 디즈니 OST 콘서트 - 세종",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014370_p.gif",
-    "date": "2026.12.05 ~ 2026.12.05",
-    "venue": "세종예술의전당(세종특별자치시)",
-    "link": "https://tickets.interpark.com/goods/26014370",
-    "region": "세종",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:31.261Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 120,000원\nR석 90,000원\nS석 70,000원\nA석 50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "120,000원"
-      },
-      {
-        "label": "R석",
-        "price": "90,000원"
-      },
-      {
-        "label": "S석",
-        "price": "70,000원"
       },
       {
         "label": "A석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:41.914Z"
-  },
-  {
-    "id": "perf_헐리우드_인_블록버스터_2026_서울_파이널",
-    "title": "헐리우드 인 블록버스터 2026_서울 파이널",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013066_p.gif",
-    "date": "2026.12.05 ~ 2026.12.05",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013066",
-    "region": "서울",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:31.975Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "120,000원"
-      },
-      {
-        "label": "S석",
-        "price": "100,000원"
-      },
-      {
-        "label": "A석",
-        "price": "80,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:41.982Z"
-  },
-  {
-    "id": "perf_2026_김광진_콘서트_FLY_AWAY",
-    "title": "2026 김광진 콘서트 〈FLY AWAY〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014122_p.gif",
-    "date": "2026.12.05 ~ 2026.12.05",
-    "venue": "KBS 아레나",
-    "link": "https://tickets.interpark.com/goods/26014122",
-    "region": "기타",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-25T16:19:31.975Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 143,000원\nR석 132,000원\nS석 110,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "143,000원"
-      },
-      {
-        "label": "R석",
-        "price": "132,000원"
-      },
-      {
-        "label": "S석",
-        "price": "110,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:41.832Z"
-  },
-  {
-    "id": "perf_인천시립교향악단_기획연주회_실내악_콘서트_인천",
-    "title": "인천시립교향악단 기획연주회 〈실내악 콘서트 Ⅲ〉 - 인천",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006399_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "아트센터인천 다목적홀",
-    "link": "https://tickets.interpark.com/goods/26006399",
-    "region": "incheon",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:26.974Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "10,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
         "price": "10,000원"
       }
     ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:49.730Z"
-  },
-  {
-    "id": "perf_광주시립발레단_호두까기_인형_부산",
-    "title": "광주시립발레단 〈호두까기 인형〉 - 부산",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007880_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "부산시민회관 대극장",
-    "link": "https://tickets.interpark.com/goods/26007880",
-    "region": "busan",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:27.686Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 60,000원\nS석 30,000원\nA석 20,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
+    "lastEnriched": "2026-12-06T12:49:43.683Z",
+    "age": "만 7세 이상",
+    "runtime": "2시간",
+    "bookingLinks": [
       {
-        "label": "R석",
-        "price": "60,000원"
-      },
-      {
-        "label": "S석",
-        "price": "30,000원"
-      },
-      {
-        "label": "A석",
-        "price": "20,000원"
+        "name": "놀유니버스",
+        "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011079"
       }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:49.577Z"
+    ]
   },
   {
-    "id": "perf_이은결_30주년_ONE_OF_ONE_인천",
-    "title": "이은결 30주년 〈ONE OF ONE〉- 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012101_p.gif",
-    "date": "2026.12.04 ~ 2026.12.06",
-    "venue": "인천문화예술회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26012101",
-    "region": "인천",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-25T16:19:24.825Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 110,000원\nR석 88,000원\nS석 66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "110,000원"
-      },
-      {
-        "label": "R석",
-        "price": "88,000원"
-      },
-      {
-        "label": "S석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:49.577Z"
-  },
-  {
-    "id": "perf_2026_연극_친정엄마와_2박3일_하남",
-    "title": "2026 연극 〈친정엄마와 2박3일〉 - 하남",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013813_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "하남문화예술회관 대극장(검단홀)",
-    "link": "https://tickets.interpark.com/goods/26013813",
-    "region": "기타",
+    "id": "perf_2026_연극_사랑해엄마_부산",
+    "title": "2026 연극 〈사랑해엄마〉 - 부산",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012408_p.gif",
+    "date": "2026.12.05 ~ 2026.12.06",
+    "venue": "소향씨어터 우리은행홀",
+    "link": "https://tickets.interpark.com/goods/26012408",
+    "region": "부산",
     "genre": "play",
-    "lastApiEnriched": "2026-11-25T16:19:25.542Z",
+    "lastApiEnriched": "2026-11-25T16:19:30.546Z",
     "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "R석 88,000원\nS석 77,000원",
+    "price": "R석 66,000원\nS석 55,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
     "priceList": [
       {
         "label": "R석",
-        "price": "88,000원"
+        "price": "66,000원"
       },
       {
         "label": "S석",
-        "price": "77,000원"
+        "price": "55,000원"
       }
     ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:49.563Z"
-  },
-  {
-    "id": "perf_국립발레단_호두까기인형_대구",
-    "title": "국립발레단 〈호두까기인형〉 - 대구",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011265_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "대구문화예술회관 팔공홀 (대극장)",
-    "link": "https://tickets.interpark.com/goods/26011265",
-    "region": "대구",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:25.543Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 100,000원\nS석 70,000원\nA석 50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "100,000원"
-      },
-      {
-        "label": "S석",
-        "price": "70,000원"
-      },
-      {
-        "label": "A석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T08:21:49.209Z"
+    "lastEnriched": "2026-12-06T12:49:43.034Z"
   },
   {
     "id": "perf_한국_벨기에_수교_125주년_기념음악회",
@@ -1219,34 +948,6 @@
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011076"
       }
     ]
-  },
-  {
-    "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
-    "title": "휴먼 가족 코미디극 〈공부의 신〉 12월",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010689_p.gif",
-    "date": "2026.12.04 ~ 2026.12.20",
-    "venue": "업스테이지(UP STAGE)",
-    "link": "https://tickets.interpark.com/goods/26010689",
-    "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T16:19:27.687Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "60,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "60,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:10:51.178Z"
   },
   {
     "id": "perf_대구_가족뮤지컬_로보카폴리_브룸스타운의_에너지를_지켜라",
@@ -1463,6 +1164,282 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-12-06T04:11:08.337Z"
+  },
+  {
+    "id": "perf_이은결_30주년_ONE_OF_ONE_평택",
+    "title": "이은결 30주년 〈ONE OF ONE〉- 평택",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012287_p.gif",
+    "date": "2026.12.11 ~ 2026.12.13",
+    "venue": "평택아트센터 대공연장",
+    "link": "https://tickets.interpark.com/goods/26012287",
+    "region": "기타",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-25T16:19:43.416Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "VIP석 110,000원\nR석 88,000원\nS석 66,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "VIP석",
+        "price": "110,000원"
+      },
+      {
+        "label": "R석",
+        "price": "88,000원"
+      },
+      {
+        "label": "S석",
+        "price": "66,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:13:55.958Z"
+  },
+  {
+    "id": "perf_유니버설발레단_호두까기인형_대전",
+    "title": "유니버설발레단 ［호두까기인형］-대전",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013158_p.gif",
+    "date": "2026.12.11 ~ 2026.12.12",
+    "venue": "대전예술의전당 아트홀",
+    "link": "https://tickets.interpark.com/goods/26013158",
+    "region": "대전",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:43.417Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 80,000원\nS석 60,000원\nA석 40,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "80,000원"
+      },
+      {
+        "label": "S석",
+        "price": "60,000원"
+      },
+      {
+        "label": "A석",
+        "price": "40,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:04.311Z"
+  },
+  {
+    "id": "perf_더_베스트_오브_라흐마니노프",
+    "title": "더 베스트 오브 라흐마니노프",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013242_p.gif",
+    "date": "2026.12.11 ~ 2026.12.11",
+    "venue": "롯데콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26013242",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:44.131Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 132,000원\nS석 110,000원\nA석 88,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "132,000원"
+      },
+      {
+        "label": "S석",
+        "price": "110,000원"
+      },
+      {
+        "label": "A석",
+        "price": "88,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:04.194Z"
+  },
+  {
+    "id": "perf_2026_송년발레_호두까기_인형",
+    "title": "2026 송년발레 〈호두까기 인형〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014390_p.gif",
+    "date": "2026.12.11 ~ 2026.12.13",
+    "venue": "나루아트센터 대공연장",
+    "link": "https://tickets.interpark.com/goods/26014390",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:44.132Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 70,000원\nS석 50,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "70,000원"
+      },
+      {
+        "label": "S석",
+        "price": "50,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:04.077Z"
+  },
+  {
+    "id": "perf_2026_부천문화재단_기획공연_대니_구의_윈터_콘서트_HOME",
+    "title": "2026 부천문화재단 기획공연 - 대니 구의 윈터 콘서트 〈HOME〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012863_p.gif",
+    "date": "2026.12.11 ~ 2026.12.11",
+    "venue": "복사골문화센터 아트홀",
+    "link": "https://tickets.interpark.com/goods/26012863",
+    "region": "경기",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-25T16:19:44.845Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 40,000원\nS석 30,000원\nA석 20,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "40,000원"
+      },
+      {
+        "label": "S석",
+        "price": "30,000원"
+      },
+      {
+        "label": "A석",
+        "price": "20,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:03.968Z"
+  },
+  {
+    "id": "perf_경기필_마스터피스_시리즈_무소륵스키_전람회의_그림_서울",
+    "title": "경기필 마스터피스 시리즈 Ⅵ 〈무소륵스키 전람회의 그림〉 - 서울",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008517_p.gif",
+    "date": "2026.12.11 ~ 2026.12.11",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26008517",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:44.846Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 80,000원\nS석 60,000원\nA석 50,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "80,000원"
+      },
+      {
+        "label": "S석",
+        "price": "60,000원"
+      },
+      {
+        "label": "A석",
+        "price": "50,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:03.629Z"
+  },
+  {
+    "id": "perf_국립국악관현악단_2026_윈터_콘서트",
+    "title": "국립국악관현악단 〈2026 윈터 콘서트〉",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009564_p.gif",
+    "date": "2026.12.11 ~ 2026.12.11",
+    "venue": "국립극장 해오름극장",
+    "link": "https://tickets.interpark.com/goods/26009564",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:45.560Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 70,000원\nS석 50,000원\nA석 30,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "70,000원"
+      },
+      {
+        "label": "S석",
+        "price": "50,000원"
+      },
+      {
+        "label": "A석",
+        "price": "30,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:11.765Z"
+  },
+  {
+    "id": "perf_ACI_인문학_시리즈_정재승_인천",
+    "title": "ACI 인문학 시리즈 : 정재승 - 인천",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26004851_p.gif",
+    "date": "2026.12.11 ~ 2026.12.11",
+    "venue": "아트센터인천 다목적홀",
+    "link": "https://tickets.interpark.com/goods/26004851",
+    "region": "incheon",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-25T16:19:45.561Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "25,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "25,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:14:11.740Z"
   },
   {
     "id": "perf_2026_순천만국가정원_1년회원권_타지역",
@@ -2592,17 +2569,6 @@
     "lastEnriched": "2026-12-06T04:12:38.909Z"
   },
   {
-    "id": "perf_연극_클로저",
-    "title": "연극 〈클로저〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010918_p.gif",
-    "date": "2026.09.15 ~ 2026.12.06",
-    "venue": "예스24스테이지 2관",
-    "link": "https://tickets.interpark.com/goods/26010918",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T09:51:44.053Z"
-  },
-  {
     "id": "perf_대구간송미술관_특별전_겸재_정선",
     "title": "대구간송미술관 특별전 〈겸재 정선〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26011790_p.gif",
@@ -2706,29 +2672,6 @@
     "lastEnriched": "2026-12-06T04:13:56.137Z"
   },
   {
-    "id": "perf_상서_컬렉션을_읽다",
-    "title": "상서, 컬렉션을 읽다",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013749_p.gif",
-    "date": "2026.10.07 ~ 2026.12.06",
-    "venue": "간송미술관",
-    "link": "https://tickets.interpark.com/goods/26013749",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-24T09:51:58.278Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:13:56.386Z"
-  },
-  {
     "id": "perf_인상파_찬란한_순간들_광주",
     "title": "인상파, 찬란한 순간들 - 광주",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26011839_p.gif",
@@ -2773,282 +2716,6 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-12-06T04:13:56.159Z"
-  },
-  {
-    "id": "perf_이은결_30주년_ONE_OF_ONE_평택",
-    "title": "이은결 30주년 〈ONE OF ONE〉- 평택",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012287_p.gif",
-    "date": "2026.12.11 ~ 2026.12.13",
-    "venue": "평택아트센터 대공연장",
-    "link": "https://tickets.interpark.com/goods/26012287",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-25T16:19:43.416Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 110,000원\nR석 88,000원\nS석 66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "110,000원"
-      },
-      {
-        "label": "R석",
-        "price": "88,000원"
-      },
-      {
-        "label": "S석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:13:55.958Z"
-  },
-  {
-    "id": "perf_유니버설발레단_호두까기인형_대전",
-    "title": "유니버설발레단 ［호두까기인형］-대전",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013158_p.gif",
-    "date": "2026.12.11 ~ 2026.12.12",
-    "venue": "대전예술의전당 아트홀",
-    "link": "https://tickets.interpark.com/goods/26013158",
-    "region": "대전",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:43.417Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 80,000원\nS석 60,000원\nA석 40,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "80,000원"
-      },
-      {
-        "label": "S석",
-        "price": "60,000원"
-      },
-      {
-        "label": "A석",
-        "price": "40,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:04.311Z"
-  },
-  {
-    "id": "perf_더_베스트_오브_라흐마니노프",
-    "title": "더 베스트 오브 라흐마니노프",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013242_p.gif",
-    "date": "2026.12.11 ~ 2026.12.11",
-    "venue": "롯데콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013242",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:44.131Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 132,000원\nS석 110,000원\nA석 88,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "132,000원"
-      },
-      {
-        "label": "S석",
-        "price": "110,000원"
-      },
-      {
-        "label": "A석",
-        "price": "88,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:04.194Z"
-  },
-  {
-    "id": "perf_2026_송년발레_호두까기_인형",
-    "title": "2026 송년발레 〈호두까기 인형〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014390_p.gif",
-    "date": "2026.12.11 ~ 2026.12.13",
-    "venue": "나루아트센터 대공연장",
-    "link": "https://tickets.interpark.com/goods/26014390",
-    "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:44.132Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 70,000원\nS석 50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      },
-      {
-        "label": "S석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:04.077Z"
-  },
-  {
-    "id": "perf_2026_부천문화재단_기획공연_대니_구의_윈터_콘서트_HOME",
-    "title": "2026 부천문화재단 기획공연 - 대니 구의 윈터 콘서트 〈HOME〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012863_p.gif",
-    "date": "2026.12.11 ~ 2026.12.11",
-    "venue": "복사골문화센터 아트홀",
-    "link": "https://tickets.interpark.com/goods/26012863",
-    "region": "경기",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-25T16:19:44.845Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 40,000원\nS석 30,000원\nA석 20,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "40,000원"
-      },
-      {
-        "label": "S석",
-        "price": "30,000원"
-      },
-      {
-        "label": "A석",
-        "price": "20,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:03.968Z"
-  },
-  {
-    "id": "perf_경기필_마스터피스_시리즈_무소륵스키_전람회의_그림_서울",
-    "title": "경기필 마스터피스 시리즈 Ⅵ 〈무소륵스키 전람회의 그림〉 - 서울",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26008517_p.gif",
-    "date": "2026.12.11 ~ 2026.12.11",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26008517",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:44.846Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 80,000원\nS석 60,000원\nA석 50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "80,000원"
-      },
-      {
-        "label": "S석",
-        "price": "60,000원"
-      },
-      {
-        "label": "A석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:03.629Z"
-  },
-  {
-    "id": "perf_국립국악관현악단_2026_윈터_콘서트",
-    "title": "국립국악관현악단 〈2026 윈터 콘서트〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009564_p.gif",
-    "date": "2026.12.11 ~ 2026.12.11",
-    "venue": "국립극장 해오름극장",
-    "link": "https://tickets.interpark.com/goods/26009564",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:45.560Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 70,000원\nS석 50,000원\nA석 30,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      },
-      {
-        "label": "S석",
-        "price": "50,000원"
-      },
-      {
-        "label": "A석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:11.765Z"
-  },
-  {
-    "id": "perf_ACI_인문학_시리즈_정재승_인천",
-    "title": "ACI 인문학 시리즈 : 정재승 - 인천",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26004851_p.gif",
-    "date": "2026.12.11 ~ 2026.12.11",
-    "venue": "아트센터인천 다목적홀",
-    "link": "https://tickets.interpark.com/goods/26004851",
-    "region": "incheon",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-25T16:19:45.561Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "25,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "25,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T04:14:11.740Z"
   },
   {
     "id": "perf_2026_DAVICHI_CONCERT_IN_OUR_SCENES",
@@ -3832,6 +3499,34 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-12-06T04:14:42.635Z"
+  },
+  {
+    "id": "perf_유성호_피아노_리사이틀_코리안_영_아티스트_시리즈",
+    "title": "유성호 피아노 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010937_p.gif",
+    "date": "2026.12.14 ~ 2026.12.14",
+    "venue": "명동대성당 내 파밀리아 채플",
+    "link": "https://tickets.interpark.com/goods/26010937",
+    "region": "seoul",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:58.426Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "20,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "20,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T13:07:29.459Z"
   },
   {
     "id": "perf_서울_구로_아늑_시그니처_도심_속_웰니스_순환_루프_사우나",
@@ -11309,34 +11004,6 @@
     "lastEnriched": "2026-12-06T04:17:13.125Z"
   },
   {
-    "id": "perf_유성호_피아노_리사이틀_코리안_영_아티스트_시리즈",
-    "title": "유성호 피아노 리사이틀 - 코리안 영 아티스트 시리즈 Ⅵ",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010937_p.gif",
-    "date": "2026.12.14 ~ 2026.12.14",
-    "venue": "명동대성당 내 파밀리아 채플",
-    "link": "https://tickets.interpark.com/goods/26010937",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:58.426Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "20,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "20,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:07:29.459Z"
-  },
-  {
     "id": "perf_서울_가족뮤지컬_로보카폴리_브룸스타운의_에너지를_지켜라",
     "title": "［서울］ 가족뮤지컬 〈로보카폴리 - 브룸스타운의 에너지를 지켜라!〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013178_p.gif",
@@ -12117,144 +11784,6 @@
     "lastEnriched": "2026-11-19T09:49:24.305Z"
   },
   {
-    "id": "perf_표기식_사진전_빛은_어떻게_떨어졌길래_모두_다르게_반짝여서",
-    "title": "표기식 사진전: 빛은 어떻게 떨어졌길래 모두 다르게 반짝여서",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012317_p.gif",
-    "date": "2026.09.23 ~ 2027.03.01",
-    "venue": "그라운드시소 센트럴",
-    "link": "https://tickets.interpark.com/goods/26012317",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-24T09:51:55.012Z",
-    "runningTime": ": 오전 10시~오후 7시(입장 및 매표소 마감 6시)",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:16:15.357Z"
-  },
-  {
-    "id": "perf_워너_브롱크호스트_부산전",
-    "title": "워너 브롱크호스트 부산전",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26007456_p.gif",
-    "date": "2026.05.22 ~ 2027.01.03",
-    "venue": "그랜드 조선 부산",
-    "link": "https://tickets.interpark.com/goods/26007456",
-    "region": "부산",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-24T09:51:01.531Z",
-    "runningTime": ": 오전 10시 ~ 오후 7시 (입장 마감: 오후 6시)",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:16:23.448Z"
-  },
-  {
-    "id": "perf_생명의_기원_사라진_세계들",
-    "title": "생명의 기원: 사라진 세계들",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26009265_p.gif",
-    "date": "2026.07.17 ~ 2027.07.17",
-    "venue": "이머시브 뮤지엄 잠실",
-    "link": "https://tickets.interpark.com/goods/26009265",
-    "region": "기타",
-    "genre": "exhibition",
-    "runningTime": "10:00 - 19:00 ( 18:00 입장 마감 )",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T09:49:49.466Z",
-    "lastApiEnriched": "2026-11-24T09:51:25.898Z"
-  },
-  {
-    "id": "perf_그랜드마스터클래스_2027",
-    "title": "그랜드마스터클래스 2027",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26005837_p.gif",
-    "date": "2027.03.05 ~ 2027.03.07",
-    "venue": "코엑스 마곡",
-    "link": "https://tickets.interpark.com/goods/26005837",
-    "region": "seoul",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-25T16:20:39.925Z",
-    "runningTime": "11:00- 19:00 예정",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T09:51:32.915Z"
-  },
-  {
-    "id": "perf_김택화_제주의_풍경",
-    "title": "김택화 : 제주의 풍경展",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26000546_p.gif",
-    "date": "2026.01.19 ~ 2026.12.31",
-    "venue": "김택화미술관",
-    "link": "https://tickets.interpark.com/goods/26000546",
-    "region": "jeju",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-24T09:50:16.422Z",
-    "runningTime": ") 10:00 ~ 18:00 (전시장 입장마감 17:30)",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T09:54:07.682Z"
-  },
-  {
-    "id": "perf_얼리버드_조르조_모란디_GIORGIO_MORANDI",
-    "title": "［얼리버드］ 조르조 모란디(GIORGIO MORANDI)",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012154_p.gif",
-    "date": "2026.11.21 ~ 2027.01.17",
-    "venue": "더현대 서울 ALT. 1",
-    "link": "https://tickets.interpark.com/goods/26012154",
-    "region": "서울",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-25T16:19:01.969Z",
-    "runningTime": "월 - 목 10:30 - 20:00 (매표 및 입장마감 19:00)",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:50:27.898Z"
-  },
-  {
     "id": "perf_진진경_첫_서울_콘서트_첫눈에",
     "title": "진진경 첫 서울 콘서트 〈첫눈에〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014242_p.gif",
@@ -12767,6 +12296,144 @@
     "lastEnriched": "2026-11-19T09:52:57.738Z"
   },
   {
+    "id": "perf_표기식_사진전_빛은_어떻게_떨어졌길래_모두_다르게_반짝여서",
+    "title": "표기식 사진전: 빛은 어떻게 떨어졌길래 모두 다르게 반짝여서",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012317_p.gif",
+    "date": "2026.09.23 ~ 2027.03.01",
+    "venue": "그라운드시소 센트럴",
+    "link": "https://tickets.interpark.com/goods/26012317",
+    "region": "기타",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-24T09:51:55.012Z",
+    "runningTime": ": 오전 10시~오후 7시(입장 및 매표소 마감 6시)",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T13:16:15.357Z"
+  },
+  {
+    "id": "perf_워너_브롱크호스트_부산전",
+    "title": "워너 브롱크호스트 부산전",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26007456_p.gif",
+    "date": "2026.05.22 ~ 2027.01.03",
+    "venue": "그랜드 조선 부산",
+    "link": "https://tickets.interpark.com/goods/26007456",
+    "region": "부산",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-24T09:51:01.531Z",
+    "runningTime": ": 오전 10시 ~ 오후 7시 (입장 마감: 오후 6시)",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T13:16:23.448Z"
+  },
+  {
+    "id": "perf_생명의_기원_사라진_세계들",
+    "title": "생명의 기원: 사라진 세계들",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26009265_p.gif",
+    "date": "2026.07.17 ~ 2027.07.17",
+    "venue": "이머시브 뮤지엄 잠실",
+    "link": "https://tickets.interpark.com/goods/26009265",
+    "region": "기타",
+    "genre": "exhibition",
+    "runningTime": "10:00 - 19:00 ( 18:00 입장 마감 )",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-19T09:49:49.466Z",
+    "lastApiEnriched": "2026-11-24T09:51:25.898Z"
+  },
+  {
+    "id": "perf_그랜드마스터클래스_2027",
+    "title": "그랜드마스터클래스 2027",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26005837_p.gif",
+    "date": "2027.03.05 ~ 2027.03.07",
+    "venue": "코엑스 마곡",
+    "link": "https://tickets.interpark.com/goods/26005837",
+    "region": "seoul",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-25T16:20:39.925Z",
+    "runningTime": "11:00- 19:00 예정",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-19T09:51:32.915Z"
+  },
+  {
+    "id": "perf_김택화_제주의_풍경",
+    "title": "김택화 : 제주의 풍경展",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26000546_p.gif",
+    "date": "2026.01.19 ~ 2026.12.31",
+    "venue": "김택화미술관",
+    "link": "https://tickets.interpark.com/goods/26000546",
+    "region": "jeju",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-24T09:50:16.422Z",
+    "runningTime": ") 10:00 ~ 18:00 (전시장 입장마감 17:30)",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-19T09:54:07.682Z"
+  },
+  {
+    "id": "perf_얼리버드_조르조_모란디_GIORGIO_MORANDI",
+    "title": "［얼리버드］ 조르조 모란디(GIORGIO MORANDI)",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012154_p.gif",
+    "date": "2026.11.21 ~ 2027.01.17",
+    "venue": "더현대 서울 ALT. 1",
+    "link": "https://tickets.interpark.com/goods/26012154",
+    "region": "서울",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-25T16:19:01.969Z",
+    "runningTime": "월 - 목 10:30 - 20:00 (매표 및 입장마감 19:00)",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-23T12:50:27.898Z"
+  },
+  {
     "id": "perf_2026_카즈미_타테이시_트리오_내한공연_크리스마스_재즈를_만나다_성남",
     "title": "2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다-(성남)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26009563_p.gif",
@@ -12911,34 +12578,6 @@
     "lastEnriched": "2026-11-19T09:51:17.119Z"
   },
   {
-    "id": "perf_2026_크리스마스_뮤지컬_메리크리스마스_산타할아버지_용인",
-    "title": "2026 크리스마스 뮤지컬 〈메리크리스마스 산타할아버지〉 - 용인",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013414_p.gif",
-    "date": "2026.12.05 ~ 2026.12.06",
-    "venue": "용인시문예회관 처인홀",
-    "link": "https://tickets.interpark.com/goods/26013414",
-    "region": "경기",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T16:19:36.978Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "/ 티켓수령 (증빙할인 포함) / 공연 관람 안내 미숙지로 인한 책임은 관람자 본인에게 있으며,",
-    "price": "40,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T09:59:57.452Z"
-  },
-  {
     "id": "perf_2026_크리스마스_뮤지컬_루돌프의_크리스마스선물_서울_성동",
     "title": "2026 크리스마스 뮤지컬 〈루돌프의 크리스마스선물〉 - 서울(성동)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013775_p.gif",
@@ -13077,6 +12716,34 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-11-19T13:03:33.944Z"
+  },
+  {
+    "id": "perf_2026_크리스마스_뮤지컬_메리크리스마스_산타할아버지_용인",
+    "title": "2026 크리스마스 뮤지컬 〈메리크리스마스 산타할아버지〉 - 용인",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013414_p.gif",
+    "date": "2026.12.05 ~ 2026.12.06",
+    "venue": "용인시문예회관 처인홀",
+    "link": "https://tickets.interpark.com/goods/26013414",
+    "region": "경기",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T16:19:36.978Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "/ 티켓수령 (증빙할인 포함) / 공연 관람 안내 미숙지로 인한 책임은 관람자 본인에게 있으며,",
+    "price": "40,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "40,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T09:59:57.452Z"
   },
   {
     "id": "perf_니콜라이_루간스키_피아노_리사이틀",
@@ -14459,36 +14126,6 @@
     "lastEnriched": "2026-11-19T13:03:48.907Z"
   },
   {
-    "id": "perf_소인국테마파크",
-    "title": "소인국테마파크",
-    "image": "https://ticketimage.interpark.com/Play/image/large/19/19005801_p.gif",
-    "date": "2019.04.08 ~ 2030.12.31",
-    "venue": "제주 소인국 테마파크",
-    "link": "https://tickets.interpark.com/goods/19005801",
-    "region": "jeju",
-    "genre": "leisure",
-    "synopsis": "공지사항［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n위 구매정보와 안내사항은 필수 확인 바라며, 위 내용을 확인 못하고발생한 문제에 대해서는 책임을 지지 않습니다.\n［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n상세정보Untitled Document\nUntitled Document\n예매자 통계성별남자21.4%여자78.6%연령0%10대7.1%20대42.9%30대42.9%40대0%50대",
-    "description": "공지사항［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n위 구매정보와 안내사항은 필수 확인 바라며, 위 내용을 확인 못하고발생한 문제에 대해서는 책임을 지지 않습니다.\n［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n상세정보Untitled Document\nUntitled Document\n예매자 통계성별남자21.4%여자78.6%연령0%10대7.1%20대42.9%30대42.9%40대0%50대",
-    "synopsisImages": [
-      "https://ticketimage.interpark.com/Play/image/large/19/19005801_p.gif",
-      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-01.jpg",
-      "https://ticketimage.interpark.com/Play/image/etc/19/19007407-08.jpg",
-      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-05.jpg"
-    ],
-    "stillImages": [
-      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-01.jpg",
-      "https://ticketimage.interpark.com/Play/image/etc/19/19007407-08.jpg",
-      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-05.jpg"
-    ],
-    "price": "",
-    "priceDetail": "",
-    "runningTime": "",
-    "ageRating": "전체관람가",
-    "performanceTime": "",
-    "lastEnriched": "2026-07-13T04:31:38.049Z",
-    "lastApiEnriched": "2026-11-25T09:37:37.363Z"
-  },
-  {
     "id": "perf_전주_라이브_시트콤_뮤지컬_인싸가족",
     "title": "［전주］ 라이브 시트콤 뮤지컬 〈인싸가족〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013086_p.gif",
@@ -14587,6 +14224,36 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-11-19T09:56:40.943Z"
+  },
+  {
+    "id": "perf_소인국테마파크",
+    "title": "소인국테마파크",
+    "image": "https://ticketimage.interpark.com/Play/image/large/19/19005801_p.gif",
+    "date": "2019.04.08 ~ 2030.12.31",
+    "venue": "제주 소인국 테마파크",
+    "link": "https://tickets.interpark.com/goods/19005801",
+    "region": "jeju",
+    "genre": "leisure",
+    "synopsis": "공지사항［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n위 구매정보와 안내사항은 필수 확인 바라며, 위 내용을 확인 못하고발생한 문제에 대해서는 책임을 지지 않습니다.\n［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n상세정보Untitled Document\nUntitled Document\n예매자 통계성별남자21.4%여자78.6%연령0%10대7.1%20대42.9%30대42.9%40대0%50대",
+    "description": "공지사항［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n위 구매정보와 안내사항은 필수 확인 바라며, 위 내용을 확인 못하고발생한 문제에 대해서는 책임을 지지 않습니다.\n［소인국테마파크 이용안내］※ 바코드 수령 1시간 이후 이용 가능- 운영시간 : 09:00 ~ 일몰 1시간 전 (입장마감 : 이용 전 사전 문의)- 연중무휴- 36개월 이상 소인 요금 적용 (36개월 미만 무료입장 증빙서류 필수 지참)- 주소 : 서귀포시 안덕면 중산간서로 1878- 문의전화 : 064-794-5400［유의사항］상품페이지 상단에 나와 있는 기간은 판매 기간이며 이용 기간이 아닙니다.\n상세정보Untitled Document\nUntitled Document\n예매자 통계성별남자21.4%여자78.6%연령0%10대7.1%20대42.9%30대42.9%40대0%50대",
+    "synopsisImages": [
+      "https://ticketimage.interpark.com/Play/image/large/19/19005801_p.gif",
+      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-01.jpg",
+      "https://ticketimage.interpark.com/Play/image/etc/19/19007407-08.jpg",
+      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-05.jpg"
+    ],
+    "stillImages": [
+      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-01.jpg",
+      "https://ticketimage.interpark.com/Play/image/etc/19/19007407-08.jpg",
+      "https://ticketimage.interpark.com/Play/image/etc/19/19005801-05.jpg"
+    ],
+    "price": "",
+    "priceDetail": "",
+    "runningTime": "",
+    "ageRating": "전체관람가",
+    "performanceTime": "",
+    "lastEnriched": "2026-07-13T04:31:38.049Z",
+    "lastApiEnriched": "2026-11-25T09:37:37.363Z"
   },
   {
     "id": "perf_2026_송년음악회_손열음_고잉홈프로젝트_부산",
@@ -14841,6 +14508,34 @@
     "lastEnriched": "2026-11-16T13:12:34.884Z"
   },
   {
+    "id": "perf_2026_크리스마스_뮤지컬_산타와루돌프_대구",
+    "title": "2026 크리스마스 뮤지컬 〈산타와루돌프〉 - 대구",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013776_p.gif",
+    "date": "2026.12.19 ~ 2026.12.20",
+    "venue": "대구어린이세상 꾀꼬리극장",
+    "link": "https://tickets.interpark.com/goods/26013776",
+    "region": "대구",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T16:20:13.435Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "/ 티켓수령 (증빙할인 포함) / 공연 관람 안내 미숙지로 인한 책임은 관람자 본인에게 있으며,",
+    "price": "40,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "40,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-19T13:03:33.968Z"
+  },
+  {
     "id": "perf_뮤지컬_겨울왕국_한국_초연_FROZEN_The_Musical",
     "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical)",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26007416_p.gif",
@@ -14898,34 +14593,6 @@
     ],
     "lastEnriched": "2026-07-12T19:14:51.807Z",
     "lastApiEnriched": "2026-11-24T09:51:24.443Z"
-  },
-  {
-    "id": "perf_2026_크리스마스_뮤지컬_산타와루돌프_대구",
-    "title": "2026 크리스마스 뮤지컬 〈산타와루돌프〉 - 대구",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013776_p.gif",
-    "date": "2026.12.19 ~ 2026.12.20",
-    "venue": "대구어린이세상 꾀꼬리극장",
-    "link": "https://tickets.interpark.com/goods/26013776",
-    "region": "대구",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-25T16:20:13.435Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "/ 티켓수령 (증빙할인 포함) / 공연 관람 안내 미숙지로 인한 책임은 관람자 본인에게 있으며,",
-    "price": "40,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T13:03:33.968Z"
   },
   {
     "id": "perf_국립극장_마당놀이_춘풍처도_온다",
@@ -15138,34 +14805,6 @@
     "lastApiEnriched": "2026-11-25T16:20:37.069Z"
   },
   {
-    "id": "perf_쿼드_연극의_질문들_이성열_화염",
-    "title": "［쿼드, 연극의 질문들］ 이성열 〈화염〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013957_p.gif",
-    "date": "2026.11.14 ~ 2026.12.06",
-    "venue": "대학로극장 쿼드",
-    "link": "https://tickets.interpark.com/goods/26013957",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-25T16:19:00.539Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:05:32.091Z"
-  },
-  {
     "id": "perf_배꼽_쏟고_눈물_잡는_연극_보물찾기_전주",
     "title": "배꼽 쏟고 눈물 잡는 연극 〈보물찾기〉 - 전주",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26009743_p.gif",
@@ -15344,34 +14983,6 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-11-16T13:08:30.593Z"
-  },
-  {
-    "id": "perf_연극_전락",
-    "title": "연극 〈전락〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013707_p.gif",
-    "date": "2026.10.25 ~ 2026.12.06",
-    "venue": "대학로 TOM(티오엠) 2관",
-    "link": "https://tickets.interpark.com/goods/26013707",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-24T09:52:01.360Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:09:37.236Z"
   },
   {
     "id": "perf_대구동성로연극_보잉보잉_대구",
@@ -16638,34 +16249,6 @@
     "lastEnriched": "2026-11-26T12:51:32.321Z"
   },
   {
-    "id": "perf_2026_제작연극_한여름밤의_꿈_대전",
-    "title": "2026 제작연극 ［한여름밤의 꿈］-대전",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013739_p.gif",
-    "date": "2026.12.01 ~ 2026.12.06",
-    "venue": "대전예술의전당 앙상블홀",
-    "link": "https://tickets.interpark.com/goods/26013739",
-    "region": "대전",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-25T16:19:19.113Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "30,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-03T12:49:21.018Z"
-  },
-  {
     "id": "perf_뮤지컬_미세스_다웃파이어",
     "title": "뮤지컬 〈미세스 다웃파이어〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
@@ -16706,40 +16289,32 @@
     "lastEnriched": "2026-12-05T12:49:24.939Z"
   },
   {
-    "id": "perf_국립오페라단_정기공연_오페라_돈_카를로스",
-    "title": "국립오페라단 정기공연 오페라 〈돈 카를로스〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26001653_p.gif",
-    "date": "2026.12.03 ~ 2026.12.06",
-    "venue": "예술의전당 오페라극장",
-    "link": "https://tickets.interpark.com/goods/26001653",
+    "id": "perf_휴먼_가족_코미디극_공부의_신_12월",
+    "title": "휴먼 가족 코미디극 〈공부의 신〉 12월",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010689_p.gif",
+    "date": "2026.12.04 ~ 2026.12.20",
+    "venue": "업스테이지(UP STAGE)",
+    "link": "https://tickets.interpark.com/goods/26010689",
     "region": "기타",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:22.685Z",
+    "genre": "leisure",
+    "lastApiEnriched": "2026-11-25T16:19:27.687Z",
     "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "R석 180,000원\nS석 150,000원\nA석 120,000원",
+    "price": "60,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
     "priceList": [
       {
-        "label": "R석",
-        "price": "180,000원"
-      },
-      {
-        "label": "S석",
-        "price": "150,000원"
-      },
-      {
-        "label": "A석",
-        "price": "120,000원"
+        "label": "전석",
+        "price": "60,000원"
       }
     ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-05T12:49:24.940Z"
+    "lastEnriched": "2026-12-06T04:10:51.178Z"
   },
   {
     "id": "perf_케이팝_뮤지컬_조선_마법사관_진준",
@@ -17179,6 +16754,40 @@
     "lastEnriched": "2026-11-19T13:03:33.878Z"
   },
   {
+    "id": "perf_연극_클로저",
+    "title": "연극 〈클로저〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010918_p.gif",
+    "date": "2026.09.15 ~ 2026.12.06",
+    "venue": "예스24스테이지 2관",
+    "link": "https://tickets.interpark.com/goods/26010918",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T09:51:44.053Z"
+  },
+  {
+    "id": "perf_상서_컬렉션을_읽다",
+    "title": "상서, 컬렉션을 읽다",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013749_p.gif",
+    "date": "2026.10.07 ~ 2026.12.06",
+    "venue": "간송미술관",
+    "link": "https://tickets.interpark.com/goods/26013749",
+    "region": "기타",
+    "genre": "exhibition",
+    "lastApiEnriched": "2026-11-24T09:51:58.278Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T04:13:56.386Z"
+  },
+  {
     "id": "perf_2026_성남아트센터_오후의_콘서트_시즌권",
     "title": "2026 성남아트센터 오후의 콘서트 시즌권",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26001587_p.gif",
@@ -17489,40 +17098,6 @@
     "lastEnriched": "2026-11-27T12:54:09.846Z"
   },
   {
-    "id": "perf_인천아트쇼2026",
-    "title": "인천아트쇼2026",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013634_p.gif",
-    "date": "2026.11.19 ~ 2026.11.22",
-    "venue": "송도컨벤시아 2,3,4홀",
-    "link": "https://tickets.interpark.com/goods/26013634",
-    "region": "인천",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-22T12:49:05.691Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-22T04:24:48.093Z"
-  },
-  {
-    "id": "perf_2026_27_로이킴_LIVE_TOUR_R_O_Y_in_SEOUL",
-    "title": "2026-27 로이킴 LIVE TOUR ［R:O:Y］ in SEOUL",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013078_p.gif",
-    "date": "2026.11.20 ~ 2026.11.22",
-    "venue": "KSPO DOME",
-    "link": "https://tickets.interpark.com/goods/26013078",
-    "region": "기타",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:07.135Z"
-  },
-  {
     "id": "perf_2026_AUCTION_SHOW",
     "title": "2026 AUCTION SHOW",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26014019_p.gif",
@@ -17751,29 +17326,6 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-11-27T12:57:59.556Z"
-  },
-  {
-    "id": "perf_용인어린이상상의숲_공연놀이터_춤추는_강아지",
-    "title": "용인어린이상상의숲 공연놀이터 〈춤추는 강아지〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26014318_p.gif",
-    "date": "2026.11.07 ~ 2026.11.22",
-    "venue": "용인어린이상상의숲 공연놀이터",
-    "link": "https://tickets.interpark.com/goods/26014318",
-    "region": "경기",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:02.083Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T13:02:48.788Z"
   },
   {
     "id": "perf_경기_안산역_도심_속_웰니스_순환_루프_사우나",
@@ -18008,27 +17560,292 @@
     "lastEnriched": "2026-11-19T09:50:46.030Z"
   },
   {
-    "id": "perf_성률_기획전_여름을_닮은_우리",
-    "title": "성률 기획전 여름을 닮은 우리",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26006321_p.gif",
-    "date": "2026.04.30 ~ 2026.11.22",
-    "venue": "그라운드시소 한남",
-    "link": "https://tickets.interpark.com/goods/26006321",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-21T04:09:38.584Z",
-    "runningTime": ": 오전 10시~오후 7시 (입장 및 매표소 마감 6시)",
+    "id": "perf_인천시립교향악단_기획연주회_실내악_콘서트_인천",
+    "title": "인천시립교향악단 기획연주회 〈실내악 콘서트 Ⅲ〉 - 인천",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26006399_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "아트센터인천 다목적홀",
+    "link": "https://tickets.interpark.com/goods/26006399",
+    "region": "incheon",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:26.974Z",
+    "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "",
+    "price": "10,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
-    "priceList": [],
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "10,000원"
+      }
+    ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:16:23.764Z"
+    "lastEnriched": "2026-12-06T08:21:49.730Z"
+  },
+  {
+    "id": "perf_광주시립발레단_호두까기_인형_부산",
+    "title": "광주시립발레단 〈호두까기 인형〉 - 부산",
+    "image": "https://ticketimage.interpark.com/Play/image/large/26/26007880_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "부산시민회관 대극장",
+    "link": "https://tickets.interpark.com/goods/26007880",
+    "region": "busan",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:27.686Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 60,000원\nS석 30,000원\nA석 20,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "60,000원"
+      },
+      {
+        "label": "S석",
+        "price": "30,000원"
+      },
+      {
+        "label": "A석",
+        "price": "20,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T08:21:49.577Z"
+  },
+  {
+    "id": "perf_이은결_30주년_ONE_OF_ONE_인천",
+    "title": "이은결 30주년 〈ONE OF ONE〉- 인천",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012101_p.gif",
+    "date": "2026.12.04 ~ 2026.12.06",
+    "venue": "인천문화예술회관 대공연장",
+    "link": "https://tickets.interpark.com/goods/26012101",
+    "region": "인천",
+    "genre": "musical",
+    "lastApiEnriched": "2026-11-25T16:19:24.825Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "VIP석 110,000원\nR석 88,000원\nS석 66,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "VIP석",
+        "price": "110,000원"
+      },
+      {
+        "label": "R석",
+        "price": "88,000원"
+      },
+      {
+        "label": "S석",
+        "price": "66,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T08:21:49.577Z"
+  },
+  {
+    "id": "perf_2026_연극_친정엄마와_2박3일_하남",
+    "title": "2026 연극 〈친정엄마와 2박3일〉 - 하남",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013813_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "하남문화예술회관 대극장(검단홀)",
+    "link": "https://tickets.interpark.com/goods/26013813",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-25T16:19:25.542Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 88,000원\nS석 77,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "88,000원"
+      },
+      {
+        "label": "S석",
+        "price": "77,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T08:21:49.563Z"
+  },
+  {
+    "id": "perf_국립발레단_호두까기인형_대구",
+    "title": "국립발레단 〈호두까기인형〉 - 대구",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26011265_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "대구문화예술회관 팔공홀 (대극장)",
+    "link": "https://tickets.interpark.com/goods/26011265",
+    "region": "대구",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:25.543Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 100,000원\nS석 70,000원\nA석 50,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "100,000원"
+      },
+      {
+        "label": "S석",
+        "price": "70,000원"
+      },
+      {
+        "label": "A석",
+        "price": "50,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T08:21:49.209Z"
+  },
+  {
+    "id": "perf_쿼드_연극의_질문들_이성열_화염",
+    "title": "［쿼드, 연극의 질문들］ 이성열 〈화염〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013957_p.gif",
+    "date": "2026.11.14 ~ 2026.12.06",
+    "venue": "대학로극장 쿼드",
+    "link": "https://tickets.interpark.com/goods/26013957",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-25T16:19:00.539Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "50,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "50,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T13:05:32.091Z"
+  },
+  {
+    "id": "perf_연극_전락",
+    "title": "연극 〈전락〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013707_p.gif",
+    "date": "2026.10.25 ~ 2026.12.06",
+    "venue": "대학로 TOM(티오엠) 2관",
+    "link": "https://tickets.interpark.com/goods/26013707",
+    "region": "기타",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-24T09:52:01.360Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "66,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "66,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-11-16T13:09:37.236Z"
+  },
+  {
+    "id": "perf_2026_제작연극_한여름밤의_꿈_대전",
+    "title": "2026 제작연극 ［한여름밤의 꿈］-대전",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013739_p.gif",
+    "date": "2026.12.01 ~ 2026.12.06",
+    "venue": "대전예술의전당 앙상블홀",
+    "link": "https://tickets.interpark.com/goods/26013739",
+    "region": "대전",
+    "genre": "play",
+    "lastApiEnriched": "2026-11-25T16:19:19.113Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "30,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "30,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-03T12:49:21.018Z"
+  },
+  {
+    "id": "perf_국립오페라단_정기공연_오페라_돈_카를로스",
+    "title": "국립오페라단 정기공연 오페라 〈돈 카를로스〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26001653_p.gif",
+    "date": "2026.12.03 ~ 2026.12.06",
+    "venue": "예술의전당 오페라극장",
+    "link": "https://tickets.interpark.com/goods/26001653",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:22.685Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 180,000원\nS석 150,000원\nA석 120,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "180,000원"
+      },
+      {
+        "label": "S석",
+        "price": "150,000원"
+      },
+      {
+        "label": "A석",
+        "price": "120,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-05T12:49:24.940Z"
   },
   {
     "id": "perf_국립창극단_오이디푸스",
@@ -19798,728 +19615,6 @@
     "lastEnriched": "2026-11-27T12:49:21.305Z"
   },
   {
-    "id": "perf_국립극단_스카팽_화성",
-    "title": "국립극단 〈스카팽〉 - 화성",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26007546_p.gif",
-    "date": "2026.11.20 ~ 2026.11.22",
-    "venue": "화성예술의전당 동탄아트홀",
-    "link": "https://tickets.interpark.com/goods/26007546",
-    "region": "경기",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-22T12:49:07.856Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 40,000원\nS석 30,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "40,000원"
-      },
-      {
-        "label": "S석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-22T08:24:08.733Z"
-  },
-  {
-    "id": "perf_트리플_빌_올_포_한스_판_마넨",
-    "title": "트리플 빌 〈올 포 한스 판 마넨〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/P0/P0004466_p.gif",
-    "date": "2026.11.19 ~ 2026.11.22",
-    "venue": "세종문화회관 M씨어터",
-    "link": "https://tickets.interpark.com/goods/P0004466",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-22T12:49:05.690Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 70,000원\nS석 50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      },
-      {
-        "label": "S석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-21T04:18:58.799Z"
-  },
-  {
-    "id": "perf_제1회_스텝UP_페스티벌",
-    "title": "제1회 스텝UP 페스티벌",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013658_p.gif",
-    "date": "2026.10.14 ~ 2026.11.22",
-    "venue": "미래아트홀",
-    "link": "https://tickets.interpark.com/goods/26013658",
-    "region": "기타",
-    "genre": "play",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "age": "만 13세 이상",
-    "ageDetail": "만 13세 이상",
-    "runtime": "1시간 30분",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301685_260923_133510.jpg",
-    "bookingLinks": [
-      {
-        "name": "놀유니버스",
-        "url": "https://nol.yanolja.com/ticket/products/26013658"
-      },
-      {
-        "name": "타임티켓",
-        "url": "https://timeticket.co.kr/product/7407"
-      }
-    ],
-    "lastApiEnriched": "2026-11-21T04:10:41.697Z"
-  },
-  {
-    "id": "perf_2026_M_초이스_연극_투신_Two_Scenes",
-    "title": "［2026 M 초이스］ 연극 〈투신 Two Scenes〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013862_p.gif",
-    "date": "2026.11.13 ~ 2026.11.22",
-    "venue": "마포아트센터 아트홀맥",
-    "link": "https://tickets.interpark.com/goods/26013862",
-    "region": "서울",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-22T12:49:04.248Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:08:19.424Z"
-  },
-  {
-    "id": "perf_2026보잉보잉",
-    "title": "2026보잉보잉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013639_p.gif",
-    "date": "2026.10.24 ~ 2026.11.22",
-    "venue": "대학로 스타릿홀",
-    "link": "https://tickets.interpark.com/goods/26013639",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-21T04:10:45.001Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "50,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "일반석",
-        "price": "50,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:09:37.441Z"
-  },
-  {
-    "id": "perf_2026_예술의전당_토월정통연극_유리동물원",
-    "title": "2026 예술의전당 토월정통연극 〈유리동물원〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011438_p.gif",
-    "date": "2026.10.17 ~ 2026.11.22",
-    "venue": "예술의전당 CJ 토월극장",
-    "link": "https://tickets.interpark.com/goods/26011438",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-21T04:10:42.810Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 99,000원\nS석 77,000원\nA석 55,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "99,000원"
-      },
-      {
-        "label": "S석",
-        "price": "77,000원"
-      },
-      {
-        "label": "A석",
-        "price": "55,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:10:56.608Z"
-  },
-  {
-    "id": "perf_뮤지컬_오셀로와_이아고",
-    "title": "뮤지컬 〈오셀로와 이아고〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011611_p.gif",
-    "date": "2026.09.08 ~ 2026.11.22",
-    "venue": "대학로 자유극장",
-    "link": "https://tickets.interpark.com/goods/26011611",
-    "region": "기타",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-21T04:10:21.233Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 66,000원\nS석 55,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "66,000원"
-      },
-      {
-        "label": "S석",
-        "price": "55,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:12:18.275Z"
-  },
-  {
-    "id": "perf_음악극_섬_1933_2019",
-    "title": "음악극 〈섬: 1933~2019〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011828_p.gif",
-    "date": "2026.09.22 ~ 2026.11.22",
-    "venue": "국립정동극장",
-    "link": "https://tickets.interpark.com/goods/26011828",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-21T04:10:34.860Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "77,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "77,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:13:18.198Z"
-  },
-  {
-    "id": "perf_연극_알테르_에고_Alter_Ego_s",
-    "title": "연극 〈알테르 에고 Alter Ego(s)〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010933_p.gif",
-    "date": "2026.09.06 ~ 2026.11.22",
-    "venue": "예스24스테이지 3관",
-    "link": "https://tickets.interpark.com/goods/26010933",
-    "region": "기타",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-21T04:10:19.700Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T13:14:42.334Z"
-  },
-  {
-    "id": "perf_우리가_사랑한_한국_영화_OST_콘서트_2026_대구",
-    "title": "우리가 사랑한 한국 영화 OST 콘서트 2026 - 대구",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26000744_p.gif",
-    "date": "2026.05.24 ~ 2026.11.22",
-    "venue": "스테이지 M",
-    "link": "https://tickets.interpark.com/goods/26000744",
-    "region": "daegu",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-21T04:09:44.005Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "33,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "33,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-19T09:53:37.896Z"
-  },
-  {
-    "id": "perf_2026_27_허각_전국투어_콘서트_공연각_사이_in_부산",
-    "title": "2026-27 허각 전국투어 콘서트 〈공연각: 사이〉 in 부산",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012560_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "소향씨어터 우리은행홀",
-    "link": "https://tickets.interpark.com/goods/26012560",
-    "region": "부산",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:08.578Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 154,000원\nR석 143,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "154,000원"
-      },
-      {
-        "label": "R석",
-        "price": "143,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:51:54.679Z"
-  },
-  {
-    "id": "perf_뮤지컬_광화문연가_부산",
-    "title": "뮤지컬 〈광화문연가〉 - 부산",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013001_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "부산 드림씨어터",
-    "link": "https://tickets.interpark.com/goods/26013001",
-    "region": "부산",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-22T12:49:08.579Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 160,000원\nR석 140,000원\nS석 110,000원\nA석 80,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "160,000원"
-      },
-      {
-        "label": "R석",
-        "price": "140,000원"
-      },
-      {
-        "label": "S석",
-        "price": "110,000원"
-      },
-      {
-        "label": "A석",
-        "price": "80,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:04.016Z"
-  },
-  {
-    "id": "perf_최현우_19_I_수원",
-    "title": "최현우 19+I - 수원",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26006955_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "경기아트센터 대극장",
-    "link": "https://tickets.interpark.com/goods/26006955",
-    "region": "경기",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-22T12:49:09.298Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 99,000원\nS석 77,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "99,000원"
-      },
-      {
-        "label": "S석",
-        "price": "77,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:04.002Z"
-  },
-  {
-    "id": "perf_뮤지컬_팬레터_인천",
-    "title": "뮤지컬 〈팬레터〉 - 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26011840_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "인천문화예술회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26011840",
-    "region": "인천",
-    "genre": "musical",
-    "lastApiEnriched": "2026-11-22T12:49:09.298Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 110,000원\nS석 99,000원\nA석 77,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "110,000원"
-      },
-      {
-        "label": "S석",
-        "price": "99,000원"
-      },
-      {
-        "label": "A석",
-        "price": "77,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:14.238Z"
-  },
-  {
-    "id": "perf_스트릿_월드_파이터_디렉터스_워_ON_THE_STAGE_Tour_서울",
-    "title": "스트릿 월드 파이터 : 디렉터스 워 ［ON THE STAGE ］ Tour - 서울",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013985_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "고려대학교 화정체육관",
-    "link": "https://tickets.interpark.com/goods/26013985",
-    "region": "서울",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:12.184Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 154,000원\nS석 132,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "154,000원"
-      },
-      {
-        "label": "S석",
-        "price": "132,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:14.101Z"
-  },
-  {
-    "id": "perf_2026_MONSTA_X_WORLD_TOUR_THE_X_NEXUS_ENCORE",
-    "title": "2026 MONSTA X WORLD TOUR ［THE X : NEXUS］ - ENCORE",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013132_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "인스파이어 아레나",
-    "link": "https://tickets.interpark.com/goods/26013132",
-    "region": "기타",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:12.185Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "154,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "198,000원"
-      },
-      {
-        "label": "일반석",
-        "price": "154,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:14.030Z"
-  },
-  {
-    "id": "perf_GUMMY_Tour_Concert_2026_LOVE_성남",
-    "title": "GUMMY Tour Concert 2026 〈LOVE〉-성남",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013512_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "성남아트센터 오페라하우스",
-    "link": "https://tickets.interpark.com/goods/26013512",
-    "region": "경기",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:12.907Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 165,000원\nR석 143,000원\nS석 121,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "165,000원"
-      },
-      {
-        "label": "R석",
-        "price": "143,000원"
-      },
-      {
-        "label": "S석",
-        "price": "121,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:12.360Z"
-  },
-  {
-    "id": "perf_캐스크_카니발_2026",
-    "title": "캐스크 카니발 2026",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012544_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "SETEC 제 3전시관",
-    "link": "https://tickets.interpark.com/goods/26012544",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-22T12:49:12.908Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "60,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:25.173Z"
-  },
-  {
-    "id": "perf_PEACH_PIT_25주년_기념_특별전_사인회_패키지_A",
-    "title": "PEACH-PIT 25주년 기념 특별전 사인회 - 패키지 A",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012719_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "대원뮤지엄 팝콘D스퀘어",
-    "link": "https://tickets.interpark.com/goods/26012719",
-    "region": "기타",
-    "genre": "exhibition",
-    "lastApiEnriched": "2026-11-22T12:49:13.629Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "90,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:52:36.099Z"
-  },
-  {
-    "id": "perf_KDO_코리안_닥터스_오케스트라_제5회_정기연주회",
-    "title": "KDO 코리안 닥터스 오케스트라 제5회 정기연주회",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013863_p.gif",
-    "date": "2026.11.22 ~ 2026.11.22",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26013863",
-    "region": "경기",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-22T12:49:13.629Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 50,000원\nS석 30,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "50,000원"
-      },
-      {
-        "label": "S석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-24T12:51:36.573Z"
-  },
-  {
-    "id": "perf_국립심포니오케스트라_실내악_시리즈_lll",
-    "title": "국립심포니오케스트라〈실내악 시리즈 lll〉",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017428_p.gif",
-    "date": "2026.11.22 ~ 2026.11.22",
-    "venue": "예술의전당 IBK기업은행챔버홀",
-    "link": "https://tickets.interpark.com/goods/25017428",
-    "region": "seoul",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-22T12:49:14.349Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 40,000원\nS석 20,000원\nA석 10,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "40,000원"
-      },
-      {
-        "label": "S석",
-        "price": "20,000원"
-      },
-      {
-        "label": "A석",
-        "price": "10,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-24T12:51:36.772Z"
-  },
-  {
-    "id": "perf_2026_카즈미_타테이시_트리오_내한공연_지브리_재즈를_만나다_수원",
-    "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(수원)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26009224_p.gif",
-    "date": "2026.11.22 ~ 2026.11.22",
-    "venue": "경기아트센터 소극장",
-    "link": "https://tickets.interpark.com/goods/26009224",
-    "region": "gyeonggi",
-    "genre": "concert",
-    "lastApiEnriched": "2026-11-22T12:49:14.350Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 88,000원\nR석 77,000원\nS석 66,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "88,000원"
-      },
-      {
-        "label": "R석",
-        "price": "77,000원"
-      },
-      {
-        "label": "S석",
-        "price": "66,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-24T12:51:36.629Z"
-  },
-  {
-    "id": "perf_댄싱_클래식_콘서트_인천",
-    "title": "댄싱 클래식 콘서트 - 인천",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26010927_p.gif",
-    "date": "2026.11.22 ~ 2026.11.22",
-    "venue": "아트센터인천 다목적홀",
-    "link": "https://tickets.interpark.com/goods/26010927",
-    "region": "incheon",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-22T12:49:15.071Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "30,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "30,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-24T12:51:36.607Z"
-  },
-  {
     "id": "perf_클래식_온_작곡가_강한뫼_작품_발표회_바람은_부는_것이_아니라_닿는_것입니다_대구",
     "title": "클래식 온：작곡가 강한뫼 작품 발표회 - “바람은 부는 것이 아니라, 닿는 것입니다” - 대구",
     "image": "https://ticketimage.interpark.com/Play/image/large/26/26008674_p.gif",
@@ -21381,6 +20476,102 @@
     "lastEnriched": "2026-12-05T12:49:35.461Z"
   },
   {
+    "id": "perf_2026_부평아트센터_안부시리즈_호두까기_인형_인천",
+    "title": "2026 부평아트센터 안부시리즈 〈호두까기 인형〉 - 인천",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26010478_p.gif",
+    "date": "2026.12.04 ~ 2026.12.05",
+    "venue": "부평아트센터 해누리 극장",
+    "link": "https://tickets.interpark.com/goods/26010478",
+    "region": "인천",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:26.258Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 50,000원\nS석 40,000원\nA석 30,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "50,000원"
+      },
+      {
+        "label": "S석",
+        "price": "40,000원"
+      },
+      {
+        "label": "A석",
+        "price": "30,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T12:49:13.224Z"
+  },
+  {
+    "id": "perf_알렉상드르_캉토로프_피아노_리사이틀",
+    "title": "알렉상드르 캉토로프 피아노 리사이틀",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26012708_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "예술의전당 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26012708",
+    "region": "기타",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:26.258Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 110,000원\nS석 90,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "110,000원"
+      },
+      {
+        "label": "S석",
+        "price": "90,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T12:49:13.355Z"
+  },
+  {
+    "id": "perf_부천시립합창단_기획연주회_재즈와_캐롤",
+    "title": "부천시립합창단 기획연주회 - 재즈와 캐롤",
+    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017088_p.gif",
+    "date": "2026.12.04 ~ 2026.12.04",
+    "venue": "부천아트센터 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/25017088",
+    "region": "gyeonggi",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:26.972Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "10,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "전석",
+        "price": "10,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T12:49:13.344Z"
+  },
+  {
     "id": "perf_2026_10번째_구로꿈나무인형극제_환상공간",
     "title": "2026 10번째 구로꿈나무인형극제 〈환상공간〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013899_p.gif",
@@ -21760,126 +20951,6 @@
     "description": "[공연소개]\n\"만약 태어나기 전에 삶을 선택할 수 있다면,\n우리는 이 불완전한 세계에 기꺼이 도착할 수 있을까?\""
   },
   {
-    "id": "perf_베베핀_뮤지컬_두근두근_새친구_포항",
-    "title": "베베핀 뮤지컬 〈두근두근 새친구〉 - 포항",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013700_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "포항문화예술회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26013700",
-    "region": "기타",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:10.021Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "VIP석 77,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "77,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:53:02.994Z"
-  },
-  {
-    "id": "perf_대전_라이브_시트콤_뮤지컬_인싸가족",
-    "title": "［대전］ 라이브 시트콤 뮤지컬 〈인싸가족〉",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012407_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "대전 우송예술회관",
-    "link": "https://tickets.interpark.com/goods/26012407",
-    "region": "대전",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:10.021Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 70,000원\nS석 60,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      },
-      {
-        "label": "S석",
-        "price": "60,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:53:14.599Z"
-  },
-  {
-    "id": "perf_뮤지컬_최고다_호기심딱지_시즌4_우리_몸은_우리가_지킨다_인천",
-    "title": "뮤지컬 최고다 호기심딱지 시즌4 〈우리 몸은 우리가 지킨다!〉 - 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26013077_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "계양문화회관 대공연장",
-    "link": "https://tickets.interpark.com/goods/26013077",
-    "region": "인천",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:10.740Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 70,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "70,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:53:14.848Z"
-  },
-  {
-    "id": "perf_송승환의_가족뮤지컬_더_스토리_오브_언더더씨_고양",
-    "title": "송승환의 가족뮤지컬 〈더 스토리 오브 언더더씨〉 - 고양",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26007624_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "고양어울림누리 어울림극장",
-    "link": "https://tickets.interpark.com/goods/26007624",
-    "region": "경기",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:10.742Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 77,000원\nS석 55,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "77,000원"
-      },
-      {
-        "label": "S석",
-        "price": "55,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-23T12:53:12.926Z"
-  },
-  {
     "id": "perf_영등포아트홀_기획공연_윤별발레컴퍼니_The_Earth_us",
     "title": "영등포아트홀 기획공연 윤별발레컴퍼니 〈The Earth : us〉",
     "image": "//ticketimage.interpark.com/Play/image/large/26/26013420_p.gif",
@@ -21906,34 +20977,6 @@
     "bookingNotice": "",
     "synopsisImages": [],
     "lastEnriched": "2026-11-16T09:57:45.589Z"
-  },
-  {
-    "id": "perf_2026_라이브_가족_뮤지컬_백설공주_서울강북",
-    "title": "2026 라이브 가족 뮤지컬 〈백설공주〉 - 서울강북",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012982_p.gif",
-    "date": "2026.11.21 ~ 2026.11.22",
-    "venue": "꿈의숲 아트센터 퍼포먼스홀",
-    "link": "https://tickets.interpark.com/goods/26012982",
-    "region": "서울",
-    "genre": "leisure",
-    "lastApiEnriched": "2026-11-22T12:49:11.462Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "미숙지로 인한 환불및취소는 불가합니다.",
-    "price": "40,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-11-16T09:55:27.926Z"
   },
   {
     "id": "perf_뮤지컬_썸데이",
@@ -22003,7 +21046,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:47:50.510Z"
+    "lastEnriched": "2026-12-06T16:17:51.638Z"
   },
   {
     "id": "perf_칼리드_내한공연",
@@ -22026,7 +21069,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:47:50.544Z"
+    "lastEnriched": "2026-12-06T16:17:51.550Z"
   },
   {
     "id": "perf_Play_Stay_YUURI_LIVE_2026_IN_SEOUL_Hotels",
@@ -22049,7 +21092,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:47:50.565Z"
+    "lastEnriched": "2026-12-06T16:17:51.610Z"
   },
   {
     "id": "perf_FKJ_내한공연",
@@ -22106,7 +21149,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:48:58.315Z"
+    "lastEnriched": "2026-12-06T16:18:58.774Z"
   },
   {
     "id": "perf_뮤지컬_소맥거핀_찰칵_세계여행_서울어린이대공원",
@@ -22129,7 +21172,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:48:58.302Z"
+    "lastEnriched": "2026-12-06T16:18:58.789Z"
   },
   {
     "id": "perf_더_마스터즈_박수예_바이올린_리사이틀_대구",
@@ -22152,7 +21195,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:48:58.147Z"
+    "lastEnriched": "2026-12-06T16:18:58.774Z"
   },
   {
     "id": "perf_Global_2026_LE_SSERAFIM_TOUR_PUREFLOW_IN_KYOCERA_DOME_OSAKA",
@@ -22175,7 +21218,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:48:58.130Z"
+    "lastEnriched": "2026-12-06T16:18:58.759Z"
   },
   {
     "id": "perf_스트릿_월드_파이터_디렉터스_워_ON_THE_STAGE_Tour_대구",
@@ -22198,7 +21241,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:48:57.712Z"
+    "lastEnriched": "2026-12-06T16:18:58.384Z"
   },
   {
     "id": "perf_뮤지컬_집사TV_시즌_2_Part_2_대저택_끝_없는_문_포항",
@@ -22221,7 +21264,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:05.849Z"
+    "lastEnriched": "2026-12-06T16:19:06.842Z"
   },
   {
     "id": "perf_순수한_사랑_이야기를_담은_힐링연극_아모르파티_광주",
@@ -22244,7 +21287,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:05.866Z"
+    "lastEnriched": "2026-12-06T16:19:06.668Z"
   },
   {
     "id": "perf_서울일러스트레이션페어V_22_얼리버드_티켓",
@@ -22267,7 +21310,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:05.783Z"
+    "lastEnriched": "2026-12-06T16:19:06.501Z"
   },
   {
     "id": "perf_2026_성탄절_가족뮤지컬_겨울이야기_고양",
@@ -22290,7 +21333,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:05.768Z"
+    "lastEnriched": "2026-12-06T16:19:06.311Z"
   },
   {
     "id": "perf_선물_빈예서_연말_콘서트",
@@ -22313,7 +21356,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:05.579Z"
+    "lastEnriched": "2026-12-06T16:19:06.093Z"
   },
   {
     "id": "perf_2026_가족뮤지컬_겨울이야기_전주",
@@ -22336,103 +21379,187 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:13.294Z"
+    "lastEnriched": "2026-12-06T16:19:16.017Z"
   },
   {
-    "id": "perf_2026_부평아트센터_안부시리즈_호두까기_인형_인천",
-    "title": "2026 부평아트센터 안부시리즈 〈호두까기 인형〉 - 인천",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26010478_p.gif",
-    "date": "2026.12.04 ~ 2026.12.05",
-    "venue": "부평아트센터 해누리 극장",
-    "link": "https://tickets.interpark.com/goods/26010478",
-    "region": "인천",
+    "id": "perf_지브리_영화음악_FESTA_부산",
+    "title": "지브리 영화음악 FESTA - 부산",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26008795_p.gif",
+    "date": "2026.12.05 ~ 2026.12.05",
+    "venue": "부산콘서트홀 콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26008795",
+    "region": "부산",
     "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:26.258Z",
+    "lastApiEnriched": "2026-11-25T16:19:30.548Z",
     "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "R석 50,000원\nS석 40,000원\nA석 30,000원",
+    "price": "VIP석 100,000원\nR석 80,000원\nS석 60,000원\nA석 50,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
     "priceList": [
       {
+        "label": "VIP석",
+        "price": "100,000원"
+      },
+      {
         "label": "R석",
-        "price": "50,000원"
+        "price": "80,000원"
       },
       {
         "label": "S석",
-        "price": "40,000원"
+        "price": "60,000원"
       },
       {
         "label": "A석",
-        "price": "30,000원"
+        "price": "50,000원"
       }
     ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:13.224Z"
+    "lastEnriched": "2026-12-06T16:19:16.125Z"
   },
   {
-    "id": "perf_알렉상드르_캉토로프_피아노_리사이틀",
-    "title": "알렉상드르 캉토로프 피아노 리사이틀",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012708_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "예술의전당 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/26012708",
+    "id": "perf_2026_송년음악회_군포",
+    "title": "2026 송년음악회 - 군포",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014384_p.gif",
+    "date": "2026.12.05 ~ 2026.12.05",
+    "venue": "군포문화예술회관 수리홀",
+    "link": "https://tickets.interpark.com/goods/26014384",
     "region": "기타",
     "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:26.258Z",
+    "lastApiEnriched": "2026-11-25T16:19:31.263Z",
     "runningTime": "",
     "performanceTime": "",
     "ageRating": "",
-    "price": "R석 110,000원\nS석 90,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "110,000원"
-      },
-      {
-        "label": "S석",
-        "price": "90,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:13.355Z"
-  },
-  {
-    "id": "perf_부천시립합창단_기획연주회_재즈와_캐롤",
-    "title": "부천시립합창단 기획연주회 - 재즈와 캐롤",
-    "image": "https://ticketimage.interpark.com/Play/image/large/25/25017088_p.gif",
-    "date": "2026.12.04 ~ 2026.12.04",
-    "venue": "부천아트센터 콘서트홀",
-    "link": "https://tickets.interpark.com/goods/25017088",
-    "region": "gyeonggi",
-    "genre": "classic",
-    "lastApiEnriched": "2026-11-25T16:19:26.972Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "10,000원",
+    "price": "20,000원",
     "originalPrice": "",
     "discount": "",
     "address": "",
     "priceList": [
       {
         "label": "전석",
-        "price": "10,000원"
+        "price": "20,000원"
       }
     ],
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:13.344Z"
+    "lastEnriched": "2026-12-06T16:19:16.061Z"
+  },
+  {
+    "id": "perf_크리스마스_지브리_디즈니_OST_콘서트_세종",
+    "title": "크리스마스 지브리 ＆ 디즈니 OST 콘서트 - 세종",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014370_p.gif",
+    "date": "2026.12.05 ~ 2026.12.05",
+    "venue": "세종예술의전당(세종특별자치시)",
+    "link": "https://tickets.interpark.com/goods/26014370",
+    "region": "세종",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:31.261Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "VIP석 120,000원\nR석 90,000원\nS석 70,000원\nA석 50,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "VIP석",
+        "price": "120,000원"
+      },
+      {
+        "label": "R석",
+        "price": "90,000원"
+      },
+      {
+        "label": "S석",
+        "price": "70,000원"
+      },
+      {
+        "label": "A석",
+        "price": "50,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T16:19:16.105Z"
+  },
+  {
+    "id": "perf_헐리우드_인_블록버스터_2026_서울_파이널",
+    "title": "헐리우드 인 블록버스터 2026_서울 파이널",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26013066_p.gif",
+    "date": "2026.12.05 ~ 2026.12.05",
+    "venue": "롯데콘서트홀",
+    "link": "https://tickets.interpark.com/goods/26013066",
+    "region": "서울",
+    "genre": "classic",
+    "lastApiEnriched": "2026-11-25T16:19:31.975Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "R석 120,000원\nS석 100,000원\nA석 80,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "120,000원"
+      },
+      {
+        "label": "S석",
+        "price": "100,000원"
+      },
+      {
+        "label": "A석",
+        "price": "80,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T16:19:13.731Z"
+  },
+  {
+    "id": "perf_2026_김광진_콘서트_FLY_AWAY",
+    "title": "2026 김광진 콘서트 〈FLY AWAY〉",
+    "image": "//ticketimage.interpark.com/Play/image/large/26/26014122_p.gif",
+    "date": "2026.12.05 ~ 2026.12.05",
+    "venue": "KBS 아레나",
+    "link": "https://tickets.interpark.com/goods/26014122",
+    "region": "기타",
+    "genre": "concert",
+    "lastApiEnriched": "2026-11-25T16:19:31.975Z",
+    "runningTime": "",
+    "performanceTime": "",
+    "ageRating": "",
+    "price": "VIP석 143,000원\nR석 132,000원\nS석 110,000원",
+    "originalPrice": "",
+    "discount": "",
+    "address": "",
+    "priceList": [
+      {
+        "label": "VIP석",
+        "price": "143,000원"
+      },
+      {
+        "label": "R석",
+        "price": "132,000원"
+      },
+      {
+        "label": "S석",
+        "price": "110,000원"
+      }
+    ],
+    "ageDetail": "",
+    "bookingNotice": "",
+    "synopsisImages": [],
+    "lastEnriched": "2026-12-06T16:19:23.439Z"
   },
   {
     "id": "perf_GUMMY_Tour_Concert_2026_LOVE_대전",
@@ -22468,7 +21595,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:13.043Z"
+    "lastEnriched": "2026-12-06T16:19:23.421Z"
   },
   {
     "id": "perf_2026_부활_연말_콘서트_수원",
@@ -22500,7 +21627,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:20.806Z"
+    "lastEnriched": "2026-12-06T16:19:23.539Z"
   },
   {
     "id": "perf_2026_천안예술의전당_크리스마스_기념공연_V_O_S_최성수",
@@ -22528,7 +21655,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:20.695Z"
+    "lastEnriched": "2026-12-06T16:19:23.369Z"
   },
   {
     "id": "perf_2026_우수작품시리즈V_카운터테너_이동규_전주",
@@ -22556,7 +21683,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:20.737Z"
+    "lastEnriched": "2026-12-06T16:19:23.301Z"
   },
   {
     "id": "perf_서리풀_고음악_시리즈_바로크_노엘",
@@ -22589,7 +21716,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:20.802Z",
+    "lastEnriched": "2026-12-06T16:19:31.199Z",
     "age": "만 7세 이상",
     "runtime": "1시간 30분",
     "bookingLinks": [
@@ -22637,7 +21764,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:20.822Z"
+    "lastEnriched": "2026-12-06T16:19:30.844Z"
   },
   {
     "id": "perf_지브리와_사랑에_빠지다_지브리_영화음악_콘서트_2026_의정부_앙코르",
@@ -22665,7 +21792,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:28.298Z"
+    "lastEnriched": "2026-12-06T16:19:30.862Z"
   },
   {
     "id": "perf_호두까기_인형_성남",
@@ -22693,7 +21820,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:28.025Z"
+    "lastEnriched": "2026-12-06T16:19:30.657Z"
   },
   {
     "id": "perf_뮤지컬_시카고",
@@ -22733,7 +21860,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:28.094Z"
+    "lastEnriched": "2026-12-06T16:19:30.565Z"
   },
   {
     "id": "perf_뮤지컬_광화문연가_대구",
@@ -22773,7 +21900,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:28.355Z"
+    "lastEnriched": "2026-12-06T16:19:38.998Z"
   },
   {
     "id": "perf_YUURI_LIVE_2026_IN_SEOUL",
@@ -22809,7 +21936,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:27.865Z"
+    "lastEnriched": "2026-12-06T16:19:38.265Z"
   },
   {
     "id": "perf_2026_무명전설_전국투어_콘서트_인천",
@@ -22845,7 +21972,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:35.911Z"
+    "lastEnriched": "2026-12-06T16:19:38.987Z"
   },
   {
     "id": "perf_2027_김장훈원맨쇼_김장훈_다시_날다",
@@ -22881,7 +22008,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:35.866Z"
+    "lastEnriched": "2026-12-06T16:19:38.277Z"
   },
   {
     "id": "perf_2025_26_김창옥_토크콘서트_시즌5_수원",
@@ -22917,7 +22044,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:35.830Z"
+    "lastEnriched": "2026-12-06T16:19:38.362Z"
   },
   {
     "id": "perf_크리스마스_지브리_디즈니_OST_콘서트_인천",
@@ -22957,7 +22084,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:35.804Z"
+    "lastEnriched": "2026-12-06T16:19:46.472Z"
   },
   {
     "id": "perf_지브리_디즈니_영화음악_FESTA",
@@ -22997,7 +22124,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:35.574Z"
+    "lastEnriched": "2026-12-06T16:19:46.491Z"
   },
   {
     "id": "perf_민트페스타_vol_89",
@@ -23025,7 +22152,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:43.673Z"
+    "lastEnriched": "2026-12-06T16:19:46.435Z"
   },
   {
     "id": "perf_강남심포니오케스트라_제120회_정기연주회",
@@ -23061,7 +22188,7 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:43.732Z"
+    "lastEnriched": "2026-12-06T16:19:46.414Z"
   },
   {
     "id": "perf_지브리_디즈니_영화음악_오케스트라_콘서트_대구_앙코르_12_6",
@@ -23101,83 +22228,6 @@
     "ageDetail": "",
     "bookingNotice": "",
     "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:43.717Z"
-  },
-  {
-    "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
-    "title": "알버트 카노 스미트 피아노 리사이틀 (춘천)",
-    "image": "https://ticketimage.interpark.com/Play/image/large/26/26011079_p.gif",
-    "date": "2026.12.06 ~ 2026.12.06",
-    "venue": "춘천문화예술회관",
-    "link": "https://tickets.interpark.com/goods/26011079",
-    "region": "gangwon",
-    "genre": "classic",
-    "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF298335_261006_174906.gif",
-    "lastApiEnriched": "2026-11-25T16:19:40.555Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 30,000원\nS석 20,000원\nA석 10,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "30,000원"
-      },
-      {
-        "label": "S석",
-        "price": "20,000원"
-      },
-      {
-        "label": "A석",
-        "price": "10,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:43.683Z",
-    "age": "만 7세 이상",
-    "runtime": "2시간",
-    "bookingLinks": [
-      {
-        "name": "놀유니버스",
-        "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011079"
-      }
-    ]
-  },
-  {
-    "id": "perf_2026_연극_사랑해엄마_부산",
-    "title": "2026 연극 〈사랑해엄마〉 - 부산",
-    "image": "//ticketimage.interpark.com/Play/image/large/26/26012408_p.gif",
-    "date": "2026.12.05 ~ 2026.12.06",
-    "venue": "소향씨어터 우리은행홀",
-    "link": "https://tickets.interpark.com/goods/26012408",
-    "region": "부산",
-    "genre": "play",
-    "lastApiEnriched": "2026-11-25T16:19:30.546Z",
-    "runningTime": "",
-    "performanceTime": "",
-    "ageRating": "",
-    "price": "R석 66,000원\nS석 55,000원",
-    "originalPrice": "",
-    "discount": "",
-    "address": "",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "66,000원"
-      },
-      {
-        "label": "S석",
-        "price": "55,000원"
-      }
-    ],
-    "ageDetail": "",
-    "bookingNotice": "",
-    "synopsisImages": [],
-    "lastEnriched": "2026-12-06T12:49:43.034Z"
+    "lastEnriched": "2026-12-06T16:19:46.283Z"
   }
 ]
