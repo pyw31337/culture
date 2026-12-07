@@ -34,7 +34,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pyw31337.github.io/culture"),
+  metadataBase: new URL("https://pyw31337.github.io/culture/"),
   title: "컬처플로우 · 전국 문화 정보 통합 검색",
   description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
   openGraph: {
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
     images: [
       {
-        url: "/culture/og-1200x630.png",
+        url: "og-1200x630.png",
         width: 1200,
         height: 630,
         alt: "Culture Flow Preview",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "컬처플로우 · 전국 문화 정보 통합 검색",
     description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
-    images: ["/culture/og-1200x630.png"],
+    images: ["og-1200x630.png"],
   },
   icons: {
     icon: [
