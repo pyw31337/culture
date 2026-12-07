@@ -3,10 +3,10 @@
  "service_id": "culture",
  "service_name": "컬처플로우",
  "repo": "pyw31337/culture",
- "generated_at": "2026-12-07T05:57:25+00:00",
+ "generated_at": "2026-12-07T05:59:00+00:00",
  "build": {
-  "id": "culture-20261207T055725Z",
-  "built_at": "2026-12-07T05:57:25+00:00"
+  "id": "culture-20261207T055900Z",
+  "built_at": "2026-12-07T05:59:00+00:00"
  },
  "overall": {
   "level": "attn",
@@ -54,7 +54,7 @@
    "files": 1,
    "bytes": 12586850,
    "records": 8405,
-   "last_at": "2026-12-07T05:57:23.921705+00:00",
+   "last_at": "2026-12-07T05:58:59.287529+00:00",
    "stale": null
   },
   {
@@ -64,7 +64,7 @@
    "files": 1,
    "bytes": 9868,
    "records": 8405,
-   "last_at": "2026-12-07T05:57:24.208489+00:00",
+   "last_at": "2026-12-07T05:58:59.579844+00:00",
    "stale": null
   },
   {
@@ -74,7 +74,7 @@
    "files": 1,
    "bytes": 9202,
    "records": 3,
-   "last_at": "2026-12-07T05:57:24.315707+00:00",
+   "last_at": "2026-12-07T05:58:59.689533+00:00",
    "stale": null
   },
   {
@@ -84,7 +84,7 @@
    "files": 1,
    "bytes": 2760798,
    "records": 4151,
-   "last_at": "2026-12-07T05:57:24.323708+00:00",
+   "last_at": "2026-12-07T05:58:59.697533+00:00",
    "stale": null
   }
  ],
@@ -111,7 +111,7 @@
    "id": "obs",
    "label": "관측 원장",
    "ok": true,
-   "detail": "run_id=culture-20261207T055725Z"
+   "detail": "run_id=culture-20261207T055900Z"
   }
  ],
  "coverage": [],
@@ -147,9 +147,9 @@
     "artifact": true
    }
   },
-  "last_success_at": "2026-12-07T05:57:25.052814+00:00",
-  "observed_at": "2026-12-07T05:57:25.052814+00:00",
-  "run_id": "culture-20261207T055725Z",
+  "last_success_at": "2026-12-07T05:59:00.439379+00:00",
+  "observed_at": "2026-12-07T05:59:00.439379+00:00",
+  "run_id": "culture-20261207T055900Z",
   "counts": {
    "records": 8405,
    "increment": 0,
@@ -228,7 +228,7 @@
  },
  "analysis": {
   "schema": "lets_culture_analysis_v1",
-  "generated_at": "2026-12-07T05:57:25.169903+00:00",
+  "generated_at": "2026-12-07T05:59:00.562281+00:00",
   "metrics_count": 4,
   "quality_issue_count": 7
  }
