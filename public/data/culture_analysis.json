@@ -1,0 +1,360 @@
+{
+ "schema": "lets_culture_analysis_v1",
+ "generated_at": "2026-12-07T04:39:26.301781+00:00",
+ "ok": true,
+ "metrics_count": 4,
+ "sections": {
+  "inventory": {
+   "records": 8405,
+   "dated": 4685,
+   "undated": 3720,
+   "ending_today": 18,
+   "ending_within_7d": 873,
+   "ending_within_30d": 3361,
+   "past_but_published": 25,
+   "open_run": 76,
+   "by_genre": [
+    {
+     "key": "class",
+     "count": 1758
+    },
+    {
+     "key": "museum",
+     "count": 1288
+    },
+    {
+     "key": "classic_tradition",
+     "count": 1043
+    },
+    {
+     "key": "activity",
+     "count": 860
+    },
+    {
+     "key": "musical",
+     "count": 781
+    },
+    {
+     "key": "concert",
+     "count": 778
+    },
+    {
+     "key": "exhibition",
+     "count": 591
+    },
+    {
+     "key": "play",
+     "count": 442
+    },
+    {
+     "key": "tourism",
+     "count": 393
+    },
+    {
+     "key": "basketball",
+     "count": 248
+    },
+    {
+     "key": "volleyball",
+     "count": 162
+    },
+    {
+     "key": "movie",
+     "count": 60
+    }
+   ],
+   "by_region": [
+    {
+     "key": "서울",
+     "count": 3472
+    },
+    {
+     "key": "경기",
+     "count": 1732
+    },
+    {
+     "key": "부산",
+     "count": 573
+    },
+    {
+     "key": "제주",
+     "count": 294
+    },
+    {
+     "key": "대구",
+     "count": 266
+    },
+    {
+     "key": "인천",
+     "count": 263
+    },
+    {
+     "key": "경남",
+     "count": 240
+    },
+    {
+     "key": "경북",
+     "count": 209
+    },
+    {
+     "key": "강원",
+     "count": 198
+    },
+    {
+     "key": "충남",
+     "count": 188
+    },
+    {
+     "key": "대전",
+     "count": 165
+    },
+    {
+     "key": "충북",
+     "count": 149
+    }
+   ],
+   "duplicate_ids": 0,
+   "duplicate_title_venue": 228,
+   "missing_price": 1544,
+   "missing_image": 0,
+   "missing_coords": 928,
+   "missing_address": 353
+  },
+  "quality_report": {
+   "status": "warn",
+   "checked_at": "2026-12-06T20:26:45.112Z",
+   "item_count": 8405,
+   "blocking": 0,
+   "warnings": [
+    {
+     "key": "outOfSeasonCount",
+     "count": 148,
+     "meaning": "계절과 맞지 않는 시즌 키워드(겨울철 물놀이 등)",
+     "samples": [
+      {
+       "id": "perf_웅진플레이도시_로우시즌_이용권_유효기간_12_2_12_11",
+       "title": "웅진플레이도시 로우시즌 이용권 (유효기간 : 12/2~12/11)",
+       "genre": "activity",
+       "venue": "웅진플레이도시워터파크&스파농구장",
+       "value": "2026.12.02 (수) ~ 2026.12.11 (금)",
+       "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+      },
+      {
+       "id": "perf_웅진플레이도시_워터파크",
+       "title": "웅진플레이도시 워터파크",
+       "genre": "activity",
+       "venue": "웅진플레이도시워터파크&스파농구장",
+       "value": "2026.10.26 (월) ~ 2026.12.11 (금)",
+       "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+      }
+     ]
+    },
+    {
+     "key": "unknownPriceCount",
+     "count": 143,
+     "meaning": "가격 문자열에서 금액을 해석할 수 없음",
+     "samples": [
+      {
+       "id": "perf_장보윤_개인전_나를_찾아가는_여행_갤러리_지하_20261207",
+       "title": "장보윤 개인전 [나를 찾아가는 여행]",
+       "genre": "exhibition",
+       "venue": "갤러리 지하",
+       "value": "",
+       "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+      },
+      {
+       "id": "perf_까망돌어울마당_아트홀_까망돌_칸타빌레_12회차_Sound_of_Classic",
+       "title": "까망돌어울마당 아트홀 [까망돌 칸타빌레] 12회차 [Sound of Classic]",
+       "genre": "activity",
+       "venue": "까망돌 어울마당 아트홀",
+       "value": "",
+       "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+      }
+     ]
+    },
+    {
+     "key": "bracketLocationMismatchCount",
+     "count": 3,
+     "meaning": "제목의 지역 힌트와 장소·주소 불일치",
+     "samples": [
+      {
+       "id": "perf_사뮈_10주년_기념_진심_투어_전주_롱플레이어_20261219",
+       "title": "사뮈 10주년 기념: 진심 투어 [전주]",
+       "genre": "concert",
+       "venue": "롱플레이어",
+       "value": "전주",
+       "reason": "제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다."
+      },
+      {
+       "id": "perf_타쇼타임_vol8_맥_리듬의_맥_용인_경기아트센터_경기국악원_20261219",
+       "title": "타쇼타임 vol8. 맥: 리듬의 맥 [용인]",
+       "genre": "classic_tradition",
+       "venue": "경기아트센터",
+       "value": "용인",
+       "reason": "제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다."
+      }
+     ]
+    },
+    {
+     "key": "invalidDateCount",
+     "count": 2,
+     "meaning": "일정 문자열에서 날짜를 추출할 수 없음",
+     "samples": [
+      {
+       "id": "perf_거제맥주축제_경상남도_거제시_~",
+       "title": "거제맥주축제",
+       "genre": "exhibition",
+       "venue": "경상남도 거제시 옥포중앙로 32 3층 더타미",
+       "value": "~",
+       "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+      },
+      {
+       "id": "museum_함께늘봄_국립중앙박물관_그리스로마_가족_어린이_도슨트NEW",
+       "title": "함께늘봄 국립중앙박물관 그리스로마 가족/어린이 도슨트NEW",
+       "genre": "museum",
+       "venue": "국립중앙박물관",
+       "value": "구매 시 시작시간을 선택할 수 있습니다. 구매 후 안내사항을 톡으로 전달드립니다",
+       "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+      }
+     ]
+    }
+   ],
+   "warning_total": 296
+  },
+  "sources": {
+   "generated_at": "2026-08-26T00:14:34.505Z",
+   "totals": {
+    "sources": 31,
+    "fresh": 31,
+    "aging": 0,
+    "stale": 0,
+    "missing": 0,
+    "runFailures": 0
+   },
+   "biggest": [
+    {
+     "key": "culture-portal",
+     "label": "문화포털",
+     "count": 7087,
+     "age_hours": 0.3
+    },
+    {
+     "key": "kopis",
+     "label": "KOPIS",
+     "count": 4180,
+     "age_hours": 0.3
+    },
+    {
+     "key": "interpark",
+     "label": "인터파크 티켓",
+     "count": 3051,
+     "age_hours": 0.3
+    },
+    {
+     "key": "baseball",
+     "label": "KBO",
+     "count": 1360,
+     "age_hours": 0.3
+    },
+    {
+     "key": "mochaclass",
+     "label": "모카클래스",
+     "count": 1211,
+     "age_hours": 0.3
+    },
+    {
+     "key": "tourism",
+     "label": "대한민국 구석구석",
+     "count": 732,
+     "age_hours": 0.3
+    }
+   ],
+   "stale_sources": []
+  },
+  "pipeline": {
+   "generated_at": "2026-12-01T08:55:47.377Z",
+   "run_id": "46606808806",
+   "failures": [
+    {
+     "source": "kopis",
+     "kind": "scraper-failure",
+     "action": "retry-and-retain-on-failure",
+     "blocking": false
+    }
+   ],
+   "detail_coverage": [
+    {
+     "source": "kopis",
+     "sample": 120,
+     "missingPrice": 1,
+     "missingAge": 1,
+     "missingRuntime": 3,
+     "policy": "warn-and-report-in-github-fallback"
+    },
+    {
+     "source": "interpark",
+     "sample": 120,
+     "missingPrice": 16,
+     "missingAge": 111,
+     "missingRuntime": 111,
+     "policy": "warn-and-report"
+    }
+   ],
+   "stability_status": "warn"
+  }
+ },
+ "quality": {
+  "issue_count": 7,
+  "issues": [
+   {
+    "severity": "low",
+    "key": "past",
+    "title": "종료일이 지난 일정이 게시되고 있어요",
+    "detail": "25건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+    "count": 25
+   },
+   {
+    "severity": "medium",
+    "key": "dup",
+    "title": "같은 제목·장소가 두 번 이상 있어요",
+    "detail": "228건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.",
+    "count": 228
+   },
+   {
+    "severity": "medium",
+    "key": "coords",
+    "title": "좌표가 없어 지도에 못 놓는 일정",
+    "detail": "928건 — 위치 검색·지도 화면에서 빠집니다.",
+    "count": 928
+   },
+   {
+    "severity": "low",
+    "key": "undated",
+    "title": "날짜를 읽을 수 없는 일정",
+    "detail": "3720건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.",
+    "count": 3720
+   },
+   {
+    "severity": "medium",
+    "key": "quality",
+    "title": "품질 경고가 남아 있어요",
+    "detail": "outOfSeason 148, unknownPrice 143, bracketLocationMismatch 3, invalidDate 2",
+    "count": 296
+   },
+   {
+    "severity": "medium",
+    "key": "health-stale",
+    "title": "수집기 상태 리포트가 오래됐어요",
+    "detail": "마지막 생성 103일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
+    "count": null
+   },
+   {
+    "severity": "medium",
+    "key": "pipeline",
+    "title": "최근 파이프라인 실패가 기록돼 있어요",
+    "detail": "kopis:scraper-failure",
+    "count": 1
+   }
+  ]
+ }
+}
