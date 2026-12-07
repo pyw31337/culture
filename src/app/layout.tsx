@@ -65,7 +65,7 @@ export const metadata: Metadata = {
       { url: '/culture/favicon.svg', type: 'image/svg+xml' },
       { url: '/culture/favicon.ico', sizes: 'any' },
     ],
-    apple: '/culture/apple-touch-icon.png?v=20261028',
+    apple: '/culture/apple-touch-icon.png?v=20261207',
   },
   manifest: '/culture/manifest.json',
   appleWebApp: {
