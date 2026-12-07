@@ -25,7 +25,7 @@ const W = { g: 1.0, r: 0.6, p: 0.55, i: 0.7, t: 0.5, a: 0.45 } as const;
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const LIKES_KEY = 'culture_likes';
 
-const CSS = `
+const STYLE = `
 .ctv { --ct-bg:#ffffff; --ct-ink:#101014; --ct-sub:#61616b; --ct-line:rgba(16,16,20,.10); --ct-soft:#f4f4f6; --ct-accent:#6d28d9; --ct-accent-soft:rgba(109,40,217,.09); }
 .dark .ctv { --ct-bg:#0b0b0f; --ct-ink:#f4f4f5; --ct-sub:#a1a1aa; --ct-line:rgba(255,255,255,.12); --ct-soft:rgba(255,255,255,.06); --ct-accent:#a78bfa; --ct-accent-soft:rgba(167,139,250,.14); }
 .ctv { background:var(--ct-bg); color:var(--ct-ink); min-height:100vh; padding: 96px 20px 96px; }
@@ -354,7 +354,7 @@ export default function TasteView() {
 
   return (
     <main className="ctv">
-      <style dangerouslySetInnerHTML={{ __html: CSS }} />
+      <style dangerouslySetInnerHTML={{ __html: STYLE }} />
       <div className="ctv-in" ref={boxRef}>
         <div className="top">
           <div>
