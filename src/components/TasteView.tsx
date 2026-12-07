@@ -263,10 +263,20 @@ export default function TasteView() {
 
   const groups = useCallback((kind: string, n: number) => (model ? model.weights.filter((x) => x.f.startsWith(kind + ':')).slice(0, n) : []), [model]);
 
-  const bars = (items: { w: number; label: string }[]) => {
-    if (!items.length) return '';
+  const Bars = ({ items }: { items: { w: number; label: string }[] }) => {
+    if (!items.length) return <p className="mut">—</p>;
     const max = Math.max(...items.map((x) => x.w), 0.001);
-    return items.map((x) => `<div class="bar"><span class="l">${esc(x.label)}</span><span class="t"><i style="width:${Math.max(5, (x.w / max) * 100).toFixed(1)}%"></i></span><b class="v">${Math.round(x.w * 100)}</b></div>`).join('');
+    return (
+      <>
+        {items.map((x, i) => (
+          <div className="bar" key={`${x.label}-${i}`}>
+            <span className="l">{x.label}</span>
+            <span className="t"><i style={{ width: `${Math.max(5, (x.w / max) * 100).toFixed(1)}%` }} /></span>
+            <b className="v">{Math.round(x.w * 100)}</b>
+          </div>
+        ))}
+      </>
+    );
   };
 
   const rowHtml = (x: { it: (string | number | number[])[]; reasons?: { label: string }[] }) => {
@@ -333,16 +343,16 @@ export default function TasteView() {
       <section className="prof">
         <h2>{sentence || '취향을 모으는 중'}</h2>
         <p className="sub">좋아요 <b>{nLike}</b>개의 공통점에서 뽑았습니다.</p>
-        <div className="cloud">{groups('g', 6).concat(groups('i', 2)).map((x) => `<span class="kw">${esc(x.label)}</span>`).join('')}</div>
+        <div className="cloud">{groups('g', 6).concat(groups('i', 2)).map((x, i) => <span className="kw" key={`${x.label}-${i}`}>{x.label}</span>)}</div>
         {nLike < 3 && <p className="hint">3개만 더 좋아요를 누르면 취향이 더 또렷해집니다.</p>}
       </section>
       <div className="grid2">
-        <div className="col"><h3>장르</h3>{bars(groups('g', 5)) || '<p class="mut">—</p>'}</div>
-        <div className="col"><h3>지역</h3>{bars(groups('r', 4)) || '<p class="mut">—</p>'}</div>
-        <div className="col"><h3>실내 · 야외</h3>{bars(groups('i', 2)) || '<p class="mut">—</p>'}</div>
-        <div className="col"><h3>요금대</h3>{bars(groups('p', 5)) || '<p class="mut">—</p>'}</div>
-        <div className="col"><h3>평일 · 주말</h3>{bars(groups('t', 3)) || '<p class="mut">—</p>'}</div>
-        <div className="col"><h3>관람 연령</h3>{bars(groups('a', 5)) || '<p class="mut">—</p>'}</div>
+        <div className="col"><h3>장르</h3><Bars items={groups('g', 5)} /></div>
+        <div className="col"><h3>지역</h3><Bars items={groups('r', 4)} /></div>
+        <div className="col"><h3>실내 · 야외</h3><Bars items={groups('i', 2)} /></div>
+        <div className="col"><h3>요금대</h3><Bars items={groups('p', 5)} /></div>
+        <div className="col"><h3>평일 · 주말</h3><Bars items={groups('t', 3)} /></div>
+        <div className="col"><h3>관람 연령</h3><Bars items={groups('a', 5)} /></div>
       </div>
       <section className="sec">
         <h2>취향 맞춤 추천</h2>
