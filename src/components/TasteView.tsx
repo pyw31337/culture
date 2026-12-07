@@ -159,7 +159,7 @@ export default function TasteView() {
 
   const model = useMemo(() => {
     if (!idx || !authReady) return null;
-    const facets = (item: (string | number)[]) => {
+    const facets = (item: (string | number | number[])[]) => {
       const out: string[] = [];
       const g = Number(item[2]), r = Number(item[3]), p = Number(item[4]), ind = Number(item[5]), t = Number(item[6]), a = Number(item[7]);
       if (g < idx.genres.length) out.push(`g:${g}`);
@@ -180,11 +180,11 @@ export default function TasteView() {
       if (k === 'a') return idx.age[+v] || '';
       return v;
     };
-    const byId = new Map<string, (string | number)[]>();
+    const byId = new Map<string, (string | number | number[])[]>();
     idx.items.forEach((it) => byId.set(String(it[0]), it));
 
     const counts = new Map<string, { like: number }>();
-    const liked = likes.map((id) => byId.get(id)).filter(Boolean) as (string | number)[][];
+    const liked = likes.map((id) => byId.get(id)).filter(Boolean) as (string | number | number[])[][];
     liked.forEach((it) => facets(it).forEach((f) => {
       const c = counts.get(f) || { like: 0 };
       c.like += 1;
@@ -198,7 +198,7 @@ export default function TasteView() {
     const wmap = new Map(weights.map((x) => [x.f, x.w]));
 
     const likedSet = new Set(likes);
-    const scored: { it: (string | number)[]; score: number; reasons: { f: string; w: number; label: string }[] }[] = [];
+    const scored: { it: (string | number | number[])[]; score: number; reasons: { f: string; w: number; label: string }[] }[] = [];
     idx.items.forEach((it, order) => {
       const id = String(it[0]);
       if (likedSet.has(id)) return;
@@ -269,7 +269,7 @@ export default function TasteView() {
     return items.map((x) => `<div class="bar"><span class="l">${esc(x.label)}</span><span class="t"><i style="width:${Math.max(5, (x.w / max) * 100).toFixed(1)}%"></i></span><b class="v">${Math.round(x.w * 100)}</b></div>`).join('');
   };
 
-  const rowHtml = (x: { it: (string | number)[]; reasons?: { label: string }[] }) => {
+  const rowHtml = (x: { it: (string | number | number[])[]; reasons?: { label: string }[] }) => {
     const id = String(x.it[0]);
     const title = String(x.it[1]);
     const thumb = String(x.it[8] || '');
