@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261207T050108Z",
-  "observed_at": "2026-12-07T05:01:08.245938+00:00",
+  "run_id": "culture-20261207T055725Z",
+  "observed_at": "2026-12-07T05:57:25.052814+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar+analysis",
   "stages": {
@@ -51,7 +51,7 @@
   },
   "analysis": {
     "schema": "lets_culture_analysis_v1",
-    "generated_at": "2026-12-07T05:01:08.363716+00:00",
+    "generated_at": "2026-12-07T05:57:25.169903+00:00",
     "metrics_count": 4,
     "quality": {
       "issue_count": 7,
