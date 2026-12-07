@@ -35,16 +35,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://pyw31337.github.io/culture"),
-  title: "Culture Flow - 전국 통합 문화 검색",
-  description: "전국 모든 문화 정보를 한눈에 확인하세요.",
+  title: "컬처플로우 · 전국 문화 정보 통합 검색",
+  description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
   openGraph: {
-    title: "Culture Flow",
-    siteName: "Culture Flow",
+    title: "컬처플로우 · 전국 문화 정보 통합 검색",
+    siteName: "컬처플로우",
     url: "https://pyw31337.github.io/culture/",
-    description: "전국 모든 문화 정보를 한눈에 확인하세요.",
+    description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
     images: [
       {
-        url: "/images/og-image.jpg?v=20261028",
+        url: "/culture/og-1200x630.png",
         width: 1200,
         height: 630,
         alt: "Culture Flow Preview",
@@ -54,14 +54,16 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Culture Flow",
-    description: "전국 모든 문화 정보를 한눈에 확인하세요.",
-    images: ["/images/og-image.jpg?v=20261028"],
+    title: "컬처플로우 · 전국 문화 정보 통합 검색",
+    description: "공연·전시·행사까지 전국 모든 문화 정보를 한눈에 확인하고 찾아봅니다.",
+    images: ["/culture/og-1200x630.png"],
   },
   icons: {
     icon: [
-      { url: '/culture/favicon.png?v=20261028', type: 'image/png' },
-      { url: '/culture/favicon.ico?v=20261028', sizes: 'any' },
+      { url: '/culture/favicon-32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/culture/favicon-16.png', type: 'image/png', sizes: '16x16' },
+      { url: '/culture/favicon.svg', type: 'image/svg+xml' },
+      { url: '/culture/favicon.ico', sizes: 'any' },
     ],
     apple: '/culture/apple-touch-icon.png?v=20261028',
   },
