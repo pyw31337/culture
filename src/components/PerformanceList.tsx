@@ -762,6 +762,8 @@ export default function PerformanceList({
                                 </span>
                             )}
                         </button>
+                        {/* 렛츠 통합 계정·활동 — 마이페이지(활동·알림 설정·테마·글자 크기) */}
+                        <div data-lets-account />
                     </div>
                 </div>
             </header>
