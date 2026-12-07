@@ -2,7 +2,7 @@
 
 import { Suspense, useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { DiscoveryContextId, Performance } from '@/types';
-import { MapPin, Bell, Sun, Moon, Loader2 } from 'lucide-react';
+import { MapPin, Bell, Sun, Moon, Loader2, Sparkles } from 'lucide-react';
 import { clsx } from 'clsx';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -751,6 +751,14 @@ export default function PerformanceList({
                     </Link>
 
                     <div className="flex items-center gap-1">
+                        <Link
+                            href="/taste"
+                            className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-purple-300 light:hover:text-purple-600"
+                            aria-label="내 취향 — 좋아요로 만든 취향 분석과 맞춤 추천"
+                            title="내 취향"
+                        >
+                            <Sparkles size={24} />
+                        </Link>
                         <button onClick={toggleTheme} className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black">
                             {theme === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
                         </button>
