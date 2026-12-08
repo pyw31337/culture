@@ -8,7 +8,7 @@ import Portal from './ui/Portal';
 import { getOptimizedUrl, formatUnifiedDate, toMobileUrl, decodePunycodeUrl } from '@/lib/utils';
 import { useRouter } from 'next/navigation';
 import { getExternalContentLink } from '@/lib/performance-links';
-import { getDdayLabel } from '@/lib/dday';
+import { useDdayLabel } from '@/lib/use-dday';
 import { formatCompactKoreanDateTime } from '@/lib/build-info';
 import { getSourceLabel, getSourceOfficialUrl } from '@/lib/source-registry';
 import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-context';
@@ -271,7 +271,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
     const galleryImageClass = isMomMomSource
         ? 'w-full h-auto object-contain bg-white dark:bg-white'
         : `${galleryAspectClass} w-full object-cover`;
-    const dDayLabel = getDdayLabel(p);
+    const dDayLabel = useDdayLabel(p);
     const movieStatsReferenceLabel = p.statsCollectedAt
         ? `${formatCompactKoreanDateTime(p.statsCollectedAt)} 수집`
         : null;

@@ -6,7 +6,7 @@ import { GENRES, GENRE_STYLES } from '@/lib/constants';
 import { extractFirstPrice, cleanTitle } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
 import { getExternalContentLink } from '@/lib/performance-links';
-import { getDdayLabel } from '@/lib/dday';
+import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
@@ -60,7 +60,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
     const displayPrice = typeof perf.price === 'string' && perf.price.trim()
         ? perf.price.trim()
         : sportsTicketBay?.label || '';
-    const dDay = getDdayLabel(perf);
+    const dDay = useDdayLabel(perf);
     const [isCopied, setIsCopied] = useState(false);
     // Variant styles
     const outerVariantStyle = useMemo(() => variant === 'emerald'

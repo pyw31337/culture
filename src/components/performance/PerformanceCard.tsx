@@ -6,7 +6,7 @@ import BuildingStadium from '../BuildingStadium';
 import { GENRES, GENRE_STYLES } from '@/lib/constants';
 import { extractFirstPrice, cleanTitle, formatUnifiedDate } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
-import { getDdayLabel } from '@/lib/dday';
+import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
@@ -85,7 +85,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
         }
     };
 
-    const dDay = getDdayLabel(perf);
+    const dDay = useDdayLabel(perf);
     const isMovie = perf.genre === 'movie';
     const formattedDate = formatUnifiedDate(perf.date);
     const shouldShowDateChip = Boolean(formattedDate && formattedDate !== dDay);
