@@ -2,7 +2,7 @@
 
 import { Suspense, useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { DiscoveryContextId, Performance } from '@/types';
-import { MapPin, Bell, Sun, Moon, Loader2, Sparkles } from 'lucide-react';
+import { MapPin, Bell, Sun, Moon, Loader2 } from 'lucide-react';
 import { clsx } from 'clsx';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -93,7 +93,6 @@ export default function PerformanceList({
 
     // --- View State ---
     const [viewMode, setViewMode] = useState<string>('grid');
-    const [savedScrollPosition, setSavedScrollPosition] = useState(0);
     const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
 
     const [activeBottomMenu, setActiveBottomMenu] = useState<BottomMenuType>(null);
@@ -448,7 +447,18 @@ export default function PerformanceList({
         if (priceParam && PRICE_FILTERS.some(p => p.id === priceParam)) {
             setSelectedPriceTier(priceParam as PriceFilterId);
         }
-    }, [setSelectedDateFilter, setSelectedPriceTier]);
+        // 마이페이지에서 넘어오는 '좋아요만 보기'
+        if (sp.get('view') === 'likes') setViewMode('likes-perf');
+        // 하단 메뉴에서 넘어오는 시트 열기 (?sheet=location|category) — 연 뒤에는 주소에서 지운다
+        const sheetParam = sp.get('sheet');
+        if (sheetParam) {
+            setActiveBottomMenu(sheetParam === 'category' ? 'category' : 'location');
+            const clean = new URLSearchParams(sp.toString());
+            clean.delete('sheet');
+            const qs = clean.toString();
+            router.replace(qs ? `/?${qs}` : '/');
+        }
+    }, [setSelectedDateFilter, setSelectedPriceTier, router]);
 
     const copyItemShareUrl = useCallback(async (id: string) => {
         const url = `${window.location.origin}${process.env.NEXT_PUBLIC_BASE_PATH || ''}/p/${id}/`;
@@ -572,17 +582,6 @@ export default function PerformanceList({
         setSelectedPriceTier(next);
         syncSearchToUrl(searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter, next);
     }, [setSelectedPriceTier, syncSearchToUrl, searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter]);
-
-    const handleLikePerfClick = useCallback(() => {
-        if (viewMode === 'likes-perf') {
-            setViewMode('grid');
-            setTimeout(() => window.scrollTo({ top: savedScrollPosition, behavior: 'auto' }), 10);
-        } else {
-            setSavedScrollPosition(window.scrollY);
-            setViewMode('likes-perf');
-            setTimeout(() => window.scrollTo({ top: 0, behavior: 'auto' }), 10);
-        }
-    }, [viewMode, setViewMode, savedScrollPosition, setSavedScrollPosition]);
 
     // --- Effects (Lifecycle & Logic) ---
 
@@ -751,18 +750,15 @@ export default function PerformanceList({
                     </Link>
 
                     <div className="flex items-center gap-1">
-                        <Link
-                            href="/taste"
-                            className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-purple-300 light:hover:text-purple-600"
-                            aria-label="내 취향 — 좋아요로 만든 취향 분석과 맞춤 추천"
-                            title="내 취향"
+                        <button
+                            onClick={toggleTheme}
+                            className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black"
+                            aria-label={theme === 'dark' ? '라이트 모드로 보기' : '다크 모드로 보기'}
+                            title={theme === 'dark' ? '라이트 모드로 보기' : '다크 모드로 보기'}
                         >
-                            <Sparkles size={24} />
-                        </Link>
-                        <button onClick={toggleTheme} className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black">
                             {theme === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
                         </button>
-                        <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative", isAlarmOpen ? "text-purple-300" : "text-gray-400")}>
+                        <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림">
                             <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
                             {savedKeywords.length > 0 && (
                                 <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
@@ -770,16 +766,9 @@ export default function PerformanceList({
                                 </span>
                             )}
                         </button>
-                        {/* 렛츠 통합 계정·활동 — 마이페이지(활동·알림 설정·테마·글자 크기) */}
-                        <button
-                            type="button"
-                            className="lauth-btn"
-                            data-lauth="panel"
-                            aria-haspopup="dialog"
-                            title="마이페이지 — 내 활동·알림·설정"
-                        >
-                            <span className="lauth-bn">마이페이지</span>
-                        </button>
+                        {/* 렛츠 통합 계정 슬롯 — 자동 주입되는 검색·로그인 버튼을 막고 화면에는 보이지 않게 둔다.
+                            로그인과 계정 활동은 마이페이지(/mypage)에서 연다. */}
+                        <div className="ct-lets-slot" data-lets-account="" aria-hidden="true" />
                     </div>
                 </div>
             </header>
@@ -983,7 +972,7 @@ export default function PerformanceList({
             </main>
 
             {/* 4. Navigation & Modals */}
-            <BottomNav activeMenu={activeBottomMenu} currentViewMode={viewMode} onMenuClick={setActiveBottomMenu} onLikePerfClick={handleLikePerfClick} onMapClick={handleOpenMap} onCalendarClick={handleOpenCalendar} likeCount={likedIds.length} venueCount={favoriteVenues.length} selectedGenre={selectedGenre} searchMode={searchMode} />
+            <BottomNav activeMenu={activeBottomMenu} currentViewMode={viewMode} onMenuClick={setActiveBottomMenu} onMapClick={handleOpenMap} onCalendarClick={handleOpenCalendar} likeCount={likedIds.length} venueCount={favoriteVenues.length} selectedGenre={selectedGenre} searchMode={searchMode} />
 
             <BottomNavSheet activeMenu={activeBottomMenu} onClose={() => setActiveBottomMenu(null)} viewMode={viewMode} onViewModeChange={setViewMode} selectedGenre={selectedGenre} availableGenres={genreNavigationItems} onGenreSelect={handleGenreSelect} selectedRegion={selectedRegion} onRegionSelect={setSelectedRegion} selectedDistrict={selectedDistrict} onDistrictSelect={setSelectedDistrict} selectedVenue={selectedVenue} venues={venues} onVenueSelect={(v) => {
                 setSelectedVenue(v);

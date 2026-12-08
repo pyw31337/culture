@@ -1,10 +1,12 @@
 'use client';
 
 import React from 'react';
-import { Layout, LayoutGrid, LayoutList, MapPin, Heart, Star, Search, Map as MapIcon, CalendarDays } from 'lucide-react';
+import { usePathname, useRouter } from 'next/navigation';
+import { MapPin, Search, Map as MapIcon, CalendarDays, User } from 'lucide-react';
 import { clsx } from 'clsx';
 import { GENRES } from '@/lib/constants';
 import { getGenreIcon, CloverIcon } from '@/components/GenreIcons';
+import { useLetsAccount } from '@/hooks/useLetsAccount';
 
 export type BottomMenuType = 'view' | 'category' | 'location' | 'venue-detail' | null;
 
@@ -12,7 +14,6 @@ interface BottomNavProps {
     activeMenu: BottomMenuType;
     currentViewMode: string;
     onMenuClick: (menu: BottomMenuType) => void;
-    onLikePerfClick: () => void;
     onMapClick: () => void;
     onCalendarClick: () => void;
     likeCount?: number;
@@ -20,8 +21,6 @@ interface BottomNavProps {
     selectedGenre?: string;
     searchMode?: 'keyword' | 'location';
 }
-
-
 
 export const ListDetailsIcon = ({ className, size = 24 }: { className?: string; size?: number }) => (
     <svg
@@ -46,13 +45,30 @@ export const ListDetailsIcon = ({ className, size = 24 }: { className?: string; 
     </svg>
 );
 
-export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, onLikePerfClick, onMapClick, onCalendarClick, likeCount = 0, venueCount = 0, selectedGenre = 'all', searchMode = 'keyword' }: BottomNavProps) {
-    // Determine Category Label
+/**
+ * 하단 메뉴 5탭 — 지도보기 · 달력보기 · 검색 · 카테고리 · 마이페이지
+ * 검색은 가운데 떠 있는 버튼(위치·검색 시트), 마이페이지는 로그인 전 '로그인'으로 표시된다.
+ */
+export default function BottomNav({
+    activeMenu,
+    currentViewMode,
+    onMenuClick,
+    onMapClick,
+    onCalendarClick,
+    likeCount = 0,
+    selectedGenre = 'all',
+    searchMode = 'keyword',
+}: BottomNavProps) {
+    const router = useRouter();
+    const pathname = usePathname();
+    const { loggedIn } = useLetsAccount();
+
+    const isMyPage = pathname.startsWith('/mypage');
+
     const categoryLabel = (selectedGenre && selectedGenre !== 'all')
         ? (GENRES.find(g => g.id === selectedGenre)?.label || '카테고리')
         : '카테고리';
 
-    // Determine Category Icon
     const CategoryIcon = (selectedGenre && selectedGenre !== 'all')
         ? ({ className }: { className?: string }) => (
             <span className={clsx(className, "flex items-center justify-center")}>
@@ -61,24 +77,7 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
         )
         : CloverIcon;
 
-    // Left side items
     const leftItems = [
-        {
-            id: 'likes-perf',
-            label: '좋아요',
-            icon: Heart,
-            action: () => {
-                onMenuClick(null);
-                onLikePerfClick();
-            },
-            isActive: currentViewMode === 'likes-perf',
-            badgeCount: likeCount
-        },
-        { id: 'category', label: categoryLabel, icon: CategoryIcon, action: () => onMenuClick(activeMenu === 'category' ? null : 'category') },
-    ];
-
-    // Right side items with badge counts
-    const rightItems = [
         {
             id: 'map',
             label: '지도보기',
@@ -96,11 +95,27 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
                 onMenuClick(null);
                 onCalendarClick();
             },
-            isActive: currentViewMode === 'calendar'
+            isActive: currentViewMode === 'calendar',
         },
     ];
 
-    // Navigation Item Type
+    const rightItems = [
+        {
+            id: 'category',
+            label: categoryLabel,
+            icon: CategoryIcon,
+            action: () => onMenuClick(activeMenu === 'category' ? null : 'category'),
+        },
+        {
+            id: 'mypage',
+            label: loggedIn ? '마이페이지' : '로그인',
+            icon: User,
+            action: () => router.push('/mypage'),
+            isActive: isMyPage,
+            badgeCount: likeCount,
+        },
+    ];
+
     interface NavItem {
         id: string;
         label: string;
@@ -110,6 +125,12 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
         badgeCount?: number;
     }
 
+    const activeTone = (id: string) => (
+        id === 'mypage' ? "text-pink-500 light:text-pink-600"
+            : searchMode === 'location' ? "text-emerald-400 light:text-emerald-600"
+                : "text-purple-400 light:text-purple-600"
+    );
+
     const renderNavItem = (item: NavItem) => {
         const isActive = item.isActive || activeMenu === item.id;
         const Icon = item.icon;
@@ -118,31 +139,19 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
             <button
                 key={item.id}
                 onClick={item.action}
+                aria-current={isActive ? 'page' : undefined}
                 className={clsx(
                     "flex flex-col items-center justify-center gap-1 flex-1 h-full transition-colors duration-150 relative group",
                     isActive
-                        ? (item.id === 'likes-perf'
-                            ? "text-pink-500 light:text-pink-600"
-                            : (item.id === 'likes-venue'
-                                ? "text-emerald-500 light:text-emerald-600"
-                                : (searchMode === 'location'
-                                    ? "text-emerald-400 light:text-emerald-600"
-                                    : "text-purple-400 light:text-purple-600")))
+                        ? activeTone(item.id)
                         : "text-gray-400 hover:text-gray-200 light:text-gray-600 light:hover:text-black"
-                )
-                }
+                )}
             >
                 <div className="relative">
                     <Icon
-                        className={clsx(
-                            "w-5 h-5 transition-colors duration-150",
-                            isActive && (item.id === 'likes-perf'
-                                ? "" // Keep active state color-only for scroll performance.
-                                : "")
-                        )}
+                        className="w-5 h-5 transition-colors duration-150"
                         strokeWidth={isActive ? 2.5 : 2}
                     />
-                    {/* Badge Count */}
                     {item.badgeCount !== undefined && item.badgeCount > 0 && (
                         <span className="absolute -top-2 -right-2.5 inline-flex min-h-[18px] min-w-[18px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-1 text-[10px] font-extrabold leading-none tabular-nums text-white shadow-lg shadow-pink-500/30 border border-white/20">
                             {item.badgeCount > 99 ? '99+' : item.badgeCount}
@@ -152,65 +161,51 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
                 <span className="text-[10px] font-semibold tracking-tight">
                     {item.label}
                 </span>
-            </button >
+            </button>
         );
     };
 
-
     return (
         <nav className="fixed bottom-0 left-0 right-0 z-[5000] pb-safe">
-            {/* Main bar container with notch */}
             <div className="relative max-w-7xl mx-auto px-2">
-
-                {/* Center floating button with rotating gradient border */}
+                {/* 가운데 떠 있는 검색 버튼 — 위치·검색 시트를 연다 */}
                 <div className="absolute left-1/2 -translate-x-1/2 -top-6 z-10">
-                    {/* Outer gradient border wrapper - rotating conic gradient */}
                     <button
                         onClick={() => onMenuClick(activeMenu === 'location' ? null : 'location')}
+                        aria-label="검색"
                         className={clsx(
                             "w-[68px] h-[68px] rounded-full flex items-center justify-center transition-colors duration-150 shadow-lg",
                             searchMode === 'location'
                                 ? "bg-gradient-to-br from-[#55df99] to-[#0090f5]"
                                 : "bg-gradient-to-br from-[#a78bfa] via-[#c084fc] to-[#f472b6]",
                             "active:scale-95",
-                            "bg-white light:bg-white", // Floating button bg
+                            "bg-white light:bg-white",
                             activeMenu === 'location' && "ring-4 ring-white/20"
                         )}
                     >
                         {searchMode === 'location' ? (
-                            <MapPin
-                                className="w-7 h-7 text-white"
-                                strokeWidth={2.5}
-                            />
+                            <MapPin className="w-7 h-7 text-white" strokeWidth={2.5} />
                         ) : (
-                            <Search
-                                className="w-7 h-7 text-white"
-                                strokeWidth={2.5}
-                            />
+                            <Search className="w-7 h-7 text-white" strokeWidth={2.5} />
                         )}
                     </button>
                 </div>
 
-                {/* Bottom bar - Clean Glassy Look */}
+                {/* 하단 바 */}
                 <div className={clsx(
                     "relative rounded-t-3xl overflow-hidden transition-colors duration-150",
                     searchMode === 'location'
                         ? "bg-[#061712]/96 light:bg-white/95 border-t border-emerald-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
                         : "bg-[#12071f]/96 light:bg-white/95 border-t border-purple-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
                 )}>
-                    {/* SVG Notch Mask REMOVED */}
-
-                    {/* Navigation Items Container */}
                     <div className="h-16 flex items-center">
-                        {/* Left Side */}
                         <div className="flex-1 flex items-center justify-evenly h-full">
                             {leftItems.map(renderNavItem)}
                         </div>
 
-                        {/* Center Spacer for the floating button */}
+                        {/* 가운데 검색 버튼 자리 */}
                         <div className="w-20" />
 
-                        {/* Right Side */}
                         <div className="flex-1 flex items-center justify-evenly h-full">
                             {rightItems.map(renderNavItem)}
                         </div>

@@ -30,7 +30,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#0a0a0a",
+  themeColor: "#ffffff",
 };
 
 export const metadata: Metadata = {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   manifest: '/culture/manifest.json',
   appleWebApp: {
     capable: true,
-    statusBarStyle: 'black-translucent',
+    statusBarStyle: 'default',
     title: 'Culture Flow',
   },
   formatDetection: {
@@ -102,10 +102,13 @@ export default function RootLayout({
               (function() {
                 try {
                   var localTheme = localStorage.getItem('theme');
-                  // 기본 테마는 어두움(useUserPreferences 기본값과 동일). 'light'를 고른 사용자만 밝게.
-                  // 첫 페인트 전에 적용해 404·상세처럼 설정 훅을 마운트하지 않는 화면도 같은 테마로 보이게 한다.
-                  if (localTheme !== 'light') {
+                  // 컬처플로우의 기본 테마는 라이트(useUserPreferences 기본값과 동일).
+                  // 'dark'를 직접 고른 경우에만 어둡게 — 첫 페인트 전에 적용해
+                  // 404·상세처럼 설정 훅을 마운트하지 않는 화면도 같은 테마로 보이게 한다.
+                  if (localTheme === 'dark') {
                     document.documentElement.classList.add('dark');
+                  } else {
+                    document.documentElement.classList.remove('dark');
                   }
                 } catch (e) {}
               })();
