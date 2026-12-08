@@ -702,9 +702,8 @@ html.lauth-lock nav { z-index: 120 !important; }
 .dark .myp-venue .vmeta { color: #a1a1aa; }
 .myp-venue .vmore { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; min-height: 28px; padding: 0 12px; border-radius: 999px; border: 1px solid rgba(16,16,20,.14); font-size: 12px; font-weight: 800; }
 .dark .myp-venue .vmore { border-color: rgba(255,255,255,.18); }
-.myp-strip { display: flex; gap: 12px; overflow-x: auto; margin-top: 14px; padding-bottom: 6px; scrollbar-width: none; }
-.myp-strip::-webkit-scrollbar { display: none; }
-.myp-strip .item { flex: 0 0 116px; width: 116px; }
+.myp-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 16px 12px; margin-top: 14px; }
+.myp-strip .item { width: auto; }
 .myp-empty { margin-top: 16px; font-size: 13px; color: #61616b; }
 .dark .myp-empty { color: #a1a1aa; }
 
