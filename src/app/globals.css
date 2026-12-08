@@ -685,3 +685,22 @@ body {
   .ctv .name { font-size:15px; }
 }
 
+/* ============================================================================
+   LDS §17 — 배지·칩·태그 정렬 (2026-12-08 · 전 서비스 공통 디자인 규칙)
+   테두리 안에서 글자는 가로·세로 정중앙. 상하 여백은 상하 같은 값, 좌우는 좌우 같은 값.
+   · inline-flex + items-center + justify-center + line-height:1
+   · 고정 높이는 height 대신 min-height · 칩 사이 간격은 컨테이너 gap · 금지: items-baseline
+   새 배지는 아래 .lds-badge / .lds-chip 을 쓰거나 같은 값을 유틸리티로 맞춘다.
+   ========================================================================== */
+.lds-badge,
+.lds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  box-sizing: border-box;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.lds-chip { padding: 0.25rem 0.625rem; min-height: 28px; }
+.lds-badge { padding: 0.1875rem 0.5rem; min-height: 20px; }
