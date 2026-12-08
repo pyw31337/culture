@@ -106,6 +106,14 @@ export default function TasteView() {
 
   const auth = useCallback((): LetsAuth | null => (window as unknown as { LetsAuth?: LetsAuth }).LetsAuth || null, []);
 
+  // 사이트와 같은 테마로 (홈은 저장값이 없으면 어두운 테마를 쓴다)
+  useEffect(() => {
+    try {
+      const stored = localStorage.getItem('theme');
+      document.documentElement.classList.toggle('dark', stored !== 'light');
+    } catch { /* 무시 */ }
+  }, []);
+
   // 1) 색인과 좋아요(이 기기 + 렛츠 계정)를 읽는다
   useEffect(() => {
     let alive = true;
