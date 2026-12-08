@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261207T055900Z",
-  "observed_at": "2026-12-07T05:59:00.439379+00:00",
+  "run_id": "culture-20261208T060651Z",
+  "observed_at": "2026-12-08T06:06:51.536114+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar+analysis",
   "stages": {
@@ -41,7 +41,7 @@
     "decline": 0,
     "previous_records": 8405,
     "undated": 3720,
-    "ending_within_7d": 873,
+    "ending_within_7d": 901,
     "duplicate_title_venue": 228,
     "quality_warnings": 296,
     "analysis_issues": 7
@@ -51,7 +51,7 @@
   },
   "analysis": {
     "schema": "lets_culture_analysis_v1",
-    "generated_at": "2026-12-07T05:59:00.562281+00:00",
+    "generated_at": "2026-12-08T06:06:51.655591+00:00",
     "metrics_count": 4,
     "quality": {
       "issue_count": 7,
@@ -60,8 +60,8 @@
           "severity": "low",
           "key": "past",
           "title": "종료일이 지난 일정이 게시되고 있어요",
-          "detail": "25건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-          "count": 25
+          "detail": "43건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+          "count": 43
         },
         {
           "severity": "medium",
@@ -95,7 +95,7 @@
           "severity": "medium",
           "key": "health-stale",
           "title": "수집기 상태 리포트가 오래됐어요",
-          "detail": "마지막 생성 103일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
+          "detail": "마지막 생성 104일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
           "count": null
         },
         {
@@ -112,10 +112,10 @@
         "records": 8405,
         "dated": 4685,
         "undated": 3720,
-        "ending_today": 18,
-        "ending_within_7d": 873,
-        "ending_within_30d": 3361,
-        "past_but_published": 25,
+        "ending_today": 61,
+        "ending_within_7d": 901,
+        "ending_within_30d": 3350,
+        "past_but_published": 43,
         "open_run": 76,
         "by_genre": [
           {
