@@ -147,14 +147,21 @@ export default function HeroSection({
         };
     }, [isDropdownOpen, activeSearchSource, setIsDropdownOpen]);
 
+    // 정적 빌드 시점과 클라이언트의 '지금'이 달라 문구가 어긋나면 하이드레이션 오류가 난다.
+    // 첫 렌더(SSR 포함)는 고정된 시각 값으로 그려 서버 HTML과 같게 맞추고, 마운트 뒤 실제 시각을 쓴다.
+    const [timeReady, setTimeReady] = useState(false);
+    useEffect(() => {
+        setTimeReady(true);
+    }, []);
+
     // Logic for determining the current template to display
     const currentTemplate = useMemo(() => {
         const now = new Date();
-        const minuteSeed = now.getMinutes();
+        const minuteSeed = timeReady ? now.getMinutes() : 0;
         const rotationSeed = minuteSeed + localHeroCycle;
-        const hour = now.getHours();
-        const day = now.getDay();
-        const month = now.getMonth() + 1;
+        const hour = timeReady ? now.getHours() : 12;
+        const day = timeReady ? now.getDay() : 1;
+        const month = timeReady ? now.getMonth() + 1 : 1;
 
         const isWeekend = day === 0 || day === 6;
         const isFriday = day === 5;
@@ -300,7 +307,7 @@ export default function HeroSection({
         } else {
             return heroText;
         }
-    }, [viewMode, selectedGenre, searchText, searchMode, searchLocation, activeLocation, selectedRegion, selectedDistrict, selectedVenue, heroText, localHeroCycle]);
+    }, [viewMode, selectedGenre, searchText, searchMode, searchLocation, activeLocation, selectedRegion, selectedDistrict, selectedVenue, heroText, localHeroCycle, timeReady]);
 
 
     // Close filter panel when clicking outside
