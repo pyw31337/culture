@@ -80,7 +80,13 @@ function ImageWithFallbackInner({
         imageRef.current = node;
         if (node?.complete && node.naturalWidth > 0) {
             markImageSourceLoaded(imgSrc);
-            setIsLoaded((current) => current ? current : true);
+            // 하이드레이션 커밋( ref 콜백 ) 도중에 상태를 바꾸면 서버 HTML(플레이스홀더)과
+            // 첫 클라이언트 트리가 달라져 React #418 이 난다. 다음 프레임으로 미룬다.
+            if (typeof requestAnimationFrame === 'function') {
+                requestAnimationFrame(() => setIsLoaded((current) => current ? current : true));
+            } else {
+                setIsLoaded((current) => current ? current : true);
+            }
         }
     }, [imgSrc]);
 
