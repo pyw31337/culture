@@ -140,14 +140,14 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                         performance={perf}
                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
                         logoClassName="w-[35%] max-w-[64px] aspect-square object-contain drop-shadow-md"
-                        vsClassName="text-white/90 font-black text-[10px] sm:text-sm italic bg-black/50 px-1.5 py-0.5 rounded border border-white/10"
+                        vsClassName="inline-flex min-h-[18px] items-center justify-center rounded border border-white/10 bg-black/50 px-1.5 py-0.5 text-[10px] font-black italic leading-none tabular-nums text-white/90 sm:text-sm"
                         showBackgroundIcon
                         backgroundIconSize={90}
                         backgroundIconClassName="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.12] text-white pointer-events-none z-[-1]"
                     />
 
                     {distLabel && (
-                        <div className="absolute bottom-1 right-1 bg-black/80 text-green-400 text-[10px] font-extrabold px-1.5 py-0.5 rounded border border-green-500/30 z-[60]">
+                        <div className="absolute bottom-1 right-1 z-[60] inline-flex min-h-[18px] items-center justify-center rounded border border-green-500/30 bg-black/80 px-1.5 py-0.5 text-[10px] font-extrabold leading-none tabular-nums text-green-400">
                             {distLabel}
                         </div>
                     )}
@@ -190,14 +190,14 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     <div className="flex flex-col gap-1">
                         <div className="flex flex-wrap gap-2 mb-1 items-center">
                             <span className={clsx(
-                                "px-2 py-0.5 rounded text-[10px] sm:text-xs font-extrabold border whitespace-nowrap",
+                                "inline-flex min-h-[20px] items-center justify-center rounded border px-2 py-0.5 text-[10px] font-extrabold leading-none whitespace-nowrap sm:text-xs",
                                 genreStyle.twBg ? `${genreStyle.twBg} text-white border-white/10` : 'bg-gray-800 text-gray-400 border-gray-700'
                             )}>
                                 {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                             </span>
 
                             {dDay && (
-                                <span className="px-2 py-0.5 rounded-full text-[10px] sm:text-xs font-black border border-white/20 bg-white/5 text-white light:border-slate-300 light:bg-slate-100 light:text-slate-700">
+                                <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/5 px-2 py-0.5 text-[10px] font-black leading-none tabular-nums text-white light:border-slate-300 light:bg-slate-100 light:text-slate-700 sm:text-xs">
                                     {dDay}
                                 </span>
                             )}
@@ -235,7 +235,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                         <img src={perf.gradeIcon} alt="Grade" className="h-[18px] w-auto object-contain" />
                                     ) : (
                                         <>
-                                            <span className="text-cyan-400 font-extrabold border border-cyan-400/30 px-1 rounded text-[10px]">등급</span>
+                                            <span className="inline-flex min-h-[18px] items-center justify-center rounded border border-cyan-400/30 px-1 text-[10px] font-extrabold leading-none text-cyan-400">등급</span>
                                             {perf.grade || (typeof perf.venue === 'string' && perf.venue.split('|').find((s: string) => s.includes('관람'))?.trim()) || perf.venue}
                                         </>
                                     )}

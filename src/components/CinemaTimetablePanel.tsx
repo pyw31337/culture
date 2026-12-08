@@ -29,7 +29,7 @@ function FallbackLinks({ target }: { target: CinemaRelayTarget }) {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 rounded-md bg-indigo-600 px-2 py-1 text-[10px] font-bold text-white transition-colors hover:bg-indigo-700"
+                    className="inline-flex min-h-[22px] items-center justify-center gap-1 rounded-md bg-indigo-600 px-2 py-1 text-[10px] font-bold leading-none text-white transition-colors hover:bg-indigo-700"
                 >
                     {link.label} <ExternalLink size={10} />
                 </a>
@@ -82,7 +82,7 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
                                 setDayOffset(option.offset);
                             }}
                             className={clsx(
-                                'rounded-md px-2 py-0.5 text-[10px] font-bold transition-colors',
+                                'inline-flex min-h-[20px] items-center justify-center rounded-md px-2 py-0.5 text-[10px] font-bold leading-none tabular-nums transition-colors',
                                 dayOffset === option.offset
                                     ? 'bg-indigo-600 text-white'
                                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300',

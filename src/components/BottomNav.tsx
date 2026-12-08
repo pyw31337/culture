@@ -144,7 +144,7 @@ export default function BottomNav({ activeMenu, currentViewMode, onMenuClick, on
                     />
                     {/* Badge Count */}
                     {item.badgeCount !== undefined && item.badgeCount > 0 && (
-                        <span className="absolute -top-2 -right-2.5 min-w-[18px] h-[18px] px-1 bg-gradient-to-r from-pink-500 to-rose-500 text-white text-[10px] font-extrabold rounded-full flex items-center justify-center shadow-lg shadow-pink-500/30 border border-white/20">
+                        <span className="absolute -top-2 -right-2.5 inline-flex min-h-[18px] min-w-[18px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-1 text-[10px] font-extrabold leading-none tabular-nums text-white shadow-lg shadow-pink-500/30 border border-white/20">
                             {item.badgeCount > 99 ? '99+' : item.badgeCount}
                         </span>
                     )}

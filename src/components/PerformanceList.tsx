@@ -765,7 +765,7 @@ export default function PerformanceList({
                         <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative", isAlarmOpen ? "text-purple-300" : "text-gray-400")}>
                             <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
                             {savedKeywords.length > 0 && (
-                                <span className="absolute top-1 right-1 min-w-[16px] h-[16px] px-1 bg-gradient-to-r from-purple-500 to-indigo-500 text-white text-[9px] font-extrabold rounded-full flex items-center justify-center shadow-md border border-white/20">
+                                <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
                                     {savedKeywords.length}
                                 </span>
                             )}

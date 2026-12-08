@@ -551,7 +551,7 @@ export default function CalendarView({
                             <button
                                 type="button"
                                 onClick={() => setIsRegionPanelOpen((value) => !value)}
-                                className="flex h-9 max-w-[42vw] items-center gap-2 rounded-full border border-gray-200 bg-gray-100 px-3 text-[11px] font-black text-gray-700 transition hover:bg-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+                                className="flex min-h-9 max-w-[42vw] items-center justify-center gap-2 rounded-full border border-gray-200 bg-gray-100 px-3 text-[11px] font-black leading-none text-gray-700 transition hover:bg-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
                                 title="지역설정"
                             >
                                 <MapPin className="h-3.5 w-3.5 text-emerald-500" />
@@ -621,7 +621,7 @@ export default function CalendarView({
                                         setLocalGenre(genre.id);
                                     }}
                                     className={clsx(
-                                        "px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 border shadow-sm flex items-center gap-1.5",
+                                        "inline-flex min-h-[36px] items-center justify-center gap-1.5 rounded-full border px-4 py-2 text-xs font-bold leading-none whitespace-nowrap shadow-sm transition-all duration-200",
                                         isSelected
                                             ? "bg-gray-900 dark:bg-white text-white dark:text-gray-900 border-gray-900 dark:border-white shadow-lg scale-105"
                                             : "bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800",
@@ -793,7 +793,7 @@ export default function CalendarView({
                                             {format(day, 'd')}
                                         </span>
                                         <span className={clsx(
-                                            "text-[10px] font-black mt-2 px-2 py-0.5 rounded-full border shadow-sm",
+                                            "mt-2 inline-flex min-h-[18px] items-center justify-center rounded-full border px-2 py-0.5 text-[10px] font-black leading-none tabular-nums shadow-sm",
                                             dayEvents.length > 0 ? "bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700" : "text-gray-400 border-transparent opacity-40 text-[9px]"
                                         )}>
                                             {dayEvents.length}

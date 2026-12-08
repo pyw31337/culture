@@ -133,7 +133,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                 {/* Header */}
                                 <div className="flex justify-between items-start mb-6">
                                     <div>
-                                        <span className="inline-block px-2 py-1 rounded-md bg-white/10 text-white/70 text-xs font-black mb-3 border border-white/5">
+                                        <span className="mb-3 inline-flex min-h-[26px] items-center justify-center rounded-md border border-white/5 bg-white/10 px-2 py-1 text-xs font-black leading-none text-white/70">
                                             {performance.genre.toUpperCase()}
                                         </span>
                                         <h2 className="text-2xl md:text-3xl font-black text-white leading-tight mb-2 break-keep">

@@ -61,7 +61,7 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                             </span>
                             <span className="flex flex-wrap gap-1">
                                 {times.map((time) => (
-                                    <span key={time} className="rounded-md bg-white px-1.5 py-0.5 text-[12px] font-semibold text-gray-700 shadow-sm dark:bg-white/10 dark:text-gray-200">
+                                    <span key={time} className="inline-flex min-h-[20px] items-center justify-center rounded-md bg-white px-1.5 py-0.5 text-[12px] font-semibold leading-none tabular-nums text-gray-700 shadow-sm dark:bg-white/10 dark:text-gray-200">
                                         {time}
                                     </span>
                                 ))}

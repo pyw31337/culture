@@ -146,16 +146,16 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                 >
                                     {/* Category Badge */}
                                     <div className="absolute top-3 left-3 z-30 flex gap-1.5 pointer-events-none">
-                                        <div className="px-2 py-0.5 rounded-full bg-black/40  border border-white/20 text-white text-[10px] font-bold">
+                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[10px] font-bold leading-none text-white">
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.matchedKeyword && (
-                                            <div className="px-2 py-0.5 rounded-full bg-white/15  border border-white/20 text-white text-[10px] font-bold">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-[10px] font-bold leading-none text-white">
                                                 #{perf.matchedKeyword.replace(/^#/, '')}
                                             </div>
                                         )}
                                         {perf.category === '독점공연' && (
-                                            <div className="px-2 py-0.5 rounded-full bg-orange-500/80  border border-orange-400/30 text-white text-[10px] font-bold shadow-orange-500/20">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[10px] font-bold leading-none text-white shadow-orange-500/20">
                                                 단독
                                             </div>
                                         )}

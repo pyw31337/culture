@@ -196,7 +196,7 @@ export default function AdminAuthGuard({ children }: AdminAuthGuardProps) {
                         </span>
                         <div>
                             <span className="text-xs font-black tracking-wide text-white">Culture Flow Admin</span>
-                            <span className="ml-2 inline-flex items-center rounded-full bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold text-emerald-400 border border-emerald-500/30">
+                            <span className="ml-2 inline-flex min-h-[18px] items-center justify-center rounded-full border border-emerald-500/30 bg-emerald-500/15 px-2 py-0.5 text-[10px] font-bold leading-none text-emerald-400">
                                 인증됨
                             </span>
                         </div>

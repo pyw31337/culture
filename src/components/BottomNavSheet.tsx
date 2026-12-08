@@ -480,7 +480,7 @@ export default function BottomNavSheet({
                                                         <span className="text-sm font-bold text-gray-900 dark:text-gray-200 truncate">
                                                             {result.name}
                                                         </span>
-                                                        <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-gray-200 dark:bg-white/10 text-gray-600 dark:text-gray-400 whitespace-nowrap">
+                                                        <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-1.5 py-0.5 text-[10px] leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
                                                             {result.category || result.type}
                                                         </span>
                                                     </div>
@@ -548,7 +548,7 @@ export default function BottomNavSheet({
                                     <h3 className="text-xl font-bold text-white light:text-black flex items-center gap-2">
                                         <MapPin className="text-emerald-500 w-5 h-5" />
                                         {selectedVenue}
-                                        <span className="text-xs px-2 py-0.5 rounded-full bg-emerald-900/50 text-emerald-300 border border-emerald-800">
+                                        <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-emerald-800 bg-emerald-900/50 px-2 py-0.5 text-xs leading-none tabular-nums text-emerald-300">
                                             {venuePerformances.length}건
                                         </span>
                                     </h3>
