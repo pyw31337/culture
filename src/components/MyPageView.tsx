@@ -276,19 +276,27 @@ export default function MyPageView() {
                                         {loading ? (
                                             <p className="myp-empty">불러오는 중…</p>
                                         ) : perfs.length > 0 ? (
-                                            <div className="myp-strip">
-                                                {perfs.slice(0, 12).map((item) => (
-                                                    <div className="item" key={String(item[0])}>
-                                                        <Card
-                                                            item={item}
-                                                            index={index!}
-                                                            liked={likedIds.includes(String(item[0]))}
-                                                            onToggleLike={toggleLike}
-                                                            compact
-                                                        />
-                                                    </div>
-                                                ))}
-                                            </div>
+                                            <>
+                                                <div className="myp-strip">
+                                                    {perfs.slice(0, 6).map((item) => (
+                                                        <div className="item" key={String(item[0])}>
+                                                            <Card
+                                                                item={item}
+                                                                index={index!}
+                                                                liked={likedIds.includes(String(item[0]))}
+                                                                onToggleLike={toggleLike}
+                                                                compact
+                                                            />
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                                {perfs.length > 6 && (
+                                                    <p className="myp-empty">
+                                                        이 공연장 공연 {perfs.length}건 중 6건만 보여줍니다.{' '}
+                                                        <a className="myp-link" href={mapHref}>지도에서 전체 보기</a>
+                                                    </p>
+                                                )}
+                                            </>
                                         ) : (
                                             <p className="myp-empty">이 공연장에서 열리는 공연이 지금은 없습니다.</p>
                                         )}
