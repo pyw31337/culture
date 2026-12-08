@@ -195,8 +195,8 @@ export default function BottomNav({
                 <div className={clsx(
                     "relative rounded-t-3xl overflow-hidden transition-colors duration-150",
                     searchMode === 'location'
-                        ? "bg-[#061712]/96 light:bg-white/95 border-t border-emerald-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
-                        : "bg-[#12071f]/96 light:bg-white/95 border-t border-purple-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
+                        ? "bg-[#061712]/96 light:bg-white border-t border-emerald-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
+                        : "bg-[#12071f]/96 light:bg-white border-t border-purple-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
                 )}>
                     <div className="h-16 flex items-center">
                         <div className="flex-1 flex items-center justify-evenly h-full">
