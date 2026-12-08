@@ -856,7 +856,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 onClick={(event) => event.stopPropagation()}
-                                                className="inline-flex items-center gap-1 rounded-full border border-black/10 bg-white px-3 py-1.5 text-[12.5px] font-bold text-gray-700 transition-colors hover:bg-gray-100 dark:border-white/10 dark:bg-white/10 dark:text-gray-200 dark:hover:bg-white/15"
+                                                className="inline-flex min-h-[32px] items-center justify-center gap-1 rounded-full border border-black/10 bg-white px-3 py-1.5 text-[12.5px] font-bold leading-none text-gray-700 transition-colors hover:bg-gray-100 dark:border-white/10 dark:bg-white/10 dark:text-gray-200 dark:hover:bg-white/15"
                                                 title={`${link.name} 새창열기`}
                                             >
                                                 {link.name}

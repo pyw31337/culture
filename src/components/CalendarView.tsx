@@ -584,7 +584,7 @@ export default function CalendarView({
                                 key={v}
                                 onClick={() => setCalendarView(v)}
                                 className={clsx(
-                                    'px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-[10px] sm:text-xs font-bold transition-colors',
+                                    'inline-flex min-h-[28px] items-center justify-center rounded-lg px-2 py-1 text-[10px] font-bold leading-none transition-colors sm:px-3 sm:py-1.5 sm:text-xs',
                                     calendarView === v
                                         ? 'bg-blue-600 text-white'
                                         : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
