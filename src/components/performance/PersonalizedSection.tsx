@@ -172,7 +172,7 @@ export default function PersonalizedSection({
                                 />
 
                                 <div className="absolute top-3 left-3 right-3 z-20 flex items-center gap-1.5 overflow-hidden whitespace-nowrap">
-                                    <div className="inline-flex shrink-0 rounded-full bg-black/35 px-2 py-0.5 text-[9px] font-black text-white  border border-white/15">
+                                    <div className="inline-flex min-h-[18px] shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/35 px-2 py-0.5 text-[9px] font-black leading-none text-white">
                                         {GENRES.find((genre) => genre.id === performance.genre)?.label || performance.genre}
                                     </div>
                                 </div>

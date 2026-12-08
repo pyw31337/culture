@@ -118,7 +118,7 @@ export const ResultsHeader = ({
         <button
             type="button"
             onClick={onResetFilters}
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3.5 py-1.5 text-[11px] font-extrabold text-slate-700 shadow-sm transition hover:border-emerald-400 hover:text-emerald-700 dark:border-white/10 dark:bg-white/10 dark:text-slate-100 dark:hover:border-emerald-300/50"
+            className="inline-flex min-h-[30px] shrink-0 items-center justify-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3.5 py-1.5 leading-none text-[11px] font-extrabold text-slate-700 shadow-sm transition hover:border-emerald-400 hover:text-emerald-700 dark:border-white/10 dark:bg-white/10 dark:text-slate-100 dark:hover:border-emerald-300/50"
             title="지역, 검색어, 날짜, 가격, 상황 필터를 모두 초기화하고 전체 목록으로 돌아갑니다"
         >
             <RotateCcw className="h-3.5 w-3.5" />
@@ -129,7 +129,7 @@ export const ResultsHeader = ({
         <button
             type="button"
             onClick={onResetFilters}
-            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/60 bg-white/90 px-3.5 py-2 text-xs sm:text-sm font-extrabold text-emerald-700 shadow-sm transition-all whitespace-nowrap hover:border-emerald-500 hover:bg-emerald-50 dark:bg-slate-900/70 dark:text-emerald-100 dark:hover:bg-emerald-500/15"
+            className="inline-flex min-h-[34px] items-center justify-center gap-1.5 rounded-full border border-emerald-400/60 bg-white/90 px-3.5 py-2 leading-none text-xs sm:text-sm font-extrabold text-emerald-700 shadow-sm transition-all whitespace-nowrap hover:border-emerald-500 hover:bg-emerald-50 dark:bg-slate-900/70 dark:text-emerald-100 dark:hover:bg-emerald-500/15"
             title="위치 검색을 초기화합니다"
         >
             <RotateCcw className="h-3.5 w-3.5" />
@@ -138,7 +138,7 @@ export const ResultsHeader = ({
     ) : null;
     const locationControls = isLocationSearch ? (
         <div className="flex flex-wrap items-center justify-start gap-2 sm:justify-end">
-            <div className="inline-flex items-center rounded-full border border-emerald-500 bg-emerald-500 px-3.5 py-2 text-white shadow-sm transition-all hover:border-emerald-600 hover:bg-emerald-600 dark:border-emerald-400 dark:bg-emerald-400 dark:text-slate-950 dark:hover:bg-emerald-300">
+            <div className="inline-flex min-h-[34px] items-center justify-center rounded-full border border-emerald-500 bg-emerald-500 px-3.5 py-2 leading-none text-white shadow-sm transition-all hover:border-emerald-600 hover:bg-emerald-600 dark:border-emerald-400 dark:bg-emerald-400 dark:text-slate-950 dark:hover:bg-emerald-300">
                 <div className="relative flex items-center">
                     <select
                         value={radius}
@@ -198,7 +198,7 @@ export const ResultsHeader = ({
                                     )}
                                 </h2>
                                 {filterTitleLabel && (
-                                    <span className="max-w-full truncate rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-extrabold text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-200">
+                                    <span className="inline-flex max-w-full min-h-[22px] items-center justify-center truncate rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-extrabold leading-none text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-200">
                                         {filterTitleLabel}
                                     </span>
                                 )}

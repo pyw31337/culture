@@ -193,12 +193,12 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     performance={perf}
                                     className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
                                     logoClassName="w-[30%] max-w-[64px] aspect-square object-contain"
-                                    vsClassName="text-white/90 font-black text-[10px] italic bg-black/50 px-1.5 py-0.5 rounded-full border border-white/10"
+                                    vsClassName="inline-flex min-h-[18px] items-center justify-center rounded-full border border-white/10 bg-black/50 px-1.5 py-0.5 text-[10px] font-black italic leading-none tabular-nums text-white/90"
                                 />
 
                                 <div
                                     className={clsx(
-                                        "absolute top-2 left-2 text-xs font-extrabold px-2 py-1 rounded-full z-10 flex items-center gap-1 border",
+                                        "absolute top-2 left-2 z-10 inline-flex min-h-[24px] items-center justify-center gap-1 rounded-full border px-2 py-1 text-xs font-extrabold leading-none",
                                         variant === 'yellow'
                                             ? "bg-black/80 text-yellow-500 border-yellow-500/30"
                                             : variant === 'pink'
@@ -251,10 +251,10 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 )}
 
                                 <div className="mt-auto pt-2 border-t border-black/10 flex justify-between items-center text-black">
-                                    <span className="text-white text-[10px] font-extrabold bg-black px-2 py-0.5 rounded">
+                                    <span className="inline-flex min-h-[18px] items-center justify-center rounded bg-black px-2 py-0.5 text-[10px] font-extrabold leading-none text-white">
                                         {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                     </span>
-                                    {dDay && <span className="text-white text-[10px] font-black border border-white/30 px-2 rounded-full">{dDay}</span>}
+                                    {dDay && <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/30 px-2 text-[10px] font-black leading-none tabular-nums text-white">{dDay}</span>}
                                     {shouldShowDateChip && <span className="text-[12px] font-extrabold opacity-70">{formattedDate}</span>}
                                 </div>
                             </div>
@@ -287,11 +287,11 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 performance={perf}
                                 className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-4 items-center z-10 pointer-events-none"
                                 logoClassName="w-[35%] max-w-[96px] aspect-square object-contain"
-                                vsClassName="text-white/90 font-black text-xs sm:text-base md:text-xl italic bg-black/50 px-2 py-0.5 rounded-full border border-white/10"
+                                vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-black italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
                             />
 
                             {distLabel && (
-                                <div className="absolute top-2 left-2 z-40 bg-emerald-600 text-white border border-emerald-400/30 px-2 py-1 rounded-full text-[10px] font-black flex items-center gap-1">
+                                <div className="absolute top-2 left-2 z-40 flex min-h-[22px] items-center justify-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-600 px-2 py-1 text-[10px] font-black leading-none text-white">
                                     <MapPin className="w-3 h-3" />
                                     {distLabel}
                                 </div>
@@ -301,12 +301,12 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 <div className="relative z-30 w-full p-4 pb-4">
                                     <div className="flex flex-wrap gap-2 mb-1.5 items-center">
                                         <span className={clsx(
-                                            "px-3 py-1 rounded-full text-[10px] font-black border shadow-sm text-white",
+                                            "inline-flex min-h-[22px] items-center justify-center rounded-full border px-3 py-1 text-[10px] font-black leading-none shadow-sm text-white",
                                             GENRE_STYLES[perf.genre]?.twBg || (searchMode === 'location' ? 'bg-black/30 border-emerald-500/50 text-emerald-400' : 'bg-black/30 border-[#a78bfa]/50 text-[#a78bfa]')
                                         )}>
                                             {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                         </span>
-                                        {dDay && <span className="px-2 rounded-full text-[10px] font-black border border-white/30 text-white bg-transparent h-[24px] flex items-center">{dDay}</span>}
+                                        {dDay && <span className="inline-flex min-h-[24px] items-center justify-center rounded-full border border-white/30 bg-transparent px-2 text-[10px] font-black leading-none tabular-nums text-white">{dDay}</span>}
                                         {shouldShowDateChip && <span className="text-[11px] text-gray-300 font-semibold">{formattedDate}</span>}
                                     </div>
 

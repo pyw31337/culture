@@ -22,7 +22,7 @@ const FilterDropdown = ({ label, value, options, onChange, icon, color = "purple
         <div className="relative group">
             <button
                 className={clsx(
-                    "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold transition-all border",
+                    "flex min-h-[28px] items-center justify-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold leading-none transition-all",
                     value !== 'all'
                         ? `bg-${color}-500 text-white border-${color}-500 shadow-lg shadow-${color}-500/20`
                         : "bg-gray-800 text-gray-400 border-gray-700 hover:border-gray-500 hover:text-gray-200 light:bg-white light:text-gray-600 light:border-gray-200 light:shadow-sm"
@@ -104,7 +104,7 @@ export default function FilterBar({
                 {/* 1. Genre Filter */}
                 <div className="relative group shrink-0">
                     <button className={clsx(
-                        "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-all",
+                        "flex min-h-[28px] items-center justify-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold leading-none transition-all",
                         selectedGenre !== 'all'
                             ? "bg-purple-600 text-white border-purple-500 shadow-md shadow-purple-500/20"
                             : "bg-gray-800/80 text-gray-300 border-white/10 hover:bg-gray-700 light:bg-white light:text-gray-700 light:border-gray-200 light:shadow-sm"
@@ -138,7 +138,7 @@ export default function FilterBar({
                 {/* 2. Region Filter */}
                 <div className="relative group shrink-0">
                     <button className={clsx(
-                        "flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-all",
+                        "flex min-h-[28px] items-center justify-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold leading-none transition-all",
                         selectedRegion !== 'all'
                             ? "bg-emerald-600 text-white border-emerald-500 shadow-md shadow-emerald-500/20"
                             : "bg-gray-800/80 text-gray-300 border-white/10 hover:bg-gray-700 light:bg-white light:text-gray-700 light:border-gray-200 light:shadow-sm"

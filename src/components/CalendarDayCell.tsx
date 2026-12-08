@@ -29,7 +29,7 @@ const CalendarDayCell = memo(({ day, currentMonth, dayEvents, onSelectDay }: Cal
             )}
         >
             <span className={clsx(
-                "text-xs sm:text-sm font-extrabold flex items-center justify-center rounded-full mb-0.5 w-max px-1.5",
+                "mb-0.5 flex w-max items-center justify-center rounded-full px-1.5 text-xs font-extrabold leading-none tabular-nums sm:text-sm",
                 isToday ? "bg-blue-600 text-white" : "text-gray-900 dark:text-gray-400"
             )}>
                 {format(day, 'd')}

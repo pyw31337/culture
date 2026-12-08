@@ -302,7 +302,7 @@ export function LocationSelector({
                     <div className="flex items-center gap-2">
                         {!isRegionExpanded && (
                             <div className={clsx(
-                                "flex items-center gap-1.5 px-2 py-0.5 rounded-full border text-[11px] font-extrabold animate-in fade-in zoom-in-95 duration-300",
+                                "flex min-h-[20px] items-center justify-center gap-1.5 rounded-full border px-2 py-0.5 text-[11px] font-extrabold leading-none animate-in fade-in zoom-in-95 duration-300",
                                 isLoc
                                     ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-400"
                                     : "bg-purple-500/10 border-purple-500/20 text-purple-400"

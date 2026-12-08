@@ -905,7 +905,7 @@ export default function MapView({
                 }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-100%); margin-top: 12px;">
-                    <div class="bg-red-500 text-white px-2.5 py-1 rounded-lg text-xs font-extrabold shadow-md mb-1 whitespace-nowrap border border-red-400 font-sans">
+                    <div class="inline-flex min-h-[26px] items-center justify-center rounded-lg border border-red-400 bg-red-500 px-2.5 py-1 text-xs font-extrabold leading-none whitespace-nowrap text-white shadow-md">
                         ${mapSearchCenter.name || '검색 위치'}
                     </div>
                     <div class="w-4 h-4 bg-red-500 border-2 border-white rounded-full shadow-lg relative">
@@ -1199,7 +1199,7 @@ export default function MapView({
                 if (myLocationOverlayRef.current) { myLocationOverlayRef.current.setMap(null); }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-50%);">
-                    <div class="bg-blue-500 text-white px-2 py-0.5 rounded-lg text-[10px] font-extrabold shadow-md mb-1 whitespace-nowrap border border-blue-400 font-sans">내 위치</div>
+                    <div class="inline-flex min-h-[18px] items-center justify-center rounded-lg border border-blue-400 bg-blue-500 px-2 py-0.5 text-[10px] font-extrabold leading-none whitespace-nowrap text-white shadow-md">내 위치</div>
                     <div class="w-4 h-4 bg-blue-500 border-2 border-white rounded-full shadow-lg relative">
                         <div class="absolute inset-0 bg-blue-500 rounded-full animate-ping opacity-50"></div>
                     </div>
@@ -1624,7 +1624,7 @@ export default function MapView({
                                                 )}
                                                 <div className="flex-1 min-w-0">
                                                     <div className="flex items-center gap-1.5 mb-0.5">
-                                                        <span className={clsx("px-1 py-[1px] rounded-[3px] text-[9px] font-extrabold text-white leading-none", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
+                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-[9px] font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === p.genre)?.label}
                                                         </span>
                                                         <span className="text-[9px] text-gray-500">{p.date}</span>
@@ -1747,7 +1747,7 @@ export default function MapView({
                                             </button>
                                         </div>
                                         {distanceLabel && (
-                                            <div className={clsx("inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full text-[10px] w-fit font-bold mb-1",
+                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none tabular-nums",
                                                 isSelected ? "bg-white/20 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400")}>
                                                 {distanceLabel}
                                             </div>
@@ -1765,7 +1765,7 @@ export default function MapView({
                     )}
                     {processedData.isFallback && (
                         <div className="flex items-center justify-center pb-2 pointer-events-auto">
-                            <span className="text-xs text-amber-700 dark:text-amber-300 font-bold bg-amber-100/90 dark:bg-amber-900/90 backdrop-blur px-4 py-1.5 rounded-full shadow border border-amber-300 dark:border-amber-700">
+                            <span className="inline-flex min-h-[28px] items-center justify-center rounded-full border border-amber-300 bg-amber-100/90 px-4 py-1.5 text-xs font-bold leading-none text-amber-700 shadow backdrop-blur dark:border-amber-700 dark:bg-amber-900/90 dark:text-amber-300">
                                 💡 조건에 일치하는 결과가 없어 전체 공연장을 표시합니다.
                             </span>
                         </div>
