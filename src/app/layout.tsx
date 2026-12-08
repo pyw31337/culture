@@ -91,7 +91,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://wsrv.nl" crossOrigin="" />
         <link rel="dns-prefetch" href="//wsrv.nl" />
         {/* 렛츠 통합 계정·활동 SDK — 로그인·마이페이지·최근 본·좋아요·댓글·알림·다크모드 */}
-        <script src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=sso3" />
+        <script src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=search2" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${notoSansKr.variable} antialiased`}
