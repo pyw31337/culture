@@ -295,7 +295,7 @@ export default function TasteView() {
         ${why ? `<p class="why">${why}</p>` : ''}
       </div>
       <div class="acts">
-        <button type="button" class="heart${on ? ' on' : ''}" data-like="${esc(id)}" data-title="${esc(title)}" data-thumb="${esc(thumb)}" data-venue="${esc(venue)}" aria-pressed="${on}" aria-label="${esc(title)} 좋아요">${'♥'}</button>
+        <button type="button" class="heart${on ? ' on' : ''}" data-like="${esc(id)}" data-title="${esc(title)}" data-thumb="${esc(thumb)}" data-venue="${esc(venue)}" aria-pressed="${on}" aria-label="${esc(title)} 좋아요"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-9-9.2C1.7 7.5 4 4.5 7.2 4.5c2 0 3.5 1.1 4.8 2.8 1.3-1.7 2.8-2.8 4.8-2.8 3.2 0 5.5 3 4.2 6.3C19 15.6 12 20 12 20z"/></svg></button>
       </div>
     </article>`;
   };
