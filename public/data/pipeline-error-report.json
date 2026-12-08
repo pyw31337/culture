@@ -1,10 +1,22 @@
 {
-  "generatedAt": "2026-12-01T08:55:47.377Z",
-  "runId": "46606808806",
-  "commit": "0f3ac41b928f11adbc8fdfce125f048c67562646",
+  "generatedAt": "2026-12-08T06:26:16.797Z",
+  "runId": "47998727600",
+  "commit": "dc47eb2dfa2f2b3e28430cdc8bffdaa11975964f",
   "failures": [
     {
-      "source": "kopis",
+      "source": "umclass",
+      "kind": "access-or-structure",
+      "action": "retained-last-good-data",
+      "blocking": false
+    },
+    {
+      "source": "museum",
+      "kind": "timeout",
+      "action": "retained-last-good-data",
+      "blocking": false
+    },
+    {
+      "source": "mommom",
       "kind": "scraper-failure",
       "action": "retry-and-retain-on-failure",
       "blocking": false
@@ -12,24 +24,53 @@
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 0,
-    "changedFields": 0,
-    "details": []
+    "changedRecords": 4,
+    "changedFields": 4,
+    "details": [
+      {
+        "id": "perf_알버트_카노_스미트_피아노_리사이틀",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_말콤_토드_첫_내한공연",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_서리풀_고음악_시리즈_바로크_노엘",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      }
+    ]
   },
   "detailCoverage": [
     {
       "source": "kopis",
       "sample": 120,
-      "missingPrice": 1,
-      "missingAge": 1,
-      "missingRuntime": 3,
+      "missingPrice": 2,
+      "missingAge": 2,
+      "missingRuntime": 4,
       "policy": "warn-and-report-in-github-fallback"
     },
     {
       "source": "interpark",
       "sample": 120,
-      "missingPrice": 16,
-      "missingAge": 111,
+      "missingPrice": 13,
+      "missingAge": 108,
       "missingRuntime": 111,
       "policy": "warn-and-report"
     }
