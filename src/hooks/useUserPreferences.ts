@@ -8,7 +8,7 @@ export function useUserPreferences() {
     const [favoriteVenues, setFavoriteVenues] = useState<FavoriteVenuePreference[]>([]);
     const [savedKeywords, setSavedKeywords] = useState<string[]>([]);
     const [isStorageLoaded, setIsStorageLoaded] = useState(false);
-    const [theme, setTheme] = useState<'light' | 'dark'>('dark');
+    const [theme, setTheme] = useState<'light' | 'dark'>('light');
 
     // Initial Load
     useEffect(() => {
@@ -24,7 +24,8 @@ export function useUserPreferences() {
             : [];
         setFavoriteVenues(migratedFavoriteVenues);
 
-        const storedTheme = safeStorage.get<'light' | 'dark'>('theme', 'dark');
+        // 컬처플로우 기본은 라이트 — 'dark'를 고른 사용자만 어둡게
+        const storedTheme = safeStorage.get<'light' | 'dark'>('theme', 'light');
         setTheme(storedTheme);
         if (storedTheme === 'light') {
             document.documentElement.classList.remove('dark');

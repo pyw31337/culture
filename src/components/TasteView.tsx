@@ -40,7 +40,7 @@ const writeLikes = (ids: string[]) => {
   try { localStorage.setItem(LIKES_KEY, JSON.stringify(ids)); } catch { /* 저장 불가 */ }
 };
 
-export default function TasteView() {
+export default function TasteView({ embedded = false }: { embedded?: boolean } = {}) {
   const [idx, setIdx] = useState<Index | null>(null);
   const [likes, setLikes] = useState<string[]>([]);
   const [authReady, setAuthReady] = useState(false);
@@ -48,11 +48,11 @@ export default function TasteView() {
 
   const auth = useCallback((): LetsAuth | null => (window as unknown as { LetsAuth?: LetsAuth }).LetsAuth || null, []);
 
-  // 사이트와 같은 테마로 (홈은 저장값이 없으면 어두운 테마를 쓴다)
+  // 사이트와 같은 테마로 (홈은 저장값이 없으면 라이트 테마를 쓴다)
   useEffect(() => {
     try {
       const stored = localStorage.getItem('theme');
-      document.documentElement.classList.toggle('dark', stored !== 'light');
+      document.documentElement.classList.toggle('dark', stored === 'dark');
     } catch { /* 무시 */ }
   }, []);
 
@@ -312,20 +312,24 @@ export default function TasteView() {
     </>
   );
 
+  const Shell = (embedded ? 'section' : 'main') as 'section' | 'main';
+
   return (
-    <main className="ctv">
+    <Shell className={embedded ? 'ctv is-emb' : 'ctv'}>
       <div className="ctv-in" ref={boxRef}>
         <div className="top">
           <div>
             <p className="ey">My Taste</p>
-            <h1>내 취향</h1>
-            <p className="lead">좋아요(♥)를 누른 전시·공연·축제의 장르 · 지역 · 요금대 · 실내/야외 · 평일/주말 · 관람연령을
+            {embedded ? <h2 className="emb-h">내 취향 분석</h2> : <h1>내 취향</h1>}
+            {!embedded && (
+              <p className="lead">좋아요(♥)를 누른 전시·공연·축제의 장르 · 지역 · 요금대 · 실내/야외 · 평일/주말 · 관람연령을
               겹쳐 보여줍니다. 좋아하는 결이 쌓일수록 추천이 정확해집니다.</p>
+            )}
           </div>
           <span className="sum">{model ? <>좋아요 <b>{nLike}</b>개</> : '불러오는 중'}</span>
         </div>
         {body}
       </div>
-    </main>
+    </Shell>
   );
 }
