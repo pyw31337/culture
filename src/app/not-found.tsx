@@ -7,11 +7,6 @@ import { Home } from 'lucide-react';
 
 export default function NotFound() {
     useEffect(() => {
-        // 다른 화면과 같은 테마(기본 어두움)로 그린다. 이 화면은 환경설정 훅을 마운트하지 않아
-        // 흰 바탕에 흰 글씨가 되던 문제가 있었다.
-        const storedTheme = localStorage.getItem('theme');
-        document.documentElement.classList.toggle('dark', storedTheme !== 'light');
-
         const match = window.location.pathname.match(/\/p\/([^/]+)\/?$/);
         if (!match) return;
 
