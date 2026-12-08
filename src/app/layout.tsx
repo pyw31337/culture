@@ -102,8 +102,9 @@ export default function RootLayout({
               (function() {
                 try {
                   var localTheme = localStorage.getItem('theme');
-                  // Default is Light (:root). We only add .dark if explicitly set.
-                  if (localTheme === 'dark') {
+                  // 기본 테마는 어두움(useUserPreferences 기본값과 동일). 'light'를 고른 사용자만 밝게.
+                  // 첫 페인트 전에 적용해 404·상세처럼 설정 훅을 마운트하지 않는 화면도 같은 테마로 보이게 한다.
+                  if (localTheme !== 'light') {
                     document.documentElement.classList.add('dark');
                   }
                 } catch (e) {}
