@@ -14,7 +14,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, ExternalLink, MapPin } from 'lucide-react';
+import { ArrowLeft, ExternalLink, MapPin, User } from 'lucide-react';
 import BottomNav from '@/components/BottomNav';
 import TasteView from '@/components/TasteView';
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -184,8 +184,10 @@ export default function MyPageView() {
                 {/* ④ 계정 */}
                 <section className="myp-sec" aria-label="렛츠 계정">
                     <div className="myp-account">
-                        <span className="myp-av" aria-hidden="true">
-                            {(user?.name || user?.email || '?').trim().slice(0, 1).toUpperCase()}
+                        <span className={`myp-av${loggedIn ? '' : ' guest'}`} aria-hidden="true">
+                            {loggedIn
+                                ? (user?.name || user?.email || '?').trim().slice(0, 1).toUpperCase()
+                                : <User size={24} />}
                         </span>
                         <div className="who">
                             {loggedIn && user ? (

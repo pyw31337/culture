@@ -660,6 +660,8 @@ body {
 /* 계정 */
 .myp-account { display: flex; align-items: center; gap: 16px; padding: 28px 0 30px; flex-wrap: wrap; }
 .myp-av { display: inline-flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 999px; background: linear-gradient(135deg,#a78bfa,#f472b6); color: #fff; font-size: 22px; font-weight: 900; }
+.myp-av.guest { background: #f1f1f4; color: #6b7280; }
+.dark .myp-av.guest { background: rgba(255,255,255,.08); color: #d4d4d8; }
 .myp-account .who { flex: 1; min-width: 180px; }
 .myp-account .who strong { display: block; font-size: 19px; font-weight: 900; letter-spacing: -.03em; }
 .myp-account .who span { display: block; margin-top: 4px; font-size: 13px; color: #61616b; }
