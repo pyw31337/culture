@@ -23,6 +23,7 @@ import { useUserPreferences } from '@/hooks/useUserPreferences';
 import ImageWithFallback from './ImageWithFallback';
 import { LocationSelector } from './LocationSelector';
 import { getRegionSelectionLabel, parseDistrictSelection, parseRegionSelection, persistRegionSelection, readPersistedRegionSelection, REGION_SELECTION_EVENT } from '@/lib/region-selection';
+import { lockBodyScroll } from '@/lib/body-scroll-lock';
 
 type CalendarVenueLookup = Record<string, { address?: string; district?: string; refined_name?: string; mapped_region_id?: string; lat?: number | null; lng?: number | null }>;
 
@@ -236,15 +237,9 @@ export default function CalendarView({
 
     useEffect(() => {
         if (typeof document === 'undefined') return;
-        const previousBodyOverflow = document.body.style.overflow;
-        const previousHtmlOverflow = document.documentElement.style.overflow;
-        document.body.style.overflow = 'hidden';
-        document.documentElement.style.overflow = 'hidden';
-
-        return () => {
-            document.body.style.overflow = previousBodyOverflow;
-            document.documentElement.style.overflow = previousHtmlOverflow;
-        };
+        // 참조 카운트 잠금 — 오버레이(목록)와 겹쳐도 풀리는 순서에 상관없이
+        // 마지막 하나가 풀릴 때 정확히 한 번만 원래 스타일로 돌아간다.
+        return lockBodyScroll();
     }, []);
 
     useEffect(() => {
@@ -507,6 +502,20 @@ export default function CalendarView({
         setCalendarView('daily');
     }, []); // Stable setter
 
+    // 날짜 이동 버튼 라벨 — 보조기기·스모크 테스트가 보기 이름으로 찾을 수 있게
+    const prevNavLabel = calendarView === 'monthly' ? '이전 달' : calendarView === 'weekly' ? '이전 주' : '이전 날';
+    const nextNavLabel = calendarView === 'monthly' ? '다음 달' : calendarView === 'weekly' ? '다음 주' : '다음 날';
+    const shortDateLabel = calendarView === 'daily'
+        ? format(currentMonth, 'M월 d일 (eee)', { locale: ko })
+        : calendarView === 'weekly'
+            ? `${format(startOfWeek(currentMonth), 'M/d')}~${format(endOfWeek(currentMonth), 'M/d')}`
+            : format(currentMonth, 'yyyy년 M월', { locale: ko });
+    const longDateLabel = calendarView === 'daily'
+        ? format(currentMonth, 'yyyy년 M월 d일 (eee)', { locale: ko })
+        : calendarView === 'weekly'
+            ? `${format(startOfWeek(currentMonth), 'M/d')} ~ ${format(endOfWeek(currentMonth), 'M/d')}`
+            : format(currentMonth, 'yyyy년 M월', { locale: ko });
+
     return (
         <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 backdrop-blur-sm">
             {/* Isolated URL params bridge - see SearchParamsBridge for rationale. */}
@@ -516,45 +525,76 @@ export default function CalendarView({
                 </Suspense>
             )}
             <div className="bg-white dark:bg-gray-900 w-full h-full shadow-2xl flex flex-col border-0">
-                {/* Header */}
-                <div className="relative z-[120] flex items-center justify-between overflow-visible p-3 sm:p-6 border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
-                    <h2 className="text-base sm:text-2xl font-extrabold text-gray-900 dark:text-white flex items-center gap-1 sm:gap-4 truncate">
-                        <button onClick={() => {
-                            if (calendarView === 'monthly') handlePrevMonth();
-                            else if (calendarView === 'weekly') setCurrentMonth(subWeeks(currentMonth, 1));
-                            else setCurrentMonth(subDays(currentMonth, 1));
-                        }} className="p-1 sm:p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition shrink-0"><ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" /></button>
+                {/* Header — 두 단 구성
+                    ① 날짜 이동(< 날짜 >) + 닫기  ② 지역설정 알약 + 일간·주간·월간
+                    날짜 문자열이 길어져도 이전/다음 버튼이 지역설정 알약이나 화면 밖으로
+                    밀려나 가려지지 않도록, 폭과 무관하게 줄을 분리해 배치한다. */}
+                <div className="relative z-[120] shrink-0 border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+                    <div className="flex items-center gap-1 px-3 pt-3 sm:gap-4 sm:px-6 sm:pt-4">
+                      <div className="flex min-w-0 flex-1 items-center justify-center gap-1 sm:gap-2">
+                        <button
+                            type="button"
+                            data-cf-cal-prev=""
+                            aria-label={prevNavLabel}
+                            title={prevNavLabel}
+                            onClick={() => {
+                                if (calendarView === 'monthly') handlePrevMonth();
+                                else if (calendarView === 'weekly') setCurrentMonth(subWeeks(currentMonth, 1));
+                                else setCurrentMonth(subDays(currentMonth, 1));
+                            }}
+                            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-gray-700 transition hover:bg-gray-100 active:bg-gray-200 sm:h-11 sm:w-11 dark:text-gray-200 dark:hover:bg-gray-800 dark:active:bg-gray-700"
+                        >
+                            <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
+                        </button>
 
-                        <span className="hidden sm:inline cursor-pointer hover:text-blue-500 dark:hover:text-blue-400 transition-colors" onClick={() => setCurrentMonth(new Date())} title="오늘로 이동">
-                            {calendarView === 'daily'
-                                ? format(currentMonth, 'yyyy년 M월 d일 (eee)', { locale: ko })
-                                : calendarView === 'weekly'
-                                    ? `${format(startOfWeek(currentMonth), 'M/d')} ~ ${format(endOfWeek(currentMonth), 'M/d')}`
-                                    : format(currentMonth, 'yyyy년 M월', { locale: ko })}
-                        </span>
-                        <span className="sm:hidden text-base truncate cursor-pointer hover:text-blue-500 dark:hover:text-blue-400 transition-colors" onClick={() => setCurrentMonth(new Date())} title="오늘로 이동">
-                            {calendarView === 'daily'
-                                ? format(currentMonth, 'yy.MM.dd', { locale: ko })
-                                : calendarView === 'weekly'
-                                    ? `${format(startOfWeek(currentMonth), 'M/d')}~${format(endOfWeek(currentMonth), 'M/d')}`
-                                    : format(currentMonth, 'yy.MM', { locale: ko })}
-                        </span>
+                        <button
+                            type="button"
+                            data-cf-cal-date=""
+                            onClick={() => setCurrentMonth(new Date())}
+                            title="오늘로 이동"
+                            className="min-w-0 flex-1 truncate rounded-lg px-1 py-1 text-center text-[15px] font-extrabold leading-tight tracking-tight text-gray-900 transition-colors hover:text-blue-500 sm:flex-none sm:px-3 sm:text-2xl dark:text-white dark:hover:text-blue-400"
+                        >
+                            <span className="sm:hidden">{shortDateLabel}</span>
+                            <span className="hidden sm:inline">{longDateLabel}</span>
+                        </button>
 
-                        <button onClick={() => {
-                            if (calendarView === 'monthly') handleNextMonth();
-                            else if (calendarView === 'weekly') setCurrentMonth(addWeeks(currentMonth, 1));
-                            else setCurrentMonth(addDays(currentMonth, 1));
-                        }} className="p-1 sm:p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition shrink-0"><ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" /></button>
-                    </h2>
-                    <div className="relative z-[130] flex min-w-0 items-center gap-1 sm:gap-2 shrink-0">
-                        <div className="relative shrink-0">
+                        <button
+                            type="button"
+                            data-cf-cal-next=""
+                            aria-label={nextNavLabel}
+                            title={nextNavLabel}
+                            onClick={() => {
+                                if (calendarView === 'monthly') handleNextMonth();
+                                else if (calendarView === 'weekly') setCurrentMonth(addWeeks(currentMonth, 1));
+                                else setCurrentMonth(addDays(currentMonth, 1));
+                            }}
+                            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-gray-700 transition hover:bg-gray-100 active:bg-gray-200 sm:h-11 sm:w-11 dark:text-gray-200 dark:hover:bg-gray-800 dark:active:bg-gray-700"
+                        >
+                            <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
+                        </button>
+                      </div>
+
+                        <button
+                            type="button"
+                            onClick={handleClose}
+                            aria-label="달력 닫기"
+                            title="달력 닫기"
+                            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-gray-500 transition hover:bg-gray-100 hover:text-gray-900 sm:h-11 sm:w-11 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white"
+                        >
+                            <X className="h-5 w-5 sm:h-6 sm:w-6" />
+                        </button>
+                    </div>
+
+                    <div className="mt-2 flex items-center gap-2 px-3 pb-3 sm:mt-1 sm:px-6 sm:pb-4">
+                        <div className="relative min-w-0 flex-1 sm:flex-none">
                             <button
                                 type="button"
                                 onClick={() => setIsRegionPanelOpen((value) => !value)}
-                                className="flex min-h-9 max-w-[42vw] items-center justify-center gap-2 rounded-full border border-gray-200 bg-gray-100 px-3 text-[11px] font-black leading-none text-gray-700 transition hover:bg-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+                                aria-expanded={isRegionPanelOpen}
+                                className="flex min-h-9 w-full items-center justify-center gap-1.5 rounded-full border border-gray-200 bg-gray-100 px-3 text-[11px] font-black leading-none text-gray-700 transition hover:bg-gray-200 sm:w-auto sm:max-w-[52vw] sm:gap-2 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
                                 title="지역설정"
                             >
-                                <MapPin className="h-3.5 w-3.5 text-emerald-500" />
+                                <MapPin className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
                                 <span className="shrink-0">지역설정</span>
                                 <span className="shrink-0 text-gray-300 dark:text-gray-600"> / </span>
                                 <span className="truncate text-emerald-600 dark:text-emerald-300">
@@ -562,7 +602,7 @@ export default function CalendarView({
                                 </span>
                             </button>
                             {isRegionPanelOpen && (
-                                <div className="absolute right-0 top-full z-[200] mt-3 max-h-[min(76vh,720px)] w-[min(720px,calc(100vw-2rem))] overflow-y-auto rounded-2xl border border-gray-200 bg-white p-4 shadow-2xl dark:border-gray-700 dark:bg-gray-900">
+                                <div className="absolute left-0 top-full z-[200] mt-2 max-h-[min(76vh,720px)] w-[min(720px,calc(100vw-2rem))] overflow-y-auto rounded-2xl border border-gray-200 bg-white p-4 shadow-2xl dark:border-gray-700 dark:bg-gray-900">
                                     <LocationSelector
                                         selectedRegion={localRegion}
                                         onRegionSelect={setLocalRegion}
@@ -579,23 +619,24 @@ export default function CalendarView({
                                 </div>
                             )}
                         </div>
-                        {(['daily', 'weekly', 'monthly'] as CalendarView[]).map(v => (
-                            <button
-                                key={v}
-                                onClick={() => setCalendarView(v)}
-                                className={clsx(
-                                    'inline-flex min-h-[28px] items-center justify-center rounded-lg px-2 py-1 text-[10px] font-bold leading-none transition-colors sm:px-3 sm:py-1.5 sm:text-xs',
-                                    calendarView === v
-                                        ? 'bg-blue-600 text-white'
-                                        : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
-                                )}
-                            >
-                                {v === 'daily' ? '일간' : v === 'weekly' ? '주간' : '월간'}
-                            </button>
-                        ))}
-                        <button onClick={handleClose} className="p-1 sm:p-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition ml-0 sm:ml-2 shrink-0">
-                            <X className="w-5 h-5 sm:w-6 sm:h-6" />
-                        </button>
+                        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
+                            {(['daily', 'weekly', 'monthly'] as CalendarView[]).map(v => (
+                                <button
+                                    key={v}
+                                    type="button"
+                                    onClick={() => setCalendarView(v)}
+                                    aria-pressed={calendarView === v}
+                                    className={clsx(
+                                        'inline-flex min-h-8 items-center justify-center rounded-lg px-2.5 py-1 text-[11px] font-bold leading-none transition-colors sm:min-h-9 sm:px-3 sm:text-xs',
+                                        calendarView === v
+                                            ? 'bg-blue-600 text-white'
+                                            : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
+                                    )}
+                                >
+                                    {v === 'daily' ? '일간' : v === 'weekly' ? '주간' : '월간'}
+                                </button>
+                            ))}
+                        </div>
                     </div>
                 </div>
 

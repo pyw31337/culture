@@ -41,6 +41,7 @@ import { getFeaturedPerformances } from '@/lib/performance-filter';
 import { buildCuratedDiscoveryItems, buildPersonalizedRecommendations, DISCOVERY_CONTEXTS } from '@/lib/discovery';
 import { warmPosterImages } from '@/lib/poster-preload';
 import { persistRegionSelection } from '@/lib/region-selection';
+import { lockBodyScroll } from '@/lib/body-scroll-lock';
 
 // Custom Hooks
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -180,17 +181,8 @@ export default function PerformanceList({
     }, [activeBottomMenu, activeOverlay, isHeroFilterExpanded, selectedRegion, selectedVenue, shouldLoadVenueData, viewMode]);
 
     useEffect(() => {
-        if (typeof document === 'undefined') return;
-        const previousBodyOverflow = document.body.style.overflow;
-        const previousHtmlOverflow = document.documentElement.style.overflow;
-        if (activeOverlay) {
-            document.body.style.overflow = 'hidden';
-            document.documentElement.style.overflow = 'hidden';
-        }
-        return () => {
-            document.body.style.overflow = previousBodyOverflow;
-            document.documentElement.style.overflow = previousHtmlOverflow;
-        };
+        if (!activeOverlay) return;
+        return lockBodyScroll();
     }, [activeOverlay]);
 
     // --- Derived State ---
