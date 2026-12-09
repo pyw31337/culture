@@ -22,7 +22,7 @@
   --card: #ffffff;
   --card-foreground: #171717;
   --muted: #f1f5f9;
-  --muted-foreground: #64748b;
+  --muted-foreground: #5b6472;
   --accent: #7c3aed;
   --accent-foreground: #ffffff;
   --border: #e2e8f0;
@@ -725,7 +725,7 @@ html.lauth-lock nav { z-index: 120 !important; }
 .dark .myp-card .mt { color: #a1a1aa; }
 .myp-heart { position: absolute; top: 6px; right: 6px; z-index: 2; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; background: rgba(255,255,255,.92); color: #e11d48; box-shadow: 0 2px 8px rgba(0,0,0,.16); backdrop-filter: blur(6px); }
 .myp-heart svg { width: 17px; height: 17px; fill: currentColor; }
-.myp-heart.off { color: #6b7280; }
+.myp-heart.off { color: #5f6673; }
 .myp-heart.off svg { fill: none; }
 
 /* 공연장 */
@@ -850,3 +850,18 @@ html.lauth-lock nav { z-index: 120 !important; }
 }
 .lds-chip { padding: 0.25rem 0.625rem; min-height: 28px; }
 .lds-badge { padding: 0.1875rem 0.5rem; min-height: 20px; }
+
+/* ============================================================================
+   접근성 — 라이트 모드 보조 글자 최소 대비 4.5:1 (WCAG AA)
+   Tailwind 회색 유틸리티는 흰 바탕에서 2.6~4.4:1 이라(예: text-gray-400 #9ca3af = 2.6:1)
+   라이트 모드에서만 더 진한 값으로 맞춘다. 다크 모드는 어두운 바탕 위 #94a3b8 이 7:1 이상이라
+   그대로 둔다.
+   · :where() 로 특정도를 낮춰, light:text-black 같은 변수 유틸리티가 있으면 그쪽이 이긴다.
+   · 값: gray-400/slate-400 → 흰 바탕 5.8:1 · muted 바탕 5.3:1 / gray-500/slate-500 → 6.6:1 · 6.0:1
+   ========================================================================== */
+@layer utilities {
+  html:not(.dark) :where(.text-gray-400) { color: #5f6673; }
+  html:not(.dark) :where(.text-slate-400) { color: #5d6674; }
+  html:not(.dark) :where(.text-gray-500) { color: #565d68; }
+  html:not(.dark) :where(.text-slate-500) { color: #545d6b; }
+}
