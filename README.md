@@ -44,6 +44,7 @@ npm run dev
 | `npm run validate:content` | 콘텐츠 품질 검사 |
 | `npm run validate:locations` | 위치/좌표 정합성 |
 | `npm run audit:stability` | 서비스 안정성 리포트 |
+| `npm run smoke:ui` | 라이브 기본 동작 스모크 검사(달력 날짜 이동·카테고리 스크롤·마이페이지 하단 여백·에러 0건). `--base http://localhost:3000`, `--viewports 390,768,1440`, `--shots ./smoke-shots` |
 | `npx tsx scripts/report-scraper-health.ts` | 소스별 신선도/헬스 |
 | `npx tsx scripts/fix-region-mismatches.ts` | region 정규화 리포트 (`--write` 시 수정) |
 
