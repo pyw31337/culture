@@ -428,7 +428,7 @@ export function LocationSelector({
                                     ) : (
                                         <div className="flex items-center gap-2 text-gray-500 light:text-gray-400 text-xs font-semibold py-2">
                                             <X size={14} className="text-gray-600" />
-                                            해당 지역에 컨텐츠가 없습니다
+                                            해당 지역에 콘텐츠가 없습니다
                                         </div>
                                     )}
                                 </div>

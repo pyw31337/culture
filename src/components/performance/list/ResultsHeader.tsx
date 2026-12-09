@@ -112,8 +112,8 @@ export const ResultsHeader = ({
     ].filter(Boolean).join(' · ');
     const listTitle =
         selectedGenre === 'all'
-            ? (hasAnyListFilter && !searchText && !isLocationSearch ? '필터 적용 콘텐츠 목록' : '전체 컨텐츠 목록')
-            : `${GENRES.find(g => g.id === selectedGenre)?.label || '컨텐츠'} 목록`;
+            ? (hasAnyListFilter && !searchText && !isLocationSearch ? '필터 적용 콘텐츠 목록' : '전체 콘텐츠 목록')
+            : `${GENRES.find(g => g.id === selectedGenre)?.label || '콘텐츠'} 목록`;
     const allResetButton = hasAnyListFilter && !isLocationSearch ? (
         <button
             type="button"

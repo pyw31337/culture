@@ -549,7 +549,7 @@ export function getAllPerformances(options: { preferPublicData?: boolean } = {})
         if (p.genre !== 'movie' && !isPerformanceActive(p.date, now)) return false;
 
         // Correct approach: if p.genre === 'movie' return true; for now?
-        // "나머지 서울/경기/인천 지역 한정을 전국단위로 범위를 확장했기 때문에, 지역 필터를 사용해서 비노출 시키는 컨텐츠는 없도록 해줘."
+        // "나머지 서울/경기/인천 지역 한정을 전국단위로 범위를 확장했기 때문에, 지역 필터를 사용해서 비노출 시키는 콘텐츠는 없도록 해줘."
         // This implies NO content should be hidden by region filter.
 
         // Filter out bad venues

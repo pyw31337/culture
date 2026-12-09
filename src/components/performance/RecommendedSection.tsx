@@ -196,6 +196,7 @@ export default function RecommendedSection({
                 {showLeftArrow && (
                     <button
                         onClick={() => scroll('left')}
+                        aria-label="이전 항목 보기"
                         className="absolute left-0 top-1/2 -translate-y-1/2 z-40 p-3 bg-black/50 hover:bg-black/80 text-white rounded-r-xl  transition-colors opacity-0 group-hover/section:opacity-100 hidden sm:block"
                     >
                         <ChevronLeft size={32} />
@@ -206,6 +207,7 @@ export default function RecommendedSection({
                 {showRightArrow && (
                     <button
                         onClick={() => scroll('right')}
+                        aria-label="다음 항목 보기"
                         className="absolute right-0 top-1/2 -translate-y-1/2 z-40 p-3 bg-black/50 hover:bg-black/80 text-white rounded-l-xl  transition-colors opacity-0 group-hover/section:opacity-100 hidden sm:block"
                     >
                         <ChevronRight size={32} />

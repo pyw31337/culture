@@ -34,6 +34,7 @@ export const AlarmPanel = ({
                     </h3>
                     <button
                         onClick={onClose}
+                        aria-label="키워드 알림 닫기"
                         className="p-1 rounded-full text-gray-500 hover:text-white light:hover:text-black hover:bg-white/10 light:hover:bg-black/10 transition-colors"
                     >
                         <X size={18} />

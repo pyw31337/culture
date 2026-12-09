@@ -47,8 +47,8 @@ export default function EmptyState({
             default:
                 return {
                     icon: <Sparkles className="w-16 h-16 text-gray-300 dark:text-gray-600" />,
-                    title: '아직 컨텐츠가 없습니다',
-                    description: '곧 새로운 컨텐츠가 추가됩니다',
+                    title: '아직 콘텐츠가 없습니다',
+                    description: '곧 새로운 콘텐츠가 추가됩니다',
                 };
         }
     };

@@ -58,7 +58,7 @@ const HighlightText = memo(({ text, keyword }: { text: string, keyword?: string 
 
 HighlightText.displayName = 'HighlightText';
 
-function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant = 'default', isLiked = false, onToggleLike, showRibbon = false, ribbonText = '추천 컨텐츠', enableActions = false, isGradient = false, onShare, onDetail, onDetailPrepare, searchMode = 'keyword', searchText, priority = false, enableEffects = false }: PerformanceCardProps) {
+function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant = 'default', isLiked = false, onToggleLike, showRibbon = false, ribbonText = '추천 콘텐츠', enableActions = false, isGradient = false, onShare, onDetail, onDetailPrepare, searchMode = 'keyword', searchText, priority = false, enableEffects = false }: PerformanceCardProps) {
     const [isCopied, setIsCopied] = useState(false);
 
     const handleCardClick = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -150,6 +150,8 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                             e.stopPropagation();
                             if (onToggleLike) onToggleLike(perf.id, e);
                         }}
+                        aria-label={isLiked ? "좋아요 취소" : "좋아요"}
+                        aria-pressed={isLiked}
                         className="absolute top-3 right-3 z-[100] p-2 rounded-full hover:bg-black/20 transition-colors duration-100 group/heart"
                     >
                         <Heart
