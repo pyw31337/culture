@@ -89,7 +89,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                 <div className="flex items-center gap-2">
                     <Bell className={clsx("w-5 h-5", searchMode === 'location' ? "text-emerald-400 fill-emerald-400/20" : "text-purple-400 fill-purple-400/20")} />
                     <h2 className="text-xl sm:text-2xl font-black text-white light:text-black tracking-tight transition-colors">
-                        키워드 컨텐츠 <span className={clsx("text-transparent bg-clip-text bg-gradient-to-r text-sm", searchMode === 'location' ? "from-[#55df99] to-[#0090f5]" : "from-purple-400 to-pink-500")}>New</span>
+                        키워드 콘텐츠 <span className={clsx("text-transparent bg-clip-text bg-gradient-to-r text-sm", searchMode === 'location' ? "from-[#55df99] to-[#0090f5]" : "from-purple-400 to-pink-500")}>New</span>
                     </h2>
                 </div>
             </div>
@@ -99,6 +99,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                 {showLeftArrow && (
                     <button
                         onClick={() => scroll('left')}
+                        aria-label="이전 항목 보기"
                         className="absolute left-0 top-1/2 -translate-y-1/2 z-40 p-3 bg-black/50 hover:bg-black/80 text-white rounded-r-xl  transition-colors opacity-0 group-hover/section:opacity-100 hidden sm:block"
                     >
                         <ChevronLeft size={32} />
@@ -109,6 +110,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                 {showRightArrow && (
                     <button
                         onClick={() => scroll('right')}
+                        aria-label="다음 항목 보기"
                         className="absolute right-0 top-1/2 -translate-y-1/2 z-40 p-3 bg-black/50 hover:bg-black/80 text-white rounded-l-xl  transition-colors opacity-0 group-hover/section:opacity-100 hidden sm:block"
                     >
                         <ChevronRight size={32} />

@@ -1755,7 +1755,7 @@ export default function MapView({
                                         <span className={clsx("text-[10px] truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
                                         <div className="mt-auto flex items-center justify-between text-xs">
                                             <span className={clsx("font-bold shrink-0", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
-                                                {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 컨텐츠`}
+                                                {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 콘텐츠`}
                                             </span>
                                         </div>
                                     </div>

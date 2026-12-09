@@ -48,10 +48,10 @@ export const LikedSections = ({
 
     return (
         <>
-            {/* 좋아요한 컨텐츠 Section */}
+            {/* 좋아요한 콘텐츠 Section */}
             <h3 className="text-xl sm:text-2xl font-black text-white light:text-black flex items-center gap-3 mb-6">
                 <Heart className="text-pink-400 light:text-pink-500 w-6 h-6 fill-pink-500 light:fill-pink-500" />
-                좋아요한 컨텐츠 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({likedPerformances.length})</span>
+                좋아요한 콘텐츠 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({likedPerformances.length})</span>
             </h3>
             {likedPerformances.length > 0 ? (
                 <PerformanceGrid
@@ -77,7 +77,7 @@ export const LikedSections = ({
             ) : (
                 <div className="text-center py-12 text-gray-400 light:text-gray-800">
                     <Heart className="w-12 h-12 mx-auto mb-4 text-gray-600 light:text-gray-400" />
-                    <p className="text-lg font-semibold text-white light:text-black">좋아요한 컨텐츠가 없습니다</p>
+                    <p className="text-lg font-semibold text-white light:text-black">좋아요한 콘텐츠가 없습니다</p>
                     <p className="text-sm mt-1 text-gray-500 light:text-gray-600">마음에 드는 공연/전시를 좋아요 해보세요!</p>
                 </div>
             )}

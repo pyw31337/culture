@@ -37,9 +37,9 @@ export default function EmptyState({
                         <Heart className="w-12 h-12 text-pink-500/60 fill-pink-500/10" />
                         <div className="absolute -top-2 -right-2 w-4 h-4 rounded-full bg-pink-500 animate-pulse" />
                     </div>
-                    <h3 className="text-2xl font-extrabold text-pink-500 mb-2">좋아요한 컨텐츠가 없어요</h3>
+                    <h3 className="text-2xl font-extrabold text-pink-500 mb-2">좋아요한 콘텐츠가 없어요</h3>
                     <p className="text-gray-400 light:text-gray-600 mb-6 font-semibold">
-                        마음에 드는 컨텐츠나 전시를 발견하면 하트를 눌러보세요.<br />
+                        마음에 드는 콘텐츠나 전시를 발견하면 하트를 눌러보세요.<br />
                         나만의 문화 리스트가 만들어집니다! 💝
                     </p>
                     <Link href="/" className="px-8 py-3 rounded-xl bg-pink-500 text-white font-extrabold hover:bg-pink-600 transition-all shadow-lg hover:shadow-pink-500/30">
@@ -63,7 +63,7 @@ export default function EmptyState({
                         onClick={() => { setSelectedRegion('all'); setSelectedDistrict('all'); setSearchText(''); }}
                         className="bg-purple-600/20 text-purple-400 light:bg-purple-600 light:text-white px-6 py-3 rounded-xl hover:bg-purple-500/30 font-extrabold transition-all border border-purple-500/30"
                     >
-                        컨텐츠 둘러보기
+                        콘텐츠 둘러보기
                     </button>
                 </>
             ) : (
@@ -83,7 +83,7 @@ export default function EmptyState({
                     <h3 className="text-2xl font-black text-white light:text-gray-900 mb-2">
                         {searchText ? (
                             selectedGenre !== 'all'
-                                ? <><span className="text-purple-400">&lsquo;{searchText}&rsquo;</span> 키워드의 컨텐츠가 <span className="text-emerald-400">{GENRES.find(g => g.id === selectedGenre)?.label || selectedGenre}</span> 카테고리에서 발견되지 않았습니다.</>
+                                ? <><span className="text-purple-400">&lsquo;{searchText}&rsquo;</span> 키워드의 콘텐츠가 <span className="text-emerald-400">{GENRES.find(g => g.id === selectedGenre)?.label || selectedGenre}</span> 카테고리에서 발견되지 않았습니다.</>
                                 : '검색 결과가 없습니다 😢'
                         ) : isSportsGenre ? (
                             '예정된 경기 일정이 없습니다 🏖️'

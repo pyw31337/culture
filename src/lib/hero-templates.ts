@@ -19,37 +19,37 @@ export const HERO_TEMPLATES = {
         { line1: "소중한 사람과 함께,", line2Pre: "당신을 위한 ", highlight: "잊지 못할 추억", suffix: "은 어디일까요?", keywords: ["가족", "연인", "친구"] },
         { line1: "혼자만의 시간이 필요할 때,", line2Pre: "당신을 위한 ", highlight: "특별한 순간", suffix: "은 어디일까요?", keywords: ["혼자", "1인"] },
         { line1: "문득 떠나고 싶은 지금,", line2Pre: "당신을 위한 ", highlight: "뜻밖의 발견", suffix: "이 기다립니다.", keywords: ["여행"] },
-        { line1: "지루한 하루의 끝,", line2Pre: "나에게 주는 ", highlight: "작은 선물", suffix: "같은 컨텐츠 어때요?", keywords: ["힐링"] },
-        { line1: "가슴 뛰는 설렘,", line2Pre: "놓치면 후회할 ", highlight: "화제의 컨텐츠", suffix: "를 확인하세요.", keywords: ["인기", "추천"] },
+        { line1: "지루한 하루의 끝,", line2Pre: "나에게 주는 ", highlight: "작은 선물", suffix: "같은 콘텐츠 어때요?", keywords: ["힐링"] },
+        { line1: "가슴 뛰는 설렘,", line2Pre: "놓치면 후회할 ", highlight: "화제의 콘텐츠", suffix: "를 확인하세요.", keywords: ["인기", "추천"] },
         { line1: "오늘 하루는,", line2Pre: "복잡한 생각 비우고 ", highlight: "몰입의 시간", suffix: "을 가져보세요.", keywords: ["몰입"] },
         { line1: "예술이 필요한 순간,", line2Pre: "당신의 마음을 채워줄 ", highlight: "아름다운 이야기", suffix: "가 있습니다.", keywords: ["예술", "스토리"] },
         { line1: "무대 위 벅찬 감동,", line2Pre: "생생하게 살아숨쉬는 ", highlight: "열정의 현장", suffix: "으로 초대합니다.", keywords: ["감동", "열정"] },
         { line1: "평범한 주말을,", line2Pre: "두고두고 기억될 ", highlight: "영화 같은 하루", suffix: "로 만들어보세요.", keywords: ["주말", "영화"] },
         { line1: "혹시, 마음이 답답하신가요?", line2Pre: "꽉 막힌 속을 뻥 뚫어줄 ", highlight: "시원한 무대", suffix: "를 준비했어요.", keywords: ["스트레스", "해소"] },
         { line1: "커피 한 잔보다,", line2Pre: "더 진한 여운을 남길 ", highlight: "예술 한 잔", suffix: " 어떠세요?", keywords: ["커피", "여운"] },
-        { line1: "집에만 있기엔 아까워요,", line2Pre: "지금 바로 떠날 수 있는 ", highlight: "컨텐츠 바캉스", suffix: "가 여기 있습니다.", keywords: ["바캉스", "외출"] },
-        { line1: "당신의 영혼을 채워줄,", line2Pre: "단 한 조각의 ", highlight: "마지막 퍼즐", suffix: " 같은 컨텐츠.", keywords: ["영혼", "예술"] },
+        { line1: "집에만 있기엔 아까워요,", line2Pre: "지금 바로 떠날 수 있는 ", highlight: "콘텐츠 바캉스", suffix: "가 여기 있습니다.", keywords: ["바캉스", "외출"] },
+        { line1: "당신의 영혼을 채워줄,", line2Pre: "단 한 조각의 ", highlight: "마지막 퍼즐", suffix: " 같은 콘텐츠.", keywords: ["영혼", "예술"] },
         { line1: "매일 똑같은 하루,", line2Pre: "당신의 일상에 ", highlight: "특별한 BGM", suffix: "을 깔아드릴게요.", keywords: ["음악", "일상"] },
         { line1: "무료한 시간, 뭐 할까 고민된다면,", line2Pre: "저와 함께 ", highlight: "문화 탐험", suffix: " 떠나보실래요?", keywords: ["탐험", "고민"] },
-        { line1: "설마 아직도 안 보셨나요?", line2Pre: "남들 다 본다는 ", highlight: "화제의 그 컨텐츠", suffix: "!", keywords: ["유행", "화제"] },
+        { line1: "설마 아직도 안 보셨나요?", line2Pre: "남들 다 본다는 ", highlight: "화제의 그 콘텐츠", suffix: "!", keywords: ["유행", "화제"] },
         { line1: "오늘 기분은 어떤가요?", line2Pre: "당신의 기분에 딱 맞는 ", highlight: "맞춤형 무대", suffix: "를 찾아드릴게요.", keywords: ["기분", "맞춤"] },
         { line1: "눈과 귀가 호강하는 날,", line2Pre: "오감을 깨우는 ", highlight: "짜릿한 경험", suffix: "을 선물합니다.", keywords: ["오감", "경험"] },
         { line1: "잠시 스마트폰은 내려놓고,", line2Pre: "눈앞에서 펼쳐지는 ", highlight: "생생한 감동", suffix: "을 느껴보세요.", keywords: ["디지털디톡스", "감동"] }
     ],
     keyword: [
-        { line1: "드디어 오늘,", line2Pre: "기다리던 ", highlight: "{keyword}", suffix: " 컨텐츠가 오픈했어요!", keywords: ["{keyword}"] },
+        { line1: "드디어 오늘,", line2Pre: "기다리던 ", highlight: "{keyword}", suffix: " 콘텐츠가 오픈했어요!", keywords: ["{keyword}"] },
         { line1: "요즘 가장 핫한", line2Pre: "", highlight: "{keyword}", suffix: " 소식, 놓치지 않으셨나요?", keywords: ["{keyword}"] },
         { line1: "당신의 취향 저격,", line2Pre: "준비된 ", highlight: "{keyword}", suffix: " 컬렉션을 만나보세요.", keywords: ["{keyword}"] },
-        { line1: "지금 딱 예매하기 좋은", line2Pre: "", highlight: "{keyword}", suffix: " 컨텐츠를 만나보세요.", keywords: ["{keyword}"] },
-        { line1: "망설이면 늦어요!", line2Pre: "", highlight: "{keyword}", suffix: " 인기 컨텐츠 총집합.", keywords: ["{keyword}"] },
-        { line1: "찾으시는 그 컨텐츠,", line2Pre: "", highlight: "{keyword}", suffix: " 관련 정보를 모두 모았습니다.", keywords: ["{keyword}"] },
+        { line1: "지금 딱 예매하기 좋은", line2Pre: "", highlight: "{keyword}", suffix: " 콘텐츠를 만나보세요.", keywords: ["{keyword}"] },
+        { line1: "망설이면 늦어요!", line2Pre: "", highlight: "{keyword}", suffix: " 인기 콘텐츠 총집합.", keywords: ["{keyword}"] },
+        { line1: "찾으시는 그 콘텐츠,", line2Pre: "", highlight: "{keyword}", suffix: " 관련 정보를 모두 모았습니다.", keywords: ["{keyword}"] },
         { line1: "팬심 저격!", line2Pre: "덕질의 완성은 역시 ", highlight: "{keyword}", suffix: " 직관이죠!", keywords: ["{keyword}"] },
         { line1: "혹시 좋아하세요?", line2Pre: "", highlight: "{keyword}", suffix: " 매니아를 위한 특별 추천.", keywords: ["{keyword}"] },
         { line1: "알림 신청 하셨나요?", line2Pre: "따끈따끈한 ", highlight: "{keyword}", suffix: " 티켓 오픈 소식!", keywords: ["{keyword}"] }
     ],
     weather: {
         rain: [
-            { line1: "비 예보가 있는 오늘,", line2Pre: "감성 가득한 ", highlight: "촉촉한 전시/컨텐츠", suffix: " 어떠신가요?", keywords: ["비", "장마", "실내", "전시"] },
+            { line1: "비 예보가 있는 오늘,", line2Pre: "감성 가득한 ", highlight: "촉촉한 전시/콘텐츠", suffix: " 어떠신가요?", keywords: ["비", "장마", "실내", "전시"] },
             { line1: "우산 챙기셨나요?", line2Pre: "비 오는 날 더 운치 있는 ", highlight: "실내 데이트", suffix: "를 즐겨보세요.", keywords: ["비", "실내", "데이트"] },
             { line1: "흐린 날씨엔 역시,", line2Pre: "기분 전환을 위한 ", highlight: "신나는 공연", suffix: "이 최고죠.", keywords: ["기분전환", "신나는"] },
             { line1: "빗소리와 함께,", line2Pre: "더 깊어지는 ", highlight: "감성 충전", suffix: "의 시간을 가져보세요.", keywords: ["감성", "비"] },
@@ -60,13 +60,13 @@ export const HERO_TEMPLATES = {
         snow: [
             { line1: "하얀 눈이 내리는 날,", line2Pre: "포근한 ", highlight: "공연장", suffix: "에서 몸을 녹이세요.", keywords: ["눈", "겨울", "따뜻한"] },
             { line1: "온 세상이 하얀 오늘,", line2Pre: "따뜻한 ", highlight: "감동", suffix: "을 만나보세요.", keywords: ["눈", "감동"] },
-            { line1: "손발 시린 겨울,", line2Pre: "마음만은 훈훈하게 ", highlight: "로맨틱한 컨텐츠", suffix: " 어떠세요?", keywords: ["겨울", "로맨틱"] },
+            { line1: "손발 시린 겨울,", line2Pre: "마음만은 훈훈하게 ", highlight: "로맨틱한 콘텐츠", suffix: " 어떠세요?", keywords: ["겨울", "로맨틱"] },
             { line1: "눈 오는 날의 낭만,", line2Pre: "영화 주인공처럼 ", highlight: "아름다운 추억", suffix: "을 남겨보세요.", keywords: ["눈", "낭만"] },
             { line1: "첫눈 같은 설렘,", line2Pre: "당신을 기다리는 ", highlight: "순백의 무대", suffix: "가 있습니다.", keywords: ["눈", "설렘"] },
-            { line1: "눈길 조심하세요!", line2Pre: "하지만 이 컨텐츠는 ", highlight: "놓치면 후회", suffix: "할지도 몰라요.", keywords: ["눈", "추천"] }
+            { line1: "눈길 조심하세요!", line2Pre: "하지만 이 콘텐츠는 ", highlight: "놓치면 후회", suffix: "할지도 몰라요.", keywords: ["눈", "추천"] }
         ],
         clear: [
-            { line1: "날씨 좋은 오늘,", line2Pre: "산책하듯 ", highlight: "즐기기 좋은 컨텐츠", suffix: "들을 모았어요.", keywords: ["야외", "산책"] },
+            { line1: "날씨 좋은 오늘,", line2Pre: "산책하듯 ", highlight: "즐기기 좋은 콘텐츠", suffix: "들을 모았어요.", keywords: ["야외", "산책"] },
             { line1: "화창한 하늘 아래,", line2Pre: "설레는 마음으로 ", highlight: "공연장 나들이", suffix: " 어때요?", keywords: ["나들이"] },
             { line1: "오늘 같은 날씨엔,", line2Pre: "야외 활동 대신 시원한 ", highlight: "공연장 데이트!", suffix: "", keywords: ["데이트", "시원한"] },
             { line1: "햇살 가득한 날,", line2Pre: "어디론가 떠나고 싶다면 ", highlight: "문화 바캉스", suffix: "를 즐겨보세요.", keywords: ["바캉스", "여행"] },
@@ -77,7 +77,7 @@ export const HERO_TEMPLATES = {
     },
     time: {
         morning: [
-            { line1: "상쾌한 아침,", line2Pre: "오늘 하루를 깨울 ", highlight: "활기찬 컨텐츠", suffix: "를 만나보세요.", keywords: ["에너지", "조신"] },
+            { line1: "상쾌한 아침,", line2Pre: "오늘 하루를 깨울 ", highlight: "활기찬 콘텐츠", suffix: "를 만나보세요.", keywords: ["에너지", "조신"] },
             { line1: "굿모닝!", line2Pre: "커피 한 잔과 어울리는 ", highlight: "여유로운 전시", suffix: " 어떠신가요?", keywords: ["전시", "여유"] },
             { line1: "오늘 하루도 화이팅!", line2Pre: "당신에게 힘이 될 ", highlight: "희망찬 무대", suffix: "가 기다립니다.", keywords: ["희망", "응원"] },
             { line1: "오전의 여유,", line2Pre: "가벼운 산책처럼 ", highlight: "즐기기 좋은 공연", suffix: "을 추천해요.", keywords: ["산책", "가벼운"] },
@@ -102,19 +102,19 @@ export const HERO_TEMPLATES = {
             { line1: "잠 못 이루는 밤,", line2Pre: "당신의 밤을 지켜줄 ", highlight: "몽환적인 무대", suffix: "가 기다립니다.", keywords: ["몽환", "밤"] },
             { line1: "깊어가는 밤,", line2Pre: "와인 한 잔과 어울리는 ", highlight: "분위기 있는 공연", suffix: "을 추천해요.", keywords: ["분위기", "와인"] },
             { line1: "밤공기가 좋네요,", line2Pre: "창밖 풍경보다 아름다운 ", highlight: "예술의 세계", suffix: "로 초대합니다.", keywords: ["야경", "예술"] },
-            { line1: "오늘 밤 주인공은,", line2Pre: "꿈속에서도 보고 싶은 ", highlight: "환상적인 컨텐츠", suffix: "입니다.", keywords: ["환상", "꿈"] }
+            { line1: "오늘 밤 주인공은,", line2Pre: "꿈속에서도 보고 싶은 ", highlight: "환상적인 콘텐츠", suffix: "입니다.", keywords: ["환상", "꿈"] }
         ],
         friday: [
             { line1: "설레는 금요일,", line2Pre: "한 주 동안 고생한 당신을 위한 ", highlight: "힐링 타임", suffix: "이 필요해요.", keywords: ["금요일", "불금", "힐링"] },
             { line1: "주말의 시작 금요일,", line2Pre: "사랑하는 사람과 함께할 ", highlight: "로맨틱한 데이트", suffix: " 계획하셨나요?", keywords: ["주말", "데이트"] },
-            { line1: "불금엔 컨텐츠지!", line2Pre: "화끈하게 스트레스 날려버릴 ", highlight: "열정적인 무대", suffix: "를 즐겨보세요.", keywords: ["불금", "열정"] },
+            { line1: "불금엔 콘텐츠지!", line2Pre: "화끈하게 스트레스 날려버릴 ", highlight: "열정적인 무대", suffix: "를 즐겨보세요.", keywords: ["불금", "열정"] },
             { line1: "여유로운 주말을 앞두고,", line2Pre: "미리 준비하는 ", highlight: "취향 저격 문화생활", suffix: " 리스트.", keywords: ["주말"] },
             { line1: "칼퇴 준비 되셨나요?", line2Pre: "지금 바로 출발하면 ", highlight: "완벽한 불금", suffix: "을 보낼 수 있어요.", keywords: ["칼퇴", "불금"] }
         ],
         weekend: [
             { line1: "행복한 주말,", line2Pre: "늦잠 자고 일어나 즐기는 ", highlight: "여유로운 공연", suffix: " 한 편 어때요?", keywords: ["주말", "여유"] },
             { line1: "주말 나들이 계획,", line2Pre: "가족들과 함께 가기 좋은 ", highlight: "인기 축제 현장", suffix: "을 소개해요.", keywords: ["주말", "축제"] },
-            { line1: "드디어 주말!", line2Pre: "주중에 미뤄왔던 ", highlight: "버킷리스트 컨텐츠", suffix: "를 실천할 시간.", keywords: ["주말", "버킷"] },
+            { line1: "드디어 주말!", line2Pre: "주중에 미뤄왔던 ", highlight: "버킷리스트 콘텐츠", suffix: "를 실천할 시간.", keywords: ["주말", "버킷"] },
             { line1: "토요일 밤의 열기,", line2Pre: "누구보다 뜨겁게 즐기는 ", highlight: "심야 페스티벌", suffix: "!", keywords: ["토요일", "심야"] },
             { line1: "일요일 오후,", line2Pre: "다음 주를 준비하는 ", highlight: "차분한 힐링 전시", suffix: "로 마무리하세요.", keywords: ["일요일", "마무리"] }
         ]
@@ -124,12 +124,12 @@ export const HERO_TEMPLATES = {
             { line1: "봄바람 휘날리며,", line2Pre: "꽃향기보다 설레는 ", highlight: "봄 맞이 공연", suffix: "으로 나들이 가요.", keywords: ["봄", "꽃"] },
             { line1: "따뜻한 봄날,", line2Pre: "겨우내 얼었던 감성을 녹여줄 ", highlight: "말랑말랑한 전시", suffix: "를 추천해요.", keywords: ["봄", "전시"] },
             { line1: "벚꽃은 졌지만,", line2Pre: "우리들의 봄은 ", highlight: "이제 시작", suffix: "입니다.", keywords: ["봄", "시작"] },
-            { line1: "나랑 봄 보러 가지 않을래?", line2Pre: "노래 가사처럼 ", highlight: "설렘 가득한", suffix: " 컨텐츠 어때요?", keywords: ["봄", "설렘"] },
+            { line1: "나랑 봄 보러 가지 않을래?", line2Pre: "노래 가사처럼 ", highlight: "설렘 가득한", suffix: " 콘텐츠 어때요?", keywords: ["봄", "설렘"] },
             { line1: "싱그러운 봄기운,", line2Pre: "새로운 시작을 응원하는 ", highlight: "희망찬 무대", suffix: "를 만나보세요.", keywords: ["봄", "희망"] }
         ],
         summer: [ // 6, 7, 8
             { line1: "무더운 여름,", line2Pre: "더위를 시원하게 날려버릴 ", highlight: "짜릿한 페스티벌", suffix: "이 시작됩니다.", keywords: ["여름", "페스티벌", "시원한"] },
-            { line1: "해가 길어진 여름밤,", line2Pre: "잠들기 아쉬운 당신을 위한 ", highlight: "심야 괴담? 아니, 심야 컨텐츠!", suffix: "", keywords: ["여름", "심야"] },
+            { line1: "해가 길어진 여름밤,", line2Pre: "잠들기 아쉬운 당신을 위한 ", highlight: "심야 괴담? 아니, 심야 콘텐츠!", suffix: "", keywords: ["여름", "심야"] },
             { line1: "여름 휴가 계획 하셨나요?", line2Pre: "멀리 못 간다면 ", highlight: "도심 속 피서", suffix: "를 즐겨보세요.", keywords: ["여름", "휴가"] },
             { line1: "아이스 아메리카노처럼,", line2Pre: "머리끝까지 시원해지는 ", highlight: "쿨한 무대", suffix: "가 기다립니다.", keywords: ["여름", "시원한"] },
             { line1: "뜨거운 태양 아래,", line2Pre: "더 뜨겁게 타오르는 ", highlight: "열정의 현장", suffix: "으로 초대합니다.", keywords: ["여름", "열정"] }
@@ -145,28 +145,28 @@ export const HERO_TEMPLATES = {
             { line1: "추운 겨울이지만,", line2Pre: "마음의 온도를 높여줄 ", highlight: "따뜻한 공연", suffix: "이 여기 있어요.", keywords: ["겨울", "따뜻한"] },
             { line1: "한 해를 마무리하며,", line2Pre: "소중한 사람들과 나누고픈 ", highlight: "특별한 선물", suffix: " 같은 시간.", keywords: ["연말", "선물"] },
             { line1: "코끝이 찡한 겨울,", line2Pre: "얼어붙은 몸과 마음을 ", highlight: "사르르 녹여줄", suffix: " 감동의 무대.", keywords: ["겨울", "감동"] },
-            { line1: "이불 밖은 위험해?", line2Pre: "아니, 이 컨텐츠를 놓치는 게 ", highlight: "더 위험해요!", suffix: "", keywords: ["겨울", "집순이"] },
+            { line1: "이불 밖은 위험해?", line2Pre: "아니, 이 콘텐츠를 놓치는 게 ", highlight: "더 위험해요!", suffix: "", keywords: ["겨울", "집순이"] },
             { line1: "겨울 밤하늘 별처럼,", line2Pre: "당신의 기억 속에 ", highlight: "오래 반짝일", suffix: " 추억 하나.", keywords: ["겨울", "추억"] },
-            { line1: "붕어빵보다 따끈한,", line2Pre: "갓 구워낸 ", highlight: "신작 컨텐츠", suffix: " 소식입니다.", keywords: ["겨울", "신작"] }
+            { line1: "붕어빵보다 따끈한,", line2Pre: "갓 구워낸 ", highlight: "신작 콘텐츠", suffix: " 소식입니다.", keywords: ["겨울", "신작"] }
         ]
     },
     holiday: {
         newYear: [ // 1.1
             { line1: "새로운 시작 1월,", line2Pre: "올해는 더 행복한 일만 가득하길 ", highlight: "문화생활", suffix: "로 응원합니다.", keywords: ["새해", "신년", "시작"] },
-            { line1: "Happy New Year!", line2Pre: "작심삼일이 되지 않도록 ", highlight: "첫 컨텐츠 나들이", suffix: " 계획해볼까요?", keywords: ["새해", "첫"] },
+            { line1: "Happy New Year!", line2Pre: "작심삼일이 되지 않도록 ", highlight: "첫 콘텐츠 나들이", suffix: " 계획해볼까요?", keywords: ["새해", "첫"] },
             { line1: "복 많이 받으세요!", line2Pre: "당신의 일 년을 빛내줄 ", highlight: "행운 같은 공연", suffix: "을 추천해요.", keywords: ["새해", "행운"] },
             { line1: "해돋이는 보셨나요?", line2Pre: "떠오르는 태양처럼 ", highlight: "벅찬 감동", suffix: "을 느껴보세요.", keywords: ["새해", "감동"] },
             { line1: "올해의 버킷리스트,", line2Pre: "미뤄왔던 문화생활, ", highlight: "오늘부터 1일", suffix: " 실천해보세요.", keywords: ["버킷리스트", "시작"] }
         ],
         seollal: [ // Lunar New Year
-            { line1: "새해 복 많이 받으세요!", line2Pre: "가족들과 함께 나누는 ", highlight: "풍성한 덕담", suffix: " 같은 컨텐츠.", keywords: ["설날", "가족", "전통"] },
+            { line1: "새해 복 많이 받으세요!", line2Pre: "가족들과 함께 나누는 ", highlight: "풍성한 덕담", suffix: " 같은 콘텐츠.", keywords: ["설날", "가족", "전통"] },
             { line1: "즐거운 설 연휴,", line2Pre: "오랜만에 만난 친척들과 ", highlight: "특별한 추억", suffix: "을 만들어보세요.", keywords: ["설날", "가족"] },
             { line1: "명절엔 역시,", line2Pre: "온 가족이 함께 즐기는 ", highlight: "흥겨운 무대", suffix: "가 제격이죠.", keywords: ["설날", "흥겨운"] },
             { line1: "연휴 순삭 방지!", line2Pre: "맛있는 음식 먹고 ", highlight: "소화시킬 겸", suffix: " 공연장 나들이 어때요?", keywords: ["연휴", "나들이"] },
             { line1: "까치 까치 설날은,", line2Pre: "어제고요, 우리 우리 설날은 ", highlight: "문화 즐기는 날", suffix: "이래요.", keywords: ["설날", "동요"] }
         ],
         valentine: [ // 2.14
-            { line1: "달콤한 발렌타인,", line2Pre: "사랑하는 연인에게 초콜릿보다 달달한 ", highlight: "컨텐츠 데이트", suffix: "를 선물하세요.", keywords: ["발렌타인", "사랑", "커플"] },
+            { line1: "달콤한 발렌타인,", line2Pre: "사랑하는 연인에게 초콜릿보다 달달한 ", highlight: "콘텐츠 데이트", suffix: "를 선물하세요.", keywords: ["발렌타인", "사랑", "커플"] },
             { line1: "두근두근 설레는 오늘,", line2Pre: "썸타는 그 사람과 ", highlight: "로맨틱한 시간", suffix: "을 보내고 싶다면?", keywords: ["로맨틱", "썸", "데이트"] },
             { line1: "사랑 고백 D-Day,", line2Pre: "성공 확률 100% ", highlight: "분위기 깡패", suffix: " 공연장 추천.", keywords: ["고백", "사랑"] },
             { line1: "솔로라도 괜찮아!", line2Pre: "나 자신을 사랑하는 ", highlight: "셀프 선물", suffix: "같은 하루를 보내세요.", keywords: ["솔로", "선물"] },
@@ -180,7 +180,7 @@ export const HERO_TEMPLATES = {
             { line1: "봄의 시작과 함께,", line2Pre: "자유와 평화의 가치를 담은 ", highlight: "예술 작품", suffix: "을 감상해보세요.", keywords: ["평화", "예술"] }
         ],
         children: [ // 5.5
-            { line1: "오늘은 어린이날!", line2Pre: "우리 아이들의 세상, 꿈과 희망이 가득한 ", highlight: "키즈 컨텐츠", suffix: " 총출동!", keywords: ["어린이", "가족", "키즈"] },
+            { line1: "오늘은 어린이날!", line2Pre: "우리 아이들의 세상, 꿈과 희망이 가득한 ", highlight: "키즈 콘텐츠", suffix: " 총출동!", keywords: ["어린이", "가족", "키즈"] },
             { line1: "엄마 아빠 사랑해요,", line2Pre: "온 가족이 함께 웃을 수 있는 ", highlight: "패밀리 쇼", suffix: "를 만나보세요.", keywords: ["가족", "사랑"] },
             { line1: "너의 꿈을 응원해,", line2Pre: "아이들의 상상력을 자극하는 ", highlight: "창의력 대장", suffix: " 전시회.", keywords: ["어린이", "꿈"] },
             { line1: "선물 샀니?", line2Pre: "장난감보다 더 오래 기억될 ", highlight: "소중한 추억", suffix: "을 선물해주세요.", keywords: ["어린이날", "선물"] },
@@ -190,12 +190,12 @@ export const HERO_TEMPLATES = {
             { line1: "더도 말고 덜도 말고 한가위만 같아라,", line2Pre: "보름달처럼 꽉 찬 ", highlight: "감동의 무대", suffix: "가 기다립니다.", keywords: ["추석", "한가위", "가족"] },
             { line1: "풍성한 추석 연휴,", line2Pre: "가족 모두가 만족할 ", highlight: "대작 뮤지컬", suffix: " 어떠신가요?", keywords: ["추석", "뮤지컬", "가족"] },
             { line1: "고향 가는 길,", line2Pre: "지루한 귀성길을 달래줄 ", highlight: "재미있는 읽을거리", suffix: "를 챙겨가세요.", keywords: ["귀성길", "추석"] },
-            { line1: "송편 빚고 컨텐츠 보고,", line2Pre: "전통과 현대가 어우러진 ", highlight: "퓨전 국악", suffix: " 컨텐츠는 어때요?", keywords: ["추석", "국악"] },
+            { line1: "송편 빚고 콘텐츠 보고,", line2Pre: "전통과 현대가 어우러진 ", highlight: "퓨전 국악", suffix: " 콘텐츠는 어때요?", keywords: ["추석", "국악"] },
             { line1: "달님에게 소원을,", line2Pre: "당신의 바램이 이루어지는 ", highlight: "마법 같은 순간", suffix: "을 기원합니다.", keywords: ["소원", "보름달"] }
         ],
         halloween: [ // 10.31
             { line1: "Trick or Treat!", line2Pre: "할로윈의 밤, 등골이 오싹해지는 ", highlight: "이색 호러", suffix: " 체험을 즐겨보세요.", keywords: ["할로윈", "호러", "공포"] },
-            { line1: "유령이 나올 것 같은 밤,", line2Pre: "평범한 일상을 깨울 ", highlight: "짜릿한 파티", suffix: " 같은 컨텐츠!", keywords: ["파티", "할로윈"] },
+            { line1: "유령이 나올 것 같은 밤,", line2Pre: "평범한 일상을 깨울 ", highlight: "짜릿한 파티", suffix: " 같은 콘텐츠!", keywords: ["파티", "할로윈"] },
             { line1: "분장 준비 완료?", line2Pre: "누구보다 돋보이는 코스튬 입고 ", highlight: "할로윈 축제", suffix: " 현장으로!", keywords: ["할로윈", "코스튬"] },
             { line1: "오싹하지만 재밌어,", line2Pre: "아이들도 즐길 수 있는 ", highlight: "귀여운 유령", suffix: "들을 만나러 오세요.", keywords: ["할로윈", "가족"] },
             { line1: "오늘 밤 주인공은,", line2Pre: "마녀도 드라큘라도 아닌 ", highlight: "바로 당신", suffix: "입니다.", keywords: ["할로윈", "주인공"] }
@@ -211,7 +211,7 @@ export const HERO_TEMPLATES = {
             { line1: "Good Bye 2025,", line2Pre: "한 해의 마지막 페이지를 ", highlight: "아름다운 선율", suffix: "로 장식해보세요.", keywords: ["연말", "콘서트", "음악회"] },
             { line1: "수고했어 올해도,", line2Pre: "나를 위한 연말 정산, ", highlight: "최고의 공연", suffix: "으로 보상받으세요.", keywords: ["연말", "보상"] },
             { line1: "카운트다운 준비!", line2Pre: "새해를 맞이하는 ", highlight: "벅찬 순간", suffix: "을 함께하고 싶어요.", keywords: ["카운트다운", "새해"] },
-            { line1: "연말 모임 장소 고민?", line2Pre: "식상한 술자리 대신 ", highlight: "품격 있는 컨텐츠", suffix: " 회식 어때요?", keywords: ["연말", "모임"] },
+            { line1: "연말 모임 장소 고민?", line2Pre: "식상한 술자리 대신 ", highlight: "품격 있는 콘텐츠", suffix: " 회식 어때요?", keywords: ["연말", "모임"] },
             { line1: "아듀 2025,", line2Pre: "지나간 아쉬움은 털어버리고 ", highlight: "새로운 희망", suffix: "을 노래하세요.", keywords: ["송년회", "희망"] }
         ]
     },
@@ -291,7 +291,7 @@ export const HERO_TEMPLATES = {
             { line1: "아드레날린 폭발!", line2Pre: "일상의 스트레스를 날려버릴 ", highlight: "익사이팅 체험", suffix: " 도전!", keywords: ["액티비티", "익사이팅"] },
             { line1: "이번 주말 이색 데이트,", line2Pre: "함께 땀 흘리며 더 가까워지는 ", highlight: "커플 액티비티", suffix: " 강추!", keywords: ["액티비티", "데이트"] },
             { line1: "VR부터 실내 스포츠까지,", line2Pre: "날씨 걱정 없이 즐기는 ", highlight: "실내 놀이터", suffix: " 총집합.", keywords: ["액티비티", "실내"] },
-            { line1: "방소는 내가 탈출한다!", line2Pre: "두뇌 풀가동, ", highlight: "방탈출 게임", suffix: "의 주인공이 되어보세요.", keywords: ["방탈출", "액티비티"] }
+            { line1: "이 방은 내가 탈출한다!", line2Pre: "두뇌 풀가동, ", highlight: "방탈출 게임", suffix: "의 주인공이 되어보세요.", keywords: ["방탈출", "액티비티"] }
         ],
         class: [
             { line1: "똥손도 금손 되는 마법,", line2Pre: "오늘 하루, 나만의 ", highlight: "취미 찾기", suffix: "에 도전해보세요.", keywords: ["클래스", "class", "원데이"] },
@@ -313,14 +313,14 @@ export const HERO_TEMPLATES = {
 
     },
     location_mode: [
-        { line1: "내 주변엔 뭐가 있을까?", line2Pre: "지금 있는 곳에서 ", highlight: "가까운 컨텐츠", suffix: "를 찾아드릴게요.", keywords: [] },
+        { line1: "내 주변엔 뭐가 있을까?", line2Pre: "지금 있는 곳에서 ", highlight: "가까운 콘텐츠", suffix: "를 찾아드릴게요.", keywords: [] },
         { line1: "멀리 가기 귀찮을 때,", line2Pre: "집 근처에서 즐기는 ", highlight: "동네 문화생활", suffix: " 어떠세요?", keywords: [] },
         { line1: "지도에서 쏙쏙!", line2Pre: "내 위치 기반으로 ", highlight: "핫플레이스 정보", suffix: "를 모아봤어요.", keywords: [] },
         { line1: "지금 바로 갈 수 있는,", line2Pre: "내 근처 ", highlight: "실시간 공연 정보", suffix: "를 확인하세요.", keywords: [] },
         { line1: "동네 맛집 옆에,", boldPrefix: "동네 전시장", line2Pre: " 숨겨진 무대를 ", highlight: "발견", suffix: "해보세요.", keywords: [] }
     ],
     search_mode: [
-        { line1: "찾고 싶은 게 있나요?", line2Pre: "원하는 ", highlight: "키워드", suffix: "로 딱 맞는 컨텐츠를 찾아줄게요.", keywords: [] },
+        { line1: "찾고 싶은 게 있나요?", line2Pre: "원하는 ", highlight: "키워드", suffix: "로 딱 맞는 콘텐츠를 찾아줄게요.", keywords: [] },
         { line1: "취향 저격 탐색,", line2Pre: "당신이 좋아할 만한 ", highlight: "테마별 추천", suffix: "이 준비되어 있어요.", keywords: [] },
         { line1: "궁금한 건 못 참지!", line2Pre: "화제의 작품부터 ", highlight: "숨은 명작", suffix: "까지 모두 검색해보세요.", keywords: [] },
         { line1: "이름만 대면 척척,", line2Pre: "관심 있는 ", highlight: "아티스트나 작품", suffix: "을 찾아보세요.", keywords: [] },

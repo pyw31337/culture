@@ -411,7 +411,7 @@ export default function BottomNavSheet({
                                                     if (!isSearchDropdownOpen) setIsSearchDropdownOpen(true);
                                                 }}
                                                 onKeyDown={handleKeyDown}
-                                                placeholder={searchMode === 'location' ? "지역, 장소 검색..." : "컨텐츠명, 장소, 출연진 검색..."}
+                                                placeholder={searchMode === 'location' ? "지역, 장소 검색..." : "콘텐츠명, 장소, 출연진 검색..."}
                                                 className="bg-transparent border-none text-white light:text-black text-base font-extrabold px-4 py-3 w-full focus:outline-none placeholder-gray-600 light:placeholder-gray-400"
                                             />
                                             {searchText && (

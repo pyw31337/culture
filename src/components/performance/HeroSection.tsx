@@ -168,30 +168,30 @@ export default function HeroSection({
 
         // Dynamic title messages for likes-perf
         const likesPerfMessages: any[] = [
-            { line1: "평소에", line2Pre: "좋아요로 Pick 한 ", highlight: "컨텐츠들", suffix: "을 살펴볼까요?" },
-            { line1: "당신의", line2Pre: "마음을 사로잡은 ", highlight: "컨텐츠", suffix: "들이에요." },
+            { line1: "평소에", line2Pre: "좋아요로 Pick 한 ", highlight: "콘텐츠들", suffix: "을 살펴볼까요?" },
+            { line1: "당신의", line2Pre: "마음을 사로잡은 ", highlight: "콘텐츠", suffix: "들이에요." },
             { line1: "하트를 눌렀던", line2Pre: "그 순간을 ", highlight: "다시", suffix: " 만나보세요." },
-            { line1: "찜해둔", line2Pre: "컨텐츠 중에 ", highlight: "오늘", suffix: " 볼만한 건 뭐가 있을까요?" },
+            { line1: "찜해둔", line2Pre: "콘텐츠 중에 ", highlight: "오늘", suffix: " 볼만한 건 뭐가 있을까요?" },
             { line1: "좋아요 리스트,", line2Pre: "당신만의 ", highlight: "컬렉션", suffix: "이에요." },
-            { line1: "설렘이 담긴", line2Pre: "컨텐츠 ", highlight: "리스트", suffix: "를 확인해볼게요." },
-            { line1: "기억해둔", line2Pre: "그 컨텐츠들, ", highlight: "지금", suffix: " 확인해보세요." },
-            { line1: "마음에 담아둔", line2Pre: "컨텐츠 ", highlight: "목록", suffix: "이에요." },
-            { line1: "좋아요 버튼,", line2Pre: "진심을 담아 누른 ", highlight: "컨텐츠", suffix: "들이죠." },
-            { line1: "당신의 취향이", line2Pre: "반영된 ", highlight: "컨텐츠들", suffix: "을 모아봤어요." }
+            { line1: "설렘이 담긴", line2Pre: "콘텐츠 ", highlight: "리스트", suffix: "를 확인해볼게요." },
+            { line1: "기억해둔", line2Pre: "그 콘텐츠들, ", highlight: "지금", suffix: " 확인해보세요." },
+            { line1: "마음에 담아둔", line2Pre: "콘텐츠 ", highlight: "목록", suffix: "이에요." },
+            { line1: "좋아요 버튼,", line2Pre: "진심을 담아 누른 ", highlight: "콘텐츠", suffix: "들이죠." },
+            { line1: "당신의 취향이", line2Pre: "반영된 ", highlight: "콘텐츠들", suffix: "을 모아봤어요." }
         ];
 
         // Dynamic title messages for likes-venue
         const likesVenueMessages: any[] = [
-            { line1: "찜한 공연장에서", line2Pre: "오늘 어떤 ", highlight: "컨텐츠", suffix: "가 열리고 있을까요?" },
+            { line1: "찜한 공연장에서", line2Pre: "오늘 어떤 ", highlight: "콘텐츠", suffix: "가 열리고 있을까요?" },
             { line1: "자주 찾는", line2Pre: "공연장의 ", highlight: "일정", suffix: "을 확인해보세요." },
             { line1: "좋아하는 공연장,", line2Pre: "그곳의 ", highlight: "무대", suffix: "가 기다리고 있어요." },
             { line1: "마음에 든 공연장의", line2Pre: "오늘의 ", highlight: "라인업", suffix: "은 뭘까요?" },
-            { line1: "찜한 공연장에서", line2Pre: "새로운 ", highlight: "컨텐츠", suffix: "를 발견해보세요." },
+            { line1: "찜한 공연장에서", line2Pre: "새로운 ", highlight: "콘텐츠", suffix: "를 발견해보세요." },
             { line1: "익숙한 그 공연장,", line2Pre: "특별한 ", highlight: "오늘", suffix: "이 될 수도 있어요." },
             { line1: "당신이 사랑하는", line2Pre: "공연장의 ", highlight: "소식", suffix: "을 전해드릴게요." },
             { line1: "공연장 Pick,", line2Pre: "거기서 뭐 ", highlight: "하고 있나", suffix: " 볼까요?" },
             { line1: "찜한 공연장 어때요?", line2Pre: "오늘의 ", highlight: "무대", suffix: "를 확인해보세요." },
-            { line1: "자주 가는 그곳,", line2Pre: "새 ", highlight: "컨텐츠", suffix: "가 기다리고 있을지도요." }
+            { line1: "자주 가는 그곳,", line2Pre: "새 ", highlight: "콘텐츠", suffix: "가 기다리고 있을지도요." }
         ];
 
         const perfMsg = likesPerfMessages[rotationSeed % likesPerfMessages.length];
@@ -283,7 +283,7 @@ export default function HeroSection({
                 .replace(/\s+/g, ' ')
                 .trim();
             const searchMsgs = [
-                { line1: "찾으시는 컨텐츠,", line2Pre: "입력하신 ", highlight: `"${cleanSearch}"`, suffix: " 결과입니다." },
+                { line1: "찾으시는 콘텐츠,", line2Pre: "입력하신 ", highlight: `"${cleanSearch}"`, suffix: " 결과입니다." },
                 { line1: "궁금해하신 정보,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 키워드로 모아봤어요." },
                 { line1: "원하시는 그곳,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 관련 소식을 전해드려요." }
             ];
@@ -364,7 +364,7 @@ export default function HeroSection({
                             )} />
                             <span>
                                 {(parseRegionSelection(selectedRegion).length === 0 && selectedVenue === 'all')
-                                    ? (activeLocation ? (searchLocation ? '검색위치 :' : '현재위치 :') : '현재위치 :')
+                                    ? (activeLocation ? (searchLocation ? '검색 위치:' : '현재 위치:') : '현재 위치:')
                                     : '설정위치 :'
                                 }
                             </span>
@@ -566,7 +566,7 @@ export default function HeroSection({
                                 className="bg-transparent border-none text-white light:text-black text-lg font-extrabold px-5 py-3 w-full lg:w-[480px] focus:outline-none placeholder-gray-600 caret-white light:caret-black"
                                 placeholder={searchMode === 'location'
                                     ? "위치 검색"
-                                    : "컨텐츠 검색"
+                                    : "콘텐츠 검색"
                                 }
                             />
                             {/* Reset Button (Next to Input) */}
