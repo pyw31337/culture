@@ -168,30 +168,30 @@ export default function HeroSection({
 
         // Dynamic title messages for likes-perf
         const likesPerfMessages: any[] = [
-            { line1: "평소에", line2Pre: "좋아요로 Pick 한 ", highlight: "콘텐츠들", suffix: "을 살펴볼까요?" },
-            { line1: "당신의", line2Pre: "마음을 사로잡은 ", highlight: "콘텐츠", suffix: "들이에요." },
-            { line1: "하트를 눌렀던", line2Pre: "그 순간을 ", highlight: "다시", suffix: " 만나보세요." },
-            { line1: "찜해둔", line2Pre: "콘텐츠 중에 ", highlight: "오늘", suffix: " 볼만한 건 뭐가 있을까요?" },
-            { line1: "좋아요 리스트,", line2Pre: "당신만의 ", highlight: "컬렉션", suffix: "이에요." },
-            { line1: "설렘이 담긴", line2Pre: "콘텐츠 ", highlight: "리스트", suffix: "를 확인해볼게요." },
-            { line1: "기억해둔", line2Pre: "그 콘텐츠들, ", highlight: "지금", suffix: " 확인해보세요." },
-            { line1: "마음에 담아둔", line2Pre: "콘텐츠 ", highlight: "목록", suffix: "이에요." },
-            { line1: "좋아요 버튼,", line2Pre: "진심을 담아 누른 ", highlight: "콘텐츠", suffix: "들이죠." },
-            { line1: "당신의 취향이", line2Pre: "반영된 ", highlight: "콘텐츠들", suffix: "을 모아봤어요." }
+            { line1: "좋아요한 콘텐츠,", line2Pre: "좋아요로 저장한 ", highlight: "콘텐츠", suffix: "를 모았습니다." },
+            { line1: "마음에 담아 둔", line2Pre: "좋아요한 ", highlight: "콘텐츠", suffix: "를 한곳에서 확인하세요." },
+            { line1: "좋아요를 눌렀던", line2Pre: "그 콘텐츠를 ", highlight: "다시", suffix: " 만나 보세요." },
+            { line1: "좋아요한 콘텐츠 중", line2Pre: "지금 볼 수 있는 ", highlight: "일정", suffix: "을 확인하세요." },
+            { line1: "좋아요 목록,", line2Pre: "나만의 ", highlight: "컬렉션", suffix: "입니다." },
+            { line1: "관심 있는", line2Pre: "콘텐츠 ", highlight: "목록", suffix: "을 확인하세요." },
+            { line1: "기억해 둔", line2Pre: "그 콘텐츠를 ", highlight: "지금", suffix: " 확인해 보세요." },
+            { line1: "마음에 담아 둔", line2Pre: "콘텐츠 ", highlight: "목록", suffix: "입니다." },
+            { line1: "좋아요 목록에서", line2Pre: "다시 보고 싶은 ", highlight: "콘텐츠", suffix: "를 찾아보세요." },
+            { line1: "내 취향이", line2Pre: "반영된 ", highlight: "콘텐츠", suffix: "를 모았습니다." }
         ];
 
         // Dynamic title messages for likes-venue
         const likesVenueMessages: any[] = [
-            { line1: "찜한 공연장에서", line2Pre: "오늘 어떤 ", highlight: "콘텐츠", suffix: "가 열리고 있을까요?" },
-            { line1: "자주 찾는", line2Pre: "공연장의 ", highlight: "일정", suffix: "을 확인해보세요." },
-            { line1: "좋아하는 공연장,", line2Pre: "그곳의 ", highlight: "무대", suffix: "가 기다리고 있어요." },
-            { line1: "마음에 든 공연장의", line2Pre: "오늘의 ", highlight: "라인업", suffix: "은 뭘까요?" },
-            { line1: "찜한 공연장에서", line2Pre: "새로운 ", highlight: "콘텐츠", suffix: "를 발견해보세요." },
-            { line1: "익숙한 그 공연장,", line2Pre: "특별한 ", highlight: "오늘", suffix: "이 될 수도 있어요." },
-            { line1: "당신이 사랑하는", line2Pre: "공연장의 ", highlight: "소식", suffix: "을 전해드릴게요." },
-            { line1: "공연장 Pick,", line2Pre: "거기서 뭐 ", highlight: "하고 있나", suffix: " 볼까요?" },
-            { line1: "찜한 공연장 어때요?", line2Pre: "오늘의 ", highlight: "무대", suffix: "를 확인해보세요." },
-            { line1: "자주 가는 그곳,", line2Pre: "새 ", highlight: "콘텐츠", suffix: "가 기다리고 있을지도요." }
+            { line1: "찜한 공연장에서", line2Pre: "지금 열리고 있는 ", highlight: "콘텐츠", suffix: "를 확인하세요." },
+            { line1: "자주 찾는", line2Pre: "공연장의 ", highlight: "일정", suffix: "을 확인해 보세요." },
+            { line1: "좋아하는 공연장,", line2Pre: "그곳의 ", highlight: "최근 일정", suffix: "을 모았습니다." },
+            { line1: "마음에 둔 공연장의", line2Pre: "오늘의 ", highlight: "라인업", suffix: "을 확인하세요." },
+            { line1: "찜한 공연장에서", line2Pre: "새로운 ", highlight: "콘텐츠", suffix: "를 발견해 보세요." },
+            { line1: "익숙한 공연장에서도,", line2Pre: "새로운 ", highlight: "일정", suffix: "이 열리고 있습니다." },
+            { line1: "즐겨 찾는", line2Pre: "공연장의 ", highlight: "소식", suffix: "을 전해 드립니다." },
+            { line1: "찜한 공연장,", line2Pre: "지금 어떤 ", highlight: "공연", suffix: "이 열리는지 확인하세요." },
+            { line1: "찜한 공연장의", line2Pre: "오늘의 ", highlight: "무대", suffix: "를 확인해 보세요." },
+            { line1: "자주 가는 그곳,", line2Pre: "새로운 ", highlight: "콘텐츠", suffix: "가 등록되었는지 확인하세요." }
         ];
 
         const perfMsg = likesPerfMessages[rotationSeed % likesPerfMessages.length];
@@ -200,66 +200,66 @@ export default function HeroSection({
         // Category-specific emotional messages with boldPrefix
         const genreMessages: Record<string, any[]> = {
             movie: [
-                { line1: "퇴근하고", boldPrefix: "영화", line2Pre: " 한편에 ", highlight: "맥주 한잔", suffix: "만한게 없죠?" },
-                { line1: "오늘 밤,", boldPrefix: "영화", line2Pre: "관에서 만나는 ", highlight: "감동", suffix: "은 어떠세요?" },
-                { line1: "팝콘 향기 가득한", boldPrefix: "영화", line2Pre: "관, ", highlight: "스크린", suffix: "이 기다리고 있어요." },
-                { line1: "어둠 속에서", boldPrefix: "영화", line2Pre: " 한 편과 함께 ", highlight: "힐링", suffix: "해보세요." },
-                { line1: hour < 12 ? "조용한 아침," : (hour < 18 ? "나른한 오후," : "깊어가는 밤,"), boldPrefix: "영화", line2Pre: "관에서 ", highlight: "색다른 휴식", suffix: "을 즐겨보세요." },
-                { line1: isWeekend ? "여유로운 주말엔" : "지루한 일상엔", boldPrefix: "영화", line2Pre: "! ", highlight: "최신 개봉작", suffix: "을 확인해보세요." },
-                { line1: "스크린 속으로", boldPrefix: "영화", line2Pre: " 보러 ", highlight: "떠나볼까요", suffix: "?" },
-                { line1: "두 시간의 행복,", boldPrefix: "영화", line2Pre: " 한 편 ", highlight: "어때요", suffix: "?" },
-                { line1: "눈과 귀가 즐거운", boldPrefix: "영화", line2Pre: " ", highlight: "시간", suffix: "을 선물해드릴게요." },
-                { line1: "오늘의 기분엔", boldPrefix: "영화", line2Pre: " 한 편이 ", highlight: "딱", suffix: "이에요." }
+                { line1: "퇴근 후,", boldPrefix: "영화", line2Pre: " 한 편으로 ", highlight: "하루의 마무리", suffix: "를 해 보세요." },
+                { line1: "오늘 밤,", boldPrefix: "영화", line2Pre: "관에서 만나는 ", highlight: "감동", suffix: "은 어떠신가요?" },
+                { line1: "팝콘 향기 가득한", boldPrefix: "영화", line2Pre: "관, ", highlight: "스크린", suffix: "이 기다립니다." },
+                { line1: "어둠 속에서", boldPrefix: "영화", line2Pre: " 한 편과 함께 ", highlight: "휴식", suffix: "을 즐겨 보세요." },
+                { line1: hour < 12 ? "조용한 아침," : (hour < 18 ? "나른한 오후," : "깊어 가는 밤,"), boldPrefix: "영화", line2Pre: "관에서 ", highlight: "색다른 휴식", suffix: "을 즐겨 보세요." },
+                { line1: isWeekend ? "여유로운 주말에는" : "평범한 일상에", boldPrefix: "영화", line2Pre: " 한 편, ", highlight: "최신 개봉작", suffix: "을 확인해 보세요." },
+                { line1: "스크린 속으로", boldPrefix: "영화", line2Pre: " 보러 ", highlight: "떠나 볼까요", suffix: "?" },
+                { line1: "두 시간의 여유,", boldPrefix: "영화", line2Pre: " 한 편 ", highlight: "어떠신가요", suffix: "?" },
+                { line1: "눈과 귀가 즐거운", boldPrefix: "영화", line2Pre: " ", highlight: "시간", suffix: "을 만나 보세요." },
+                { line1: "오늘의 기분에 맞는", boldPrefix: "영화", line2Pre: " 한 편을 ", highlight: "골라", suffix: " 보세요." }
             ],
             musical: [
-                { line1: "무대 위 감동,", boldPrefix: "뮤지컬", line2Pre: " 배우들의 ", highlight: "열창", suffix: "이 기다리고 있어요." },
-                { line1: "라이브로 느끼는", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "감동", suffix: "을 경험해보세요." },
-                { line1: "화려한 무대,", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "마법", suffix: "에 빠져보세요." },
-                { line1: isFriday ? "불타는 금요일엔" : "특별한 날엔", boldPrefix: "뮤지컬", line2Pre: " ", highlight: "대작 무대", suffix: "가 정답이죠." },
-                { line1: "배우의 열정이", boldPrefix: "뮤지컬", line2Pre: " 무대를 ", highlight: "빛나게", suffix: " 해요." },
-                { line1: "멜로디와 함께하는", boldPrefix: "뮤지컬", line2Pre: " ", highlight: "스토리", suffix: "를 만나보세요." },
-                { line1: "넘버 하나하나가", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "명장면", suffix: "이에요." },
-                { line1: "오늘 밤 주인공은", boldPrefix: "뮤지컬", line2Pre: " ", highlight: "당신", suffix: "이에요." },
-                { line1: (month >= 3 && month <= 5) ? "봄바람과 어울리는" : (month >= 11 || month <= 2 ? "겨울밤 따뜻한" : "언제나 설레는"), boldPrefix: "뮤지컬", line2Pre: " ", highlight: "데이트", suffix: " 어때요?" }
+                { line1: "무대 위의 감동,", boldPrefix: "뮤지컬", line2Pre: " 배우들의 ", highlight: "노래", suffix: "가 기다립니다." },
+                { line1: "라이브로 느끼는", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "감동", suffix: "을 경험해 보세요." },
+                { line1: "화려한 무대,", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "매력", suffix: "에 빠져 보세요." },
+                { line1: isFriday ? "금요일 저녁에는" : "특별한 날에는", boldPrefix: "뮤지컬", line2Pre: " ", highlight: "대작 무대", suffix: "를 추천합니다." },
+                { line1: "배우의 열정이", boldPrefix: "뮤지컬", line2Pre: " 무대를 ", highlight: "완성", suffix: "합니다." },
+                { line1: "멜로디와 함께하는", boldPrefix: "뮤지컬", line2Pre: " ", highlight: "이야기", suffix: "를 만나 보세요." },
+                { line1: "넘버 하나하나가", boldPrefix: "뮤지컬", line2Pre: "의 ", highlight: "명장면", suffix: "입니다." },
+                { line1: "오늘 밤의 관객은", boldPrefix: "뮤지컬", line2Pre: " 무대 앞의 ", highlight: "당신", suffix: "입니다." },
+                { line1: (month >= 3 && month <= 5) ? "봄에 어울리는" : (month >= 11 || month <= 2 ? "겨울밤을 따뜻하게 할" : "언제나 설레는"), boldPrefix: "뮤지컬", line2Pre: " ", highlight: "데이트", suffix: "를 계획해 보세요." }
             ],
             play: [
-                { line1: "배우의 숨결이", boldPrefix: "연극", line2Pre: " 무대에서 ", highlight: "느껴져요", suffix: "." },
-                { line1: "작은 무대,", boldPrefix: "연극", line2Pre: "만의 ", highlight: "큰 감동", suffix: "이 있어요." },
-                { line1: "살아있는 연기,", boldPrefix: "연극", line2Pre: " ", highlight: "진짜 무대", suffix: "를 만나보세요." },
-                { line1: "가까이서 느끼는", boldPrefix: "연극", line2Pre: " 배우의 ", highlight: "열정", suffix: "!" },
-                { line1: "눈빛으로 전하는", boldPrefix: "연극", line2Pre: "의 ", highlight: "이야기", suffix: "를 들어보세요." },
-                { line1: "무대와 객석이", boldPrefix: "연극", line2Pre: "에서 ", highlight: "하나", suffix: "가 되는 순간." },
-                { line1: "오늘 밤,", boldPrefix: "연극", line2Pre: " 한 편 ", highlight: "어떠세요", suffix: "?" },
+                { line1: "배우의 숨결이", boldPrefix: "연극", line2Pre: " 무대에서 ", highlight: "전해집니다", suffix: "." },
+                { line1: "작은 무대,", boldPrefix: "연극", line2Pre: "만의 ", highlight: "큰 감동", suffix: "이 있습니다." },
+                { line1: "살아 있는 연기,", boldPrefix: "연극", line2Pre: " ", highlight: "현장의 무대", suffix: "를 만나 보세요." },
+                { line1: "가까이에서 느끼는", boldPrefix: "연극", line2Pre: " 배우의 ", highlight: "열정", suffix: "을 만나 보세요." },
+                { line1: "눈빛으로 전하는", boldPrefix: "연극", line2Pre: "의 ", highlight: "이야기", suffix: "를 들어 보세요." },
+                { line1: "무대와 객석이", boldPrefix: "연극", line2Pre: "에서 ", highlight: "하나", suffix: "가 되는 순간입니다." },
+                { line1: "오늘 밤,", boldPrefix: "연극", line2Pre: " 한 편 ", highlight: "어떠신가요", suffix: "?" },
                 { line1: isWeekend ? "주말 대학로 나들이," : "평일 저녁의 여유,", boldPrefix: "연극", line2Pre: "과 ", highlight: "함께", suffix: "하세요." },
-                { line1: "배우와 눈을", boldPrefix: "연극", line2Pre: "에서 ", highlight: "마주쳐요", suffix: "." }
+                { line1: "배우와 가까이에서", boldPrefix: "연극", line2Pre: "의 ", highlight: "현장감", suffix: "을 느껴 보세요." }
             ],
             concert: [
-                { line1: "라이브의 전율,", boldPrefix: "콘서트", line2Pre: " ", highlight: "현장", suffix: "을 느껴보세요." },
-                { line1: "함께 따라부르는", boldPrefix: "콘서트", line2Pre: " ", highlight: "떼창", suffix: "의 감동!" },
-                { line1: "좋아하는 아티스트", boldPrefix: "콘서트", line2Pre: "를 ", highlight: "직접", suffix: " 만나보세요." },
-                { line1: isFriday || isWeekend ? "스트레스 날리는" : "지친 하루 끝엔", boldPrefix: "콘서트", line2Pre: " ", highlight: "열광의 밤", suffix: "!" },
-                { line1: "응원봉 흔들며", boldPrefix: "콘서트", line2Pre: " ", highlight: "열광", suffix: "하는 밤!" },
-                { line1: "현장의 열기를", boldPrefix: "콘서트", line2Pre: "에서 ", highlight: "느껴봐요", suffix: "." },
-                { line1: "음악과 하나 되는", boldPrefix: "콘서트", line2Pre: " ", highlight: "순간", suffix: "!" },
-                { line1: "앵콜까지 함께하는", boldPrefix: "콘서트", line2Pre: " ", highlight: "밤", suffix: "!" }
+                { line1: "라이브의 전율,", boldPrefix: "콘서트", line2Pre: " ", highlight: "현장", suffix: "을 느껴 보세요." },
+                { line1: "관객이 함께 노래하는", boldPrefix: "콘서트", line2Pre: " ", highlight: "현장의 감동", suffix: "을 느껴 보세요." },
+                { line1: "좋아하는 아티스트의", boldPrefix: "콘서트", line2Pre: "를 ", highlight: "직접", suffix: " 만나 보세요." },
+                { line1: isFriday || isWeekend ? "스트레스를 풀어 줄" : "하루의 끝에 만나는", boldPrefix: "콘서트", line2Pre: " ", highlight: "라이브 무대", suffix: "를 확인하세요." },
+                { line1: "응원봉과 함께하는", boldPrefix: "콘서트", line2Pre: "의 ", highlight: "밤", suffix: "을 즐겨 보세요." },
+                { line1: "현장의 열기를", boldPrefix: "콘서트", line2Pre: "에서 ", highlight: "직접", suffix: " 느껴 보세요." },
+                { line1: "음악과 하나 되는", boldPrefix: "콘서트", line2Pre: " ", highlight: "순간", suffix: "을 만나 보세요." },
+                { line1: "앙코르까지 이어지는", boldPrefix: "콘서트", line2Pre: " ", highlight: "무대", suffix: "를 확인하세요." }
             ],
             exhibition: [
-                { line1: "작품 앞에서", boldPrefix: "전시", line2Pre: "회장에서 ", highlight: "멈춰서요", suffix: "." },
-                { line1: "예술이 주는", boldPrefix: "전시", line2Pre: "의 ", highlight: "영감", suffix: "을 느껴보세요." },
-                { line1: hour < 12 ? "조용한 오전의 미술관," : "오후의 따뜻한 전시,", boldPrefix: "전시", line2Pre: " ", highlight: "사색의 시간", suffix: "을 가져보세요." },
-                { line1: "여유롭게 거닐며", boldPrefix: "전시", line2Pre: "를 ", highlight: "감상해요", suffix: "." },
-                { line1: "사진 찍기 좋은", boldPrefix: "전시", line2Pre: " ", highlight: "인생샷 스팟", suffix: "을 찾아보세요." },
-                { line1: "오늘은 문화인으로", boldPrefix: "전시", line2Pre: "회에서 ", highlight: "힐링", suffix: "해요." },
-                { line1: "예술적 영감이", boldPrefix: "전시", line2Pre: "에서 ", highlight: "샘솟아요", suffix: "." },
-                { line1: "작품과 대화하는", boldPrefix: "전시", line2Pre: " ", highlight: "시간", suffix: "!" }
+                { line1: "작품 앞에서", boldPrefix: "전시", line2Pre: "회장의 ", highlight: "여유", suffix: "를 즐겨 보세요." },
+                { line1: "예술이 주는", boldPrefix: "전시", line2Pre: "의 ", highlight: "영감", suffix: "을 느껴 보세요." },
+                { line1: hour < 12 ? "조용한 오전의 미술관," : "여유로운 오후의 미술관,", boldPrefix: "전시", line2Pre: " ", highlight: "사색의 시간", suffix: "을 가져 보세요." },
+                { line1: "여유롭게 거닐며", boldPrefix: "전시", line2Pre: "를 ", highlight: "감상", suffix: "해 보세요." },
+                { line1: "사진 찍기 좋은", boldPrefix: "전시", line2Pre: " ", highlight: "촬영 명소", suffix: "를 찾아보세요." },
+                { line1: "오늘은 여유롭게,", boldPrefix: "전시", line2Pre: "회에서 ", highlight: "휴식", suffix: "을 즐겨 보세요." },
+                { line1: "새로운 영감을 주는", boldPrefix: "전시", line2Pre: " ", highlight: "작품", suffix: "을 만나 보세요." },
+                { line1: "작품과 대화하는", boldPrefix: "전시", line2Pre: " ", highlight: "시간", suffix: "을 가져 보세요." }
             ],
             activity: [
-                { line1: "몸을 움직이면", boldPrefix: "액티비티", line2Pre: "로 ", highlight: "스트레스 해소", suffix: "!" },
-                { line1: "짜릿한 경험,", boldPrefix: "액티비티", line2Pre: " ", highlight: "도전", suffix: "은 어떠세요?" },
-                { line1: isWeekend ? "주말엔 역시 밖으로!" : "답답한 일상 탈출,", boldPrefix: "액티비티", line2Pre: "로 ", highlight: "에너지 충전", suffix: "!" },
-                { line1: "새로운 도전이", boldPrefix: "액티비티", line2Pre: "에서 ", highlight: "기다려요", suffix: "." },
-                { line1: "땀 흘리며 즐기는", boldPrefix: "액티비티", line2Pre: " ", highlight: "재미", suffix: "!" },
-                { line1: "아드레날린 폭발!", boldPrefix: "액티비티", line2Pre: " ", highlight: "체험", suffix: "해볼까요?" }
+                { line1: "몸을 움직이며", boldPrefix: "액티비티", line2Pre: "로 ", highlight: "스트레스", suffix: "를 풀어 보세요." },
+                { line1: "새로운 경험,", boldPrefix: "액티비티", line2Pre: " ", highlight: "도전", suffix: "은 어떠신가요?" },
+                { line1: isWeekend ? "주말에는 밖으로," : "일상에 변화를 줄", boldPrefix: "액티비티", line2Pre: "로 ", highlight: "활력", suffix: "을 더해 보세요." },
+                { line1: "새로운 도전이", boldPrefix: "액티비티", line2Pre: "에서 ", highlight: "기다립니다", suffix: "." },
+                { line1: "직접 참여하며 즐기는", boldPrefix: "액티비티", line2Pre: " ", highlight: "재미", suffix: "를 느껴 보세요." },
+                { line1: "활력이 필요한 날,", boldPrefix: "액티비티", line2Pre: " ", highlight: "체험", suffix: "에 도전해 보세요." }
             ]
         };
 
@@ -283,9 +283,9 @@ export default function HeroSection({
                 .replace(/\s+/g, ' ')
                 .trim();
             const searchMsgs = [
-                { line1: "찾으시는 콘텐츠,", line2Pre: "입력하신 ", highlight: `"${cleanSearch}"`, suffix: " 결과입니다." },
-                { line1: "궁금해하신 정보,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 키워드로 모아봤어요." },
-                { line1: "원하시는 그곳,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 관련 소식을 전해드려요." }
+                { line1: "찾으시는 콘텐츠,", line2Pre: "입력하신 ", highlight: `"${cleanSearch}"`, suffix: " 검색 결과입니다." },
+                { line1: "검색하신 정보,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 관련 콘텐츠를 모았습니다." },
+                { line1: "찾으시는 장소,", line2Pre: "", highlight: `"${cleanSearch}"`, suffix: " 관련 소식을 모았습니다." }
             ];
             if (searchMode === 'location') {
                 return { ...searchMsgs[0], keywords: [] } as HeroTemplate;
@@ -299,9 +299,9 @@ export default function HeroSection({
                 .trim();
 
             const locationMsgs = [
-                { line1: "현재", boldPrefix: locationString, line2Pre: "에서 진행중인 ", highlight: "문화 정보", suffix: "들이에요." },
-                { line1: "지금,", boldPrefix: locationString, line2Pre: " 주변의 ", highlight: "핫한 무대", suffix: "를 확인해보세요." },
-                { line1: "우리 동네,", boldPrefix: locationString, line2Pre: " 숨은 ", highlight: "문화 예술", suffix: "을 찾아줄게요." }
+                { line1: "현재", boldPrefix: locationString, line2Pre: "에서 진행 중인 ", highlight: "문화 정보", suffix: "입니다." },
+                { line1: "지금,", boldPrefix: locationString, line2Pre: " 주변의 ", highlight: "공연과 전시", suffix: "를 확인해 보세요." },
+                { line1: "우리 동네,", boldPrefix: locationString, line2Pre: "의 ", highlight: "문화 예술", suffix: " 일정을 찾아보세요." }
             ];
             return { ...locationMsgs[rotationSeed % locationMsgs.length], keywords: [] } as HeroTemplate;
         } else {
