@@ -14,7 +14,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, ExternalLink, Heart, MapPin, Sparkles, User } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Heart, MapPin, User } from 'lucide-react';
 import BottomNav from '@/components/BottomNav';
 import TasteView from '@/components/TasteView';
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -326,7 +326,6 @@ export default function MyPageView() {
 
                 {/* ③ 내 취향 분석 */}
                 <section className="myp-sec" aria-label="내 취향 분석">
-                    <p className="myp-eyebrow"><Sparkles size={12} aria-hidden="true" />취향 분석</p>
                     <TasteView embedded />
                 </section>
             </main>
