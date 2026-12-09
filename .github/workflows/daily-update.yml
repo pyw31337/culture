@@ -361,7 +361,7 @@ jobs:
           run_step "Rebuild Works Registry" node scripts/build-works-registry.mjs
           run_step "Prune Expired Calendar Shards Again" node scripts/prune-expired-calendar.mjs
           run_step "Stabilize Poster Image Cache" bash -c "npm run cache:posters && npm run generate:thumbs && npm run prune:posters && npm run validate:posters"
-          run_step "Publish Updated Poster Media Ledger" bash -c "tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs && GH_TOKEN='${{ github.token }}' (gh release view media-ledger >/dev/null 2>&1 || gh release create media-ledger --title 'CultureFlow Media Bundle (rolling)' --notes 'Cached posters & thumbnails stored outside git objects.') && GH_TOKEN='${{ github.token }}' gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber && rm -f /tmp/culture_media_bundle.tar.gz"
+          run_step "Publish Updated Poster Media Ledger" bash -c "tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs && export GH_TOKEN='${{ github.token }}' && { gh release view media-ledger >/dev/null 2>&1 || gh release create media-ledger --title 'CultureFlow Media Bundle (rolling)' --notes 'Cached posters & thumbnails stored outside git objects.'; } && gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber && rm -f /tmp/culture_media_bundle.tar.gz"
           run_step "Validate Content Quality" npm run validate:content
           run_step "Validate Detail Completeness" npm run validate:details
           run_step "Validate Search Consistency" npm run validate:search
