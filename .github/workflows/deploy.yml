@@ -144,10 +144,40 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
 
+  smoke-ui:
+    runs-on: ubuntu-24.04
+    needs: deploy
+    if: always() && needs.deploy.result == 'success'
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.checkout-sha != '' && inputs.checkout-sha || github.sha }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: |
+          export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+          npm ci --prefer-offline --no-audit --fund=false
+
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium
+
+      - name: Run UI smoke check
+        run: npm run smoke:ui
+
   notify-failure:
     if: failure()
     runs-on: ubuntu-24.04
-    needs: [build, deploy]
+    needs: [build, deploy, smoke-ui]
     permissions:
       contents: read
     steps:
