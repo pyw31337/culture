@@ -34,6 +34,7 @@ import BottomNav, { BottomMenuType } from './BottomNav';
 import BottomNavSheet from './BottomNavSheet';
 import { buildGenreCounts, getAvailableGenres, getGenreNavigationItems, isGenreAvailable, type GenreCounts } from '@/lib/genre-availability';
 import { formatCompactKoreanDateTime, type DataBuildInfo } from '@/lib/build-info';
+import StaleDataNotice from '@/components/performance/list/StaleDataNotice';
 import { getRepresentativeVenueInfoForFavorite } from '@/lib/favorite-venues';
 import { getKeywordMatchedItems } from '@/lib/keyword-match';
 import { getRepresentativeVenueInfoForName } from '@/lib/location-display';
@@ -846,6 +847,8 @@ export default function PerformanceList({
                     }}
                 />
             </ErrorBoundary>
+
+            <StaleDataNotice generatedAt={buildInfo?.generatedAt} />
 
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
