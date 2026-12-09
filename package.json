@@ -39,6 +39,7 @@
     "audit:sources:quality:write": "npx tsx scripts/audit-source-completeness.ts --write",
     "audit:venues:canonical": "npx tsx scripts/audit-venue-canonicalization.ts",
     "audit:stability": "npx tsx scripts/audit-service-stability.ts",
+    "smoke:ui": "node scripts/smoke-check.mjs",
     "build:venue-master": "npx tsx scripts/build-venue-master.ts",
     "enrich:venue-places": "npx tsx scripts/enrich-venue-places.ts",
     "local:update-data": "scripts/local-scheduler.sh",

@@ -2,8 +2,9 @@
 
 import { Performance } from '@/types';
 import Portal from './ui/Portal';
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import ContentDetailView from './ContentDetailView';
+import { lockBodyScroll } from '@/lib/body-scroll-lock';
 
 interface SharedDetailModalProps {
     performance: Performance;
@@ -12,8 +13,6 @@ interface SharedDetailModalProps {
 }
 
 export default function SharedDetailModal({ performance: p, allPerformances = [], onClose }: SharedDetailModalProps) {
-    const scrollYRef = useRef(0);
-
     // Close on Escape
     useEffect(() => {
         const handler = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -22,28 +21,10 @@ export default function SharedDetailModal({ performance: p, allPerformances = []
     }, [onClose]);
 
     // Lock body scroll without losing the list position behind the modal.
+    // 참조 카운트 잠금 + freeze: 목록 오버레이 잠금과 겹쳐도 순서에 상관없이
+    // 마지막 하나가 풀릴 때 원래 위치와 스크롤로 정확히 돌아간다.
     useEffect(() => {
-        scrollYRef.current = window.scrollY;
-        const originalOverflow = document.body.style.overflow;
-        const originalHtmlOverflow = document.documentElement.style.overflow;
-        const originalPosition = document.body.style.position;
-        const originalTop = document.body.style.top;
-        const originalWidth = document.body.style.width;
-
-        document.body.style.overflow = 'hidden';
-        document.documentElement.style.overflow = 'hidden';
-        document.body.style.position = 'fixed';
-        document.body.style.top = `-${scrollYRef.current}px`;
-        document.body.style.width = '100%';
-
-        return () => {
-            document.body.style.overflow = originalOverflow;
-            document.documentElement.style.overflow = originalHtmlOverflow;
-            document.body.style.position = originalPosition;
-            document.body.style.top = originalTop;
-            document.body.style.width = originalWidth;
-            window.scrollTo({ top: scrollYRef.current, behavior: 'auto' });
-        };
+        return lockBodyScroll(true);
     }, []);
 
     return (

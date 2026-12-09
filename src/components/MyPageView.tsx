@@ -14,7 +14,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, ExternalLink, MapPin, User } from 'lucide-react';
+import { ArrowLeft, ExternalLink, Heart, MapPin, Sparkles, User } from 'lucide-react';
 import BottomNav from '@/components/BottomNav';
 import TasteView from '@/components/TasteView';
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -182,7 +182,8 @@ export default function MyPageView() {
 
             <main className="myp">
                 {/* ④ 계정 */}
-                <section className="myp-sec" aria-label="렛츠 계정">
+                <section className="myp-sec account" aria-label="렛츠 계정">
+                    <p className="myp-eyebrow">렛츠 계정</p>
                     <div className="myp-account">
                         <span className={`myp-av${loggedIn ? '' : ' guest'}`} aria-hidden="true">
                             {loggedIn
@@ -223,6 +224,7 @@ export default function MyPageView() {
 
                 {/* ① 좋아요한 콘텐츠 */}
                 <section className="myp-sec" aria-label="좋아요한 콘텐츠">
+                    <p className="myp-eyebrow">내 기록</p>
                     <div className="myp-sec-head">
                         <h2 className="myp-h2">좋아요한 콘텐츠 <span className="n">{likedItems.length}</span></h2>
                         {likedItems.length > 0 && (
@@ -240,9 +242,14 @@ export default function MyPageView() {
                             ))}
                         </div>
                     ) : (
-                        <p className="myp-empty">
-                            아직 좋아요한 콘텐츠가 없습니다. <Link href="/" className="myp-link">콘텐츠 둘러보기</Link>
-                        </p>
+                        <div className="myp-empty-card">
+                            <span className="myp-empty-icon" aria-hidden="true"><Heart size={18} /></span>
+                            <div className="myp-empty-body">
+                                <strong>아직 좋아요한 콘텐츠가 없습니다</strong>
+                                <span>마음에 든 공연·전시의 하트를 누르면 여기에 모여 취향 분석에 쓰입니다.</span>
+                            </div>
+                            <Link href="/" className="myp-link">콘텐츠 둘러보기</Link>
+                        </div>
                     )}
                     {missingLikes > 0 && (
                         <p className="myp-empty">이 기기 기록에만 남은 좋아요 {missingLikes}건은 콘텐츠를 다시 열면 목록에 나타납니다.</p>
@@ -251,6 +258,7 @@ export default function MyPageView() {
 
                 {/* ② 좋아요한 공연장 + 그 공연장의 공연 */}
                 <section className="myp-sec" aria-label="좋아요한 공연장">
+                    <p className="myp-eyebrow">장소</p>
                     <div className="myp-sec-head">
                         <h2 className="myp-h2">좋아요한 공연장 <span className="n">{favoriteVenues.length}</span></h2>
                         <Link href="/map" className="myp-link">지도에서 찾기</Link>
@@ -266,7 +274,7 @@ export default function MyPageView() {
                                 return (
                                     <div className="myp-venue" key={favorite.id}>
                                         <div className="vhead">
-                                            <MapPin size={16} aria-hidden="true" />
+                                            <span className="vpin" aria-hidden="true"><MapPin size={15} /></span>
                                             <span className="vname">{favorite.venueName}</span>
                                             <span className="vmeta">{where || `공연 ${perfs.length}건`}</span>
                                             <a className="vmore" href={mapHref}>
@@ -305,14 +313,20 @@ export default function MyPageView() {
                             })}
                         </div>
                     ) : (
-                        <p className="myp-empty">
-                            아직 찜한 공연장이 없습니다. <Link href="/map" className="myp-link">지도에서 공연장을 찾아보기</Link>
-                        </p>
+                        <div className="myp-empty-card">
+                            <span className="myp-empty-icon" aria-hidden="true"><MapPin size={18} /></span>
+                            <div className="myp-empty-body">
+                                <strong>아직 찜한 공연장이 없습니다</strong>
+                                <span>지도에서 단골 공연장을 찜해 두면, 그 공연장의 공연을 여기에 모아 보여줍니다.</span>
+                            </div>
+                            <Link href="/map" className="myp-link">지도에서 찾기</Link>
+                        </div>
                     )}
                 </section>
 
                 {/* ③ 내 취향 분석 */}
                 <section className="myp-sec" aria-label="내 취향 분석">
+                    <p className="myp-eyebrow"><Sparkles size={12} aria-hidden="true" />취향 분석</p>
                     <TasteView embedded />
                 </section>
             </main>
