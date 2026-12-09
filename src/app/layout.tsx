@@ -7,6 +7,7 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 import InstallApp from "@/components/InstallApp";
 import ScrollToTop from "@/components/ScrollToTop";
 import ScrollLockReset from "@/components/ScrollLockReset";
+import LetsAuthLoader from "@/components/LetsAuthLoader";
 import VersionUpdateBanner from "@/components/VersionUpdateBanner";
 import { getDataBuildInfo } from "@/lib/performance-data";
 
@@ -96,14 +97,10 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} ${notoSansKr.variable} antialiased`}
       >
         {/* 렛츠 통합 계정·활동 SDK — 로그인·마이페이지·최근 본·좋아요·댓글·알림·다크모드.
-            이 SDK는 자신이 붙는 자리에 로그인·검색 버튼을 먼저 그려 넣는다.
-            하이드레이션 전에 실행되면 React가 서버 HTML과 다른 DOM을 보고
-            React #418(하이드레이션 실패)로 페이지 에러를 내므로,
-            하이드레이션이 끝난 뒤(afterInteractive) 불러온다. */}
-        <Script
-          src="https://pyw31337.github.io/lets/sdk/lets-auth.js?v=search3"
-          strategy="afterInteractive"
-        />
+            이 SDK는 붙는 자리에 로그인·검색 버튼을 먼저 그려 넣어서, 하이드레이션
+            전에 실행되면 React #418(하이드레이션 실패)을 낸다. 컴포넌트의 effect에서
+            붙여 하이드레이션이 끝난 뒤에 실행되게 한다. */}
+        <LetsAuthLoader />
         <script
           dangerouslySetInnerHTML={{
             __html: `
