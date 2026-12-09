@@ -125722,5 +125722,37 @@
     "district": "고양시",
     "lat": 37.6497779,
     "lng": 126.870086
+  },
+  "책방 곱셈": {
+    "name": "책방 곱셈",
+    "address": "서울특별시 마포구 성미산로29길 33(연남동)",
+    "lat": 37.565341,
+    "lng": 126.921804,
+    "district": "마포구",
+    "phone": "070-8865-0148",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "MZW 무작위": {
+    "name": "MZW 무작위",
+    "address": "서울특별시 중구 퇴계로41길 39 (인현동2가)",
+    "lat": 37.563613,
+    "lng": 126.9954,
+    "district": "중구",
+    "homepage": "https://www.instagram.com/mzw_seoul/",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "50",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
   }
 }
