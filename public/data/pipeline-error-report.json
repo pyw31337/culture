@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T06:26:16.797Z",
-  "runId": "47998727600",
-  "commit": "dc47eb2dfa2f2b3e28430cdc8bffdaa11975964f",
+  "generatedAt": "2026-12-09T03:54:04.250Z",
+  "runId": "48221259412",
+  "commit": "91ecabdb042dde63bac4261054fd9839a95697b1",
   "failures": [
     {
       "source": "umclass",
@@ -35,14 +35,14 @@
         "reason": "same-title-venue-overlapping-date"
       },
       {
-        "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
+        "id": "perf_말콤_토드_첫_내한공연",
         "source": "interpark.json",
         "field": "ageDetail",
         "fromSource": "kopis",
         "reason": "same-title-venue-overlapping-date"
       },
       {
-        "id": "perf_말콤_토드_첫_내한공연",
+        "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
         "source": "interpark.json",
         "field": "ageDetail",
         "fromSource": "kopis",
