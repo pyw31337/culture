@@ -33,7 +33,7 @@ import ErrorBoundary from './ErrorBoundary';
 import BottomNav, { BottomMenuType } from './BottomNav';
 import BottomNavSheet from './BottomNavSheet';
 import { buildGenreCounts, getAvailableGenres, getGenreNavigationItems, isGenreAvailable, type GenreCounts } from '@/lib/genre-availability';
-import { formatCompactKoreanDateTime, type DataBuildInfo } from '@/lib/build-info';
+import { type DataBuildInfo } from '@/lib/build-info';
 import StaleDataNotice from '@/components/performance/list/StaleDataNotice';
 import { getRepresentativeVenueInfoForFavorite } from '@/lib/favorite-venues';
 import { getKeywordMatchedItems } from '@/lib/keyword-match';
@@ -238,10 +238,8 @@ export default function PerformanceList({
         selectedRegion,
         selectedVenue,
     ]);
-    const freshnessNote = useMemo(() => {
-        if (!buildInfo?.generatedAt) return '방금 정리한 추천 흐름이에요.';
-        return `${formatCompactKoreanDateTime(buildInfo.generatedAt)} 기준으로 다시 정리했어요.`;
-    }, [buildInfo?.generatedAt]);
+    // 마지막 갱신 시각은 목록 부제에 직접 쓰지 않는다. 기준 시각은
+    // 상단의 (i)(StaleDataNotice) 뒤에 둔다(소유자 요청).
 
     // Initialize from URL params (e.g., from map '공연 더보기' button or venue links)
     const lastUrlKey = useRef<string>('');
@@ -859,7 +857,7 @@ export default function PerformanceList({
                         onDetail={handleDetailOpen}
                         onDetailPrepare={handleDetailPrepare}
                         searchMode={searchMode}
-                        subtitle={`좋아요, 저장 키워드, 자주 본 장르, 찜한 공연장을 함께 읽어서 첫 화면을 조금 더 나답게 정리했어요. ${freshnessNote}`}
+                        subtitle={`좋아요, 저장 키워드, 자주 본 장르, 찜한 공연장을 함께 읽어서 첫 화면을 조금 더 나답게 정리했어요.`}
                     />
                     <RecommendedSection
                         recommendedItems={recommendedItems}
@@ -870,7 +868,7 @@ export default function PerformanceList({
                         likedIds={new Set(likedIds)}
                         searchMode={searchMode}
                         title="지금 주목할 콘텐츠"
-                        subtitle={`이번 주에 보기 좋고, 시즌에도 잘 맞고, 장르가 한쪽으로 몰리지 않도록 고른 흐름입니다. ${freshnessNote}`}
+                        subtitle={`이번 주에 보기 좋고, 시즌에도 잘 맞고, 장르가 한쪽으로 몰리지 않도록 고른 흐름입니다.`}
                     />
                 </div>
             )}

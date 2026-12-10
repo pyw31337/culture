@@ -1,12 +1,12 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Info, X } from 'lucide-react';
 import { clsx } from 'clsx';
 
 interface SectionInfoPopoverProps {
     title: string;
-    description: string;
+    description: string | ReactNode;
     className?: string;
 }
 
@@ -44,8 +44,11 @@ export default function SectionInfoPopover({ title, description, className }: Se
         <div
             ref={wrapperRef}
             className={clsx('relative inline-flex pb-3', className)}
-            onMouseEnter={openNow}
-            onMouseLeave={closeSoon}
+            // hover는 실제 마우스 포인터에만 연다. 터치는 click 토글(탭)이 맡는다.
+            // (터치 탭 뒤에 따라오는 에뮬레이션 mouseenter가 click 토글과 겹쳐
+            //  바로 닫히는 것을 막는다.)
+            onPointerEnter={(event) => { if (event.pointerType === 'mouse') openNow(); }}
+            onPointerLeave={(event) => { if (event.pointerType === 'mouse') closeSoon(); }}
         >
             <button
                 type="button"
@@ -73,7 +76,7 @@ export default function SectionInfoPopover({ title, description, className }: Se
                             <X className="h-3.5 w-3.5" />
                         </button>
                     </div>
-                    <p className="mt-3 text-sm leading-6 text-slate-300 light:text-slate-600">{description}</p>
+                    <div className="mt-3 text-sm leading-6 text-slate-300 light:text-slate-600">{description}</div>
                 </div>
             )}
         </div>

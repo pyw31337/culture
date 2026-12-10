@@ -5,6 +5,7 @@ import { clsx } from 'clsx';
 import { ExternalLink, RotateCw } from 'lucide-react';
 import { useCinemaTimetable } from '@/hooks/useCinemaTimetable';
 import { getCinemaFallbackLinks, getCinemaRelayChain, kstDateKey, type CinemaRelayTarget } from '@/lib/cinema-relay';
+import SectionInfoPopover from '@/components/performance/SectionInfoPopover';
 
 const DAY_OPTIONS = [
     { offset: 0, label: '오늘' },
@@ -154,10 +155,14 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
                             </div>
                         ))}
                     </div>
-                    <p className="text-[9.5px] leading-snug text-gray-400">
-                        {formatFetchedAt(state.data.fetchedAt)} 조회 시점 기준 · 잔여석은 수시로 바뀌니 예매 전 공식 앱/웹에서 다시 확인하세요.
-                    </p>
-                    <FallbackLinks target={target} />
+                    {/* 조회 시점은 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
+                    <div className="flex flex-wrap items-center gap-2">
+                        <SectionInfoPopover
+                            title="상영시간표 조회 시점"
+                            description={`${formatFetchedAt(state.data.fetchedAt)} 조회 시점 기준입니다. 잔여석은 수시로 바뀌니 예매 전 공식 앱/웹에서 다시 확인하세요.`}
+                        />
+                        <FallbackLinks target={target} />
+                    </div>
                 </>
             )}
         </div>
