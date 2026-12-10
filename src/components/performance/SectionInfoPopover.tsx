@@ -13,6 +13,11 @@ interface SectionInfoPopoverProps {
 export default function SectionInfoPopover({ title, description, className }: SectionInfoPopoverProps) {
     const [isOpen, setIsOpen] = useState(false);
     const wrapperRef = useRef<HTMLDivElement>(null);
+    // 닫힘 지연 타이머: mouseleave 때 바로 닫으면 버튼-말풍선 사이 12px 틈에서 깜빡인다.
+    const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+    useEffect(() => () => { if (closeTimer.current) clearTimeout(closeTimer.current); }, []);
+    const openNow = () => { if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; } setIsOpen(true); };
+    const closeSoon = () => { if (closeTimer.current) clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setIsOpen(false), 150); };
 
     useEffect(() => {
         if (!isOpen) return;
@@ -38,13 +43,13 @@ export default function SectionInfoPopover({ title, description, className }: Se
     return (
         <div
             ref={wrapperRef}
-            className={clsx('relative inline-flex', className)}
-            onMouseEnter={() => setIsOpen(true)}
-            onMouseLeave={() => setIsOpen(false)}
+            className={clsx('relative inline-flex pb-3', className)}
+            onMouseEnter={openNow}
+            onMouseLeave={closeSoon}
         >
             <button
                 type="button"
-                onClick={() => setIsOpen((prev) => !prev)}
+                onClick={() => { if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; } setIsOpen((prev) => !prev); }}
                 className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/12 bg-white/8 text-slate-300 transition hover:border-sky-300/35 hover:text-white light:border-slate-200 light:bg-white light:text-slate-500 light:hover:border-sky-300 light:hover:text-sky-700"
                 aria-label={`${title} 설명 보기`}
                 title={`${title} 설명 보기`}
@@ -53,7 +58,7 @@ export default function SectionInfoPopover({ title, description, className }: Se
             </button>
 
             {isOpen && (
-                <div className="absolute left-0 top-[calc(100%+0.75rem)] z-40 w-[min(22rem,calc(100vw-2rem))] rounded-3xl border border-white/12 bg-[#07111f]/96 p-4 text-left text-white shadow-[0_20px_50px_rgba(0,0,0,0.35)] light:border-slate-200 light:bg-white light:text-slate-900">
+                <div className="absolute left-0 top-full z-40 w-[min(22rem,calc(100vw-2rem))] rounded-3xl border border-white/12 bg-[#07111f]/96 p-4 text-left text-white shadow-[0_20px_50px_rgba(0,0,0,0.35)] light:border-slate-200 light:bg-white light:text-slate-900">
                     <div className="flex items-start justify-between gap-3">
                         <div>
                             <p className="text-[11px] font-black uppercase tracking-[0.24em] text-sky-300 light:text-sky-700">Section Note</p>
