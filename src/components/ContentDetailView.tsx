@@ -15,6 +15,7 @@ import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-c
 import { getSportsTicketingInfo } from '@/lib/sports-ticketing';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
 import SessionCalendar from './performance/SessionCalendar';
+import SectionInfoPopover from './performance/SectionInfoPopover';
 
 interface ContentDetailViewProps {
     performance: Performance;
@@ -1131,39 +1132,33 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                 </div>
                             )}
 
-                            <div className="rounded-2xl bg-gray-50/80 p-4 text-[12px] font-bold text-gray-500 border border-black/5 dark:bg-white/5 dark:text-gray-400 dark:border-white/10">
-                                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                                    <span className="inline-flex items-center gap-1.5">
-                                        <span className="text-gray-400 dark:text-gray-500">[출처]</span>
-                                        {sourceUrl ? (
-                                            <a
-                                                href={sourceUrl}
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                onClick={(event) => event.stopPropagation()}
-                                                className="inline-flex items-center gap-1 text-emerald-600 hover:text-emerald-500 dark:text-emerald-300 dark:hover:text-emerald-200 transition-colors"
-                                                title={`${sourceLabel} 원수집 페이지 새창열기`}
-                                            >
-                                                {sourceLabel}
-                                                <ExternalLink className="h-3 w-3" />
-                                            </a>
-                                        ) : (
-                                            <span>{sourceLabel}</span>
-                                        )}
-                                    </span>
-                                    {collectedAtLabel && (
-                                        <span className="inline-flex items-center gap-1.5">
-                                            <span className="text-gray-400 dark:text-gray-500">[수집/갱신]</span>
-                                            <span>{collectedAtLabel}</span>
+                            {/* 출처·수집/갱신 시각은 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
+                            <div className="flex justify-start">
+                                <SectionInfoPopover
+                                    title="출처·수집 정보"
+                                    description={
+                                        <span className="block space-y-1">
+                                            <span className="block">
+                                                출처: {sourceUrl ? (
+                                                    <a
+                                                        href={sourceUrl}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        onClick={(event) => event.stopPropagation()}
+                                                        className="font-bold text-sky-300 hover:underline light:text-sky-700"
+                                                        title={`${sourceLabel} 원수집 페이지 새창열기`}
+                                                    >
+                                                        {sourceLabel}
+                                                    </a>
+                                                ) : (
+                                                    sourceLabel
+                                                )}
+                                            </span>
+                                            {collectedAtLabel && <span className="block">수집/갱신: {collectedAtLabel}</span>}
+                                            {officialUpdateLabel && <span className="block">공식 업데이트: {officialUpdateLabel}</span>}
                                         </span>
-                                    )}
-                                    {officialUpdateLabel && (
-                                        <span className="inline-flex items-center gap-1.5">
-                                            <span className="text-gray-400 dark:text-gray-500">[공식 업데이트]</span>
-                                            <span>{officialUpdateLabel}</span>
-                                        </span>
-                                    )}
-                                </div>
+                                    }
+                                />
                             </div>
 
                         </div>
