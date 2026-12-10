@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { BellRing, RefreshCcw, X } from 'lucide-react';
-import { formatKoreanDateTime } from '@/lib/build-info';
 import { safeStorage } from '@/lib/safeStorage';
 
 interface VersionUpdateBannerProps {
@@ -217,10 +216,8 @@ export default function VersionUpdateBanner({
     if (!pendingUpdate) return null;
 
     const isWorkerReady = pendingUpdate.source === 'service-worker';
-    const updateLabel = pendingUpdate.generatedAt
-        ? formatKoreanDateTime(pendingUpdate.generatedAt, '방금 갱신')
-        : formatKoreanDateTime(currentGeneratedAt, '방금 갱신');
-
+    // 갱신 시각은 배너에 직접 쓰지 않는다(소유자 요청). 새 데이터가 있다는
+    // 사실과 새로고침 안내만 남긴다.
     return (
         <div className="fixed top-4 left-4 right-4 z-[9999] md:left-auto md:right-8 md:w-[28rem] animate-in slide-in-from-top-5 duration-500">
             <div className="rounded-3xl border border-sky-400/30 bg-[#07111f]/90 p-4 text-white shadow-[0_18px_60px_rgba(14,165,233,0.24)] backdrop-blur-xl light:border-sky-500/20 light:bg-white/95 light:text-slate-900">
@@ -234,7 +231,7 @@ export default function VersionUpdateBanner({
                                 {isWorkerReady ? '새 버전이 준비되었습니다' : '더 최신 데이터가 확인되었습니다'}
                             </p>
                             <p className="mt-1 text-sm text-sky-100/80 light:text-slate-600">
-                                {updateLabel} 기준 운영 상태로 바뀌었습니다. 새로고침하면 최신 카테고리와 데이터를 바로 볼 수 있습니다.
+                                새로운 운영 상태로 바뀌었습니다. 새로고침하면 최신 카테고리와 데이터를 바로 볼 수 있습니다.
                             </p>
                             {pendingUpdate.version && (
                                 <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-sky-100/75 light:text-slate-500">

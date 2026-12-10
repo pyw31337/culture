@@ -7,6 +7,7 @@ import { getOptimizedUrl, getDistrictFromAddress } from '@/lib/utils';
 import Image from 'next/image';
 import Portal from './ui/Portal';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
+import SectionInfoPopover from './performance/SectionInfoPopover';
 
 interface PerformanceDetailModalProps {
     performance: Performance;
@@ -337,9 +338,12 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                     </button>
                                 </div>
 
-                                {/* Footer Info */}
-                                <div className="mt-6 text-center text-[10px] text-gray-500">
-                                    데이터 출처: {performance.link.includes('interpark') ? '인터파크' : '서울문화포털'} 외
+                                {/* Footer Info: 출처 표기는 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
+                                <div className="mt-6 flex justify-center">
+                                    <SectionInfoPopover
+                                        title="데이터 출처"
+                                        description={`이 공연 정보는 ${performance.link.includes('interpark') ? '인터파크' : '서울문화포털'} 외에서 수집했습니다.`}
+                                    />
                                 </div>
                             </div >
                         </motion.div >
