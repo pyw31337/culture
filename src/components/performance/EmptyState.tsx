@@ -94,9 +94,11 @@ export default function EmptyState({
                     <p className="text-gray-400 light:text-gray-500 mb-8 text-sm">
                         {searchText
                             ? selectedGenre !== 'all'
-                                ? '전체 카테고리로 이동하거나 다른 검색어로 시도해보세요.'
-                                : `'${searchText}'에 대한 검색 결과가 없습니다.`
-                            : '필터 조건을 변경하거나 다른 검색어로 시도해보세요.'}
+                                ? '수집된 일정에 없는 키워드일 수 있어요. 전체 카테고리로 이동하거나 다른 검색어로 시도해보세요.'
+                                : `'${searchText}'에 대한 검색 결과가 없습니다. 수집된 일정에 없는 키워드일 수 있어요. 다른 검색어로 시도해보세요.`
+                            : isSportsGenre
+                                ? '아직 일정이 공개되지 않았거나 시즌이 끝난 경기일 수 있어요. 다른 날짜나 장르로 찾아보세요.'
+                                : '필터 조건을 변경하거나 다른 검색어로 시도해보세요.'}
                     </p>
 
                     <div className="flex gap-3 mb-12">
