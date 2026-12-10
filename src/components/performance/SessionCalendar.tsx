@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import { CalendarDays, ExternalLink } from 'lucide-react';
 import { usePerformanceSessions } from '@/hooks/usePerformanceSessions';
 import { formatCompactKoreanDateTime } from '@/lib/build-info';
+import SectionInfoPopover from '@/components/performance/SectionInfoPopover';
 
 const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const MAX_VISIBLE_DAYS = 14;
@@ -47,9 +48,6 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                     공연 회차
                     <span className="text-[11px] font-semibold text-indigo-400">({days.length}일 · {entry.sessions.length}회)</span>
                 </h4>
-                {checkedLabel && (
-                    <span className="text-[11px] font-medium text-gray-400 dark:text-gray-500">조회 시점 {checkedLabel}</span>
-                )}
             </div>
             <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                 {visibleDays.map(({ date, times }) => {
@@ -82,8 +80,16 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                     {expanded ? '접기' : `회차 더 보기 (+${days.length - MAX_VISIBLE_DAYS}일)`}
                 </button>
             )}
-            <p className="mt-2 flex flex-wrap items-center gap-1 text-[11px] leading-relaxed text-gray-500 dark:text-gray-400">
-                인터파크 공개 회차 정보 기준이며, 잔여석·매진 여부는 예매처에서 확인하세요.
+            {/* 회차 기준·조회 시점은 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
+            <div className="mt-2 flex flex-wrap items-center gap-1 text-[11px] leading-relaxed text-gray-500 dark:text-gray-400">
+                <SectionInfoPopover
+                    title="회차 정보 기준"
+                    description={
+                        checkedLabel
+                            ? `회차 조회 시점: ${checkedLabel} · 인터파크 공개 회차 정보 기준입니다. 잔여석·매진 여부는 예매처에서 확인하세요.`
+                            : '인터파크 공개 회차 정보 기준입니다. 잔여석·매진 여부는 예매처에서 확인하세요.'
+                    }
+                />
                 {linkUrl && (
                     <a
                         href={linkUrl}
@@ -95,7 +101,7 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                         예매처에서 확인 <ExternalLink className="h-3 w-3" />
                     </a>
                 )}
-            </p>
+            </div>
         </div>
     );
 }
