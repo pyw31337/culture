@@ -391,7 +391,7 @@ export default function HeroSection({
                         <button
                             onClick={() => setIsHeroFilterExpanded(prev => !prev)}
                             className={clsx(
-                                "ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10",
+                                "touch-44 ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10",
                                 isHeroFilterExpanded && "bg-white/20 text-white light:bg-purple-100 light:text-purple-700"
                             )}
                             title={isHeroFilterExpanded ? "지역 설정 닫기" : "지역 설정 열기"}
@@ -409,7 +409,7 @@ export default function HeroSection({
                                     setSearchLocation(null);
                                     onSearchChange(''); // Clear search keyword and sync with URL
                                 }}
-                                className="ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10 group/reload"
+                                className="touch-44 ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10 group/reload"
                                 title="전체 지역으로 초기화"
                             >
                                 <RotateCcw className="w-3.5 h-3.5 group-hover/reload:-rotate-180 transition-transform duration-500" />

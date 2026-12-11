@@ -872,3 +872,30 @@ html.lauth-lock nav { z-index: 120 !important; }
   html:not(.dark) :where(.text-gray-500) { color: #565d68; }
   html:not(.dark) :where(.text-slate-500) { color: #545d6b; }
 }
+
+/* ==========================================================================
+   culture - 320px P2 (U-02/U-03) APPEND-ONLY
+   U-04 Portal / .shortcut-section, U-05 BottomNav 9px: live check showed no
+   occlusion/overflow, so excluded from this PR (see PR body).
+   ========================================================================== */
+
+/* U-03 [P2] 44px touch target - keep visible size, expand hit area with ::after */
+.touch-44 {
+  position: relative;
+}
+.touch-44::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  min-width: 44px;
+  min-height: 44px;
+}
+/* 28px or smaller X / (i) buttons get a wider transparent area. */
+.touch-44-sm::after {
+  inset: -10px;
+}
+
+/* U-02 [P2] alarm popover keyword input 14px -> 16px (iOS auto-zoom guard) */
+.alarm-keyword-input {
+  font-size: 16px;
+}

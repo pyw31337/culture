@@ -748,7 +748,7 @@ export default function PerformanceList({
                         <div className="relative w-10 h-10 transition-transform group-hover:scale-110">
                             <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/cultureflow-app-icon-cutout.png?v=20261208`} alt="Culture Flow icon" fill className="object-contain" priority />
                         </div>
-                        <h1 className="text-[1.5rem] md:text-3xl font-black tracking-tight group-hover:text-[#a78bfa] transition-colors leading-[0.9]">
+                        <h1 className="text-[1.5rem] max-[359px]:text-[1.25rem] md:text-3xl font-black tracking-tight group-hover:text-[#a78bfa] transition-colors leading-[0.9]">
                             Culture Flow
                         </h1>
                     </Link>
@@ -756,14 +756,14 @@ export default function PerformanceList({
                     <div className="flex items-center gap-1">
                         <button
                             onClick={toggleTheme}
-                            className="p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black"
+                            className="touch-44 p-2 rounded-full text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black"
                             aria-label={theme === 'dark' ? '라이트 모드로 보기' : '다크 모드로 보기'}
                             title={theme === 'dark' ? '라이트 모드로 보기' : '다크 모드로 보기'}
                         >
                             {theme === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
                         </button>
                         <div className="relative">
-                            <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림" aria-expanded={isAlarmOpen} aria-haspopup="dialog">
+                            <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("touch-44 p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림" aria-expanded={isAlarmOpen} aria-haspopup="dialog">
                                 <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
                                 {savedKeywords.length > 0 && (
                                     <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
