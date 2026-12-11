@@ -2,6 +2,13 @@
 @custom-variant light (html:not(.dark) &);
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* pb-safe: Tailwind에 없는 safe-area 하단 여백 유틸리티.
+   BottomNav/BottomNavSheet에서 이미 쓰고 있으나 정의가 없어
+   무의미한 클래스였다. */
+@utility pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
 @layer base {
 
   *,
