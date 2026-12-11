@@ -352,7 +352,7 @@ export function LocationSelector({
                                             key={r.id}
                                             onClick={() => toggleRegion(r.id)}
                                             className={clsx(
-                                                "relative rounded-t-xl px-4 py-2.5 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center whitespace-nowrap",
+                                                "touch-44 relative rounded-t-xl px-4 py-2.5 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center whitespace-nowrap",
                                                 // Tab logic: Filled color for active, clearly contrasting text
                                                 selectedRegionIds.includes(r.id)
                                                     ? clsx(
@@ -392,7 +392,7 @@ export function LocationSelector({
                                                         <button
                                                             onClick={() => toggleDistrict(entry.regionId, 'all')}
                                                             className={clsx(
-                                                                "px-4 py-2 rounded-lg text-xs font-semibold border transition-all whitespace-nowrap",
+                                                                "touch-44 px-4 py-2 rounded-lg text-xs font-semibold border transition-all whitespace-nowrap",
                                                                 !(selectedDistrictMap[entry.regionId]?.length)
                                                                     ? (isLoc
                                                                         ? "bg-emerald-500/20 text-emerald-300 light:text-emerald-700 light:bg-emerald-100 border-emerald-500/50 light:border-emerald-200 font-extrabold"
@@ -409,7 +409,7 @@ export function LocationSelector({
                                                                     key={`${entry.regionId}-${d}`}
                                                                     onClick={() => toggleDistrict(entry.regionId, d)}
                                                                     className={clsx(
-                                                                        "px-4 py-2 rounded-lg text-xs font-semibold border transition-all whitespace-nowrap",
+                                                                        "touch-44 px-4 py-2 rounded-lg text-xs font-semibold border transition-all whitespace-nowrap",
                                                                         selected
                                                                             ? (isLoc
                                                                                 ? "bg-white text-black border-white font-extrabold light:bg-emerald-600 light:text-white light:border-emerald-600 shadow-sm"
@@ -484,7 +484,7 @@ export function LocationSelector({
                                         <button
                                             onClick={() => setActiveChoseong('all')}
                                             className={clsx(
-                                                "w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg text-xs sm:text-sm transition-all shadow-sm",
+                                                "touch-44 w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg text-xs sm:text-sm transition-all shadow-sm",
                                                 activeChoseong === 'all'
                                                     ? clsx(accentBgClass, "text-white font-extrabold", isLoc ? "shadow-emerald-500/30" : "shadow-purple-500/30")
                                                     : "text-gray-400 light:text-gray-600 bg-gray-700/50 light:bg-white border border-transparent light:border-gray-200 hover:bg-white/10 light:hover:bg-gray-100"
@@ -497,7 +497,7 @@ export function LocationSelector({
                                                 key={cho}
                                                 onClick={() => setActiveChoseong(cho)}
                                                 className={clsx(
-                                                    "w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg text-xs sm:text-sm transition-all shadow-sm",
+                                                    "touch-44 w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-lg text-xs sm:text-sm transition-all shadow-sm",
                                                     activeChoseong === cho
                                                         ? clsx(accentBgClass, "text-white font-extrabold", isLoc ? "shadow-emerald-500/30" : "shadow-purple-500/30")
                                                         : "text-gray-400 light:text-gray-600 bg-gray-700/50 light:bg-white border border-transparent light:border-gray-200 hover:bg-white/10 light:hover:bg-gray-100"
