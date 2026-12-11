@@ -108,6 +108,26 @@ jobs:
         run: |
           npm run build:site:ci
 
+      - name: Hide admin origin path + redirect /admin/ to hub
+        # 관리자 원본(/culture/admin/)은 허브로 돌리고, 실제 대시보드 HTML은
+        # 외부에서 알기 어려운 경로(out/adm-7q3x9v2k/)에 둔다.
+        # Worker(lets-admin)는 그 경로를 가져와 /culture/로 서빙한다.
+        # 주의: 이 경로는 public 저장소에 그대로 노출되므로 '비밀'이 아니라
+        # '뻔한 주소를 없애는' 조치다. 진짜 보호는 Cloudflare Access(허브)이다.
+        run: |
+          HIDDEN="adm-7q3x9v2k"
+          test -d out/admin
+          cp -r out/admin "out/${HIDDEN}"
+          cat > out/admin/index.html <<'EOF'
+          <!doctype html><html lang="ko"><head><meta charset="utf-8">
+          <meta http-equiv="refresh" content="0; url=https://lets-admin.pyw213.workers.dev/">
+          <title>렛츠 관리자 허브로 이동합니다</title></head>
+          <body><p>관리자 페이지는 <a href="https://lets-admin.pyw213.workers.dev/">렛츠 관리자 허브</a>로 옮겼습니다.</p>
+          <script>location.replace("https://lets-admin.pyw213.workers.dev/");</script></body></html>
+          EOF
+          test -f "out/${HIDDEN}/index.html"
+          grep -q "lets-admin.pyw213.workers.dev" out/admin/index.html
+
       - name: Verify Static Artifacts
         run: |
           test -f out/data/performances.json
