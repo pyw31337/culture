@@ -148,7 +148,7 @@ export const LikedSections = ({
                                                         />
                                                         <div className="absolute inset-0 bg-black/60 opacity-0 group-hover/venue:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-3 text-center z-20">
                                                             <h4 className="text-white font-bold text-xs sm:text-sm mb-2 line-clamp-2">{perf.title}</h4>
-                                                            <div className="inline-flex min-h-[26px] items-center justify-center rounded-full bg-white px-3 py-1.5 text-[10px] font-extrabold leading-none text-black shadow-xl sm:text-xs">
+                                                            <div className="inline-flex min-h-[26px] items-center justify-center rounded-full bg-white px-3 py-1.5 text-[12px] font-extrabold leading-none text-black shadow-xl sm:text-xs">
                                                                 자세히 보기
                                                             </div>
                                                         </div>

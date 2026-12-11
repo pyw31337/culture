@@ -480,7 +480,7 @@ export default function BottomNavSheet({
                                                         <span className="text-sm font-bold text-gray-900 dark:text-gray-200 truncate">
                                                             {result.name}
                                                         </span>
-                                                        <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-1.5 py-0.5 text-[10px] leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
+                                                        <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-1.5 py-0.5 text-[12px] leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
                                                             {result.category || result.type}
                                                         </span>
                                                     </div>
@@ -590,12 +590,12 @@ export default function BottomNavSheet({
                                             <div className="flex-1 min-w-0 flex flex-col justify-center">
                                                 <div className="flex items-center gap-2 mb-1">
                                                     <span className={clsx(
-                                                        "px-1.5 py-0.5 rounded text-[10px] font-extrabold text-white",
+                                                        "px-1.5 py-0.5 rounded text-[12px] font-extrabold text-white",
                                                         (GENRE_STYLES as any)[p.genre]?.twBg || 'bg-gray-600'
                                                     )}>
                                                         {GENRES.find(g => g.id === p.genre)?.label}
                                                     </span>
-                                                    <span className="text-[10px] text-gray-500">{p.date}</span>
+                                                    <span className="text-[12px] text-gray-500">{p.date}</span>
                                                 </div>
                                                 <h4 className="text-sm font-bold text-gray-100 light:text-black line-clamp-2 leading-tight">
                                                     {p.title}

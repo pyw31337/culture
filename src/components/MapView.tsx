@@ -1199,7 +1199,7 @@ export default function MapView({
                 if (myLocationOverlayRef.current) { myLocationOverlayRef.current.setMap(null); }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-50%);">
-                    <div class="inline-flex min-h-[18px] items-center justify-center rounded-lg border border-blue-400 bg-blue-500 px-2 py-0.5 text-[10px] font-extrabold leading-none whitespace-nowrap text-white shadow-md">내 위치</div>
+                    <div class="inline-flex min-h-[18px] items-center justify-center rounded-lg border border-blue-400 bg-blue-500 px-2 py-0.5 text-[12px] font-extrabold leading-none whitespace-nowrap text-white shadow-md">내 위치</div>
                     <div class="w-4 h-4 bg-blue-500 border-2 border-white rounded-full shadow-lg relative">
                         <div class="absolute inset-0 bg-blue-500 rounded-full animate-ping opacity-50"></div>
                     </div>
@@ -1445,7 +1445,7 @@ export default function MapView({
                                             })()}
                                         </span> 날씨 정보
                                     </h3>
-                                    <div className="flex items-center gap-1.5 text-gray-400 dark:text-gray-500 text-[10px]">
+                                    <div className="flex items-center gap-1.5 text-gray-400 dark:text-gray-500 text-[12px]">
                                         <Navigation className="w-2.5 h-2.5" />
                                         <span>현재 지도 중앙 위치</span>
                                     </div>
@@ -1479,8 +1479,8 @@ export default function MapView({
                                                 idx === 0 ? "bg-blue-50/50 dark:bg-blue-900/20 border-blue-200/50 dark:border-blue-800/50" : "bg-gray-50/30 dark:bg-gray-800/20 border-transparent"
                                             )}>
                                                 <div className="w-12 shrink-0">
-                                                    <div className="text-[11px] font-black text-gray-600 dark:text-gray-300">{idx === 0 ? '오늘' : dayName}</div>
-                                                    <div className="text-[10px] text-gray-400 font-medium">{dateStr}</div>
+                                                    <div className="text-[12px] font-black text-gray-600 dark:text-gray-300">{idx === 0 ? '오늘' : dayName}</div>
+                                                    <div className="text-[12px] text-gray-400 font-medium">{dateStr}</div>
                                                 </div>
                                                 
                                                 <div className="flex-1 flex items-center justify-center gap-3">
@@ -1491,22 +1491,22 @@ export default function MapView({
                                                     <div className="flex items-center gap-2">
                                                         <div className="flex flex-col items-center px-4">
                                                             <div className="text-[13px] font-black text-gray-900 dark:text-white">{day.maxTemp.toFixed(0)}°</div>
-                                                            <div className="text-[8px] text-rose-500 font-bold leading-none">MAX</div>
+                                                            <div className="text-[12px] text-rose-500 font-bold leading-none">MAX</div>
                                                         </div>
                                                         <div className="flex flex-col items-center px-4">
                                                             <div className="text-[13px] font-black text-gray-500 dark:text-gray-400">{day.minTemp.toFixed(0)}°</div>
-                                                            <div className="text-[8px] text-blue-500 font-bold leading-none">MIN</div>
+                                                            <div className="text-[12px] text-blue-500 font-bold leading-none">MIN</div>
                                                         </div>
                                                     </div>
                                                 </div>
                                                 
                                                 <div className="w-16 text-right">
-                                                    <div className="flex items-center justify-end gap-1 text-[10px] font-extrabold text-blue-600 dark:text-blue-400">
+                                                    <div className="flex items-center justify-end gap-1 text-[12px] font-extrabold text-blue-600 dark:text-blue-400">
                                                         <Droplets className="w-2.5 h-2.5" />
                                                         {day.pop}%
                                                     </div>
                                                     {(day.rain > 0 || day.snow > 0) && (
-                                                        <div className="text-[9px] text-gray-400 mt-0.5">
+                                                        <div className="text-[12px] text-gray-400 mt-0.5">
                                                             {day.rain > 0 && `비 ${day.rain}mm`}
                                                             {day.snow > 0 && `눈 ${day.snow}cm`}
                                                         </div>
@@ -1543,7 +1543,7 @@ export default function MapView({
                                     <div className="bg-gray-50 dark:bg-gray-800 p-3 flex justify-between items-start border-b border-gray-100 dark:border-gray-800">
                                         <div className="min-w-0 flex-1">
                                             <h3 className="text-gray-900 dark:text-white font-bold text-base leading-tight truncate">{selectedVenueData.venueName}</h3>
-                                            <p className="text-[10px] text-gray-500 dark:text-gray-400 mt-0.5 truncate">{selectedVenueData.address || '주소 정보 없음'}</p>
+                                            <p className="text-[12px] text-gray-500 dark:text-gray-400 mt-0.5 truncate">{selectedVenueData.address || '주소 정보 없음'}</p>
                                         </div>
                                         <button onClick={(e) => {
                                             e.stopPropagation();
@@ -1593,7 +1593,7 @@ export default function MapView({
                                                     router.push(`${basePath}?${params.toString()}`);
                                                     onClose?.();
                                                 }}
-                                                className="flex items-center justify-center gap-1.5 w-full py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold rounded-lg transition-colors shadow-sm">
+                                                className="flex items-center justify-center gap-1.5 w-full py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[12px] font-bold rounded-lg transition-colors shadow-sm">
                                                 <ExternalLink size={12} />
                                                 주변 공연 목록보기
                                             </button>
@@ -1624,10 +1624,10 @@ export default function MapView({
                                                 )}
                                                 <div className="flex-1 min-w-0">
                                                     <div className="flex items-center gap-1.5 mb-0.5">
-                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-[9px] font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
+                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-[12px] font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === p.genre)?.label}
                                                         </span>
-                                                        <span className="text-[9px] text-gray-500">{p.date}</span>
+                                                        <span className="text-[12px] text-gray-500">{p.date}</span>
                                                     </div>
                                                     <h4 className="text-[12px] font-bold text-gray-900 dark:text-gray-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 line-clamp-2 leading-tight">
                                                         {p.title}
@@ -1747,12 +1747,12 @@ export default function MapView({
                                             </button>
                                         </div>
                                         {distanceLabel && (
-                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-1.5 py-0.5 text-[10px] font-bold leading-none tabular-nums",
+                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-1.5 py-0.5 text-[12px] font-bold leading-none tabular-nums",
                                                 isSelected ? "bg-white/20 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400")}>
                                                 {distanceLabel}
                                             </div>
                                         )}
-                                        <span className={clsx("text-[10px] truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
+                                        <span className={clsx("text-[12px] truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
                                         <div className="mt-auto flex items-center justify-between text-xs">
                                             <span className={clsx("font-bold shrink-0", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
                                                 {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 콘텐츠`}

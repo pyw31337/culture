@@ -125,7 +125,7 @@ export const AlarmPanel = ({
                     )}
                     {/* Keyword List */}
                     <div className="space-y-2">
-                        <label className="text-[10px] font-extrabold text-gray-500 uppercase tracking-wider">등록된 키워드</label>
+                        <label className="text-[12px] font-extrabold text-gray-500 uppercase tracking-wider">등록된 키워드</label>
                         {savedKeywords.length === 0 ? (
                             <div className="text-center py-6 text-gray-500 bg-gray-800/30 rounded-xl border border-dashed border-white/5 text-xs">
                                 키워드를 등록해보세요.

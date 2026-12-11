@@ -46,7 +46,7 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                 <h4 className="flex items-center gap-1.5 text-[13px] font-bold text-indigo-600 dark:text-indigo-300">
                     <CalendarDays className="h-4 w-4" />
                     공연 회차
-                    <span className="text-[11px] font-semibold text-indigo-400">({days.length}일 · {entry.sessions.length}회)</span>
+                    <span className="text-[12px] font-semibold text-indigo-400">({days.length}일 · {entry.sessions.length}회)</span>
                 </h4>
             </div>
             <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
@@ -81,7 +81,7 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                 </button>
             )}
             {/* 회차 기준·조회 시점은 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
-            <div className="mt-2 flex flex-wrap items-center gap-1 text-[11px] leading-relaxed text-gray-500 dark:text-gray-400">
+            <div className="mt-2 flex flex-wrap items-center gap-1 text-[12px] leading-relaxed text-gray-500 dark:text-gray-400">
                 <SectionInfoPopover
                     title="회차 정보 기준"
                     description={

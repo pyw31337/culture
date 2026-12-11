@@ -118,7 +118,7 @@ export const ResultsHeader = ({
         <button
             type="button"
             onClick={onResetFilters}
-            className="touch-44 inline-flex min-h-[30px] shrink-0 items-center justify-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3.5 py-1.5 leading-none text-[11px] font-extrabold text-slate-700 shadow-sm transition hover:border-emerald-400 hover:text-emerald-700 dark:border-white/10 dark:bg-white/10 dark:text-slate-100 dark:hover:border-emerald-300/50"
+            className="touch-44 inline-flex min-h-[30px] shrink-0 items-center justify-center gap-1.5 rounded-full border border-slate-200 bg-white/95 px-3.5 py-1.5 leading-none text-[12px] font-extrabold text-slate-700 shadow-sm transition hover:border-emerald-400 hover:text-emerald-700 dark:border-white/10 dark:bg-white/10 dark:text-slate-100 dark:hover:border-emerald-300/50"
             title="지역, 검색어, 날짜, 가격, 상황 필터를 모두 초기화하고 전체 목록으로 돌아갑니다"
         >
             <RotateCcw className="h-3.5 w-3.5" />

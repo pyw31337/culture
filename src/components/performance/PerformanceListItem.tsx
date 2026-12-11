@@ -140,14 +140,14 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                         performance={perf}
                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
                         logoClassName="w-[35%] max-w-[64px] aspect-square object-contain drop-shadow-md"
-                        vsClassName="inline-flex min-h-[18px] items-center justify-center rounded border border-white/10 bg-black/50 px-1.5 py-0.5 text-[10px] font-black italic leading-none tabular-nums text-white/90 sm:text-sm"
+                        vsClassName="inline-flex min-h-[18px] items-center justify-center rounded border border-white/10 bg-black/50 px-1.5 py-0.5 text-[12px] font-black italic leading-none tabular-nums text-white/90 sm:text-sm"
                         showBackgroundIcon
                         backgroundIconSize={90}
                         backgroundIconClassName="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.12] text-white pointer-events-none z-[-1]"
                     />
 
                     {distLabel && (
-                        <div className="absolute bottom-1 right-1 z-[60] inline-flex min-h-[18px] items-center justify-center rounded border border-green-500/30 bg-black/80 px-1.5 py-0.5 text-[10px] font-extrabold leading-none tabular-nums text-green-400">
+                        <div className="absolute bottom-1 right-1 z-[60] inline-flex min-h-[18px] items-center justify-center rounded border border-green-500/30 bg-black/80 px-1.5 py-0.5 text-[12px] font-extrabold leading-none tabular-nums text-green-400">
                             {distLabel}
                         </div>
                     )}
@@ -177,7 +177,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     </button>
 
                     {isCopied && (
-                        <div className="absolute bottom-8 left-1 bg-black/90 text-white text-[10px] font-extrabold px-2 py-1 rounded-md whitespace-nowrap border border-white/20 z-[200] shadow-xl animate-scale-in">
+                        <div className="absolute bottom-8 left-1 bg-black/90 text-white text-[12px] font-extrabold px-2 py-1 rounded-md whitespace-nowrap border border-white/20 z-[200] shadow-xl animate-scale-in">
                             복사됨!
                         </div>
                     )}
@@ -190,20 +190,20 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     <div className="flex flex-col gap-1">
                         <div className="flex flex-wrap gap-2 mb-1 items-center">
                             <span className={clsx(
-                                "inline-flex min-h-[20px] items-center justify-center rounded border px-2 py-0.5 text-[10px] font-extrabold leading-none whitespace-nowrap sm:text-xs",
+                                "inline-flex min-h-[20px] items-center justify-center rounded border px-2 py-0.5 text-[12px] font-extrabold leading-none whitespace-nowrap sm:text-xs",
                                 genreStyle.twBg ? `${genreStyle.twBg} text-white border-white/10` : 'bg-gray-800 text-gray-400 border-gray-700'
                             )}>
                                 {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                             </span>
 
                             {dDay && (
-                                <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/5 px-2 py-0.5 text-[10px] font-black leading-none tabular-nums text-white light:border-slate-300 light:bg-slate-100 light:text-slate-700 sm:text-xs">
+                                <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/5 px-2 py-0.5 text-[12px] font-black leading-none tabular-nums text-white light:border-slate-300 light:bg-slate-100 light:text-slate-700 sm:text-xs">
                                     {dDay}
                                 </span>
                             )}
 
                             <span className={clsx(
-                                "text-[10px] sm:text-xs flex items-center gap-1 ml-auto sm:ml-0",
+                                "text-[12px] sm:text-xs flex items-center gap-1 ml-auto sm:ml-0",
                                 variant === 'yellow' ? "text-gray-400 light:text-black light:font-extrabold" : "text-gray-400 light:text-black"
                             )}>
                                 <Calendar className="w-3 h-3" />
@@ -235,7 +235,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                         <img src={perf.gradeIcon} alt="Grade" className="h-[18px] w-auto object-contain" />
                                     ) : (
                                         <>
-                                            <span className="inline-flex min-h-[18px] items-center justify-center rounded border border-cyan-400/30 px-1 text-[10px] font-extrabold leading-none text-cyan-400">등급</span>
+                                            <span className="inline-flex min-h-[18px] items-center justify-center rounded border border-cyan-400/30 px-1 text-[12px] font-extrabold leading-none text-cyan-400">등급</span>
                                             {perf.grade || (typeof perf.venue === 'string' && perf.venue.split('|').find((s: string) => s.includes('관람'))?.trim()) || perf.venue}
                                         </>
                                     )}
@@ -360,7 +360,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                     {perf.discount && <span className="text-red-500 font-black text-lg leading-none">{perf.discount}</span>}
                                 </div>
                                 <div className="flex flex-col items-end">
-                                    {perf.originalPrice && perf.originalPrice !== perf.price && <span className="text-gray-500 text-[10px] line-through mb-0.5">{perf.originalPrice}</span>}
+                                    {perf.originalPrice && perf.originalPrice !== perf.price && <span className="text-gray-500 text-[12px] line-through mb-0.5">{perf.originalPrice}</span>}
                                     <div className="flex items-baseline gap-1.5">
                                         {displayPrice && (() => {
                                             const extracted = extractFirstPrice(displayPrice);
@@ -371,7 +371,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                                         <span className="text-lg font-black">무료</span>
                                                     ) : (
                                                         <>
-                                                            {extracted.label && <span className="text-[10px] text-gray-400 mr-1">{extracted.label}</span>}
+                                                            {extracted.label && <span className="text-[12px] text-gray-400 mr-1">{extracted.label}</span>}
                                                             <span className="text-lg font-black">{extracted.price}</span>
                                                             <span className="text-xs font-normal ml-0.5">원</span>
                                                         </>
