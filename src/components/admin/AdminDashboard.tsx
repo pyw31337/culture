@@ -292,7 +292,13 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
             {/* 1. 상단 브레드크럼 & 헤더 배너 */}
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex items-center gap-3">
-                    <Link
+                    <a
+                        href="https://pyw31337.github.io/culture/"
+                        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 transition hover:border-sky-400/40 hover:bg-white/10 hover:text-white light:border-slate-300 light:bg-white light:text-slate-700 light:hover:border-sky-400"
+                    >
+                        <ExternalLink className="h-3.5 w-3.5" />
+                        <span>서비스 보기</span>
+                    </a><Link
                         href="/"
                         className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-bold text-slate-200 transition hover:border-sky-400/40 hover:bg-white/10 hover:text-white light:border-slate-300 light:bg-white light:text-slate-700 light:hover:border-sky-400"
                     >
