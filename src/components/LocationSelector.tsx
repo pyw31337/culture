@@ -87,7 +87,7 @@ export function LocationSelector({
 }: LocationSelectorProps) {
 
     // UI Constants
-    const baseButtonClass = "rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center gap-1.5 whitespace-nowrap"; // Reduced padding/text size slightly
+    const baseButtonClass = "touch-44 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center gap-1.5 whitespace-nowrap"; // Reduced padding/text size slightly
 
     // Dynamic Colors based on Search Mode
     const isLoc = searchMode === 'location';
