@@ -591,7 +591,7 @@ export default function CalendarView({
                                 type="button"
                                 onClick={() => setIsRegionPanelOpen((value) => !value)}
                                 aria-expanded={isRegionPanelOpen}
-                                className="flex min-h-9 w-full items-center justify-center gap-1.5 rounded-full border border-gray-200 bg-gray-100 px-3 text-[11px] font-black leading-none text-gray-700 transition hover:bg-gray-200 sm:w-auto sm:max-w-[52vw] sm:gap-2 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+                                className="flex min-h-9 w-full items-center justify-center gap-1.5 rounded-full border border-gray-200 bg-gray-100 px-3 text-[12px] font-black leading-none text-gray-700 transition hover:bg-gray-200 sm:w-auto sm:max-w-[52vw] sm:gap-2 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
                                 title="지역설정"
                             >
                                 <MapPin className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
@@ -627,7 +627,7 @@ export default function CalendarView({
                                     onClick={() => setCalendarView(v)}
                                     aria-pressed={calendarView === v}
                                     className={clsx(
-                                        'inline-flex min-h-8 items-center justify-center rounded-lg px-2.5 py-1 text-[11px] font-bold leading-none transition-colors sm:min-h-9 sm:px-3 sm:text-xs',
+                                        'inline-flex min-h-8 items-center justify-center rounded-lg px-2.5 py-1 text-[12px] font-bold leading-none transition-colors sm:min-h-9 sm:px-3 sm:text-xs',
                                         calendarView === v
                                             ? 'bg-blue-600 text-white'
                                             : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
@@ -670,7 +670,7 @@ export default function CalendarView({
                                     )}
                                 >
                                     {genre.label}
-                                    {count > 0 && <span className={clsx("text-[10px] font-black opacity-60", isSelected ? "text-blue-400" : "text-gray-500")}>{count}</span>}
+                                    {count > 0 && <span className={clsx("text-[12px] font-black opacity-60", isSelected ? "text-blue-400" : "text-gray-500")}>{count}</span>}
                                 </button>
                             );
                         })}
@@ -734,16 +734,16 @@ export default function CalendarView({
                                             </div>
                                             <div className="min-w-0 flex-1 flex flex-col justify-center">
                                                 <div className="flex items-center gap-2 mb-1.5">
-                                                    <span className={clsx("px-2 py-0.5 rounded text-[10px] font-black tracking-wider text-white uppercase", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-600')}>
+                                                    <span className={clsx("px-2 py-0.5 rounded text-[12px] font-black tracking-wider text-white uppercase", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-600')}>
                                                         {GENRES.find(g => g.id === perf.genre)?.label}
                                                     </span>
-                                                    <span className="text-[11px] text-gray-500 font-bold truncate">{perf.venue}</span>
+                                                    <span className="text-[12px] text-gray-500 font-bold truncate">{perf.venue}</span>
                                                 </div>
                                                 <h4 className="text-sm sm:text-base font-black text-gray-900 dark:text-white leading-tight line-clamp-2 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
                                                 {(() => {
                                                     const loc = getPerformanceLocationLabel(perf, venues, 2);
                                                     return loc ? (
-                                                        <span className="sm:hidden flex items-center gap-1 text-[10px] text-gray-400 dark:text-gray-500 font-bold mt-1">
+                                                        <span className="sm:hidden flex items-center gap-1 text-[12px] text-gray-400 dark:text-gray-500 font-bold mt-1">
                                                             <MapPin size={9} className="shrink-0" />{loc}
                                                         </span>
                                                     ) : null;
@@ -754,7 +754,7 @@ export default function CalendarView({
                                                 {(() => {
                                                     const loc = getPerformanceLocationLabel(perf, venues, 2);
                                                     return loc ? (
-                                                        <div className="hidden sm:flex items-center gap-1 text-[10px] text-gray-400 dark:text-gray-500 font-bold">
+                                                        <div className="hidden sm:flex items-center gap-1 text-[12px] text-gray-400 dark:text-gray-500 font-bold">
                                                             <MapPin size={10} className="shrink-0" />{loc}
                                                         </div>
                                                     ) : null;
@@ -825,7 +825,7 @@ export default function CalendarView({
                                         isToday ? "bg-blue-50/50 dark:bg-blue-900/10" : "bg-gray-50/30 dark:bg-gray-950/20"
                                     )}>
                                         <span className={clsx(
-                                            "text-[10px] sm:text-xs font-black uppercase tracking-tighter",
+                                            "text-[12px] sm:text-xs font-black uppercase tracking-tighter",
                                             idx === 0 ? "text-red-500" : idx === 6 ? "text-blue-500" : "text-gray-500 dark:text-gray-400"
                                         )}>
                                             {format(day, 'eee', { locale: ko })}
@@ -834,8 +834,8 @@ export default function CalendarView({
                                             {format(day, 'd')}
                                         </span>
                                         <span className={clsx(
-                                            "mt-2 inline-flex min-h-[18px] items-center justify-center rounded-full border px-2 py-0.5 text-[10px] font-black leading-none tabular-nums shadow-sm",
-                                            dayEvents.length > 0 ? "bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700" : "text-gray-400 border-transparent opacity-40 text-[9px]"
+                                            "mt-2 inline-flex min-h-[18px] items-center justify-center rounded-full border px-2 py-0.5 text-[12px] font-black leading-none tabular-nums shadow-sm",
+                                            dayEvents.length > 0 ? "bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700" : "text-gray-400 border-transparent opacity-40 text-[12px]"
                                         )}>
                                             {dayEvents.length}
                                         </span>
@@ -857,10 +857,10 @@ export default function CalendarView({
                                                 </a>
                                             ))}
                                             {dayEvents.length > 10 && (
-                                                <div className="text-[10px] text-gray-500 font-bold italic pl-4">외 {dayEvents.length - 10}건 더보기...</div>
+                                                <div className="text-[12px] text-gray-500 font-bold italic pl-4">외 {dayEvents.length - 10}건 더보기...</div>
                                             )}
                                             {dayEvents.length === 0 && (
-                                                <div className="h-full flex items-center justify-center text-gray-300 dark:text-gray-700 font-black italic uppercase tracking-widest text-[10px]">No Events</div>
+                                                <div className="h-full flex items-center justify-center text-gray-300 dark:text-gray-700 font-black italic uppercase tracking-widest text-[12px]">No Events</div>
                                             )}
                                         </div>
                                         <div className="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all translate-x-4 group-hover:translate-x-0">

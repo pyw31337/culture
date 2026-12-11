@@ -148,16 +148,16 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                 >
                                     {/* Category Badge */}
                                     <div className="absolute top-3 left-3 z-30 flex gap-1.5 pointer-events-none">
-                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[10px] font-bold leading-none text-white">
+                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.matchedKeyword && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-[10px] font-bold leading-none text-white">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
                                                 #{perf.matchedKeyword.replace(/^#/, '')}
                                             </div>
                                         )}
                                         {perf.category === '독점공연' && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[10px] font-bold leading-none text-white shadow-orange-500/20">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[12px] font-bold leading-none text-white shadow-orange-500/20">
                                                 단독
                                             </div>
                                         )}
@@ -215,7 +215,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                             <span className="text-white font-black text-sm sm:text-base leading-tight truncate">
                                                 {cleanTitle(perf.title)}
                                             </span>
-                                            <span className="text-white/60 font-bold text-[10px] sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/60 font-bold text-[12px] sm:text-xs leading-tight truncate uppercase tracking-tight">
                                                 {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
                                             </span>
                                         </div>

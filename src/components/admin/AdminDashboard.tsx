@@ -198,7 +198,7 @@ function CircularProgress({
                 <span className="mt-2 text-xs font-bold text-slate-300 light:text-slate-700">{label}</span>
             )}
             {sublabel && (
-                <span className="text-[11px] text-slate-400 light:text-slate-500">{sublabel}</span>
+                <span className="text-[12px] text-slate-400 light:text-slate-500">{sublabel}</span>
             )}
         </div>
     );
@@ -353,7 +353,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                         <ShieldCheck className="h-4 w-4" />
                         <span>품질 & 정합성</span>
                         {qualityIssueCount > 0 && (
-                            <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-amber-500/20 px-1.5 py-0.5 text-[10px] font-bold leading-none tabular-nums text-amber-300 light:bg-amber-100 light:text-amber-800">
+                            <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-amber-500/20 px-1.5 py-0.5 text-[12px] font-bold leading-none tabular-nums text-amber-300 light:bg-amber-100 light:text-amber-800">
                                 {qualityIssueCount}
                             </span>
                         )}
@@ -403,11 +403,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                             <span className="text-xs font-bold text-slate-400">건</span>
                         </div>
                         <div className="mt-2 flex items-center gap-2">
-                            <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] font-bold leading-none text-emerald-300 light:bg-emerald-50 light:text-emerald-700">
+                            <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[12px] font-bold leading-none text-emerald-300 light:bg-emerald-50 light:text-emerald-700">
                                 <Sparkles className="h-3 w-3" />
                                 {availableGenreCount}개 카테고리
                             </span>
-                            <span className="text-[11px] text-slate-400 light:text-slate-500">
+                            <span className="text-[12px] text-slate-400 light:text-slate-500">
                                 총 {buildInfo.sourceSummaries.length}개 소스
                             </span>
                         </div>
@@ -434,7 +434,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                             </span>
                             <span className="text-xs font-bold text-emerald-400">최신 정상</span>
                         </div>
-                        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px]">
+                        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12px]">
                             <span className="rounded-md bg-emerald-500/20 px-1.5 py-0.5 font-bold text-emerald-300 light:bg-emerald-100 light:text-emerald-800">
                                 최신 {sourceHealth?.freshCount ?? 0}
                             </span>
@@ -479,12 +479,12 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                         </div>
                         <div className="mt-2 flex items-center gap-2">
                             {qualityIssueCount > 0 ? (
-                                <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-[11px] font-bold leading-none text-amber-300 light:bg-amber-50 light:text-amber-700">
+                                <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-[12px] font-bold leading-none text-amber-300 light:bg-amber-50 light:text-amber-700">
                                     <AlertTriangle className="h-3 w-3" />
                                     이미지 보강 {buildInfo.qualitySummary?.missingImageCount || 0}건
                                 </span>
                             ) : (
-                                <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[11px] font-bold leading-none text-emerald-300 light:bg-emerald-50 light:text-emerald-700">
+                                <span className="inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full bg-emerald-500/15 px-2 py-0.5 text-[12px] font-bold leading-none text-emerald-300 light:bg-emerald-50 light:text-emerald-700">
                                     <CheckCircle2 className="h-3 w-3" />
                                     전체 검증 완료
                                 </span>
@@ -518,7 +518,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                 ({priceSummary?.pricedCount.toLocaleString() ?? 0}건)
                             </span>
                         </div>
-                        <div className="mt-2 flex items-center gap-1.5 text-[11px] text-slate-400 light:text-slate-500">
+                        <div className="mt-2 flex items-center gap-1.5 text-[12px] text-slate-400 light:text-slate-500">
                             <span>보강 필요:</span>
                             <strong className="text-amber-300 light:text-amber-700">
                                 {priceSummary?.actionableUnknownCount.toLocaleString() ?? 0}건
@@ -576,7 +576,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <span className="text-slate-200 group-hover:text-white light:text-slate-800 transition">
                                                         {label}
                                                     </span>
-                                                    <span className="text-[10px] text-slate-500 uppercase">
+                                                    <span className="text-[12px] text-slate-500 uppercase">
                                                         ({genreKey})
                                                     </span>
                                                 </div>
@@ -584,7 +584,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <strong className="text-white light:text-slate-900">
                                                         {count.toLocaleString()}건
                                                     </strong>
-                                                    <span className="text-[11px] text-slate-400 light:text-slate-500 w-11 text-right">
+                                                    <span className="text-[12px] text-slate-400 light:text-slate-500 w-11 text-right">
                                                         {percent}%
                                                     </span>
                                                 </div>
@@ -669,7 +669,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                 {sourceHealth?.freshCount ?? 0}
                                                 <span className="text-xs font-normal text-slate-400">/{totalSources}</span>
                                             </span>
-                                            <span className="text-[11px] font-bold text-emerald-400">정상 수집</span>
+                                            <span className="text-[12px] font-bold text-emerald-400">정상 수집</span>
                                         </div>
                                     </div>
                                 </div>
@@ -721,7 +721,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     <Sparkles className="h-4 w-4" />
                                     <span>자동화 시스템 운영 가이드</span>
                                 </div>
-                                <p className="text-[11px] leading-relaxed text-sky-200/80 light:text-sky-700">
+                                <p className="text-[12px] leading-relaxed text-sky-200/80 light:text-sky-700">
                                     자정 스케줄러가 실패할 경우 GitHub Actions가 fallback 수집을 수행하여 무중단 상태를 유지합니다.
                                 </p>
                             </div>
@@ -764,7 +764,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         </span>
                                         <span className="ml-1 text-xs font-medium text-slate-400">건 수집</span>
                                     </div>
-                                    <p className="mt-2 text-[11px] text-slate-400 light:text-slate-500">
+                                    <p className="mt-2 text-[12px] text-slate-400 light:text-slate-500">
                                         등록 소스 {funnelSummary.registeredSourceCount}개 · 활성 {funnelSummary.activeSourceCount}개
                                     </p>
                                 </div>
@@ -781,7 +781,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         </span>
                                         <span className="ml-1 text-xs font-medium text-purple-300 light:text-purple-700">무결성 검사</span>
                                     </div>
-                                    <p className="mt-2 text-[11px] text-purple-200/80 light:text-purple-600">
+                                    <p className="mt-2 text-[12px] text-purple-200/80 light:text-purple-600">
                                         장소 canonical 표준화 · 링크 복원 · 중복 날짜 배제
                                     </p>
                                 </div>
@@ -798,7 +798,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         </span>
                                         <span className="ml-1 text-xs font-medium text-emerald-300 light:text-emerald-700">건 반영</span>
                                     </div>
-                                    <p className="mt-2 text-[11px] text-emerald-200/80 light:text-emerald-600">
+                                    <p className="mt-2 text-[12px] text-emerald-200/80 light:text-emerald-600">
                                         빈 카테고리 자동 숨김 · 검증 완료된 실시간 콘텐츠만 제공
                                     </p>
                                 </div>
@@ -813,7 +813,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between border-b border-white/10 pb-6 light:border-slate-100">
                             <div>
                                 <div className="flex items-center gap-2">
-                                    <span className="text-[11px] font-bold uppercase tracking-[0.24em] text-sky-400">
+                                    <span className="text-[12px] font-bold uppercase tracking-[0.24em] text-sky-400">
                                         Source Ledger
                                     </span>
                                     <span className="inline-flex min-h-[20px] items-center justify-center rounded-full bg-white/10 px-2.5 py-0.5 text-xs font-bold leading-none tabular-nums text-slate-200 light:bg-slate-100 light:text-slate-700">
@@ -976,11 +976,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                         <h4 className="text-base font-black tracking-tight text-white group-hover:text-sky-300 light:text-slate-900 transition">
                                                             {source.label}
                                                         </h4>
-                                                        <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-400 light:text-slate-500">
+                                                        <span className="font-mono text-[12px] font-bold uppercase tracking-wider text-slate-400 light:text-slate-500">
                                                             {source.key}
                                                         </span>
                                                     </div>
-                                                    <span className={`inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-bold leading-none ${badgeStyles}`}>
+                                                    <span className={`inline-flex min-h-[20px] items-center justify-center gap-1 rounded-full border px-2.5 py-0.5 text-[12px] font-bold leading-none ${badgeStyles}`}>
                                                         <span className={`h-1.5 w-1.5 rounded-full ${
                                                             tone === 'good' ? 'bg-emerald-400' :
                                                             tone === 'warn' ? 'bg-amber-400' :
@@ -1008,7 +1008,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                 </div>
                                             </div>
 
-                                            <div className="mt-4 pt-3 border-t border-white/10 text-[11px] text-slate-400 light:border-slate-100 light:text-slate-500">
+                                            <div className="mt-4 pt-3 border-t border-white/10 text-[12px] text-slate-400 light:border-slate-100 light:text-slate-500">
                                                 <div className="flex items-center justify-between">
                                                     <span>마지막 수집</span>
                                                     <strong className="text-slate-300 light:text-slate-700">
@@ -1059,11 +1059,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <td className="px-4 py-3 font-black text-white light:text-slate-900">
                                                         {source.label}
                                                     </td>
-                                                    <td className="px-4 py-3 font-mono text-[11px] text-slate-400">
+                                                    <td className="px-4 py-3 font-mono text-[12px] text-slate-400">
                                                         {source.key}
                                                     </td>
                                                     <td className="px-4 py-3">
-                                                        <span className={`inline-flex min-h-[18px] items-center justify-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-bold leading-none ${
+                                                        <span className={`inline-flex min-h-[18px] items-center justify-center gap-1 rounded-full px-2 py-0.5 text-[12px] font-bold leading-none ${
                                                             tone === 'good' ? 'bg-emerald-500/20 text-emerald-300' :
                                                             tone === 'warn' ? 'bg-amber-500/20 text-amber-300' :
                                                             tone === 'muted' ? 'bg-sky-500/20 text-sky-300' : 'bg-slate-500/20 text-slate-300'
@@ -1107,7 +1107,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                     <div className="rounded-[2.25rem] border border-white/10 bg-black/25 p-6 backdrop-blur-xl light:border-slate-200 light:bg-white shadow-xl sm:p-8">
                         <div className="flex flex-col gap-2 border-b border-white/10 pb-4 light:border-slate-100 sm:flex-row sm:items-center sm:justify-between">
                             <div>
-                                <span className="text-[11px] font-bold uppercase tracking-[0.24em] text-purple-400">
+                                <span className="text-[12px] font-bold uppercase tracking-[0.24em] text-purple-400">
                                     Quality Assurance
                                 </span>
                                 <h3 className="mt-1 text-2xl font-black tracking-tight text-white light:text-slate-900 flex items-center gap-2">
@@ -1138,7 +1138,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         {(buildInfo.qualitySummary?.missingLinkCount ?? 0) === 0 ? '100%' : '점검 필요'}
                                     </span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     누락 {buildInfo.qualitySummary?.missingLinkCount ?? 0}건 · 모든 링크 정상
                                 </p>
                                 <div className="mt-3 h-1.5 w-full rounded-full bg-white/10 light:bg-slate-200">
@@ -1157,7 +1157,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         {(buildInfo.qualitySummary?.missingDescriptionCount ?? 0) === 0 ? '100%' : '점검 필요'}
                                     </span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     누락 {buildInfo.qualitySummary?.missingDescriptionCount ?? 0}건 · 본문 확보 완료
                                 </p>
                                 <div className="mt-3 h-1.5 w-full rounded-full bg-white/10 light:bg-slate-200">
@@ -1176,7 +1176,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         {Math.round(((qualityTotal - (buildInfo.qualitySummary?.missingImageCount ?? 0)) / qualityTotal) * 100)}%
                                     </span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-amber-300 light:text-amber-700">
+                                <p className="mt-1 text-[12px] text-amber-300 light:text-amber-700">
                                     보강 대상 {buildInfo.qualitySummary?.missingImageCount ?? 0}건
                                 </p>
                                 <div className="mt-3 h-1.5 w-full rounded-full bg-white/10 light:bg-slate-200">
@@ -1198,7 +1198,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         100%
                                     </span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     깨진 로컬 이미지 {buildInfo.qualitySummary?.brokenLocalImageCount ?? 0}건
                                 </p>
                                 <div className="mt-3 h-1.5 w-full rounded-full bg-white/10 light:bg-slate-200">
@@ -1219,7 +1219,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                 가격 보강 우선순위 소스
                                             </h4>
                                         </div>
-                                        <span className="text-[11px] text-slate-400">
+                                        <span className="text-[12px] text-slate-400">
                                             총 미상 {priceSummary.actionableUnknownCount.toLocaleString()}건
                                         </span>
                                     </div>
@@ -1236,7 +1236,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                             <span className="text-amber-400 font-mono font-bold">
                                                                 {s.actionableUnknownCount.toLocaleString()}건
                                                             </span>
-                                                            <span className="text-[10px] text-slate-500">
+                                                            <span className="text-[12px] text-slate-500">
                                                                 (미상률 {pct}%)
                                                             </span>
                                                         </div>
@@ -1264,7 +1264,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                 수집 품질 개선 우선순위
                                             </h4>
                                         </div>
-                                        <span className="text-[11px] text-emerald-400 font-semibold">
+                                        <span className="text-[12px] text-emerald-400 font-semibold">
                                             기회 점수 기준
                                         </span>
                                     </div>
@@ -1275,11 +1275,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <span className="text-xs font-black text-white light:text-slate-900">
                                                         {s.label}
                                                     </span>
-                                                    <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-emerald-500/20 px-2 py-0.5 text-[11px] font-black leading-none tabular-nums text-emerald-300 light:bg-emerald-100 light:text-emerald-800">
+                                                    <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-emerald-500/20 px-2 py-0.5 text-[12px] font-black leading-none tabular-nums text-emerald-300 light:bg-emerald-100 light:text-emerald-800">
                                                         {s.opportunityScore}점
                                                     </span>
                                                 </div>
-                                                <p className="mt-1.5 text-[11px] leading-relaxed text-slate-300 light:text-slate-600">
+                                                <p className="mt-1.5 text-[12px] leading-relaxed text-slate-300 light:text-slate-600">
                                                     {s.recommendedAction}
                                                 </p>
                                             </div>
@@ -1300,7 +1300,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                     <div className="rounded-[2.25rem] border border-white/10 bg-black/25 p-6 backdrop-blur-xl light:border-slate-200 light:bg-white shadow-xl sm:p-8">
                         <div className="flex flex-col gap-2 border-b border-white/10 pb-4 light:border-slate-100 sm:flex-row sm:items-center sm:justify-between">
                             <div>
-                                <span className="text-[11px] font-bold uppercase tracking-[0.24em] text-cyan-400">
+                                <span className="text-[12px] font-bold uppercase tracking-[0.24em] text-cyan-400">
                                     Venue Master Intelligence
                                 </span>
                                 <h3 className="mt-1 text-2xl font-black tracking-tight text-white light:text-slate-900 flex items-center gap-2">
@@ -1324,7 +1324,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     {venueMaster?.entryCount.toLocaleString() ?? 0}
                                     <span className="text-xs font-normal text-slate-400 ml-1">개</span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">누적 canonical 마스터</p>
+                                <p className="mt-1 text-[12px] text-slate-400">누적 canonical 마스터</p>
                             </div>
 
                             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 light:border-slate-200 light:bg-slate-50">
@@ -1333,7 +1333,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     {venueMaster?.parentChildGroupCount.toLocaleString() ?? 0}
                                     <span className="text-xs font-normal text-slate-400 ml-1">개</span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">대극장/소극장 관계 정돈</p>
+                                <p className="mt-1 text-[12px] text-slate-400">대극장/소극장 관계 정돈</p>
                             </div>
 
                             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 light:border-slate-200 light:bg-slate-50">
@@ -1342,7 +1342,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     {venueMatching?.matchedCount.toLocaleString() ?? 0}
                                     <span className="text-xs font-normal text-slate-400 ml-1">개</span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     고신뢰 확정 {venueMatching?.highConfidenceMatchCount ?? 0}개
                                 </p>
                             </div>
@@ -1353,7 +1353,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     {venueMatching?.pendingLookupCount.toLocaleString() ?? 0}
                                     <span className="text-xs font-normal text-slate-400 ml-1">개</span>
                                 </div>
-                                <p className="mt-1 text-[11px] text-slate-400">우선순위 순차 반영</p>
+                                <p className="mt-1 text-[12px] text-slate-400">우선순위 순차 반영</p>
                             </div>
                         </div>
 
@@ -1377,18 +1377,18 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                         >
                                             <div className="min-w-0 pr-2">
                                                 <div className="flex items-center gap-2">
-                                                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-sky-500/20 text-[10px] font-black text-sky-400">
+                                                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-sky-500/20 text-[12px] font-black text-sky-400">
                                                         {idx + 1}
                                                     </span>
                                                     <span className="truncate text-xs font-bold text-white light:text-slate-900">
                                                         {venue.officialName}
                                                     </span>
                                                 </div>
-                                                <p className="mt-1 truncate text-[11px] text-slate-400 light:text-slate-500">
+                                                <p className="mt-1 truncate text-[12px] text-slate-400 light:text-slate-500">
                                                     {venue.address || venue.query}
                                                 </p>
                                             </div>
-                                            <span className="inline-flex min-h-[22px] shrink-0 items-center justify-center rounded-md bg-white/10 px-2 py-1 font-mono text-[11px] font-bold leading-none tabular-nums text-cyan-300 light:bg-slate-100 light:text-cyan-700">
+                                            <span className="inline-flex min-h-[22px] shrink-0 items-center justify-center rounded-md bg-white/10 px-2 py-1 font-mono text-[12px] font-bold leading-none tabular-nums text-cyan-300 light:bg-slate-100 light:text-cyan-700">
                                                 {venue.performanceCount}건
                                             </span>
                                         </div>
@@ -1408,7 +1408,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                     <div className="rounded-[2.25rem] border border-white/10 bg-black/25 p-6 backdrop-blur-xl light:border-slate-200 light:bg-white shadow-xl sm:p-8">
                         <div className="flex flex-col gap-2 border-b border-white/10 pb-4 light:border-slate-100 sm:flex-row sm:items-center sm:justify-between">
                             <div>
-                                <span className="text-[11px] font-bold uppercase tracking-[0.24em] text-emerald-400">
+                                <span className="text-[12px] font-bold uppercase tracking-[0.24em] text-emerald-400">
                                     Automation & Schedules
                                 </span>
                                 <h3 className="mt-1 text-2xl font-black tracking-tight text-white light:text-slate-900 flex items-center gap-2">
@@ -1433,11 +1433,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                 </p>
                                 <div className="mt-2">
                                     {opsSummary?.latestLocalUpdateCompleted ? (
-                                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-400">
+                                        <span className="inline-flex items-center gap-1 text-[12px] font-bold text-emerald-400">
                                             <Check className="h-3 w-3" /> 정상 완료 확인
                                         </span>
                                     ) : (
-                                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-400">
+                                        <span className="inline-flex items-center gap-1 text-[12px] font-bold text-amber-400">
                                             <Clock className="h-3 w-3" /> 완료 확인 대기
                                         </span>
                                     )}
@@ -1450,7 +1450,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                     {opsSummary?.lastFailureCount ?? 0}
                                     <span className="text-xs font-normal text-slate-400 ml-1">개</span>
                                 </p>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     {(opsSummary?.lastFailureCount ?? 0) === 0 ? '모든 소스 수집 성공' : '실패 소스 점검 필요'}
                                 </p>
                             </div>
@@ -1460,7 +1460,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                 <p className="mt-2 text-2xl font-black text-emerald-400">
                                     100%
                                 </p>
-                                <p className="mt-1 text-[11px] text-slate-400">
+                                <p className="mt-1 text-[12px] text-slate-400">
                                     빈 카테고리 숨김 · 비시즌 자동 분리
                                 </p>
                             </div>
@@ -1468,7 +1468,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
 
                         {opsSummary?.latestLocalUpdateLog && (
                             <div className="mt-6 rounded-2xl border border-white/10 bg-black/40 p-4 font-mono text-xs text-slate-300 light:bg-slate-900 light:text-slate-200">
-                                <div className="flex items-center gap-2 text-slate-400 text-[11px] mb-2 font-bold uppercase tracking-wider">
+                                <div className="flex items-center gap-2 text-slate-400 text-[12px] mb-2 font-bold uppercase tracking-wider">
                                     <Activity className="h-3.5 w-3.5 text-sky-400" />
                                     <span>Latest Local Update Log</span>
                                 </div>

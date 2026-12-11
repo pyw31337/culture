@@ -766,7 +766,7 @@ export default function PerformanceList({
                             <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("touch-44 p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림" aria-expanded={isAlarmOpen} aria-haspopup="dialog">
                                 <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
                                 {savedKeywords.length > 0 && (
-                                    <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
+                                    <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[12px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
                                         {savedKeywords.length}
                                     </span>
                                 )}
