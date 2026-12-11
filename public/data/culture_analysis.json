@@ -1,6 +1,6 @@
 {
  "schema": "lets_culture_analysis_v1",
- "generated_at": "2026-12-10T07:38:41.736976+00:00",
+ "generated_at": "2026-12-11T09:15:13.173218+00:00",
  "ok": true,
  "metrics_count": 4,
  "sections": {
@@ -9,9 +9,9 @@
    "dated": 4903,
    "undated": 3719,
    "ending_today": 87,
-   "ending_within_7d": 954,
-   "ending_within_30d": 3465,
-   "past_but_published": 99,
+   "ending_within_7d": 942,
+   "ending_within_30d": 3466,
+   "past_but_published": 186,
    "open_run": 78,
    "by_genre": [
     {
@@ -322,8 +322,8 @@
     "severity": "low",
     "key": "past",
     "title": "종료일이 지난 일정이 게시되고 있어요",
-    "detail": "99건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-    "count": 99
+    "detail": "186건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+    "count": 186
    },
    {
     "severity": "medium",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "key": "health-stale",
     "title": "수집기 상태 리포트가 오래됐어요",
-    "detail": "마지막 생성 106일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
+    "detail": "마지막 생성 107일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
     "count": null
    },
    {

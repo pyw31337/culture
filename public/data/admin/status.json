@@ -3,10 +3,10 @@
  "service_id": "culture",
  "service_name": "컬처플로우",
  "repo": "pyw31337/culture",
- "generated_at": "2026-12-10T07:38:41+00:00",
+ "generated_at": "2026-12-11T09:15:13+00:00",
  "build": {
-  "id": "culture-20261210T073841Z",
-  "built_at": "2026-12-10T07:38:41+00:00"
+  "id": "culture-20261211T091513Z",
+  "built_at": "2026-12-11T09:15:13+00:00"
  },
  "overall": {
   "level": "attn",
@@ -24,13 +24,13 @@
   {
    "key": "week",
    "label": "7일 내 종료",
-   "value": 954,
+   "value": 942,
    "unit": "건"
   },
   {
    "key": "month",
    "label": "30일 내 종료",
-   "value": 3465,
+   "value": 3466,
    "unit": "건"
   },
   {
@@ -54,7 +54,7 @@
    "files": 1,
    "bytes": 12873063,
    "records": 8622,
-   "last_at": "2026-12-10T07:38:40.370458+00:00",
+   "last_at": "2026-12-11T09:15:11.751838+00:00",
    "stale": null
   },
   {
@@ -64,7 +64,7 @@
    "files": 1,
    "bytes": 10805,
    "records": 8622,
-   "last_at": "2026-12-10T07:38:40.642973+00:00",
+   "last_at": "2026-12-11T09:15:12.027723+00:00",
    "stale": null
   },
   {
@@ -74,7 +74,7 @@
    "files": 1,
    "bytes": 9202,
    "records": 3,
-   "last_at": "2026-12-10T07:38:40.766454+00:00",
+   "last_at": "2026-12-11T09:15:12.155834+00:00",
    "stale": null
   },
   {
@@ -84,7 +84,7 @@
    "files": 1,
    "bytes": 2805034,
    "records": 4216,
-   "last_at": "2026-12-10T07:38:40.779454+00:00",
+   "last_at": "2026-12-11T09:15:12.168834+00:00",
    "stale": null
   }
  ],
@@ -93,7 +93,7 @@
    "id": "calendar",
    "label": "게시 일정을 열어 셈",
    "ok": true,
-   "detail": "8622건 · 날짜 없음 3719 · 종료 지난 99"
+   "detail": "8622건 · 날짜 없음 3719 · 종료 지난 186"
   },
   {
    "id": "quality",
@@ -111,7 +111,7 @@
    "id": "obs",
    "label": "관측 원장",
    "ok": true,
-   "detail": "run_id=culture-20261210T073841Z"
+   "detail": "run_id=culture-20261211T091513Z"
   }
  ],
  "coverage": [],
@@ -147,16 +147,16 @@
     "artifact": true
    }
   },
-  "last_success_at": "2026-12-10T07:38:41.609988+00:00",
-  "observed_at": "2026-12-10T07:38:41.609988+00:00",
-  "run_id": "culture-20261210T073841Z",
+  "last_success_at": "2026-12-11T09:15:13.050025+00:00",
+  "observed_at": "2026-12-11T09:15:13.050025+00:00",
+  "run_id": "culture-20261211T091513Z",
   "counts": {
    "records": 8622,
-   "increment": 217,
+   "increment": 0,
    "decline": 0,
-   "previous_records": 8405,
+   "previous_records": 8622,
    "undated": 3719,
-   "ending_within_7d": 954,
+   "ending_within_7d": 942,
    "duplicate_title_venue": 227,
    "quality_warnings": 472,
    "analysis_issues": 7
@@ -168,8 +168,8 @@
    "severity": "low",
    "key": "past",
    "title": "종료일이 지난 일정이 게시되고 있어요",
-   "detail": "99건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-   "count": 99
+   "detail": "186건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+   "count": 186
   },
   {
    "severity": "medium",
@@ -203,7 +203,7 @@
    "severity": "medium",
    "key": "health-stale",
    "title": "수집기 상태 리포트가 오래됐어요",
-   "detail": "마지막 생성 106일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
+   "detail": "마지막 생성 107일 전 — 수집기 신선도를 이 값으로 판단할 수 없어요.",
    "count": null
   },
   {
@@ -228,7 +228,7 @@
  },
  "analysis": {
   "schema": "lets_culture_analysis_v1",
-  "generated_at": "2026-12-10T07:38:41.736976+00:00",
+  "generated_at": "2026-12-11T09:15:13.173218+00:00",
   "metrics_count": 4,
   "quality_issue_count": 7
  }
