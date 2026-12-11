@@ -627,7 +627,7 @@ export default function MapView({
                     });
                 }
             }
-            list = Array.from(groupsMap.values());
+            const fallbackGroupsForDedup = Array.from(groupsMap.values()); for (let fallbackIndex = 0; fallbackIndex < fallbackGroupsForDedup.length; fallbackIndex++) { const fallbackGroup = fallbackGroupsForDedup[fallbackIndex]; const fallbackDuplicate = fallbackGroupsForDedup.slice(0, fallbackIndex).find((candidate) => groupsMap.has(candidate.groupKey) && candidate.type !== 'cinema' && fallbackGroup.type !== 'cinema' && normalizeSearchValue(candidate.venueName) === normalizeSearchValue(fallbackGroup.venueName) && getDistanceFromLatLonInKm(candidate.lat, candidate.lng, fallbackGroup.lat, fallbackGroup.lng) <= 0.05); if (fallbackDuplicate) { fallbackDuplicate.performances.push(...fallbackGroup.performances.filter((perf) => !fallbackDuplicate.performances.some((existing) => existing === perf || existing.id === perf.id))); groupsMap.delete(fallbackGroup.groupKey); } } list = Array.from(groupsMap.values());
         }
 
         list.sort((a, b) => (a.firstAppearanceIndex ?? 99999) - (b.firstAppearanceIndex ?? 99999));
