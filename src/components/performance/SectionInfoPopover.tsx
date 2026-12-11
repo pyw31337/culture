@@ -53,7 +53,7 @@ export default function SectionInfoPopover({ title, description, className }: Se
             <button
                 type="button"
                 onClick={() => { if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; } setIsOpen((prev) => !prev); }}
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/12 bg-white/8 text-slate-300 transition hover:border-sky-300/35 hover:text-white light:border-slate-200 light:bg-white light:text-slate-500 light:hover:border-sky-300 light:hover:text-sky-700"
+                className="touch-44 touch-44-sm inline-flex h-7 w-7 items-center justify-center rounded-full border border-white/12 bg-white/8 text-slate-300 transition hover:border-sky-300/35 hover:text-white light:border-slate-200 light:bg-white light:text-slate-500 light:hover:border-sky-300 light:hover:text-sky-700"
                 aria-label={`${title} 설명 보기`}
                 title={`${title} 설명 보기`}
             >

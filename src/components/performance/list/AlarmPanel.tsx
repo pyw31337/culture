@@ -96,7 +96,7 @@ export const AlarmPanel = ({
                         <button
                             onClick={onClose}
                             aria-label="키워드 알림 닫기"
-                            className="p-1 rounded-full text-gray-500 hover:text-white light:hover:text-black hover:bg-white/10 light:hover:bg-black/10 transition-colors"
+                            className="touch-44 touch-44-sm p-1 rounded-full text-gray-500 hover:text-white light:hover:text-black hover:bg-white/10 light:hover:bg-black/10 transition-colors"
                         >
                             <X size={18} />
                         </button>
@@ -108,7 +108,7 @@ export const AlarmPanel = ({
                             onChange={(e) => onKeywordInputChange(e.target.value)}
                             placeholder="키워드 추가 (예: 아이유)"
                             aria-label="알림 키워드 입력"
-                            className="flex-1 min-w-0 bg-gray-900/80 light:bg-gray-100 border border-white/10 light:border-black/10 rounded-lg px-3 py-2 text-sm text-white light:text-black focus:outline-none focus:border-purple-500/50 transition-colors"
+                            className="alarm-keyword-input flex-1 min-w-0 bg-gray-900/80 light:bg-gray-100 border border-white/10 light:border-black/10 rounded-lg px-3 py-2 text-base text-white light:text-black focus:outline-none focus:border-purple-500/50 transition-colors"
                         />
                         <button
                             type="submit"
@@ -138,7 +138,7 @@ export const AlarmPanel = ({
                                         <button
                                             onClick={() => handleRemove(k)}
                                             aria-label={`‘${k}’ 키워드 삭제`}
-                                            className="p-0.5 rounded-full text-gray-500 hover:text-red-400 hover:bg-red-500/10 transition-colors"
+                                            className="touch-44 touch-44-sm p-0.5 rounded-full text-gray-500 hover:text-red-400 hover:bg-red-500/10 transition-colors"
                                         >
                                             <X size={12} />
                                         </button>
