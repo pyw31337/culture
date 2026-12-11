@@ -34,7 +34,7 @@ import BottomNav, { BottomMenuType } from './BottomNav';
 import BottomNavSheet from './BottomNavSheet';
 import { buildGenreCounts, getAvailableGenres, getGenreNavigationItems, isGenreAvailable, type GenreCounts } from '@/lib/genre-availability';
 import { type DataBuildInfo } from '@/lib/build-info';
-import S<StaleDataNotice from '@/components/performance/list/S<StaleDataNotice';
+import StaleDataNotice from '@/components/performance/list/StaleDataNotice';
 import { getRepresentativeVenueInfoForFavorite } from '@/lib/favorite-venues';
 import { getKeywordMatchedItems } from '@/lib/keyword-match';
 import { getRepresentativeVenueInfoForName } from '@/lib/location-display';
@@ -239,7 +239,7 @@ export default function PerformanceList({
         selectedVenue,
     ]);
     // 마지막 갱신 시각은 목록 부제에 직접 쓰지 않는다. 기준 시각은
-    // 상단의 (i)(S<StaleDataNotice) 뒤에 둔다(소유자 요청).
+    // 상단의 (i)(StaleDataNotice) 뒤에 둔다(소유자 요청).
 
     // Initialize from URL params (e.g., from map '공연 더보기' button or venue links)
     const lastUrlKey = useRef<string>('');
