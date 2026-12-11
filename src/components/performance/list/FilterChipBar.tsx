@@ -80,7 +80,7 @@ export default function FilterChipBar({
                         aria-pressed={active}
                         onClick={() => handleChipClick(chip)}
                         className={clsx(
-                            'touch-44 inline-flex min-h-[30px] shrink-0 items-center justify-center rounded-full border px-3.5 py-1.5 text-[11px] font-extrabold leading-none transition sm:text-xs',
+                            'touch-44 inline-flex min-h-[30px] shrink-0 items-center justify-center rounded-full border px-3.5 py-1.5 text-[12px] font-extrabold leading-none transition sm:text-xs',
                             active
                                 ? 'border-slate-950 bg-slate-950 text-white shadow-lg shadow-slate-900/10 dark:border-white dark:bg-white dark:text-slate-950'
                                 : 'border-slate-200 bg-white/90 text-slate-600 hover:border-sky-300 hover:text-sky-700 dark:border-white/10 dark:bg-white/7 dark:text-slate-200 dark:hover:border-sky-300/40 dark:hover:text-white'

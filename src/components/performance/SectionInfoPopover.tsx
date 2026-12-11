@@ -64,7 +64,7 @@ export default function SectionInfoPopover({ title, description, className }: Se
                 <div className="absolute left-0 top-full z-40 w-[min(22rem,calc(100vw-2rem))] rounded-3xl border border-white/12 bg-[#07111f]/96 p-4 text-left text-white shadow-[0_20px_50px_rgba(0,0,0,0.35)] light:border-slate-200 light:bg-white light:text-slate-900">
                     <div className="flex items-start justify-between gap-3">
                         <div>
-                            <p className="text-[11px] font-black uppercase tracking-[0.24em] text-sky-300 light:text-sky-700">Section Note</p>
+                            <p className="text-[12px] font-black uppercase tracking-[0.24em] text-sky-300 light:text-sky-700">Section Note</p>
                             <h3 className="mt-1 text-sm font-black tracking-tight">{title}</h3>
                         </div>
                         <button

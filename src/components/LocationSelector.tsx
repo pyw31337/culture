@@ -302,7 +302,7 @@ export function LocationSelector({
                     <div className="flex items-center gap-2">
                         {!isRegionExpanded && (
                             <div className={clsx(
-                                "flex min-h-[20px] items-center justify-center gap-1.5 rounded-full border px-2 py-0.5 text-[11px] font-extrabold leading-none animate-in fade-in zoom-in-95 duration-300",
+                                "flex min-h-[20px] items-center justify-center gap-1.5 rounded-full border px-2 py-0.5 text-[12px] font-extrabold leading-none animate-in fade-in zoom-in-95 duration-300",
                                 isLoc
                                     ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-400"
                                     : "bg-purple-500/10 border-purple-500/20 text-purple-400"
@@ -310,7 +310,7 @@ export function LocationSelector({
                                 <span>{selectedRegionLabel}</span>
                                 {selectedDistrict !== 'all' && (
                                     <>
-                                        <span className="opacity-40 text-[9px]">•</span>
+                                        <span className="opacity-40 text-[12px]">•</span>
                                         <span>{selectedDistrict}</span>
                                     </>
                                 )}
@@ -385,7 +385,7 @@ export function LocationSelector({
                                         <div className="flex w-full flex-col gap-3">
                                             {regionDistrictEntries.map((entry) => (
                                                 <div key={entry.regionId} className="min-w-0">
-                                                    <div className={clsx("mb-2 text-[11px] font-black", accentTextClass)}>
+                                                    <div className={clsx("mb-2 text-[12px] font-black", accentTextClass)}>
                                                         {entry.regionLabel}
                                                     </div>
                                                     <div className="flex flex-wrap items-center gap-2">
@@ -549,7 +549,7 @@ export function LocationSelector({
                                                 <div className="flex items-center gap-2 shrink-0">
                                                     {/* Location Tag (Full Region + District) */}
                                                     {(venueLookup[v]?.mapped_region_id || venueLookup[v]?.district) && (
-                                                        <span className="text-[10px] sm:text-xs text-gray-400 light:text-gray-500 border border-white/5 light:border-gray-200 px-2 py-0.5 rounded bg-black/40 light:bg-gray-100 italic">
+                                                        <span className="text-[12px] sm:text-xs text-gray-400 light:text-gray-500 border border-white/5 light:border-gray-200 px-2 py-0.5 rounded bg-black/40 light:bg-gray-100 italic">
                                                             {[REGIONS.find(r => r.id === venueLookup[v].mapped_region_id)?.label, venueLookup[v].district].filter(Boolean).join(' ')}
                                                         </span>
                                                     )}

@@ -26,7 +26,7 @@ export default function DiscoveryContextBar({
                         type="button"
                         onClick={() => onChange(context.id)}
                         className={clsx(
-                            'inline-flex min-h-[28px] items-center justify-center rounded-full px-3 py-1.5 text-[11px] font-bold leading-none transition whitespace-nowrap sm:text-xs',
+                            'inline-flex min-h-[28px] items-center justify-center rounded-full px-3 py-1.5 text-[12px] font-bold leading-none transition whitespace-nowrap sm:text-xs',
                             selected
                                 ? 'bg-white text-slate-900 shadow-lg shadow-sky-500/10 light:bg-slate-900 light:text-white'
                                 : 'border border-white/10 bg-white/6 text-slate-200 hover:border-sky-300/35 hover:text-white light:border-slate-200 light:bg-white light:text-slate-600 light:hover:border-sky-300 light:hover:text-sky-700'

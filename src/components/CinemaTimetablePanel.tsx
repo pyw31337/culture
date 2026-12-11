@@ -30,7 +30,7 @@ function FallbackLinks({ target }: { target: CinemaRelayTarget }) {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[22px] items-center justify-center gap-1 rounded-md bg-indigo-600 px-2 py-1 text-[10px] font-bold leading-none text-white transition-colors hover:bg-indigo-700"
+                    className="inline-flex min-h-[22px] items-center justify-center gap-1 rounded-md bg-indigo-600 px-2 py-1 text-[12px] font-bold leading-none text-white transition-colors hover:bg-indigo-700"
                 >
                     {link.label} <ExternalLink size={10} />
                 </a>
@@ -63,7 +63,7 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
 
     if (!supported) {
         return (
-            <div className="space-y-2 p-2 text-[11px] text-gray-500 dark:text-gray-400">
+            <div className="space-y-2 p-2 text-[12px] text-gray-500 dark:text-gray-400">
                 <p>이 영화관은 실시간 상영시간표를 제공하지 않습니다.</p>
                 <FallbackLinks target={target} />
             </div>
@@ -83,7 +83,7 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
                                 setDayOffset(option.offset);
                             }}
                             className={clsx(
-                                'inline-flex min-h-[20px] items-center justify-center rounded-md px-2 py-0.5 text-[10px] font-bold leading-none tabular-nums transition-colors',
+                                'inline-flex min-h-[20px] items-center justify-center rounded-md px-2 py-0.5 text-[12px] font-bold leading-none tabular-nums transition-colors',
                                 dayOffset === option.offset
                                     ? 'bg-indigo-600 text-white'
                                     : 'bg-gray-100 text-gray-600 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300',
@@ -107,18 +107,18 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
             </div>
 
             {state.status === 'loading' && (
-                <p className="py-3 text-center text-[11px] text-gray-400">상영시간표를 불러오는 중…</p>
+                <p className="py-3 text-center text-[12px] text-gray-400">상영시간표를 불러오는 중…</p>
             )}
 
             {state.status === 'error' && (
-                <div className="space-y-2 rounded-lg bg-amber-50 p-2 text-[11px] text-amber-800 dark:bg-amber-900/20 dark:text-amber-200">
+                <div className="space-y-2 rounded-lg bg-amber-50 p-2 text-[12px] text-amber-800 dark:bg-amber-900/20 dark:text-amber-200">
                     <p>{state.error.message}</p>
                     <FallbackLinks target={target} />
                 </div>
             )}
 
             {state.status === 'success' && movies.length === 0 && (
-                <div className="space-y-2 text-[11px] text-gray-500 dark:text-gray-400">
+                <div className="space-y-2 text-[12px] text-gray-500 dark:text-gray-400">
                     <p>조회된 상영 회차가 없습니다.</p>
                     <FallbackLinks target={target} />
                 </div>
@@ -137,14 +137,14 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
                                             <span
                                                 key={`${showtime.startTime}-${showtime.screenName || ''}-${index}`}
                                                 className={clsx(
-                                                    'rounded bg-white px-1.5 py-0.5 text-[10px] font-semibold shadow-sm dark:bg-gray-900',
+                                                    'rounded bg-white px-1.5 py-0.5 text-[12px] font-semibold shadow-sm dark:bg-gray-900',
                                                     soldOut ? 'text-gray-400 line-through' : 'text-gray-700 dark:text-gray-200',
                                                 )}
                                                 title={[showtime.screenName, showtime.endTime ? `~${showtime.endTime}` : ''].filter(Boolean).join(' ')}
                                             >
                                                 {showtime.startTime}
                                                 {typeof showtime.remainingSeats === 'number' && (
-                                                    <span className="ml-1 text-[9px] font-medium text-indigo-500">
+                                                    <span className="ml-1 text-[12px] font-medium text-indigo-500">
                                                         {soldOut ? '매진' : `${showtime.remainingSeats}${typeof showtime.totalSeats === 'number' ? `/${showtime.totalSeats}` : ''}석`}
                                                     </span>
                                                 )}

@@ -33,7 +33,7 @@ function PosterScheduleLine({ date }: { date?: string }) {
     if (!schedule) return null;
 
     return (
-        <p className="mb-1 text-[10.5px] sm:text-[11px] font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
+        <p className="mb-1 text-[10.5px] sm:text-[12px] font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
             {schedule}
         </p>
     );
@@ -255,11 +255,11 @@ export default function RecommendedSection({
                                 >
                                     {/* Category Badge */}
                                     <div className="absolute top-3 left-3 right-3 z-30 flex gap-1.5 pointer-events-none overflow-hidden whitespace-nowrap">
-                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[10px] font-bold leading-none text-white">
+                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.category === '독점공연' && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[10px] font-bold leading-none text-white shadow-orange-500/20">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[12px] font-bold leading-none text-white shadow-orange-500/20">
                                                 단독
                                             </div>
                                         )}
@@ -318,7 +318,7 @@ export default function RecommendedSection({
                                             <span className="text-white font-black text-sm sm:text-base leading-tight truncate">
                                                 {cleanTitle(perf.title)}
                                             </span>
-                                            <span className="text-white/60 font-bold text-[10px] sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/60 font-bold text-[12px] sm:text-xs leading-tight truncate uppercase tracking-tight">
                                                 {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
                                             </span>
                                         </div>
