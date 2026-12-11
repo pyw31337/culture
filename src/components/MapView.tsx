@@ -267,7 +267,7 @@ export default function MapView({
     const centerName = searchParams.get('venue') || '';
 
     // Default center: try user's GPS first, fall back to Seoul Station
-    const [geoCenter, setGeoCenter] = useState<MapSearchCenter | null>(null);
+    const [geoCenter, setGeoCenter] = useState<MapSearchCenter | null>(null); const [geoFailed, setGeoFailed] = useState(false); const [isRetryingLocation, setIsRetryingLocation] = useState(false);
     const [isCategoryMenuOpen, setIsCategoryMenuOpen] = useState(false);
     const [selectedMapGenre, setSelectedMapGenre] = useState<string>(() => {
         const params = embeddedSearchParams ? new URLSearchParams(embeddedSearchParams) : (typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : EMPTY_SEARCH_PARAMS);
@@ -340,20 +340,20 @@ export default function MapView({
         geoAttempted.current = true;
 
         if (!navigator.geolocation) {
-            setGeoCenter({ ...SEOUL_STATION, name: '서울역' });
+            setGeoFailed(true);
             return;
         }
 
         navigator.geolocation.getCurrentPosition(
             (pos) => {
-                setGeoCenter({ lat: pos.coords.latitude, lng: pos.coords.longitude, name: '내 위치' });
+                setGeoCenter({ lat: pos.coords.latitude, lng: pos.coords.longitude, name: '내 위치' }); setGeoFailed(false);
             },
             () => {
-                setGeoCenter({ ...SEOUL_STATION, name: '서울역' });
+                setGeoFailed(true);
             },
             { enableHighAccuracy: false, timeout: 5000, maximumAge: 300000 }
         );
-    }, [paramLat]);
+    }, [paramLat]); const retryGeolocation = useCallback(() => { if (!navigator.geolocation) { setGeoFailed(true); return; } setIsRetryingLocation(true); navigator.geolocation.getCurrentPosition((pos) => { const lat = pos.coords.latitude; const lng = pos.coords.longitude; setGeoCenter({ lat, lng, name: '내 위치' }); setGeoFailed(false); setIsRetryingLocation(false); setMapSearchCenter({ lat, lng, name: '내 위치' }); }, () => { setGeoFailed(true); setIsRetryingLocation(false); }, { enableHighAccuracy: true, timeout: 10000 }); }, []);
 
     // Resolve center: URL params > GPS > Seoul Station
     const centerLocation = useMemo(() => {
@@ -611,7 +611,7 @@ export default function MapView({
             }
         }
 
-        let list = Array.from(groupsMap.values()).filter((venue) => venue.lat && venue.lng);
+        const allGroupsForDedup = Array.from(groupsMap.values()); for (let groupIndex = 0; groupIndex < allGroupsForDedup.length; groupIndex++) { const group = allGroupsForDedup[groupIndex]; const earlierDuplicate = allGroupsForDedup.slice(0, groupIndex).find((candidate) => groupsMap.has(candidate.groupKey) && candidate.type !== 'cinema' && group.type !== 'cinema' && normalizeSearchValue(candidate.venueName) === normalizeSearchValue(group.venueName) && getDistanceFromLatLonInKm(candidate.lat, candidate.lng, group.lat, group.lng) <= 0.05); if (earlierDuplicate) { earlierDuplicate.performances.push(...group.performances.filter((perf) => !earlierDuplicate.performances.some((existing) => existing === perf || existing.id === perf.id))); groupsMap.delete(group.groupKey); } } let list = Array.from(groupsMap.values()).filter((venue) => venue.lat && venue.lng);
         let isFallback = false;
 
         // Ensure Map NEVER stays empty even if strict filter yields 0 matches
@@ -1334,7 +1334,7 @@ export default function MapView({
 
                 {/* Search Here Button relocated to bottom for better mobile UX */}
 
-                {!isDataFullyLoaded && allPerformances.length === 0 && (
+                {geoFailed && (<div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4"><div className="pointer-events-auto w-full max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200"><div className="flex items-start justify-between gap-2"><p className="leading-relaxed">내 위치를 가져올 수 없어 서울역 중심으로 보여주고 있습니다. 위치 권한을 확인한 뒤 다시 시도해 주세요.</p><button onClick={() => setGeoFailed(false)} className="shrink-0 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="안내 닫기"><X size={14} /></button></div><button onClick={retryGeolocation} disabled={isRetryingLocation} className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-slate-700 disabled:opacity-50 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">{isRetryingLocation ? '위치를 확인하는 중…' : '다시 시도'}</button></div></div>)}                {!isDataFullyLoaded && allPerformances.length === 0 && (
                     <div className="absolute inset-x-0 top-20 z-[120] flex justify-center px-4 pointer-events-none">
                         <div className="pointer-events-auto rounded-full bg-black/70 px-4 py-2 text-sm font-bold text-white shadow-lg backdrop-blur-md">
                             지도 데이터를 불러오는 중...
