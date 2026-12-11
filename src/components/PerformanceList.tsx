@@ -23,7 +23,6 @@ import AlarmPanel from './performance/list/AlarmPanel';
 import ResultsHeader from './performance/list/ResultsHeader';
 import LikedSections from './performance/list/LikedSections';
 import HeroSection from './performance/HeroSection';
-import HomeQuickShortcuts from './performance/HomeQuickShortcuts';
 import PerformanceGrid from './performance/PerformanceGrid';
 import EmptyState from './performance/EmptyState';
 import RecommendedSection from './performance/RecommendedSection';
@@ -575,18 +574,7 @@ export default function PerformanceList({
         syncSearchToUrl(searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter, next);
     }, [setSelectedPriceTier, syncSearchToUrl, searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter]);
 
-    // 히어로 바로가기: '이번 주말'은 기존 ?date=weekend 필터를 승격시켜
-    // 목록으로 이동하고, '내 주변'은 지도를 열어 현재 위치 주변을 보여준다.
-    const scrollToResults = useCallback(() => {
-        if (typeof window === 'undefined') return;
-        document.getElementById('culture-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, []);
-
-    const handleWeekendShortcut = useCallback(() => {
-        handleDateChipChange('weekend');
-        window.setTimeout(scrollToResults, 50);
-    }, [handleDateChipChange, scrollToResults]);
-
+    
     // --- Effects (Lifecycle & Logic) ---
 
     // 1. Infinite Scroll Observer
@@ -860,16 +848,7 @@ export default function PerformanceList({
                 />
             </ErrorBoundary>
 
-            {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
-                <HomeQuickShortcuts
-                    isWeekendActive={selectedDateFilter === 'weekend'}
-                    isNearbyActive={searchMode === 'location' || Boolean(activeLocation)}
-                    onWeekend={handleWeekendShortcut}
-                    onNearby={handleOpenMap}
-                />
-            )}
-
-            <StaleDataNotice generatedAt={buildInfo?.generatedAt} />
+                <StaleDataNotice generatedAt={buildInfo?.generatedAt} />
 
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
