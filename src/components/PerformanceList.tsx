@@ -23,6 +23,7 @@ import AlarmPanel from './performance/list/AlarmPanel';
 import ResultsHeader from './performance/list/ResultsHeader';
 import LikedSections from './performance/list/LikedSections';
 import HeroSection from './performance/HeroSection';
+import HomeQuickShortcuts from './performance/HomeQuickShortcuts';
 import PerformanceGrid from './performance/PerformanceGrid';
 import EmptyState from './performance/EmptyState';
 import RecommendedSection from './performance/RecommendedSection';
@@ -574,6 +575,18 @@ export default function PerformanceList({
         syncSearchToUrl(searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter, next);
     }, [setSelectedPriceTier, syncSearchToUrl, searchText, searchMode, searchLocation, selectedGenre, selectedDateFilter]);
 
+    // 히어로 바로가기: '이번 주말'은 기존 ?date=weekend 필터를 승격시켜
+    // 목록으로 이동하고, '내 주변'은 지도를 열어 현재 위치 주변을 보여준다.
+    const scrollToResults = useCallback(() => {
+        if (typeof window === 'undefined') return;
+        document.getElementById('culture-results')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, []);
+
+    const handleWeekendShortcut = useCallback(() => {
+        handleDateChipChange('weekend');
+        window.setTimeout(scrollToResults, 50);
+    }, [handleDateChipChange, scrollToResults]);
+
     // --- Effects (Lifecycle & Logic) ---
 
     // 1. Infinite Scroll Observer
@@ -749,25 +762,26 @@ export default function PerformanceList({
                         >
                             {theme === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
                         </button>
-                        <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림">
-                            <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
-                            {savedKeywords.length > 0 && (
-                                <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
-                                    {savedKeywords.length}
-                                </span>
-                            )}
-                        </button>
+                        <div className="relative">
+                            <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림" aria-expanded={isAlarmOpen} aria-haspopup="dialog">
+                                <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
+                                {savedKeywords.length > 0 && (
+                                    <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[9px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
+                                        {savedKeywords.length}
+                                    </span>
+                                )}
+                            </button>
+                            <AlarmPanel
+                                isOpen={isAlarmOpen} onClose={() => setIsAlarmOpen(false)} keywordInput={keywordInput}
+                                onKeywordInputChange={setKeywordInput} onAddKeyword={addKeyword} savedKeywords={savedKeywords} onRemoveKeyword={removeKeyword}
+                            />
+                        </div>
                         {/* 렛츠 통합 계정 슬롯 — 자동 주입되는 검색·로그인 버튼을 막고 화면에는 보이지 않게 둔다.
                             로그인과 계정 활동은 마이페이지(/mypage)에서 연다. */}
                         <div className="ct-lets-slot" data-lets-account="" aria-hidden="true" />
                     </div>
                 </div>
             </header>
-
-            <AlarmPanel
-                isOpen={isAlarmOpen} onClose={() => setIsAlarmOpen(false)} keywordInput={keywordInput}
-                onKeywordInputChange={setKeywordInput} onAddKeyword={addKeyword} savedKeywords={savedKeywords} onRemoveKeyword={removeKeyword}
-            />
 
             {/* 2. Hero Section */}
             <ErrorBoundary fallback={<div>Hero Error</div>}>
@@ -846,6 +860,15 @@ export default function PerformanceList({
                 />
             </ErrorBoundary>
 
+            {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
+                <HomeQuickShortcuts
+                    isWeekendActive={selectedDateFilter === 'weekend'}
+                    isNearbyActive={searchMode === 'location' || Boolean(activeLocation)}
+                    onWeekend={handleWeekendShortcut}
+                    onNearby={handleOpenMap}
+                />
+            )}
+
             <StaleDataNotice generatedAt={buildInfo?.generatedAt} />
 
             {/* Data Sections */}
@@ -874,7 +897,7 @@ export default function PerformanceList({
             )}
 
             {/* 3. Main Content */}
-            <main className="max-w-7xl 2xl:max-w-[1800px] mx-auto px-4 py-8 relative z-10">
+            <main id="culture-results" className="max-w-7xl 2xl:max-w-[1800px] mx-auto px-4 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
                 <div className="px-[1.6%]">
                     <ResultsHeader
                         viewMode={viewMode} activeLocation={activeLocation} searchLocation={searchLocation} searchText={searchText}

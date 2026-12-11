@@ -329,7 +329,7 @@ export function LocationSelector({
                     <div className="space-y-0 overflow-visible animate-in fade-in slide-in-from-top-1 duration-150">
                         {/* Region Buttons */}
                         <div className="relative z-20 pb-0"> {/* z-index to sit on top of district box */}
-                            <HorizontalScroll className="px-1 pb-0 relative z-30">
+                            <div className="flex flex-wrap gap-2 px-1 pb-0 relative z-30">
                                 <button
                                     onClick={() => toggleRegion('all')}
                                     className={clsx(
@@ -368,7 +368,7 @@ export function LocationSelector({
                                         </button>
                                     );
                                 })}
-                            </HorizontalScroll>
+                            </div>
                         </div>
 
                         {/* District Selection (Box) */}
@@ -388,7 +388,7 @@ export function LocationSelector({
                                                     <div className={clsx("mb-2 text-[11px] font-black", accentTextClass)}>
                                                         {entry.regionLabel}
                                                     </div>
-                                                    <HorizontalScroll className="items-center h-full">
+                                                    <div className="flex flex-wrap items-center gap-2">
                                                         <button
                                                             onClick={() => toggleDistrict(entry.regionId, 'all')}
                                                             className={clsx(
@@ -421,7 +421,7 @@ export function LocationSelector({
                                                                 </button>
                                                             );
                                                         })}
-                                                    </HorizontalScroll>
+                                                    </div>
                                                 </div>
                                             ))}
                                         </div>
