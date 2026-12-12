@@ -28,14 +28,12 @@ import EmptyState from './performance/EmptyState';
 import RecommendedSection from './performance/RecommendedSection';
 import KeywordSection from './performance/KeywordSection';
 import PersonalizedSection from './performance/PersonalizedSection';
-import HomeInsightCards from './performance/HomeInsightCards';
 import RainbowBackground from './ui/RainbowBackground';
 import ErrorBoundary from './ErrorBoundary';
 import BottomNav, { BottomMenuType } from './BottomNav';
 import BottomNavSheet from './BottomNavSheet';
 import { buildGenreCounts, getAvailableGenres, getGenreNavigationItems, isGenreAvailable, type GenreCounts } from '@/lib/genre-availability';
 import { type DataBuildInfo } from '@/lib/build-info';
-import StaleDataNotice from '@/components/performance/list/StaleDataNotice';
 import { getRepresentativeVenueInfoForFavorite } from '@/lib/favorite-venues';
 import { getKeywordMatchedItems } from '@/lib/keyword-match';
 import { getRepresentativeVenueInfoForName } from '@/lib/location-display';
@@ -240,7 +238,7 @@ export default function PerformanceList({
         selectedVenue,
     ]);
     // 마지막 갱신 시각은 목록 부제에 직접 쓰지 않는다. 기준 시각은
-    // 상단의 (i)(StaleDataNotice) 뒤에 둔다(소유자 요청).
+    // 화면에 직접 쓰지 않는다(소유자 요청으로 기준 시각 (i) 제거, 2026-12-13).
 
     // Initialize from URL params (e.g., from map '공연 더보기' button or venue links)
     const lastUrlKey = useRef<string>('');
@@ -849,12 +847,9 @@ export default function PerformanceList({
                 />
             </ErrorBoundary>
 
-                <StaleDataNotice generatedAt={buildInfo?.generatedAt} />
-
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
-                <div className="max-w-7xl mx-auto mt-14 px-4 space-y-14 relative z-10">
-                    <HomeInsightCards />
+                <div className="max-w-7xl mx-auto mt-8 px-4 space-y-14 relative z-10">
                     {isDataFullyLoaded && keywordItems.length > 0 && <KeywordSection keywordItems={keywordItems} onDetail={handleDetailOpen} onDetailPrepare={handleDetailPrepare} searchMode={searchMode} />}
                     <PersonalizedSection
                         items={personalizedItems}
