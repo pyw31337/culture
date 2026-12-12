@@ -380,10 +380,60 @@ jobs:
             echo "No data changes to commit."
           else
             git commit -m "chore: fallback daily data update"
-            git push || {
-              git pull --rebase --autostash origin main
-              git push
+            # Push with rebase retry: a ~27min run can race a moving main
+            # (2026-12-10 #1698, 2026-12-11 #1699), and the plain rebase then
+            # conflicted on generated data files. On conflict keep this run's
+            # freshly generated data: in a rebase --theirs is the commit being
+            # replayed (this run), --ours is upstream origin/main. Conflicts
+            # outside generated data paths abort and fail instead.
+            push_with_rebase_retry() {
+              local attempt conflicted file unresolved
+              for attempt in 1 2 3; do
+                if git push origin HEAD:main; then
+                  return 0
+                fi
+                if [ "$attempt" -eq 3 ]; then
+                  break
+                fi
+                echo "::warning::Push rejected (attempt ${attempt}/3); rebasing onto latest origin/main."
+                git fetch origin main
+                if ! git rebase --autostash origin/main; then
+                  while [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; do
+                    conflicted="$(git diff --name-only --diff-filter=U)"
+                    if [ -z "$conflicted" ]; then
+                      echo "::error::Rebase stopped without conflicted files; not auto-resolving."
+                      git rebase --abort || true
+                      return 1
+                    fi
+                    unresolved=0
+                    while IFS= read -r file; do
+                      case "$file" in
+                        public/data/*|src/data/*|public/version.txt)
+                          if git checkout --theirs -- "$file" 2>/dev/null; then
+                            git add -- "$file"
+                          else
+                            # This run deleted the generated file.
+                            git rm -f --ignore-unmatch -- "$file"
+                          fi
+                          ;;
+                        *)
+                          echo "::error::Rebase conflict in non-generated file: ${file}"
+                          unresolved=1
+                          ;;
+                      esac
+                    done <<< "$conflicted"
+                    if [ "$unresolved" -ne 0 ]; then
+                      git rebase --abort || true
+                      return 1
+                    fi
+                    GIT_EDITOR=true git rebase --continue || true
+                  done
+                fi
+              done
+              echo "::error::Push failed after 3 attempts."
+              return 1
             }
+            push_with_rebase_retry
             echo "data_changed=true" >> "$GITHUB_OUTPUT"
             echo "deployed_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
@@ -425,10 +475,17 @@ jobs:
             git config user.email 'actions@github.com'
             git add public/data/pipeline-error-report.json
             git commit -m "chore: record daily pipeline error report"
-            git push || {
-              git pull --rebase --autostash origin main
-              git push
-            }
+            # Same push race as the data commit above; this commit only touches
+            # a generated report, so -X theirs (the replayed local commit in a
+            # rebase) keeps this run's report on conflict.
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              if [ "$attempt" -lt 3 ]; then
+                git pull --rebase --autostash -X theirs origin main || git rebase --abort || true
+              fi
+            done
             set -e
           fi
 
