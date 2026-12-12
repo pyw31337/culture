@@ -195,7 +195,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     performance={perf}
                                     className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
                                     logoClassName="w-[30%] max-w-[64px] aspect-square object-contain"
-                                    vsClassName="inline-flex min-h-[18px] items-center justify-center rounded-full border border-white/10 bg-black/50 px-1.5 py-0.5 text-[12px] font-black italic leading-none tabular-nums text-white/90"
+                                    vsClassName="inline-flex min-h-[18px] items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 
                                 <div
@@ -253,11 +253,11 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 )}
 
                                 <div className="mt-auto pt-2 border-t border-black/10 flex justify-between items-center text-black">
-                                    <span className="inline-flex min-h-[18px] items-center justify-center rounded bg-black px-2 py-0.5 text-[12px] font-extrabold leading-none text-white">
+                                    <span className="inline-flex min-h-[18px] items-center justify-center rounded bg-black px-2 py-0.5 text-xs font-extrabold leading-none text-white">
                                         {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                     </span>
-                                    {dDay && <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/30 px-2 text-[12px] font-black leading-none tabular-nums text-white">{dDay}</span>}
-                                    {shouldShowDateChip && <span className="text-[12px] font-extrabold opacity-70">{formattedDate}</span>}
+                                    {dDay && <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/30 px-2 text-xs font-extrabold leading-none tabular-nums text-white">{dDay}</span>}
+                                    {shouldShowDateChip && <span className="text-xs font-extrabold opacity-70">{formattedDate}</span>}
                                 </div>
                             </div>
                         </>
@@ -289,11 +289,11 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 performance={perf}
                                 className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-4 items-center z-10 pointer-events-none"
                                 logoClassName="w-[35%] max-w-[96px] aspect-square object-contain"
-                                vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-black italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
+                                vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
                             />
 
                             {distLabel && (
-                                <div className="absolute top-2 left-2 z-40 flex min-h-[22px] items-center justify-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-600 px-2 py-1 text-[12px] font-black leading-none text-white">
+                                <div className="absolute top-2 left-2 z-40 flex min-h-[22px] items-center justify-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-600 px-2 py-1 text-xs font-extrabold leading-none text-white">
                                     <MapPin className="w-3 h-3" />
                                     {distLabel}
                                 </div>
@@ -301,15 +301,15 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
                             <div className="absolute inset-x-0 bottom-0 z-30 flex flex-col justify-end">
                                 <div className="relative z-30 w-full p-4 pb-4">
-                                    <div className="flex flex-wrap gap-2 mb-1.5 items-center">
+                                    <div className="flex flex-wrap gap-2 mb-2 items-center">
                                         <span className={clsx(
-                                            "inline-flex min-h-[22px] items-center justify-center rounded-full border px-3 py-1 text-[12px] font-black leading-none shadow-sm text-white",
+                                            "inline-flex min-h-[22px] items-center justify-center rounded-full border px-3 py-1 text-xs font-extrabold leading-none shadow-sm text-white",
                                             GENRE_STYLES[perf.genre]?.twBg || (searchMode === 'location' ? 'bg-black/30 border-emerald-500/50 text-emerald-400' : 'bg-black/30 border-[#a78bfa]/50 text-[#a78bfa]')
                                         )}>
                                             {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                         </span>
-                                        {dDay && <span className="inline-flex min-h-[24px] items-center justify-center rounded-full border border-white/30 bg-transparent px-2 text-[12px] font-black leading-none tabular-nums text-white">{dDay}</span>}
-                                        {shouldShowDateChip && <span className="text-[12px] text-gray-300 font-semibold">{formattedDate}</span>}
+                                        {dDay && <span className="inline-flex min-h-[24px] items-center justify-center rounded-full border border-white/30 bg-transparent px-2 text-xs font-extrabold leading-none tabular-nums text-white">{dDay}</span>}
+                                        {shouldShowDateChip && <span className="text-xs text-gray-300 font-semibold">{formattedDate}</span>}
                                     </div>
 
                                     <h2 className="text-lg md:text-xl font-[800] tracking-tighter text-white mb-0.5 leading-tight line-clamp-2">
@@ -319,7 +319,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     <RecommendationReasonChips
                                         reasons={perf.recommendationReasons}
                                         comparisonTags={perf.comparisonTags}
-                                        className="mb-1.5"
+                                        className="mb-2"
                                         compact
                                     />
 
@@ -346,22 +346,22 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                         {isCopied && <div className="absolute -top-10 left-0 bg-black text-xs px-2 py-1 rounded whitespace-nowrap">복사됨</div>}
                                                     </button>
                                                 )}
-                                                {perf.discount && <span className="text-red-500 font-black text-lg sm:text-xl leading-none pb-1">{perf.discount}</span>}
+                                                {perf.discount && <span className="text-red-500 font-extrabold text-lg sm:text-xl leading-none pb-1">{perf.discount}</span>}
                                             </div>
                                             <div className="flex flex-col items-end min-w-0">
-                                                {perf.originalPrice && perf.originalPrice !== perf.price && <span className="text-gray-500 text-[12px] line-through mb-0.5">{perf.originalPrice}</span>}
+                                                {perf.originalPrice && perf.originalPrice !== perf.price && <span className="text-gray-500 text-xs line-through mb-0.5">{perf.originalPrice}</span>}
                                                 <div className="flex items-baseline gap-1 text-white">
                                                     {(() => {
                                                         const extracted = extractFirstPrice(priceText);
-                                                        if (!extracted) return <span className="text-sm font-black text-white/85 text-right">{priceText || priceFallbackText}</span>;
+                                                        if (!extracted) return <span className="text-sm font-extrabold text-white/85 text-right">{priceText || priceFallbackText}</span>;
                                                         return (
                                                             <div className="leading-none text-right">
                                                                 {extracted.price === '무료' ? (
-                                                                    <span className="text-xl font-black">무료</span>
+                                                                    <span className="text-xl font-extrabold">무료</span>
                                                                 ) : (
                                                                     <>
-                                                                        {extracted.label && <span className="text-[12px] text-gray-400 mr-1">{extracted.label}</span>}
-                                                                        <span className="text-xl font-black">{extracted.price}</span>
+                                                                        {extracted.label && <span className="text-xs text-gray-400 mr-1">{extracted.label}</span>}
+                                                                        <span className="text-xl font-extrabold">{extracted.price}</span>
                                                                         <span className="text-xs font-bold ml-0.5">원</span>
                                                                     </>
                                                                 )}

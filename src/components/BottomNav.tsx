@@ -153,12 +153,12 @@ export default function BottomNav({
                         strokeWidth={isActive ? 2.5 : 2}
                     />
                     {item.badgeCount !== undefined && item.badgeCount > 0 && (
-                        <span className="absolute -top-2 -right-2.5 inline-flex min-h-[18px] min-w-[18px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-1 text-[12px] font-extrabold leading-none tabular-nums text-white shadow-lg shadow-pink-500/30 border border-white/20">
+                        <span className="absolute -top-2 -right-2.5 inline-flex min-h-[18px] min-w-[18px] items-center justify-center rounded-full bg-gradient-to-r from-pink-500 to-rose-500 px-1 text-xs font-extrabold leading-none tabular-nums text-white shadow-lg shadow-pink-500/30 border border-white/20">
                             {item.badgeCount > 99 ? '99+' : item.badgeCount}
                         </span>
                     )}
                 </div>
-                <span className="text-[12px] font-semibold tracking-tight">
+                <span className="text-xs font-semibold tracking-tight">
                     {item.label}
                 </span>
             </button>

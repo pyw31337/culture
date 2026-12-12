@@ -223,11 +223,11 @@ export default function VersionUpdateBanner({
             <div className="rounded-3xl border border-sky-400/30 bg-[#07111f]/90 p-4 text-white shadow-[0_18px_60px_rgba(14,165,233,0.24)] backdrop-blur-xl light:border-sky-500/20 light:bg-white/95 light:text-slate-900">
                 <div className="flex items-start justify-between gap-4">
                     <div className="flex items-start gap-3">
-                        <div className="mt-0.5 rounded-2xl bg-sky-500/15 p-2.5 text-sky-300 light:bg-sky-100 light:text-sky-700">
+                        <div className="mt-0.5 rounded-2xl bg-sky-500/15 p-3 text-sky-300 light:bg-sky-100 light:text-sky-700">
                             {isWorkerReady ? <BellRing className="h-5 w-5" /> : <RefreshCcw className="h-5 w-5" />}
                         </div>
                         <div>
-                            <p className="text-sm font-black tracking-tight">
+                            <p className="text-sm font-extrabold tracking-tight">
                                 {isWorkerReady ? '새 버전이 준비되었습니다' : '더 최신 데이터가 확인되었습니다'}
                             </p>
                             <p className="mt-1 text-sm text-sky-100/80 light:text-slate-600">
@@ -235,7 +235,7 @@ export default function VersionUpdateBanner({
                             </p>
                             {pendingUpdate.version && (
                                 <div className="mt-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-sky-100/75 light:text-slate-500">
-                                    <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 light:border-slate-200 light:bg-slate-100">
+                                    <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1 light:border-slate-200 light:bg-slate-100">
                                         버전 {pendingUpdate.version}
                                     </span>
                                 </div>
@@ -244,7 +244,7 @@ export default function VersionUpdateBanner({
                     </div>
                     <button
                         onClick={handleDismiss}
-                        className="rounded-full p-1.5 text-sky-100/70 transition hover:bg-white/10 hover:text-white light:text-slate-500 light:hover:bg-slate-100 light:hover:text-slate-900"
+                        className="rounded-full p-2 text-sky-100/70 transition hover:bg-white/10 hover:text-white light:text-slate-500 light:hover:bg-slate-100 light:hover:text-slate-900"
                         aria-label="업데이트 배너 닫기"
                     >
                         <X className="h-4 w-4" />
@@ -259,7 +259,7 @@ export default function VersionUpdateBanner({
                     </button>
                     <button
                         onClick={() => void handleRefresh()}
-                        className="rounded-full bg-sky-500 px-4 py-2 text-sm font-black text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-400"
+                        className="rounded-full bg-sky-500 px-4 py-2 text-sm font-extrabold text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-400"
                     >
                         지금 새로고침
                     </button>

@@ -905,7 +905,7 @@ export default function MapView({
                 }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-100%); margin-top: 12px;">
-                    <div class="inline-flex min-h-[26px] items-center justify-center rounded-lg border border-red-400 bg-red-500 px-2.5 py-1 text-xs font-extrabold leading-none whitespace-nowrap text-white shadow-md">
+                    <div class="inline-flex min-h-[26px] items-center justify-center rounded-lg border border-red-400 bg-red-500 px-3 py-1 text-xs font-extrabold leading-none whitespace-nowrap text-white shadow-md">
                         ${mapSearchCenter.name || '검색 위치'}
                     </div>
                     <div class="w-4 h-4 bg-red-500 border-2 border-white rounded-full shadow-lg relative">
@@ -1199,7 +1199,7 @@ export default function MapView({
                 if (myLocationOverlayRef.current) { myLocationOverlayRef.current.setMap(null); }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-50%);">
-                    <div class="inline-flex min-h-[18px] items-center justify-center rounded-lg border border-blue-400 bg-blue-500 px-2 py-0.5 text-[12px] font-extrabold leading-none whitespace-nowrap text-white shadow-md">내 위치</div>
+                    <div class="inline-flex min-h-[18px] items-center justify-center rounded-lg border border-blue-400 bg-blue-500 px-2 py-0.5 text-xs font-extrabold leading-none whitespace-nowrap text-white shadow-md">내 위치</div>
                     <div class="w-4 h-4 bg-blue-500 border-2 border-white rounded-full shadow-lg relative">
                         <div class="absolute inset-0 bg-blue-500 rounded-full animate-ping opacity-50"></div>
                     </div>
@@ -1306,17 +1306,17 @@ export default function MapView({
                     </button>
                     <div className="flex flex-col bg-white/80 dark:bg-black/50 rounded-full shadow-md overflow-hidden">
                         <button onClick={handleZoomIn}
-                            className="p-2.5 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-black/70 transition border-b border-gray-200 dark:border-gray-800" title="확대">
+                            className="p-3 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-black/70 transition border-b border-gray-200 dark:border-gray-800" title="확대">
                             <Plus className="w-5 h-5" />
                         </button>
                         <button onClick={handleZoomOut}
-                            className="p-2.5 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-black/70 transition" title="축소">
+                            className="p-3 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-black/70 transition" title="축소">
                             <Minus className="w-5 h-5" />
                         </button>
                     </div>
                     {/* My Location Button - inverted colors */}
                     <button onClick={handleMyLocation} disabled={isLocating}
-                        className={clsx("p-2.5 rounded-full shadow-md transition",
+                        className={clsx("p-3 rounded-full shadow-md transition",
                             isLocating
                                 ? "bg-blue-500 text-white animate-pulse"
                                 : "bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-black dark:hover:bg-gray-100"
@@ -1325,7 +1325,7 @@ export default function MapView({
                     </button>
                     {/* Weather Button */}
                     <button onClick={() => isWeatherOpen ? setIsWeatherOpen(false) : fetchWeather()}
-                        className={clsx("p-2.5 rounded-full shadow-md transition bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700",
+                        className={clsx("p-3 rounded-full shadow-md transition bg-white dark:bg-gray-800 text-gray-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700",
                             isWeatherOpen && "ring-2 ring-blue-500"
                         )} title="날씨 확인">
                         <CloudSun className="w-5 h-5" />
@@ -1334,7 +1334,7 @@ export default function MapView({
 
                 {/* Search Here Button relocated to bottom for better mobile UX */}
 
-                {geoFailed && (<div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4"><div className="pointer-events-auto w-full max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200"><div className="flex items-start justify-between gap-2"><p className="leading-relaxed">내 위치를 가져올 수 없어 서울역 중심으로 보여주고 있습니다. 위치 권한을 확인한 뒤 다시 시도해 주세요.</p><button onClick={() => setGeoFailed(false)} className="shrink-0 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="안내 닫기"><X size={14} /></button></div><button onClick={retryGeolocation} disabled={isRetryingLocation} className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-slate-700 disabled:opacity-50 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">{isRetryingLocation ? '위치를 확인하는 중…' : '다시 시도'}</button></div></div>)}                {!isDataFullyLoaded && allPerformances.length === 0 && (
+                {geoFailed && (<div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4"><div className="pointer-events-auto w-full max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200"><div className="flex items-start justify-between gap-2"><p className="leading-relaxed">내 위치를 가져올 수 없어 서울역 중심으로 보여주고 있습니다. 위치 권한을 확인한 뒤 다시 시도해 주세요.</p><button onClick={() => setGeoFailed(false)} className="shrink-0 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="안내 닫기"><X size={14} /></button></div><button onClick={retryGeolocation} disabled={isRetryingLocation} className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-2 text-xs font-bold text-white transition hover:bg-slate-700 disabled:opacity-50 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">{isRetryingLocation ? '위치를 확인하는 중…' : '다시 시도'}</button></div></div>)}                {!isDataFullyLoaded && allPerformances.length === 0 && (
                     <div className="absolute inset-x-0 top-20 z-[120] flex justify-center px-4 pointer-events-none">
                         <div className="pointer-events-auto rounded-full bg-black/70 px-4 py-2 text-sm font-bold text-white shadow-lg backdrop-blur-md">
                             지도 데이터를 불러오는 중...
@@ -1345,11 +1345,11 @@ export default function MapView({
                 {mapLoadError && !isMapReady && (
                     <div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4">
                         <div className="pointer-events-auto max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200">
-                            <div className="font-black text-amber-600 dark:text-amber-400">지도를 표시하지 못하고 있어요</div>
+                            <div className="font-extrabold text-amber-600 dark:text-amber-400">지도를 표시하지 못하고 있어요</div>
                             <p className="mt-1 leading-relaxed">{mapLoadError}</p>
                             <button
                                 onClick={() => window.location.reload()}
-                                className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-1.5 text-xs font-bold text-white transition hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+                                className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-2 text-xs font-bold text-white transition hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
                             >
                                 새로고침
                             </button>
@@ -1395,7 +1395,7 @@ export default function MapView({
                                                     setIsCategoryMenuOpen(false);
                                                 }}
                                                 className={clsx(
-                                                    "flex items-center justify-between w-full px-3 py-2.5 rounded-xl transition-all text-sm group",
+                                                    "flex items-center justify-between w-full px-3 py-3 rounded-xl transition-all text-sm group",
                                                     genre.disabled
                                                         ? "cursor-not-allowed border border-dashed border-gray-200 text-gray-400 opacity-60 grayscale dark:border-gray-800 dark:text-gray-600"
                                                         : isSel ? "bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold" : "text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800"
@@ -1433,7 +1433,7 @@ export default function MapView({
                                     <CloudSun className="w-5 h-5 text-blue-600 dark:text-blue-400" />
                                 </div>
                                 <div className="flex flex-col gap-0.5">
-                                    <h3 className="text-[15px] font-black text-gray-900 dark:text-white leading-tight">
+                                    <h3 className="text-base font-extrabold text-gray-900 dark:text-white leading-tight">
                                         <span className="text-blue-600 dark:text-blue-400">
                                             {(() => {
                                                 if (!weatherAddress) return '위치 정보';
@@ -1445,7 +1445,7 @@ export default function MapView({
                                             })()}
                                         </span> 날씨 정보
                                     </h3>
-                                    <div className="flex items-center gap-1.5 text-gray-400 dark:text-gray-500 text-[12px]">
+                                    <div className="flex items-center gap-2 text-gray-400 dark:text-gray-500 text-xs">
                                         <Navigation className="w-2.5 h-2.5" />
                                         <span>현재 지도 중앙 위치</span>
                                     </div>
@@ -1475,12 +1475,12 @@ export default function MapView({
                                         
                                         return (
                                             <div key={day.date} className={clsx(
-                                                "flex items-center justify-between p-2.5 rounded-2xl border transition-colors",
+                                                "flex items-center justify-between p-3 rounded-2xl border transition-colors",
                                                 idx === 0 ? "bg-blue-50/50 dark:bg-blue-900/20 border-blue-200/50 dark:border-blue-800/50" : "bg-gray-50/30 dark:bg-gray-800/20 border-transparent"
                                             )}>
                                                 <div className="w-12 shrink-0">
-                                                    <div className="text-[12px] font-black text-gray-600 dark:text-gray-300">{idx === 0 ? '오늘' : dayName}</div>
-                                                    <div className="text-[12px] text-gray-400 font-medium">{dateStr}</div>
+                                                    <div className="text-xs font-extrabold text-gray-600 dark:text-gray-300">{idx === 0 ? '오늘' : dayName}</div>
+                                                    <div className="text-xs text-gray-400 font-medium">{dateStr}</div>
                                                 </div>
                                                 
                                                 <div className="flex-1 flex items-center justify-center gap-3">
@@ -1490,23 +1490,23 @@ export default function MapView({
                                                     
                                                     <div className="flex items-center gap-2">
                                                         <div className="flex flex-col items-center px-4">
-                                                            <div className="text-[13px] font-black text-gray-900 dark:text-white">{day.maxTemp.toFixed(0)}°</div>
-                                                            <div className="text-[12px] text-rose-500 font-bold leading-none">MAX</div>
+                                                            <div className="text-sm font-extrabold text-gray-900 dark:text-white">{day.maxTemp.toFixed(0)}°</div>
+                                                            <div className="text-xs text-rose-500 font-bold leading-none">MAX</div>
                                                         </div>
                                                         <div className="flex flex-col items-center px-4">
-                                                            <div className="text-[13px] font-black text-gray-500 dark:text-gray-400">{day.minTemp.toFixed(0)}°</div>
-                                                            <div className="text-[12px] text-blue-500 font-bold leading-none">MIN</div>
+                                                            <div className="text-sm font-extrabold text-gray-500 dark:text-gray-400">{day.minTemp.toFixed(0)}°</div>
+                                                            <div className="text-xs text-blue-500 font-bold leading-none">MIN</div>
                                                         </div>
                                                     </div>
                                                 </div>
                                                 
                                                 <div className="w-16 text-right">
-                                                    <div className="flex items-center justify-end gap-1 text-[12px] font-extrabold text-blue-600 dark:text-blue-400">
+                                                    <div className="flex items-center justify-end gap-1 text-xs font-extrabold text-blue-600 dark:text-blue-400">
                                                         <Droplets className="w-2.5 h-2.5" />
                                                         {day.pop}%
                                                     </div>
                                                     {(day.rain > 0 || day.snow > 0) && (
-                                                        <div className="text-[12px] text-gray-400 mt-0.5">
+                                                        <div className="text-xs text-gray-400 mt-0.5">
                                                             {day.rain > 0 && `비 ${day.rain}mm`}
                                                             {day.snow > 0 && `눈 ${day.snow}cm`}
                                                         </div>
@@ -1543,7 +1543,7 @@ export default function MapView({
                                     <div className="bg-gray-50 dark:bg-gray-800 p-3 flex justify-between items-start border-b border-gray-100 dark:border-gray-800">
                                         <div className="min-w-0 flex-1">
                                             <h3 className="text-gray-900 dark:text-white font-bold text-base leading-tight truncate">{selectedVenueData.venueName}</h3>
-                                            <p className="text-[12px] text-gray-500 dark:text-gray-400 mt-0.5 truncate">{selectedVenueData.address || '주소 정보 없음'}</p>
+                                            <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5 truncate">{selectedVenueData.address || '주소 정보 없음'}</p>
                                         </div>
                                         <button onClick={(e) => {
                                             e.stopPropagation();
@@ -1593,7 +1593,7 @@ export default function MapView({
                                                     router.push(`${basePath}?${params.toString()}`);
                                                     onClose?.();
                                                 }}
-                                                className="flex items-center justify-center gap-1.5 w-full py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[12px] font-bold rounded-lg transition-colors shadow-sm">
+                                                className="flex items-center justify-center gap-2 w-full py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg transition-colors shadow-sm">
                                                 <ExternalLink size={12} />
                                                 주변 공연 목록보기
                                             </button>
@@ -1623,13 +1623,13 @@ export default function MapView({
                                                     </div>
                                                 )}
                                                 <div className="flex-1 min-w-0">
-                                                    <div className="flex items-center gap-1.5 mb-0.5">
-                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-[12px] font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
+                                                    <div className="flex items-center gap-2 mb-0.5">
+                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-xs font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === p.genre)?.label}
                                                         </span>
-                                                        <span className="text-[12px] text-gray-500">{p.date}</span>
+                                                        <span className="text-xs text-gray-500">{p.date}</span>
                                                     </div>
-                                                    <h4 className="text-[12px] font-bold text-gray-900 dark:text-gray-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 line-clamp-2 leading-tight">
+                                                    <h4 className="text-xs font-bold text-gray-900 dark:text-gray-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 line-clamp-2 leading-tight">
                                                         {p.title}
                                                     </h4>
                                                 </div>
@@ -1647,7 +1647,7 @@ export default function MapView({
                     {showSearchHereBtn && isMapReady && (
                         <div className="absolute top-3 left-1/2 transform -translate-x-1/2 z-[100] w-full flex justify-center pointer-events-none">
                             <button onClick={handleSearchHere}
-                                className="px-5 py-2.5 bg-blue-600/90 backdrop-blur-sm text-white rounded-full font-black shadow-xl hover:bg-blue-700 transition flex items-center gap-2.5 text-sm animate-fade-in-up border border-white/20 pointer-events-auto">
+                                className="px-5 py-3 bg-blue-600/90 backdrop-blur-sm text-white rounded-full font-extrabold shadow-xl hover:bg-blue-700 transition flex items-center gap-3 text-sm animate-fade-in-up border border-white/20 pointer-events-auto">
                                 <span className="w-2 h-2 rounded-full bg-white animate-pulse" />
                                 현 위치에서 검색
                             </button>
@@ -1747,12 +1747,12 @@ export default function MapView({
                                             </button>
                                         </div>
                                         {distanceLabel && (
-                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-1.5 py-0.5 text-[12px] font-bold leading-none tabular-nums",
+                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-2 py-0.5 text-xs font-bold leading-none tabular-nums",
                                                 isSelected ? "bg-white/20 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400")}>
                                                 {distanceLabel}
                                             </div>
                                         )}
-                                        <span className={clsx("text-[12px] truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
+                                        <span className={clsx("text-xs truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
                                         <div className="mt-auto flex items-center justify-between text-xs">
                                             <span className={clsx("font-bold shrink-0", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
                                                 {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 콘텐츠`}
@@ -1765,7 +1765,7 @@ export default function MapView({
                     )}
                     {processedData.isFallback && (
                         <div className="flex items-center justify-center pb-2 pointer-events-auto">
-                            <span className="inline-flex min-h-[28px] items-center justify-center rounded-full border border-amber-300 bg-amber-100/90 px-4 py-1.5 text-xs font-bold leading-none text-amber-700 shadow backdrop-blur dark:border-amber-700 dark:bg-amber-900/90 dark:text-amber-300">
+                            <span className="inline-flex min-h-[28px] items-center justify-center rounded-full border border-amber-300 bg-amber-100/90 px-4 py-2 text-xs font-bold leading-none text-amber-700 shadow backdrop-blur dark:border-amber-700 dark:bg-amber-900/90 dark:text-amber-300">
                                 💡 조건에 일치하는 결과가 없어 전체 공연장을 표시합니다.
                             </span>
                         </div>

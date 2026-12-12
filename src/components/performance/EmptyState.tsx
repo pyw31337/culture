@@ -80,7 +80,7 @@ export default function EmptyState({
                         )}
                     </div>
 
-                    <h3 className="text-2xl font-black text-white light:text-gray-900 mb-2">
+                    <h3 className="text-2xl font-extrabold text-white light:text-gray-900 mb-2">
                         {searchText ? (
                             selectedGenre !== 'all'
                                 ? <><span className="text-purple-400">&lsquo;{searchText}&rsquo;</span> 키워드의 콘텐츠가 <span className="text-emerald-400">{GENRES.find(g => g.id === selectedGenre)?.label || selectedGenre}</span> 카테고리에서 발견되지 않았습니다.</>
@@ -107,7 +107,7 @@ export default function EmptyState({
                             setSelectedDistrict('all');
                             setSearchText('');
                             setUserLocation(null);
-                        }} className="px-6 py-2.5 rounded-full bg-gray-800 light:bg-white text-gray-300 light:text-gray-700 font-extrabold border border-gray-700 light:border-gray-300 hover:border-blue-500 hover:text-blue-400 light:hover:text-blue-600 transition-all flex items-center gap-2">
+                        }} className="px-6 py-3 rounded-full bg-gray-800 light:bg-white text-gray-300 light:text-gray-700 font-extrabold border border-gray-700 light:border-gray-300 hover:border-blue-500 hover:text-blue-400 light:hover:text-blue-600 transition-all flex items-center gap-2">
                             <Zap size={16} />
                             필터 초기화
                         </button>

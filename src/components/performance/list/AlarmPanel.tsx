@@ -125,7 +125,7 @@ export const AlarmPanel = ({
                     )}
                     {/* Keyword List */}
                     <div className="space-y-2">
-                        <label className="text-[12px] font-extrabold text-gray-500 uppercase tracking-wider">등록된 키워드</label>
+                        <label className="text-xs font-extrabold text-gray-500 uppercase tracking-wider">등록된 키워드</label>
                         {savedKeywords.length === 0 ? (
                             <div className="text-center py-6 text-gray-500 bg-gray-800/30 rounded-xl border border-dashed border-white/5 text-xs">
                                 키워드를 등록해보세요.
@@ -133,7 +133,7 @@ export const AlarmPanel = ({
                         ) : (
                             <div className="flex flex-wrap gap-2 max-h-[120px] overflow-y-auto custom-scrollbar">
                                 {savedKeywords.map(k => (
-                                    <div key={k} className="flex items-center gap-1.5 bg-gray-800 light:bg-white text-white light:text-black pl-3 pr-1.5 py-1.5 rounded-full border border-gray-700 light:border-gray-300 hover:border-purple-500/30 transition-all">
+                                    <div key={k} className="flex items-center gap-2 bg-gray-800 light:bg-white text-white light:text-black pl-3 pr-2 py-2 rounded-full border border-gray-700 light:border-gray-300 hover:border-purple-500/30 transition-all">
                                         <span className="text-xs font-semibold">{k}</span>
                                         <button
                                             onClick={() => handleRemove(k)}

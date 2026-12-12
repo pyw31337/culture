@@ -43,23 +43,23 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
     return (
         <div className="mt-4 rounded-xl border border-indigo-500/10 bg-indigo-50/50 p-4 dark:bg-indigo-500/5">
             <div className="mb-2 flex items-center justify-between gap-2">
-                <h4 className="flex items-center gap-1.5 text-[13px] font-bold text-indigo-600 dark:text-indigo-300">
+                <h4 className="flex items-center gap-2 text-sm font-bold text-indigo-600 dark:text-indigo-300">
                     <CalendarDays className="h-4 w-4" />
                     공연 회차
-                    <span className="text-[12px] font-semibold text-indigo-400">({days.length}일 · {entry.sessions.length}회)</span>
+                    <span className="text-xs font-semibold text-indigo-400">({days.length}일 · {entry.sessions.length}회)</span>
                 </h4>
             </div>
-            <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {visibleDays.map(({ date, times }) => {
                     const { label, weekday, isWeekend } = formatDayLabel(date);
                     return (
-                        <div key={date} className="flex items-start gap-2 text-[13px]">
+                        <div key={date} className="flex items-start gap-2 text-sm">
                             <span className={`w-[64px] shrink-0 font-bold ${isWeekend ? 'text-rose-500' : 'text-gray-700 dark:text-gray-200'}`}>
                                 {label} ({weekday})
                             </span>
                             <span className="flex flex-wrap gap-1">
                                 {times.map((time) => (
-                                    <span key={time} className="inline-flex min-h-[20px] items-center justify-center rounded-md bg-white px-1.5 py-0.5 text-[12px] font-semibold leading-none tabular-nums text-gray-700 shadow-sm dark:bg-white/10 dark:text-gray-200">
+                                    <span key={time} className="inline-flex min-h-[20px] items-center justify-center rounded-md bg-white px-2 py-0.5 text-xs font-semibold leading-none tabular-nums text-gray-700 shadow-sm dark:bg-white/10 dark:text-gray-200">
                                         {time}
                                     </span>
                                 ))}
@@ -75,13 +75,13 @@ export default function SessionCalendar({ performanceId, bookingUrl }: { perform
                         event.stopPropagation();
                         setExpanded((value) => !value);
                     }}
-                    className="mt-2 text-[12px] font-bold text-indigo-500 hover:underline"
+                    className="mt-2 text-xs font-bold text-indigo-500 hover:underline"
                 >
                     {expanded ? '접기' : `회차 더 보기 (+${days.length - MAX_VISIBLE_DAYS}일)`}
                 </button>
             )}
             {/* 회차 기준·조회 시점은 화면에 직접 쓰지 않고 (i) 뒤에 둔다 */}
-            <div className="mt-2 flex flex-wrap items-center gap-1 text-[12px] leading-relaxed text-gray-500 dark:text-gray-400">
+            <div className="mt-2 flex flex-wrap items-center gap-1 text-xs leading-relaxed text-gray-500 dark:text-gray-400">
                 <SectionInfoPopover
                     title="회차 정보 기준"
                     description={

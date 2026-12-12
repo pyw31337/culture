@@ -24,7 +24,7 @@ export default function NotFound() {
             <RainbowBackground />
             
             <div className="relative z-10 text-center px-4">
-                <h1 className="mb-4 text-9xl font-black opacity-20 light:opacity-10">404</h1>
+                <h1 className="mb-4 text-9xl font-extrabold opacity-20 light:opacity-10">404</h1>
                 <h2 className="text-3xl font-bold mb-6">요청하신 페이지를 찾을 수 없습니다.</h2>
                 <p className="mb-10 max-w-md mx-auto text-gray-400 light:text-gray-600">
                     존재하지 않거나 아직 정적 페이지가 생성되지 않은 공연 정보일 수 있습니다.<br />
