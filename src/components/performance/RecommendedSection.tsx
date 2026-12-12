@@ -33,7 +33,7 @@ function PosterScheduleLine({ date }: { date?: string }) {
     if (!schedule) return null;
 
     return (
-        <p className="mb-1 text-[10.5px] sm:text-[12px] font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
+        <p className="mb-1 text-xs sm:text-xs font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
             {schedule}
         </p>
     );
@@ -184,7 +184,7 @@ export default function RecommendedSection({
                 <div>
                     <div className="flex items-center gap-2">
                         <Sparkles className={clsx("w-5 h-5", searchMode === 'location' ? "text-emerald-400 fill-emerald-400/20" : "text-purple-400 fill-purple-400/20")} />
-                        <h2 className={clsx("text-xl sm:text-2xl font-black tracking-tight transition-colors text-transparent bg-clip-text bg-gradient-to-r", searchMode === 'location' ? "from-[#55df99] to-[#0090f5]" : "from-purple-400 to-pink-500")}>
+                        <h2 className={clsx("text-xl sm:text-2xl font-extrabold tracking-tight transition-colors text-transparent bg-clip-text bg-gradient-to-r", searchMode === 'location' ? "from-[#55df99] to-[#0090f5]" : "from-purple-400 to-pink-500")}>
                             {title}
                         </h2>
                     </div>
@@ -236,7 +236,7 @@ export default function RecommendedSection({
                                 {/* Rank Number - Flexed Left */}
                                 <div className="flex-shrink-0 select-none pointer-events-none mb-[-1rem]">
                                     <span
-                                        className="text-[10rem] sm:text-[14rem] font-black italic leading-none tracking-tighter text-transparent block mix-blend-[plus-lighter] light:mix-blend-darken"
+                                        className="text-[10rem] sm:text-[14rem] font-extrabold italic leading-none tracking-tighter text-transparent block mix-blend-[plus-lighter] light:mix-blend-darken"
                                         style={{ WebkitTextStroke: '2px #64748b', opacity: 0.4 }}
                                     >
                                         {idx + 1}
@@ -254,12 +254,12 @@ export default function RecommendedSection({
                                     style={{ contentVisibility: 'auto', containIntrinsicSize: '260px 390px' }}
                                 >
                                     {/* Category Badge */}
-                                    <div className="absolute top-3 left-3 right-3 z-30 flex gap-1.5 pointer-events-none overflow-hidden whitespace-nowrap">
-                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
+                                    <div className="absolute top-3 left-3 right-3 z-30 flex gap-2 pointer-events-none overflow-hidden whitespace-nowrap">
+                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-xs font-bold leading-none text-white">
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.category === '독점공연' && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[12px] font-bold leading-none text-white shadow-orange-500/20">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-xs font-bold leading-none text-white shadow-orange-500/20">
                                                 단독
                                             </div>
                                         )}
@@ -292,7 +292,7 @@ export default function RecommendedSection({
                                         performance={perf}
                                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-20 pointer-events-none"
                                         logoClassName="w-12 h-12 object-contain"
-                                        vsClassName="text-white/80 font-black text-sm italic bg-black/40 px-1.5 rounded border border-white/10"
+                                        vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}
                                         backgroundIconClassName="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.1] text-white pointer-events-none z-[-1]"
@@ -315,10 +315,10 @@ export default function RecommendedSection({
 
                                         <div className="relative z-10 flex min-w-0 flex-col justify-center overflow-visible">
                                             <PosterScheduleLine date={perf.date} />
-                                            <span className="text-white font-black text-sm sm:text-base leading-tight truncate">
+                                            <span className="text-white font-extrabold text-sm sm:text-base leading-tight truncate">
                                                 {cleanTitle(perf.title)}
                                             </span>
-                                            <span className="text-white/60 font-bold text-[12px] sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/60 font-bold text-xs sm:text-xs leading-tight truncate uppercase tracking-tight">
                                                 {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
                                             </span>
                                         </div>

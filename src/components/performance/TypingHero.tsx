@@ -134,7 +134,7 @@ export const TypingHero = ({
             {cursorSegment === 'line1' && <Cursor />}
             <br />
             {tBold && (
-                <span className="font-black text-white light:text-black">
+                <span className="font-extrabold text-white light:text-black">
                     {tBold}
                 </span>
             )}
@@ -142,7 +142,7 @@ export const TypingHero = ({
             {t2Pre}
             {cursorSegment === 'line2Pre' && <Cursor />}
             <span className={clsx(
-                'font-black text-transparent bg-clip-text animate-shine bg-[length:200%_auto] tracking-normal py-1',
+                'font-extrabold text-transparent bg-clip-text animate-shine bg-[length:200%_auto] tracking-normal py-1',
                 searchMode === 'location'
                     ? 'bg-gradient-to-r from-emerald-300 via-teal-400 to-green-300'
                     : 'bg-gradient-to-r from-[#a78bfa] via-[#f472b6] to-[#a78bfa]'

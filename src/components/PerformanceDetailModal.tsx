@@ -121,7 +121,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                             performance={performance}
                                             className="absolute inset-x-0 top-0 pt-6 px-4 flex justify-between items-start z-20"
                                             logoFrameClassName="w-24 h-24 bg-white/90 rounded-full p-2 shadow-lg backdrop-blur-sm"
-                                            vsClassName="mt-8 text-white/90 font-black text-2xl italic bg-black/30 px-4 py-1 rounded-full backdrop-blur-[1px]"
+                                            vsClassName="mt-8 text-white/90 font-extrabold text-2xl italic bg-black/30 px-4 py-1 rounded-full backdrop-blur-[1px]"
                                             showTeamNames
                                             teamNameClassName="text-white font-extrabold drop-shadow-md bg-black/50 px-2 rounded-full text-sm"
                                         />
@@ -134,10 +134,10 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                 {/* Header */}
                                 <div className="flex justify-between items-start mb-6">
                                     <div>
-                                        <span className="mb-3 inline-flex min-h-[26px] items-center justify-center rounded-md border border-white/5 bg-white/10 px-2 py-1 text-xs font-black leading-none text-white/70">
+                                        <span className="mb-3 inline-flex min-h-[26px] items-center justify-center rounded-md border border-white/5 bg-white/10 px-2 py-1 text-xs font-extrabold leading-none text-white/70">
                                             {performance.genre.toUpperCase()}
                                         </span>
-                                        <h2 className="text-2xl md:text-3xl font-black text-white leading-tight mb-2 break-keep">
+                                        <h2 className="text-2xl md:text-3xl font-extrabold text-white leading-tight mb-2 break-keep">
                                             {performance.title}
                                         </h2>
 
@@ -212,13 +212,13 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {/* Director */}
                                         {performance.director && (
                                             <div>
-                                                <h3 className="text-gray-400 text-xs font-black mb-2">감독</h3>
+                                                <h3 className="text-gray-400 text-xs font-extrabold mb-2">감독</h3>
                                                 <div className="flex flex-wrap gap-2">
                                                     <a
                                                         href={`https://search.naver.com/search.naver?query=${encodeURIComponent(performance.director.replace('더보기', '').trim())}`}
                                                         target="_blank"
                                                         rel="noopener noreferrer"
-                                                        className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
+                                                        className="px-3 py-2 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
                                                     >
                                                         {performance.director.replace('더보기', '').trim()}
                                                     </a >
@@ -230,7 +230,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {
                                             performance.cast && performance.cast.length > 0 && (
                                                 <div>
-                                                    <h3 className="text-gray-400 text-xs font-black mb-2">출연</h3>
+                                                    <h3 className="text-gray-400 text-xs font-extrabold mb-2">출연</h3>
                                                     <div className="flex flex-wrap gap-2">
                                                         {performance.cast.map((actor: string | { name: string; url?: string }, idx: number) => {
                                                             const isObj = typeof actor === 'object';
@@ -248,7 +248,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                                                     href={url}
                                                                     target="_blank"
                                                                     rel="noopener noreferrer"
-                                                                    className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
+                                                                    className="px-3 py-2 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
                                                                 >
                                                                     {cleanName}
                                                                 </a>
@@ -261,7 +261,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {/* Crew / Creators */}
                                         {performance.crew && performance.crew.length > 0 && (
                                             <div>
-                                                <h3 className="text-gray-400 text-xs font-black mb-2">창작자</h3>
+                                                <h3 className="text-gray-400 text-xs font-extrabold mb-2">창작자</h3>
                                                 <div className="flex flex-wrap gap-2">
                                                     {performance.crew.map((person: string, idx: number) => (
                                                         <a
@@ -269,7 +269,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                                             href={`https://search.naver.com/search.naver?query=${encodeURIComponent(person.trim())}`}
                                                             target="_blank"
                                                             rel="noopener noreferrer"
-                                                            className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
+                                                            className="px-3 py-2 rounded-lg bg-white/5 border border-white/5 hover:bg-white/10 transition-colors text-sm text-gray-200"
                                                         >
                                                             {person.trim()}
                                                         </a>
@@ -282,7 +282,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {
                                             performance.movieInfo && (
                                                 <div>
-                                                    <h3 className="text-gray-400 text-xs font-black mb-2">정보</h3>
+                                                    <h3 className="text-gray-400 text-xs font-extrabold mb-2">정보</h3>
                                                     <p className="text-sm text-gray-300 leading-relaxed">
                                                         {performance.movieInfo}
                                                     </p>
@@ -292,7 +292,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {/* Production Info (KOPIS) */}
                                         {performance.production && (
                                             <div>
-                                                <h3 className="text-gray-400 text-xs font-black mb-2">제작</h3>
+                                                <h3 className="text-gray-400 text-xs font-extrabold mb-2">제작</h3>
                                                 <div className="text-sm text-gray-300 leading-relaxed bg-white/5 p-3 rounded-xl border border-white/5">
                                                     {performance.production}
                                                 </div>
@@ -303,7 +303,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {
                                             performance.description && (
                                                 <div>
-                                                    <h3 className="text-gray-400 text-xs font-black mb-2">상세 정보</h3>
+                                                    <h3 className="text-gray-400 text-xs font-extrabold mb-2">상세 정보</h3>
                                                     <div className="text-sm text-gray-300 leading-relaxed whitespace-pre-line bg-white/5 p-4 rounded-xl border border-white/5">
                                                         {performance.description}
                                                     </div>
@@ -331,7 +331,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                     </button>
                                     <button
                                         onClick={onBooking}
-                                        className="col-span-2 flex items-center justify-center gap-2 py-4 px-6 rounded-xl bg-indigo-600 text-white font-black hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-500/20"
+                                        className="col-span-2 flex items-center justify-center gap-2 py-4 px-6 rounded-xl bg-indigo-600 text-white font-extrabold hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-500/20"
                                     >
                                         <ExternalLink size={20} />
                                         예매처 바로가기

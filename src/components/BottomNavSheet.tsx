@@ -232,7 +232,7 @@ export default function BottomNavSheet({
                                     <button
                                         onClick={toggleTheme}
                                         className={clsx(
-                                            "p-1.5 rounded-full transition-all duration-300 flex items-center gap-1.5 px-3",
+                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
                                             !isLight ? "bg-gray-700 text-white shadow-md" : "text-gray-400 hover:text-gray-600"
                                         )}
                                     >
@@ -242,7 +242,7 @@ export default function BottomNavSheet({
                                     <button
                                         onClick={toggleTheme}
                                         className={clsx(
-                                            "p-1.5 rounded-full transition-all duration-300 flex items-center gap-1.5 px-3",
+                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
                                             isLight ? "bg-white text-orange-500 shadow-md" : "text-gray-400 hover:text-gray-300"
                                         )}
                                     >
@@ -310,7 +310,7 @@ export default function BottomNavSheet({
                                 <button
                                     onClick={() => { onGenreSelect('all'); onClose(); }}
                                     className={clsx(
-                                        "rounded-xl px-3 py-2.5 flex items-center gap-2 transition-all border",
+                                        "rounded-xl px-3 py-3 flex items-center gap-2 transition-all border",
                                         selectedGenre === 'all'
                                             ? (searchMode === 'location'
                                                 ? "bg-emerald-600 text-white border-emerald-500 shadow-lg shadow-emerald-900/50 light:bg-emerald-50 light:text-emerald-700 light:border-emerald-600 light:shadow-none"
@@ -336,7 +336,7 @@ export default function BottomNavSheet({
                                                 onClose();
                                             }}
                                             className={clsx(
-                                                "rounded-xl px-3 py-2.5 flex items-center gap-2 transition-all border",
+                                                "rounded-xl px-3 py-3 flex items-center gap-2 transition-all border",
                                                 genre.disabled
                                                     ? "cursor-not-allowed border-dashed border-white/10 bg-gray-900/30 text-gray-500 opacity-60 light:border-black/10 light:bg-gray-100 light:text-gray-400"
                                                     : isSelected
@@ -369,7 +369,7 @@ export default function BottomNavSheet({
                                     <button
                                         onClick={() => onSearchModeChange && onSearchModeChange('location')}
                                         className={clsx(
-                                            "p-1.5 rounded-full transition-all duration-300 flex items-center gap-1.5 px-3",
+                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
                                             searchMode === 'location' ? "bg-emerald-600 text-white shadow-md light:bg-white light:text-emerald-600" : "text-gray-400 hover:text-gray-200 light:text-gray-500 light:hover:text-gray-700"
                                         )}
                                     >
@@ -379,7 +379,7 @@ export default function BottomNavSheet({
                                     <button
                                         onClick={() => onSearchModeChange && onSearchModeChange('keyword')}
                                         className={clsx(
-                                            "p-1.5 rounded-full transition-all duration-300 flex items-center gap-1.5 px-3",
+                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
                                             searchMode === 'keyword' ? "bg-purple-600 text-white shadow-md light:bg-white light:text-purple-600" : "text-gray-400 hover:text-gray-200 light:text-gray-500 light:hover:text-gray-700"
                                         )}
                                     >
@@ -462,7 +462,7 @@ export default function BottomNavSheet({
                                                     onClose(); // Close sheet on selection
                                                 }}
                                                 className={clsx(
-                                                    "w-full text-left px-3 py-2.5 rounded-xl transition-colors flex items-start gap-3 group shrink-0",
+                                                    "w-full text-left px-3 py-3 rounded-xl transition-colors flex items-start gap-3 group shrink-0",
                                                     "hover:bg-gray-100 dark:hover:bg-white/5",
                                                     searchMode === 'location' ? "hover:bg-emerald-50 dark:hover:bg-emerald-500/10" : "hover:bg-purple-50 dark:hover:bg-purple-500/10"
                                                 )}
@@ -480,7 +480,7 @@ export default function BottomNavSheet({
                                                         <span className="text-sm font-bold text-gray-900 dark:text-gray-200 truncate">
                                                             {result.name}
                                                         </span>
-                                                        <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-1.5 py-0.5 text-[12px] leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
+                                                        <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-2 py-0.5 text-xs leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
                                                             {result.category || result.type}
                                                         </span>
                                                     </div>
@@ -590,12 +590,12 @@ export default function BottomNavSheet({
                                             <div className="flex-1 min-w-0 flex flex-col justify-center">
                                                 <div className="flex items-center gap-2 mb-1">
                                                     <span className={clsx(
-                                                        "px-1.5 py-0.5 rounded text-[12px] font-extrabold text-white",
+                                                        "px-2 py-0.5 rounded text-xs font-extrabold text-white",
                                                         (GENRE_STYLES as any)[p.genre]?.twBg || 'bg-gray-600'
                                                     )}>
                                                         {GENRES.find(g => g.id === p.genre)?.label}
                                                     </span>
-                                                    <span className="text-[12px] text-gray-500">{p.date}</span>
+                                                    <span className="text-xs text-gray-500">{p.date}</span>
                                                 </div>
                                                 <h4 className="text-sm font-bold text-gray-100 light:text-black line-clamp-2 leading-tight">
                                                     {p.title}

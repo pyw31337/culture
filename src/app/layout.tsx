@@ -24,7 +24,7 @@ const geistMono = Geist_Mono({
 const notoSansKr = Noto_Sans_KR({
   variable: "--font-noto-sans-kr",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "700", "900"],
+  weight: ["300", "400", "500", "700", "800"],
 });
 
 const gaMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-5GWFPEPEW5';
@@ -89,6 +89,8 @@ export default function RootLayout({
   return (
     <html lang="ko" suppressHydrationWarning data-lets-app="culture">
       <head>
+        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0" />
+        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0" />
         <link rel="preconnect" href="https://wsrv.nl" crossOrigin="" />
         <link rel="dns-prefetch" href="//wsrv.nl" />
       </head>

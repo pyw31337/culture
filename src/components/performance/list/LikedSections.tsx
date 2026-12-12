@@ -49,7 +49,7 @@ export const LikedSections = ({
     return (
         <>
             {/* 좋아요한 콘텐츠 Section */}
-            <h3 className="text-xl sm:text-2xl font-black text-white light:text-black flex items-center gap-3 mb-6">
+            <h3 className="text-xl sm:text-2xl font-extrabold text-white light:text-black flex items-center gap-3 mb-6">
                 <Heart className="text-pink-400 light:text-pink-500 w-6 h-6 fill-pink-500 light:fill-pink-500" />
                 좋아요한 콘텐츠 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({likedPerformances.length})</span>
             </h3>
@@ -85,13 +85,13 @@ export const LikedSections = ({
             {/* 좋아요한 공연장 Section */}
             <div className="mb-10 mt-8">
                 <div className="flex items-center justify-between mb-4">
-                    <h3 className="text-xl sm:text-2xl font-black text-white light:text-black flex items-center gap-3">
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white light:text-black flex items-center gap-3">
                         <MapPin className="text-pink-400 light:text-pink-500 w-6 h-6" />
                         좋아요한 공연장 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({favoriteVenues.length})</span>
                     </h3>
                     <button
                         onClick={() => setShowFavoriteListModal(true)}
-                        className="px-3 py-1.5 rounded-lg bg-pink-500/10 text-pink-400 hover:bg-pink-500/20 hover:text-pink-300 transition-all text-sm font-semibold border border-pink-500/20"
+                        className="px-3 py-2 rounded-lg bg-pink-500/10 text-pink-400 hover:bg-pink-500/20 hover:text-pink-300 transition-all text-sm font-semibold border border-pink-500/20"
                     >
                         공연장 편집
                     </button>
@@ -148,7 +148,7 @@ export const LikedSections = ({
                                                         />
                                                         <div className="absolute inset-0 bg-black/60 opacity-0 group-hover/venue:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-3 text-center z-20">
                                                             <h4 className="text-white font-bold text-xs sm:text-sm mb-2 line-clamp-2">{perf.title}</h4>
-                                                            <div className="inline-flex min-h-[26px] items-center justify-center rounded-full bg-white px-3 py-1.5 text-[12px] font-extrabold leading-none text-black shadow-xl sm:text-xs">
+                                                            <div className="inline-flex min-h-[26px] items-center justify-center rounded-full bg-white px-3 py-2 text-xs font-extrabold leading-none text-black shadow-xl sm:text-xs">
                                                                 자세히 보기
                                                             </div>
                                                         </div>

@@ -29,7 +29,7 @@ const CalendarDayCell = memo(({ day, currentMonth, dayEvents, onSelectDay }: Cal
             )}
         >
             <span className={clsx(
-                "mb-0.5 flex w-max items-center justify-center rounded-full px-1.5 text-xs font-extrabold leading-none tabular-nums sm:text-sm",
+                "mb-0.5 flex w-max items-center justify-center rounded-full px-2 text-xs font-extrabold leading-none tabular-nums sm:text-sm",
                 isToday ? "bg-blue-600 text-white" : "text-gray-900 dark:text-gray-400"
             )}>
                 {format(day, 'd')}
@@ -38,7 +38,7 @@ const CalendarDayCell = memo(({ day, currentMonth, dayEvents, onSelectDay }: Cal
             {/* Mobile View: Circle Badge Count */}
             <div className="flex-1 flex items-center justify-center sm:hidden w-full h-full absolute inset-0 pt-4 pointer-events-none">
                 {hasEvents && (
-                    <div className="w-6 h-6 rounded-full bg-gray-100/80 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700 flex items-center justify-center text-[12px] font-black text-gray-900 dark:text-white mt-1 shadow-sm">
+                    <div className="w-6 h-6 rounded-full bg-gray-100/80 dark:bg-gray-800/80 border border-gray-200 dark:border-gray-700 flex items-center justify-center text-xs font-extrabold text-gray-900 dark:text-white mt-1 shadow-sm">
                         {dayEvents.length}
                     </div>
                 )}
@@ -53,17 +53,17 @@ const CalendarDayCell = memo(({ day, currentMonth, dayEvents, onSelectDay }: Cal
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={(e) => e.stopPropagation()}
-                        className="flex items-center gap-1.5 px-1 py-[2px] rounded hover:bg-blue-50 dark:hover:bg-gray-700 transition relative z-10 w-full"
+                        className="flex items-center gap-2 px-1 py-[2px] rounded hover:bg-blue-50 dark:hover:bg-gray-700 transition relative z-10 w-full"
                         title={perf.title}
                     >
                         <span className={clsx("w-1.5 h-1.5 rounded-full shrink-0", (GENRE_STYLES as any)[perf.genre]?.twBg || 'bg-gray-400')} />
-                        <span className="text-[12px] font-bold text-gray-900 dark:text-white truncate">
+                        <span className="text-xs font-bold text-gray-900 dark:text-white truncate">
                             {perf.title}
                         </span>
                     </a>
                 ))}
                 {dayEvents.length > 5 && (
-                    <div className="text-[12px] text-gray-500 dark:text-gray-400 text-left pl-1 cursor-default relative z-10 font-bold mt-auto">
+                    <div className="text-xs text-gray-500 dark:text-gray-400 text-left pl-1 cursor-default relative z-10 font-bold mt-auto">
                         +{dayEvents.length - 5}
                     </div>
                 )}

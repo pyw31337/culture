@@ -88,7 +88,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
             <div className="flex items-center justify-between mb-4 text-left pl-[1.6%] pr-[1.6%]">
                 <div className="flex items-center gap-2">
                     <Bell className={clsx("w-5 h-5", searchMode === 'location' ? "text-emerald-400 fill-emerald-400/20" : "text-purple-400 fill-purple-400/20")} />
-                    <h2 className="text-xl sm:text-2xl font-black text-white light:text-black tracking-tight transition-colors">
+                    <h2 className="text-xl sm:text-2xl font-extrabold text-white light:text-black tracking-tight transition-colors">
                         키워드 콘텐츠 <span className={clsx("text-transparent bg-clip-text bg-gradient-to-r text-sm", searchMode === 'location' ? "from-[#55df99] to-[#0090f5]" : "from-purple-400 to-pink-500")}>New</span>
                     </h2>
                 </div>
@@ -147,17 +147,17 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                     style={{ contentVisibility: 'auto', containIntrinsicSize: '260px 390px' }}
                                 >
                                     {/* Category Badge */}
-                                    <div className="absolute top-3 left-3 z-30 flex gap-1.5 pointer-events-none">
-                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
+                                    <div className="absolute top-3 left-3 z-30 flex gap-2 pointer-events-none">
+                                        <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-black/40 px-2 py-0.5 text-xs font-bold leading-none text-white">
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.matchedKeyword && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-[12px] font-bold leading-none text-white">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-xs font-bold leading-none text-white">
                                                 #{perf.matchedKeyword.replace(/^#/, '')}
                                             </div>
                                         )}
                                         {perf.category === '독점공연' && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-[12px] font-bold leading-none text-white shadow-orange-500/20">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-orange-400/30 bg-orange-500/80 px-2 py-0.5 text-xs font-bold leading-none text-white shadow-orange-500/20">
                                                 단독
                                             </div>
                                         )}
@@ -190,7 +190,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                         performance={perf}
                                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
                                         logoClassName="w-12 h-12 object-contain"
-                                        vsClassName="text-white/80 font-black text-sm italic bg-black/40 px-1.5 rounded border border-white/10"
+                                        vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}
                                         backgroundIconClassName="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.1] text-white pointer-events-none z-[-1]"
@@ -212,10 +212,10 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                         </button>
 
                                         <div className="relative z-10 flex flex-col justify-center min-w-0 h-10 overflow-hidden">
-                                            <span className="text-white font-black text-sm sm:text-base leading-tight truncate">
+                                            <span className="text-white font-extrabold text-sm sm:text-base leading-tight truncate">
                                                 {cleanTitle(perf.title)}
                                             </span>
-                                            <span className="text-white/60 font-bold text-[12px] sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/60 font-bold text-xs sm:text-xs leading-tight truncate uppercase tracking-tight">
                                                 {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
                                             </span>
                                         </div>
