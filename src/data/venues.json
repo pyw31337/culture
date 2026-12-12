@@ -86471,9 +86471,9 @@
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "부산근현대역사관": {
     "name": "부산근현대역사관",
@@ -110466,7 +110466,23 @@
     "address": "정보 없음",
     "district": "",
     "lat": 37.2711919,
-    "lng": 127.43434869999999
+    "lng": 127.43434869999999,
+    "phone": "031-644-2100",
+    "homepage": "https://art.icheon.go.kr/files/intro_02_01.php",
+    "facilityType": "공공(문예회관)",
+    "seatScale": "1651",
+    "theaterCount": "3",
+    "openedAt": "2009",
+    "amenities": [
+      "놀이방",
+      "장애인 주차",
+      "장애인 화장실",
+      "장애인 경사로",
+      "엘리베이터"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(문예회관) · 휠체어 경사로 설치 · 장애인 엘리베이터 운행 · 편의시설: 놀이방"
   },
   "부평구청소년수련관 공연장": {
     "name": "부평구청소년수련관 공연장",
@@ -120120,7 +120136,18 @@
     "address": "정보 없음",
     "district": "",
     "lat": 36.599612,
-    "lng": 127.28716899999995
+    "lng": 127.28716899999995,
+    "phone": "044-301-3523",
+    "homepage": "https://www.sjac.or.kr/culture/main/view",
+    "facilityType": "공공(문예회관)",
+    "seatScale": "830",
+    "theaterCount": "4",
+    "openedAt": "2000",
+    "amenities": [
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "facilities": "시설 특성: 공공(문예회관)"
   },
   "수원 서호 잔디광장": {
     "name": "수원 서호 잔디광장",
@@ -120200,7 +120227,19 @@
     "address": "정보 없음",
     "district": "",
     "lat": 37.5465004,
-    "lng": 127.07880590000002
+    "lng": 127.07880590000002,
+    "phone": "02-2204-6028",
+    "homepage": "https://1975theater.ticketlink.co.kr/",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "1110",
+    "theaterCount": "3",
+    "openedAt": "1975",
+    "amenities": [
+      "카페",
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "facilities": "시설 특성: 민간(대학로 외) · 편의시설: 카페"
   },
   "함평엑스포공원": {
     "name": "함평엑스포공원",
@@ -125748,6 +125787,36 @@
     "homepage": "https://www.instagram.com/mzw_seoul/",
     "facilityType": "기타(비공연장)",
     "seatScale": "50",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "카페 모베터블루스": {
+    "name": "카페 모베터블루스",
+    "address": "서울특별시 종로구 동숭4길 4 (동숭동)",
+    "lat": 37.5830523,
+    "lng": 127.0039951,
+    "district": "종로구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "아프커피바 올림픽공원점": {
+    "name": "아프커피바 올림픽공원점",
+    "address": "서울특별시 강동구 성안로 37 (성내동)",
+    "lat": 37.527242,
+    "lng": 127.130248,
+    "district": "강동구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "20",
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],

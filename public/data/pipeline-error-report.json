@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-09T07:06:04.253Z",
-  "runId": "48245609048",
-  "commit": "933dffcd531b95e6e78cc89293686b0ccf6cba46",
+  "generatedAt": "2026-12-12T03:13:36.653Z",
+  "runId": "48921627180",
+  "commit": "f8ad41c10b723df6e50c234eabb4526034046dd6",
   "failures": [
+    {
+      "source": "festival",
+      "kind": "scraper-failure",
+      "action": "retry-and-retain-on-failure",
+      "blocking": false
+    },
     {
       "source": "umclass",
       "kind": "access-or-structure",
@@ -14,48 +20,13 @@
       "kind": "timeout",
       "action": "retained-last-good-data",
       "blocking": false
-    },
-    {
-      "source": "mommom",
-      "kind": "scraper-failure",
-      "action": "retry-and-retain-on-failure",
-      "blocking": false
     }
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 4,
-    "changedFields": 4,
-    "details": [
-      {
-        "id": "perf_알버트_카노_스미트_피아노_리사이틀",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_말콤_토드_첫_내한공연",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_알버트_카노_스미트_피아노_리사이틀_춘천",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_서리풀_고음악_시리즈_바로크_노엘",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      }
-    ]
+    "changedRecords": 0,
+    "changedFields": 0,
+    "details": []
   },
   "detailCoverage": [
     {
