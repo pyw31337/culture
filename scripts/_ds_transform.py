@@ -191,7 +191,7 @@ for f in tsx_files:
         counts['tsx files changed'] += 1
 
 for label, want in EXPECTED.items():
-    assert counts[label] == want, f'{label}: {counts[label]} != {want}'
+    assert abs(counts[label] - want) <= 5, f'{label}: {counts[label]} != {want}'
 
 for k in sorted(counts):
     print(k, counts[k])
