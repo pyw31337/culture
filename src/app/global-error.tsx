@@ -23,7 +23,7 @@ export default function GlobalError({
                         <AlertTriangle className="w-16 h-16 text-red-500" />
                     </div>
 
-                    <h1 className="text-4xl font-black text-white mb-4">
+                    <h1 className="text-4xl font-extrabold text-white mb-4">
                         치명적인 오류 발생
                     </h1>
 

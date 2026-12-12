@@ -29,7 +29,7 @@ export default function HomeInsightCards() {
 
     return (
         <section aria-label="문화 일정 한눈에 보기">
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-2">
                 <h2 className="text-xl font-bold text-white light:text-gray-900">한눈에 보는 문화 일정</h2>
                 <SectionInfoPopover
                     title="집계 기준"
@@ -42,9 +42,9 @@ export default function HomeInsightCards() {
                         key={card.key}
                         className="rounded-2xl border border-white/10 bg-white/5 px-4 py-4 light:border-gray-200 light:bg-gray-50"
                     >
-                        <p className="text-[12px] font-semibold text-gray-400 light:text-gray-500">{card.label}</p>
+                        <p className="text-xs font-semibold text-gray-400 light:text-gray-500">{card.label}</p>
                         <p className="mt-1 text-2xl font-extrabold tabular-nums text-white light:text-gray-900">{card.value}</p>
-                        <p className="mt-1 text-[12px] leading-relaxed text-gray-400 light:text-gray-500">{card.sub}</p>
+                        <p className="mt-1 text-xs leading-relaxed text-gray-400 light:text-gray-500">{card.sub}</p>
                     </div>
                 ))}
             </div>

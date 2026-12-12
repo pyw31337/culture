@@ -336,7 +336,7 @@ export default function HeroSection({
 
     return (
         <div className={clsx(
-            "relative max-w-7xl 2xl:max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10 flex flex-col lg:flex-row justify-between lg:items-center gap-8",
+            "relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10 flex flex-col lg:flex-row justify-between lg:items-center gap-8",
             (!(isDropdownOpen && activeSearchSource === 'hero')) && "overflow-visible",
             (isDropdownOpen && activeSearchSource === 'hero') ? "z-[100]" : "z-[30]"
         )}>
@@ -391,7 +391,7 @@ export default function HeroSection({
                         <button
                             onClick={() => setIsHeroFilterExpanded(prev => !prev)}
                             className={clsx(
-                                "touch-44 ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10",
+                                "touch-44 ml-2 p-2 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10",
                                 isHeroFilterExpanded && "bg-white/20 text-white light:bg-purple-100 light:text-purple-700"
                             )}
                             title={isHeroFilterExpanded ? "지역 설정 닫기" : "지역 설정 열기"}
@@ -409,7 +409,7 @@ export default function HeroSection({
                                     setSearchLocation(null);
                                     onSearchChange(''); // Clear search keyword and sync with URL
                                 }}
-                                className="touch-44 ml-2 p-1.5 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10 group/reload"
+                                className="touch-44 ml-2 p-2 rounded-full bg-white/10 hover:bg-white/20 light:bg-black/5 light:hover:bg-black/10 text-gray-400 hover:text-white light:text-gray-600 light:hover:text-black transition-all border border-white/5 hover:border-white/20 light:border-black/5 light:hover:border-black/10 group/reload"
                                 title="전체 지역으로 초기화"
                             >
                                 <RotateCcw className="w-3.5 h-3.5 group-hover/reload:-rotate-180 transition-transform duration-500" />
@@ -525,7 +525,7 @@ export default function HeroSection({
                         <button
                             onClick={() => onSearchModeChange(searchMode === 'keyword' ? 'location' : 'keyword')}
                             className={clsx(
-                                "p-3.5 rounded-full text-white shadow-md hover:scale-105 active:scale-95 transition-all outline-none flex items-center justify-center shrink-0",
+                                "p-4 rounded-full text-white shadow-md hover:scale-105 active:scale-95 transition-all outline-none flex items-center justify-center shrink-0",
                                 searchMode === 'location'
                                     ? "bg-gradient-to-br from-[#55df99] to-[#0090f5] shadow-emerald-500/30 text-white"
                                     : "bg-gradient-to-r from-[#a78bfa] to-[#f472b6] text-white"
@@ -577,7 +577,7 @@ export default function HeroSection({
                                         setIsDropdownOpen(false);
                                         setSearchLocation(null);
                                     }}
-                                    className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-gray-500 hover:text-white light:hover:text-black transition-colors"
+                                    className="absolute right-2 top-1/2 -translate-y-1/2 p-2 text-gray-500 hover:text-white light:hover:text-black transition-colors"
                                 >
                                     <X className="w-4 h-4" />
                                 </button>
@@ -607,7 +607,7 @@ export default function HeroSection({
                                                 }`}
                                         >
                                             <div className="flex items-center gap-3 min-w-0">
-                                                <div className="bg-black/50 light:bg-gray-100 p-2.5 rounded-full shrink-0 border border-white/10 light:border-gray-200">
+                                                <div className="bg-black/50 light:bg-gray-100 p-3 rounded-full shrink-0 border border-white/10 light:border-gray-200">
                                                     {result.type === 'location' ? (
                                                         <MapPin className="w-4 h-4 text-emerald-400 light:text-emerald-600" />
                                                     ) : result.type === 'video' ? (
@@ -676,7 +676,7 @@ export default function HeroSection({
                                             {recentKeywords.map((keyword, idx) => (
                                                 <div
                                                     key={idx}
-                                                    className="group flex items-center gap-2 px-3 py-1.5 bg-white/5 light:bg-gray-100 hover:bg-white/10 light:hover:bg-gray-200 border border-white/10 light:border-gray-200 rounded-full cursor-pointer transition-all"
+                                                    className="group flex items-center gap-2 px-3 py-2 bg-white/5 light:bg-gray-100 hover:bg-white/10 light:hover:bg-gray-200 border border-white/10 light:border-gray-200 rounded-full cursor-pointer transition-all"
                                                     onClick={() => onKeywordSelect(keyword)}
                                                 >
                                                     <span className="text-sm text-gray-300 light:text-gray-700 group-hover:text-white light:group-hover:text-black transition-colors">{keyword}</span>

@@ -84,7 +84,7 @@ export default function EmptyState({
             {onReset && (
                 <button
                     onClick={onReset}
-                    className="mb-6 px-6 py-2.5 bg-gradient-to-r from-blue-500 to-indigo-600 
+                    className="mb-6 px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-600 
                                text-white font-semibold rounded-full shadow-lg
                                hover:shadow-xl hover:scale-105 transition-all duration-200"
                 >

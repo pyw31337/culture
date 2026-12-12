@@ -87,7 +87,7 @@ export function LocationSelector({
 }: LocationSelectorProps) {
 
     // UI Constants
-    const baseButtonClass = "touch-44 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center gap-1.5 whitespace-nowrap"; // Reduced padding/text size slightly
+    const baseButtonClass = "touch-44 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center gap-2 whitespace-nowrap"; // Reduced padding/text size slightly
 
     // Dynamic Colors based on Search Mode
     const isLoc = searchMode === 'location';
@@ -283,7 +283,7 @@ export function LocationSelector({
         <div className="flex flex-col gap-5 w-full">
 
             {/* 1. Region & District Area (Accordion) */}
-            <div className="space-y-2.5">
+            <div className="space-y-3">
                 {/* Accordion Header / Summary View */}
                 <div
                     className="flex items-center justify-between cursor-pointer group hover:bg-white/5 p-1 rounded-lg transition-colors"
@@ -302,7 +302,7 @@ export function LocationSelector({
                     <div className="flex items-center gap-2">
                         {!isRegionExpanded && (
                             <div className={clsx(
-                                "flex min-h-[20px] items-center justify-center gap-1.5 rounded-full border px-2 py-0.5 text-[12px] font-extrabold leading-none animate-in fade-in zoom-in-95 duration-300",
+                                "flex min-h-[20px] items-center justify-center gap-2 rounded-full border px-2 py-0.5 text-xs font-extrabold leading-none animate-in fade-in zoom-in-95 duration-300",
                                 isLoc
                                     ? "bg-emerald-500/10 border-emerald-500/20 text-emerald-400"
                                     : "bg-purple-500/10 border-purple-500/20 text-purple-400"
@@ -310,7 +310,7 @@ export function LocationSelector({
                                 <span>{selectedRegionLabel}</span>
                                 {selectedDistrict !== 'all' && (
                                     <>
-                                        <span className="opacity-40 text-[12px]">•</span>
+                                        <span className="opacity-40 text-xs">•</span>
                                         <span>{selectedDistrict}</span>
                                     </>
                                 )}
@@ -352,7 +352,7 @@ export function LocationSelector({
                                             key={r.id}
                                             onClick={() => toggleRegion(r.id)}
                                             className={clsx(
-                                                "touch-44 relative rounded-t-xl px-4 py-2.5 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center whitespace-nowrap",
+                                                "touch-44 relative rounded-t-xl px-4 py-3 text-xs sm:text-sm font-semibold transition-all border flex items-center justify-center whitespace-nowrap",
                                                 // Tab logic: Filled color for active, clearly contrasting text
                                                 selectedRegionIds.includes(r.id)
                                                     ? clsx(
@@ -385,7 +385,7 @@ export function LocationSelector({
                                         <div className="flex w-full flex-col gap-3">
                                             {regionDistrictEntries.map((entry) => (
                                                 <div key={entry.regionId} className="min-w-0">
-                                                    <div className={clsx("mb-2 text-[12px] font-black", accentTextClass)}>
+                                                    <div className={clsx("mb-2 text-xs font-extrabold", accentTextClass)}>
                                                         {entry.regionLabel}
                                                     </div>
                                                     <div className="flex flex-wrap items-center gap-2">
@@ -440,7 +440,7 @@ export function LocationSelector({
 
             {/* 2. Venue Selection (Custom Dropdown with Search/Filter) */}
             {(availableVenues.length > 0) && (
-                <div className={clsx("space-y-2.5 animate-in fade-in slide-in-from-top-2 duration-400 delay-75", !inline && "z-20")}> {/* z-index for dropdown */}
+                <div className={clsx("space-y-3 animate-in fade-in slide-in-from-top-2 duration-400 delay-75", !inline && "z-20")}> {/* z-index for dropdown */}
                     {/* Header with Alignment */}
                     <div className="flex items-center gap-2 pl-1 mb-2">
                         <div className="w-5 flex justify-center">
@@ -456,7 +456,7 @@ export function LocationSelector({
                         <button
                             onClick={() => setIsVenueOpen(!isVenueOpen)}
                             className={clsx(
-                                "w-full text-left bg-gray-900/80 light:bg-white border rounded-xl py-3.5 px-4 text-sm font-semibold shadow-sm flex items-center justify-between transition-all",
+                                "w-full text-left bg-gray-900/80 light:bg-white border rounded-xl py-4 px-4 text-sm font-semibold shadow-sm flex items-center justify-between transition-all",
                                 isVenueOpen
                                     ? clsx("ring-1 text-white light:text-black", accentBorderClass, isLoc ? "ring-emerald-500/30" : "ring-purple-500/30")
                                     : clsx("border-white/10 light:border-gray-300 text-white light:text-black", isLoc ? "hover:border-emerald-500/30" : "hover:border-purple-500/30")
@@ -514,7 +514,7 @@ export function LocationSelector({
                                     <button
                                         onClick={() => handleVenueClick('all')}
                                         className={clsx(
-                                            "w-full text-left px-3 py-2.5 text-sm rounded-lg transition-colors flex items-center justify-between group",
+                                            "w-full text-left px-3 py-3 text-sm rounded-lg transition-colors flex items-center justify-between group",
                                             selectedVenue === 'all'
                                                 ? (isLoc ? "bg-emerald-500/10 text-emerald-400 font-extrabold" : "bg-purple-500/10 text-purple-400 font-extrabold")
                                                 : "text-gray-300 light:text-gray-700 hover:bg-white/5 light:hover:bg-gray-100"
@@ -549,7 +549,7 @@ export function LocationSelector({
                                                 <div className="flex items-center gap-2 shrink-0">
                                                     {/* Location Tag (Full Region + District) */}
                                                     {(venueLookup[v]?.mapped_region_id || venueLookup[v]?.district) && (
-                                                        <span className="text-[12px] sm:text-xs text-gray-400 light:text-gray-500 border border-white/5 light:border-gray-200 px-2 py-0.5 rounded bg-black/40 light:bg-gray-100 italic">
+                                                        <span className="text-xs sm:text-xs text-gray-400 light:text-gray-500 border border-white/5 light:border-gray-200 px-2 py-0.5 rounded bg-black/40 light:bg-gray-100 italic">
                                                             {[REGIONS.find(r => r.id === venueLookup[v].mapped_region_id)?.label, venueLookup[v].district].filter(Boolean).join(' ')}
                                                         </span>
                                                     )}

@@ -22,7 +22,7 @@ function PosterScheduleLine({ date }: { date?: string }) {
     if (!schedule) return null;
 
     return (
-        <p className="mb-1 text-[10.5px] sm:text-[12px] font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
+        <p className="mb-1 text-xs sm:text-xs font-extrabold leading-snug text-white/80 break-keep whitespace-normal">
             {schedule}
         </p>
     );
@@ -102,7 +102,7 @@ export default function PersonalizedSection({
                 <div>
                     <div className="flex items-center gap-2">
                         <Sparkles className={clsx('w-5 h-5', searchMode === 'location' ? 'text-emerald-400 fill-emerald-400/20' : 'text-purple-400 fill-purple-400/20')} />
-                        <h2 className="text-xl sm:text-2xl font-black text-white light:text-black tracking-tight transition-colors">
+                        <h2 className="text-xl sm:text-2xl font-extrabold text-white light:text-black tracking-tight transition-colors">
                             당신을 위한 <span className={clsx('text-transparent bg-clip-text bg-gradient-to-r', searchMode === 'location' ? 'from-[#55df99] to-[#0090f5]' : 'from-purple-400 to-pink-500')}>추천</span>
                         </h2>
                     </div>
@@ -173,8 +173,8 @@ export default function PersonalizedSection({
                                     draggable={false}
                                 />
 
-                                <div className="absolute top-3 left-3 right-3 z-20 flex items-center gap-1.5 overflow-hidden whitespace-nowrap">
-                                    <div className="inline-flex min-h-[18px] shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/35 px-2 py-0.5 text-[12px] font-black leading-none text-white">
+                                <div className="absolute top-3 left-3 right-3 z-20 flex items-center gap-2 overflow-hidden whitespace-nowrap">
+                                    <div className="inline-flex min-h-[18px] shrink-0 items-center justify-center rounded-full border border-white/15 bg-black/35 px-2 py-0.5 text-xs font-extrabold leading-none text-white">
                                         {GENRES.find((genre) => genre.id === performance.genre)?.label || performance.genre}
                                     </div>
                                 </div>
@@ -183,10 +183,10 @@ export default function PersonalizedSection({
                                     <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/90 via-black/60 to-transparent z-0" />
                                     <div className="relative z-10">
                                         <PosterScheduleLine date={performance.date} />
-                                        <h3 className="text-white font-black text-sm sm:text-base leading-tight line-clamp-2">
+                                        <h3 className="text-white font-extrabold text-sm sm:text-base leading-tight line-clamp-2">
                                             {cleanTitle(performance.title)}
                                         </h3>
-                                        <div className="mt-1 flex items-center gap-1 text-white/65 text-[12px] font-semibold min-w-0">
+                                        <div className="mt-1 flex items-center gap-1 text-white/65 text-xs font-semibold min-w-0">
                                             <MapPin className="h-3 w-3 shrink-0" />
                                             <span className="truncate">{performance.venue}</span>
                                         </div>

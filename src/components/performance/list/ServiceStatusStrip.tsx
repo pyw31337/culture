@@ -36,7 +36,7 @@ function InfoRow({
                 {icon}
             </div>
             <div>
-                <p className="text-[12px] font-bold uppercase tracking-[0.22em] text-slate-400 light:text-slate-500">{label}</p>
+                <p className="text-xs font-bold uppercase tracking-[0.22em] text-slate-400 light:text-slate-500">{label}</p>
                 <p className="mt-1 text-sm font-bold text-white light:text-slate-900">{value}</p>
                 {detail && (
                     <p className="mt-1 text-xs leading-5 text-slate-300 light:text-slate-600">{detail}</p>
@@ -106,7 +106,7 @@ export default function ServiceStatusStrip({
                         'inline-flex items-center justify-center gap-2 rounded-full text-slate-300 transition hover:text-white light:text-slate-500 light:hover:text-slate-800',
                         iconOnly
                             ? 'h-6 w-6 border-0 bg-transparent p-0 hover:bg-slate-900/5 light:hover:bg-slate-100'
-                            : 'border border-white/10 bg-white/6 px-2.5 py-2 text-sm font-semibold hover:border-sky-300/35 hover:bg-white/10 light:border-slate-200 light:bg-white light:hover:border-sky-300 light:hover:text-sky-700',
+                            : 'border border-white/10 bg-white/6 px-3 py-2 text-sm font-semibold hover:border-sky-300/35 hover:bg-white/10 light:border-slate-200 light:bg-white light:hover:border-sky-300 light:hover:text-sky-700',
                         buttonClassName
                     )}
                     aria-label="운영 정보 보기"
@@ -126,8 +126,8 @@ export default function ServiceStatusStrip({
                         >
                             <div className="flex items-start justify-between gap-4">
                                 <div>
-                                    <p className="text-[12px] font-bold uppercase tracking-[0.28em] text-sky-300 light:text-sky-700">Service Snapshot</p>
-                                    <h3 className="mt-2 text-2xl font-black tracking-tight">운영 정보를 조용히 모아둔 패널입니다.</h3>
+                                    <p className="text-xs font-bold uppercase tracking-[0.28em] text-sky-300 light:text-sky-700">Service Snapshot</p>
+                                    <h3 className="mt-2 text-2xl font-extrabold tracking-tight">운영 정보를 조용히 모아둔 패널입니다.</h3>
                                     <p className="mt-2 text-sm leading-6 text-slate-300 light:text-slate-600">
                                         자주 볼 정보는 아니지만, 지금 서비스가 어느 정도 최신이고 안정적인지는 여기에서 한 번에 확인할 수 있습니다.
                                     </p>

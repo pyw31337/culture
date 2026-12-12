@@ -552,7 +552,7 @@ export default function CalendarView({
                             data-cf-cal-date=""
                             onClick={() => setCurrentMonth(new Date())}
                             title="오늘로 이동"
-                            className="min-w-0 flex-1 truncate rounded-lg px-1 py-1 text-center text-[15px] font-extrabold leading-tight tracking-tight text-gray-900 transition-colors hover:text-blue-500 sm:flex-none sm:px-3 sm:text-2xl dark:text-white dark:hover:text-blue-400"
+                            className="min-w-0 flex-1 truncate rounded-lg px-1 py-1 text-center text-base font-extrabold leading-tight tracking-tight text-gray-900 transition-colors hover:text-blue-500 sm:flex-none sm:px-3 sm:text-2xl dark:text-white dark:hover:text-blue-400"
                         >
                             <span className="sm:hidden">{shortDateLabel}</span>
                             <span className="hidden sm:inline">{longDateLabel}</span>
@@ -591,7 +591,7 @@ export default function CalendarView({
                                 type="button"
                                 onClick={() => setIsRegionPanelOpen((value) => !value)}
                                 aria-expanded={isRegionPanelOpen}
-                                className="flex min-h-9 w-full items-center justify-center gap-1.5 rounded-full border border-gray-200 bg-gray-100 px-3 text-[12px] font-black leading-none text-gray-700 transition hover:bg-gray-200 sm:w-auto sm:max-w-[52vw] sm:gap-2 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+                                className="flex min-h-9 w-full items-center justify-center gap-2 rounded-full border border-gray-200 bg-gray-100 px-3 text-xs font-extrabold leading-none text-gray-700 transition hover:bg-gray-200 sm:w-auto sm:max-w-[52vw] sm:gap-2 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
                                 title="지역설정"
                             >
                                 <MapPin className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
@@ -627,7 +627,7 @@ export default function CalendarView({
                                     onClick={() => setCalendarView(v)}
                                     aria-pressed={calendarView === v}
                                     className={clsx(
-                                        'inline-flex min-h-8 items-center justify-center rounded-lg px-2.5 py-1 text-[12px] font-bold leading-none transition-colors sm:min-h-9 sm:px-3 sm:text-xs',
+                                        'inline-flex min-h-8 items-center justify-center rounded-lg px-3 py-1 text-xs font-bold leading-none transition-colors sm:min-h-9 sm:px-3 sm:text-xs',
                                         calendarView === v
                                             ? 'bg-blue-600 text-white'
                                             : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white hover:bg-gray-200 dark:hover:bg-gray-700'
@@ -662,7 +662,7 @@ export default function CalendarView({
                                         setLocalGenre(genre.id);
                                     }}
                                     className={clsx(
-                                        "inline-flex min-h-[36px] items-center justify-center gap-1.5 rounded-full border px-4 py-2 text-xs font-bold leading-none whitespace-nowrap shadow-sm transition-all duration-200",
+                                        "inline-flex min-h-[36px] items-center justify-center gap-2 rounded-full border px-4 py-2 text-xs font-bold leading-none whitespace-nowrap shadow-sm transition-all duration-200",
                                         isSelected
                                             ? "bg-gray-900 dark:bg-white text-white dark:text-gray-900 border-gray-900 dark:border-white shadow-lg scale-105"
                                             : "bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:bg-gray-50 dark:hover:bg-gray-800",
@@ -670,7 +670,7 @@ export default function CalendarView({
                                     )}
                                 >
                                     {genre.label}
-                                    {count > 0 && <span className={clsx("text-[12px] font-black opacity-60", isSelected ? "text-blue-400" : "text-gray-500")}>{count}</span>}
+                                    {count > 0 && <span className={clsx("text-xs font-extrabold opacity-60", isSelected ? "text-blue-400" : "text-gray-500")}>{count}</span>}
                                 </button>
                             );
                         })}
@@ -680,7 +680,7 @@ export default function CalendarView({
                 {/* Unified Day View Pane */}
                 {!isDataFullyLoaded && performances.length === 0 && (
                     <div className="flex flex-col items-center justify-center gap-3 border-b border-gray-200 bg-gray-50 px-4 py-6 text-center dark:border-gray-800 dark:bg-gray-950/60">
-                        <div className="text-sm font-black text-gray-900 dark:text-white">달력 데이터를 불러오는 중...</div>
+                        <div className="text-sm font-extrabold text-gray-900 dark:text-white">달력 데이터를 불러오는 중...</div>
                         <div className="text-xs font-semibold text-gray-500 dark:text-gray-400">초기 진입 속도를 위해 캘린더 데이터는 클라이언트에서 바로 이어서 내려받습니다.</div>
                     </div>
                 )}
@@ -733,17 +733,17 @@ export default function CalendarView({
                                                 />
                                             </div>
                                             <div className="min-w-0 flex-1 flex flex-col justify-center">
-                                                <div className="flex items-center gap-2 mb-1.5">
-                                                    <span className={clsx("px-2 py-0.5 rounded text-[12px] font-black tracking-wider text-white uppercase", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-600')}>
+                                                <div className="flex items-center gap-2 mb-2">
+                                                    <span className={clsx("px-2 py-0.5 rounded text-xs font-extrabold tracking-wider text-white uppercase", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-600')}>
                                                         {GENRES.find(g => g.id === perf.genre)?.label}
                                                     </span>
-                                                    <span className="text-[12px] text-gray-500 font-bold truncate">{perf.venue}</span>
+                                                    <span className="text-xs text-gray-500 font-bold truncate">{perf.venue}</span>
                                                 </div>
-                                                <h4 className="text-sm sm:text-base font-black text-gray-900 dark:text-white leading-tight line-clamp-2 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
+                                                <h4 className="text-sm sm:text-base font-extrabold text-gray-900 dark:text-white leading-tight line-clamp-2 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
                                                 {(() => {
                                                     const loc = getPerformanceLocationLabel(perf, venues, 2);
                                                     return loc ? (
-                                                        <span className="sm:hidden flex items-center gap-1 text-[12px] text-gray-400 dark:text-gray-500 font-bold mt-1">
+                                                        <span className="sm:hidden flex items-center gap-1 text-xs text-gray-400 dark:text-gray-500 font-bold mt-1">
                                                             <MapPin size={9} className="shrink-0" />{loc}
                                                         </span>
                                                     ) : null;
@@ -754,7 +754,7 @@ export default function CalendarView({
                                                 {(() => {
                                                     const loc = getPerformanceLocationLabel(perf, venues, 2);
                                                     return loc ? (
-                                                        <div className="hidden sm:flex items-center gap-1 text-[12px] text-gray-400 dark:text-gray-500 font-bold">
+                                                        <div className="hidden sm:flex items-center gap-1 text-xs text-gray-400 dark:text-gray-500 font-bold">
                                                             <MapPin size={10} className="shrink-0" />{loc}
                                                         </div>
                                                     ) : null;
@@ -787,7 +787,7 @@ export default function CalendarView({
                                     ))}
 
                                     {displayedDailyEvents.length < filteredEvents.length && (
-                                        <div className="py-8 text-center text-xs text-gray-500 font-black animate-pulse uppercase tracking-widest">
+                                        <div className="py-8 text-center text-xs text-gray-500 font-extrabold animate-pulse uppercase tracking-widest">
                                             Loading More Data...
                                         </div>
                                     )}
@@ -825,24 +825,24 @@ export default function CalendarView({
                                         isToday ? "bg-blue-50/50 dark:bg-blue-900/10" : "bg-gray-50/30 dark:bg-gray-950/20"
                                     )}>
                                         <span className={clsx(
-                                            "text-[12px] sm:text-xs font-black uppercase tracking-tighter",
+                                            "text-xs sm:text-xs font-extrabold uppercase tracking-tighter",
                                             idx === 0 ? "text-red-500" : idx === 6 ? "text-blue-500" : "text-gray-500 dark:text-gray-400"
                                         )}>
                                             {format(day, 'eee', { locale: ko })}
                                         </span>
-                                        <span className="text-xl sm:text-3xl font-black text-gray-900 dark:text-white leading-none mt-1">
+                                        <span className="text-xl sm:text-3xl font-extrabold text-gray-900 dark:text-white leading-none mt-1">
                                             {format(day, 'd')}
                                         </span>
                                         <span className={clsx(
-                                            "mt-2 inline-flex min-h-[18px] items-center justify-center rounded-full border px-2 py-0.5 text-[12px] font-black leading-none tabular-nums shadow-sm",
-                                            dayEvents.length > 0 ? "bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700" : "text-gray-400 border-transparent opacity-40 text-[12px]"
+                                            "mt-2 inline-flex min-h-[18px] items-center justify-center rounded-full border px-2 py-0.5 text-xs font-extrabold leading-none tabular-nums shadow-sm",
+                                            dayEvents.length > 0 ? "bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-gray-200 dark:border-gray-700" : "text-gray-400 border-transparent opacity-40 text-xs"
                                         )}>
                                             {dayEvents.length}
                                         </span>
                                     </div>
 
                                     <div className="flex-grow p-4 overflow-hidden relative group">
-                                        <div className="flex flex-col gap-1.5 overflow-hidden">
+                                        <div className="flex flex-col gap-2 overflow-hidden">
                                             {dayEvents.slice(0, 10).map((perf, i) => (
                                                 <a
                                                     key={`${perf.id}-${i}`}
@@ -857,10 +857,10 @@ export default function CalendarView({
                                                 </a>
                                             ))}
                                             {dayEvents.length > 10 && (
-                                                <div className="text-[12px] text-gray-500 font-bold italic pl-4">외 {dayEvents.length - 10}건 더보기...</div>
+                                                <div className="text-xs text-gray-500 font-bold italic pl-4">외 {dayEvents.length - 10}건 더보기...</div>
                                             )}
                                             {dayEvents.length === 0 && (
-                                                <div className="h-full flex items-center justify-center text-gray-300 dark:text-gray-700 font-black italic uppercase tracking-widest text-[12px]">No Events</div>
+                                                <div className="h-full flex items-center justify-center text-gray-300 dark:text-gray-700 font-extrabold italic uppercase tracking-widest text-xs">No Events</div>
                                             )}
                                         </div>
                                         <div className="absolute right-4 top-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all translate-x-4 group-hover:translate-x-0">
@@ -880,7 +880,7 @@ export default function CalendarView({
                     <>
                         <div className="grid grid-cols-7 border-b border-gray-100 dark:border-gray-900 bg-gray-50 dark:bg-gray-950/50 shrink-0">
                             {['일', '월', '화', '수', '목', '금', '토'].map((day, idx) => (
-                                <div key={day} className={clsx("py-3 text-center text-xs font-black uppercase tracking-widest", idx === 0 ? "text-red-500/80" : idx === 6 ? "text-blue-500/80" : "text-gray-400 dark:text-gray-500")}>
+                                <div key={day} className={clsx("py-3 text-center text-xs font-extrabold uppercase tracking-widest", idx === 0 ? "text-red-500/80" : idx === 6 ? "text-blue-500/80" : "text-gray-400 dark:text-gray-500")}>
                                     {day}
                                 </div>
                             ))}

@@ -724,7 +724,7 @@ export default function PerformanceList({
 
             {/* 1. Header & Alarm Panel */}
             <header className="relative z-40 bg-transparent border-b border-transparent light:border-transparent">
-                <div className="max-w-7xl 2xl:max-w-[1800px] mx-auto px-4 h-16 sm:h-20 flex items-center justify-between">
+                <div className="max-w-7xl mx-auto px-4 h-16 sm:h-20 flex items-center justify-between">
                     <Link
                         href="/"
                         className="flex items-center gap-3 cursor-pointer group pointer-events-auto"
@@ -737,7 +737,7 @@ export default function PerformanceList({
                         <div className="relative w-10 h-10 transition-transform group-hover:scale-110">
                             <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/cultureflow-app-icon-cutout.png?v=20261208`} alt="Culture Flow icon" fill className="object-contain" priority />
                         </div>
-                        <h1 className="text-[1.5rem] max-[359px]:text-[1.25rem] md:text-3xl font-black tracking-tight group-hover:text-[#a78bfa] transition-colors leading-[0.9]">
+                        <h1 className="text-2xl max-[359px]:text-xl md:text-3xl font-extrabold tracking-tight group-hover:text-[#a78bfa] transition-colors leading-[0.9]">
                             Culture Flow
                         </h1>
                     </Link>
@@ -755,7 +755,7 @@ export default function PerformanceList({
                             <button onClick={() => setIsAlarmOpen(!isAlarmOpen)} className={clsx("touch-44 p-2 rounded-full relative text-gray-400 light:text-gray-500 hover:text-white light:hover:text-black", isAlarmOpen && "text-purple-300")} aria-label="알림" title="키워드 알림" aria-expanded={isAlarmOpen} aria-haspopup="dialog">
                                 <Bell size={24} className={clsx(isAlarmOpen && "animate-pulse")} />
                                 {savedKeywords.length > 0 && (
-                                    <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-[12px] font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
+                                    <span className="absolute top-1 right-1 inline-flex min-h-[16px] min-w-[16px] items-center justify-center rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 px-1 text-xs font-extrabold leading-none tabular-nums text-white shadow-md border border-white/20">
                                         {savedKeywords.length}
                                     </span>
                                 )}
@@ -853,7 +853,7 @@ export default function PerformanceList({
 
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
-                <div className="max-w-7xl 2xl:max-w-[1800px] mx-auto mt-14 px-4 space-y-14 relative z-10">
+                <div className="max-w-7xl mx-auto mt-14 px-4 space-y-14 relative z-10">
                     <HomeInsightCards />
                     {isDataFullyLoaded && keywordItems.length > 0 && <KeywordSection keywordItems={keywordItems} onDetail={handleDetailOpen} onDetailPrepare={handleDetailPrepare} searchMode={searchMode} />}
                     <PersonalizedSection
@@ -878,7 +878,7 @@ export default function PerformanceList({
             )}
 
             {/* 3. Main Content */}
-            <main id="culture-results" className="max-w-7xl 2xl:max-w-[1800px] mx-auto px-4 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
+            <main id="culture-results" className="max-w-7xl mx-auto px-4 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
                 <div className="px-[1.6%]">
                     <ResultsHeader
                         viewMode={viewMode} activeLocation={activeLocation} searchLocation={searchLocation} searchText={searchText}

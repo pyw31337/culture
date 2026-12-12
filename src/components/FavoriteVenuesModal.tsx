@@ -64,7 +64,7 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                                                                 {favoriteVenue.venueName}
                                                             </button>
                                                             {favoriteVenue.address ? (
-                                                                <p className="text-[12px] text-gray-500 mt-1 truncate">
+                                                                <p className="text-xs text-gray-500 mt-1 truncate">
                                                                     {favoriteVenue.address}
                                                                 </p>
                                                             ) : null}

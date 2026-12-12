@@ -34,7 +34,7 @@ export default function StaleDataNotice({ generatedAt }: { generatedAt?: string 
         : `데이터 마지막 갱신: ${formatCompactKoreanDateTime(generatedAt)} 기준입니다.`;
 
     return (
-        <div className="max-w-7xl 2xl:max-w-[1800px] mx-auto mt-4 px-4 relative z-10">
+        <div className="max-w-7xl mx-auto mt-4 px-4 relative z-10">
             <SectionInfoPopover title="데이터 기준 시각" description={description} />
         </div>
     );
