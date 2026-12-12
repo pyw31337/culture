@@ -28,6 +28,7 @@ import EmptyState from './performance/EmptyState';
 import RecommendedSection from './performance/RecommendedSection';
 import KeywordSection from './performance/KeywordSection';
 import PersonalizedSection from './performance/PersonalizedSection';
+import HomeInsightCards from './performance/HomeInsightCards';
 import RainbowBackground from './ui/RainbowBackground';
 import ErrorBoundary from './ErrorBoundary';
 import BottomNav, { BottomMenuType } from './BottomNav';
@@ -853,6 +854,7 @@ export default function PerformanceList({
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
                 <div className="max-w-7xl 2xl:max-w-[1800px] mx-auto mt-14 px-4 space-y-14 relative z-10">
+                    <HomeInsightCards />
                     {isDataFullyLoaded && keywordItems.length > 0 && <KeywordSection keywordItems={keywordItems} onDetail={handleDetailOpen} onDetailPrepare={handleDetailPrepare} searchMode={searchMode} />}
                     <PersonalizedSection
                         items={personalizedItems}
