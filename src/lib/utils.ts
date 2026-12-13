@@ -16,12 +16,24 @@ export const normalizeImageUrl = (url?: string | null) => {
 
 const encodeLocalImagePath = (path: string) => encodeURI(path);
 
+/** 무거운 로컬 이미지 → 미리 만든 작은 WebP (public/images/small/). scripts/generate-local-thumbnails.mjs 가 만든다. */
+export const LOCAL_SMALL_IMAGES: Record<string, string> = {
+    '/images/cultureflow-app-icon-cutout.png': '/images/small/cultureflow-app-icon-cutout.webp',
+    '/images/kbl_poster.png': '/images/small/kbl_poster.webp',
+    '/images/kbo-thumbnail.png': '/images/small/kbo-thumbnail.webp',
+    '/images/volleyball_poster.png': '/images/small/volleyball_poster.webp',
+    '/images/handball_poster.png': '/images/small/handball_poster.webp',
+};
+
 export const getOptimizedUrl = (url: string, width: number = 400, quality: number = 70) => {
     if (!url) return '';
     const normalizedUrl = normalizeImageUrl(url);
     if (!normalizedUrl) return '';
     if (normalizedUrl.startsWith('data:')) return normalizedUrl;
     if (normalizedUrl.includes('wsrv.nl/?url=')) return normalizedUrl;
+    // 무겁기로 유명한 로컬 이미지는 미리 만들어 둔 작은 WebP 로 보낸다 (2026-12-13 실측: 1.2MB 아이콘 → 3KB)
+    const smallLocal = LOCAL_SMALL_IMAGES[normalizedUrl];
+    if (smallLocal && width <= 720) return `${process.env.NEXT_PUBLIC_BASE_PATH || ''}${smallLocal}`;
     // TimeTicket blocks wsrv.nl (403 Forbidden), skipping optimization as requested
     if (normalizedUrl.includes('timeticket.co.kr')) return normalizedUrl;
     // Seoul Culture might be unstable with proxy, skipping to be safe
