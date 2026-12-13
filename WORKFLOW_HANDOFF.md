@@ -6,3 +6,10 @@
 - Never commit secret values, `.env` files, tokens, cookies, or machine-specific paths.
 
 The authoritative workflow files remain in this repository under `.github/workflows/`. GitHub-hosted Actions do not depend on the old Mac.
+
+## 로컬 스케줄러(한국 IP 전용 원천)
+
+- 2026-12-31까지 주 호스트: 회사 Mac mini `~/Developer/CultureFlow` — launchd `com.cultureflow.local-scheduler`·`com.cultureflow.update-watch`, 스크립트 `scripts/local-scheduler.sh` → `scripts/run-local-data-update.sh`.
+- 2026-12-07~14 예약이 전부 skip(`issue #29`)였던 원인은 체크아웃에 남은 구버전 로컬 편집이었고, 2026-12-14 정리·최신화 뒤 light 실행이 정상 발행하며 이슈가 닫혔습니다.
+- 다음 호스트: 집 iMac `~/Developer/CultureFlow` — 체크아웃·`npm ci`·plist 설치(비활성)까지 2026-12-14에 준비. 컷오버에는 `.env.local`(KOPIS_API_KEY·KOBIS_API_KEY·KCISA_API_KEY·TMDB_API_KEY·KAKAO_REST_API_KEY) 입력과 `scripts/install-local-data-update.sh` 실행, 그 뒤 맥미니 라벨 `disable`+`bootout`이 필요합니다.
+- 절차·되돌리기: https://github.com/pyw31337/macmini-workflow-handoff/blob/main/docs/CULTURE_LOCAL_SCHEDULER_IMAC_20261214.md
