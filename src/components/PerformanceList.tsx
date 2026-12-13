@@ -733,7 +733,7 @@ export default function PerformanceList({
                         }}
                     >
                         <div className="relative w-10 h-10 transition-transform group-hover:scale-110">
-                            <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/cultureflow-app-icon-cutout.png?v=20261208`} alt="Culture Flow icon" fill className="object-contain" priority />
+                            <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/images/small/cultureflow-app-icon-cutout.webp`} alt="Culture Flow icon" fill className="object-contain" priority sizes="40px" />
                         </div>
                         <h1 className="text-2xl max-[359px]:text-xl md:text-3xl font-extrabold tracking-tight group-hover:text-[#a78bfa] transition-colors leading-[0.9]">
                             Culture Flow

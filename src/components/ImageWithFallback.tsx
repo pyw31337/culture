@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useRef, useState, memo } from 'react';
 import Image, { ImageProps } from 'next/image';
-import { getAlternativeOptimizedUrls, normalizeImageUrl } from '@/lib/utils';
+import { getAlternativeOptimizedUrls, normalizeImageUrl, LOCAL_SMALL_IMAGES } from '@/lib/utils';
 import { buildPlaceholderDataUrl } from '@/lib/poster-placeholder';
 import { clsx } from 'clsx';
 
@@ -157,7 +157,10 @@ const applyLocalOptimizationAndBasePath = (url: string, width: number) => {
             : url;
         
         let targetPath = sourcePath;
-        if (width <= 420 && sourcePath.startsWith('/images/posters/')) {
+        const smallLocal = LOCAL_SMALL_IMAGES[sourcePath];
+        if (smallLocal && width <= 720) {
+            targetPath = smallLocal;
+        } else if (width <= 420 && sourcePath.startsWith('/images/posters/')) {
             targetPath = sourcePath
                 .replace('/images/posters/', '/images/thumbs/w320/posters/')
                 .replace(/\.(?:jpe?g|png|webp)$/i, '.webp');

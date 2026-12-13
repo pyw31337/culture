@@ -106,6 +106,37 @@ async function main() {
   }
 
   console.log(JSON.stringify({ source: files.length, created, skipped, failed }, null, 2));
+  await buildSmallImages();
+}
+
+/** 머리말 아이콘·종목 포스터처럼 화면에 작게만 쓰이는데 원본이 1MB에 가까운 로컬 PNG.
+ *  2026-12-13 실측: 컬처플로우 아이콘 1.2MB → 3KB, kbl 포스터 952KB → 22KB. */
+const SMALL_IMAGES = [
+  ['cultureflow-app-icon-cutout.png', 'cultureflow-app-icon-cutout.webp', 96],
+  ['kbl_poster.png', 'kbl_poster.webp', 720],
+  ['kbo-thumbnail.png', 'kbo-thumbnail.webp', 720],
+  ['volleyball_poster.png', 'volleyball_poster.webp', 720],
+  ['handball_poster.png', 'handball_poster.webp', 720],
+];
+
+async function buildSmallImages() {
+  const imagesRoot = path.join(rootDir, 'public', 'images');
+  const outRoot = path.join(imagesRoot, 'small');
+  await fs.mkdir(outRoot, { recursive: true });
+  for (const [source, target, width] of SMALL_IMAGES) {
+    const sourcePath = path.join(imagesRoot, source);
+    if (!(await exists(sourcePath))) continue;
+    try {
+      await sharp(sourcePath, { failOn: 'none' })
+        .rotate()
+        .resize({ width, withoutEnlargement: true })
+        .webp({ quality: 80, effort: 5 })
+        .toFile(path.join(outRoot, target));
+    } catch (error) {
+      console.warn(`[small] failed: ${source} - ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+  console.log(JSON.stringify({ small: SMALL_IMAGES.length }, null, 2));
 }
 
 main().catch((error) => {
