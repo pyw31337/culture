@@ -84715,7 +84715,13 @@
     "address": "충남 천안시 서북구 불당19로 82",
     "district": "",
     "lat": 36.81845019537019,
-    "lng": 127.10041484491562
+    "lng": 127.10041484491562,
+    "homepage": "https://cayf.or.kr/ccm/",
+    "facilityType": "공공(기타)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 공공(기타)"
   },
   "쿠무다 콘서트홀": {
     "name": "쿠무다 콘서트홀",
@@ -125823,5 +125829,36 @@
     "parking": "주차장: N",
     "restrooms": "",
     "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "클라우드아트홀": {
+    "name": "클라우드아트홀",
+    "address": "경상남도 창원시 성산구 창원천로94번길 19 (대원동)",
+    "lat": 35.239788,
+    "lng": 128.652809,
+    "district": "",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "천안시청소년복합커뮤니티센터": {
+    "name": "천안시청소년복합커뮤니티센터",
+    "address": "충청남도 천안시 서북구 불당19로 82 (불당동)",
+    "lat": 36.81845,
+    "lng": 127.100414,
+    "district": "",
+    "homepage": "https://cayf.or.kr/ccm/",
+    "facilityType": "공공(기타)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타)"
   }
 }

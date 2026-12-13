@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-12T03:13:36.653Z",
-  "runId": "48921627180",
-  "commit": "f8ad41c10b723df6e50c234eabb4526034046dd6",
+  "generatedAt": "2026-12-13T07:48:14.133Z",
+  "runId": "49081631396",
+  "commit": "222dc9e640a3228ef387f45c7bf1ecdab2cf6cb4",
   "failures": [
-    {
-      "source": "festival",
-      "kind": "scraper-failure",
-      "action": "retry-and-retain-on-failure",
-      "blocking": false
-    },
     {
       "source": "umclass",
       "kind": "access-or-structure",
@@ -19,6 +13,12 @@
       "source": "museum",
       "kind": "timeout",
       "action": "retained-last-good-data",
+      "blocking": false
+    },
+    {
+      "source": "mommom",
+      "kind": "scraper-failure",
+      "action": "retry-and-retain-on-failure",
       "blocking": false
     }
   ],
@@ -32,16 +32,16 @@
     {
       "source": "kopis",
       "sample": 120,
-      "missingPrice": 2,
-      "missingAge": 2,
+      "missingPrice": 3,
+      "missingAge": 3,
       "missingRuntime": 4,
       "policy": "warn-and-report-in-github-fallback"
     },
     {
       "source": "interpark",
       "sample": 120,
-      "missingPrice": 13,
-      "missingAge": 108,
+      "missingPrice": 15,
+      "missingAge": 107,
       "missingRuntime": 111,
       "policy": "warn-and-report"
     }
