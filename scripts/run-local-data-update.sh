@@ -126,6 +126,9 @@ finish_run() {
   # Never leave a half-finished data tree behind. A dirty tree made every
   # scheduled run skip itself from 2026-05-24 to 2026-10-08.
   if [ "$RUN_STATUS" = "failed" ] && [ "$RUN_COMMITTED" != "1" ]; then
+    # 실패 사이클에도 계약 상태가 갱신되도록 복원 전에 shadow 검증을 기록한다.
+    # 차단하지 않으며, 복원 대상이 아닌 로그 디렉터리에 남긴다.
+    node scripts/validate-collection-contract.mjs --status "$LOG_DIR/collection-contract-status.json" || true
     restore_data_paths || true
   fi
 
@@ -273,6 +276,8 @@ regenerate_and_validate() {
   npm run validate:location-search || return 1
   npm run validate:locations || return 1
   npm run validate:display || return 1
+  # 수집 계약 검증 (shadow): 차단하지 않고 상태 파일만 기록한다.
+  node scripts/validate-collection-contract.mjs || true
 }
 
 changed_json_valid() {

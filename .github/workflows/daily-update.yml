@@ -293,6 +293,13 @@ jobs:
         if: steps.freshness.outputs.should_run == 'true'
         run: node scripts/guard-retained-data.mjs
 
+      # 수집 계약 검증 (shadow): 판정과 무관하게 차단하지 않고 상태 파일만 기록한다.
+      # 앞 단계가 실패해도 상태가 갱신되도록 always()로 실행한다.
+      - name: Validate Collection Contract (shadow)
+        if: always() && steps.freshness.outputs.should_run == 'true'
+        continue-on-error: true
+        run: node scripts/validate-collection-contract.mjs
+
       - name: Scraper Failure Summary
         if: steps.freshness.outputs.should_run == 'true' && env.SCRAPER_FAILURES == 'true'
         run: |
@@ -372,6 +379,8 @@ jobs:
           echo "::group::Commit and Push changes"
           git config --global user.name 'GitHub Actions Bot'
           git config --global user.email 'actions@github.com'
+          # shadow 계약 상태를 최종 데이터 기준으로 다시 기록해 이번 커밋에 포함한다.
+          node scripts/validate-collection-contract.mjs || true
           git add src/data public/data public/version.txt
 
           if git diff --staged --quiet; then
@@ -438,6 +447,37 @@ jobs:
             echo "deployed_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
           echo "::endgroup::"
+
+      # 실패 사이클에도 계약 상태 파일이 갱신되도록, 처리/커밋 단계가 성공하지
+      # 못한 경우 상태 파일만 따로 커밋해 푸시한다. 원래 실패를 가리지 않는다.
+      - name: Persist Collection Contract Status (shadow)
+        if: always() && steps.freshness.outputs.should_run == 'true' && steps.commit_changes.outcome != 'success'
+        continue-on-error: true
+        run: |
+          node scripts/validate-collection-contract.mjs || true
+          git config --global user.name 'GitHub Actions Bot'
+          git config --global user.email 'actions@github.com'
+          git add -- public/data/collection-contract-status.json
+          if git diff --staged --quiet; then
+            echo "[collection-contract][shadow] status file unchanged; nothing to persist."
+            exit 0
+          fi
+          git commit -m "chore: collection contract status (shadow)"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "[collection-contract][shadow] status file persisted."
+              exit 0
+            fi
+            echo "::warning::Collection contract status push rejected (attempt ${attempt}/3); rebasing onto latest origin/main."
+            git fetch origin main || break
+            if ! git rebase --autostash origin/main; then
+              # 상태 파일 충돌은 이번 실행의 판정을 유지한다.
+              git checkout --theirs -- public/data/collection-contract-status.json || true
+              git add -- public/data/collection-contract-status.json || true
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort || true; break; }
+            fi
+          done
+          echo "::warning::Collection contract status could not be persisted; see log above."
 
       - name: Report failure to tracking issue
         if: failure() && steps.freshness.outputs.should_run == 'true'
