@@ -7088,25 +7088,6 @@
     "query": "우도잠수함 제주 서귀포시",
     "reason": "name=1.00, address=1.00, distance=12m"
   },
-  "venue_음성문화예술회관_yv46ml": {
-    "venueId": "venue_음성문화예술회관_yv46ml",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "8545581",
-    "officialName": "음성문화예술회관",
-    "roadAddressName": "충북 음성군 음성읍 예술로 102",
-    "addressName": "충북 음성군 음성읍 읍내리 781-2",
-    "lat": 36.9315231331042,
-    "lng": 127.680604185482,
-    "phone": "043-871-5949",
-    "url": "http://place.map.kakao.com/8545581",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-05-14T01:29:35.060Z",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "음성문화예술회관 충북 음성군",
-    "reason": "name=1.00, address=1.00, distance=0m"
-  },
   "venue_주렁주렁동탄점_1kjkar8": {
     "venueId": "venue_주렁주렁동탄점_1kjkar8",
     "status": "matched",
@@ -15704,7 +15685,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-14T16:26:41.774Z",
+    "checkedAt": "2026-12-14T20:27:14.697Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15830,7 +15811,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-14T16:26:41.774Z",
+    "checkedAt": "2026-12-14T20:27:14.697Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -26048,24 +26029,6 @@
     "query": "명동난타극장 서울 중구",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
-  "venue_명동대성당내파밀리아채플_wbscfy": {
-    "venueId": "venue_명동대성당내파밀리아채플_wbscfy",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "명동대성당 내 파밀리아 채플 서울 중구",
-    "reason": "no candidates returned"
-  },
-  "venue_명동대성당내파밀리아채플_17n3kun": {
-    "venueId": "venue_명동대성당내파밀리아채플_17n3kun",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "명동대성당 내 파밀리아 채플 서울 중구",
-    "reason": "no candidates returned"
-  },
   "venue_명륜아트홀_bpomu6": {
     "venueId": "venue_명륜아트홀_bpomu6",
     "status": "matched",
@@ -36106,25 +36069,6 @@
     "checkedAt": "2026-11-19T14:22:00.795Z",
     "query": "몰입공유연습실 경남 창원시",
     "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_무브먼트랩한남_1euk8ji": {
-    "venueId": "venue_무브먼트랩한남_1euk8ji",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1747623242",
-    "officialName": "무브먼트랩 한남",
-    "roadAddressName": "서울 용산구 대사관로15길 8-3",
-    "addressName": "서울 용산구 한남동 670-15",
-    "lat": 37.53416670796881,
-    "lng": 127.00286134077881,
-    "phone": "1644-2709",
-    "url": "http://place.map.kakao.com/1747623242",
-    "categoryName": "가정,생활 > 가구판매",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-19T14:22:00.795Z",
-    "checkedAt": "2026-11-19T14:22:00.795Z",
-    "query": "무브먼트랩 한남 서울 용산구",
-    "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_무주반디랜드_1jnb420": {
     "venueId": "venue_무주반디랜드_1jnb420",
@@ -57337,25 +57281,6 @@
     "query": "매직라이브펍 서울 종로구",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
-  "venue_메시지룸_0dxucd": {
-    "venueId": "venue_메시지룸_0dxucd",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1688556361",
-    "officialName": "메시지룸",
-    "roadAddressName": "서울 성동구 독서당로 191",
-    "addressName": "서울 성동구 옥수동 428",
-    "lat": 37.54306887812302,
-    "lng": 127.01236780265103,
-    "phone": "070-8065-3307",
-    "url": "http://place.map.kakao.com/1688556361",
-    "categoryName": "문화,예술 > 미술,공예 > 화랑",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "메시지룸 서울 성동구",
-    "reason": "name=1.00, address=0.88, distance=76m"
-  },
   "venue_목포생활도자박물관_1f38cv8": {
     "venueId": "venue_목포생활도자박물관_1f38cv8",
     "status": "matched",
@@ -62085,15 +62010,6 @@
     "query": "아쿠아플라넷 일산 경기 고양시",
     "reason": "name=1.00, address=1.00, distance=184m"
   },
-  "venue_아트코리아랩6층아고라_efvi7l": {
-    "venueId": "venue_아트코리아랩6층아고라_efvi7l",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "아트코리아랩 6층 아고라 서울 종로구",
-    "reason": "no candidates returned"
-  },
   "venue_안내데스크기획전시실중층필사공간_niz0xj": {
     "venueId": "venue_안내데스크기획전시실중층필사공간_niz0xj",
     "status": "not_found",
@@ -62987,25 +62903,6 @@
     "checkedAt": "2026-12-14T16:26:41.774Z",
     "query": "용산아트홀 대극장 미르 서울 용산구",
     "reason": "name=1.00, address=1.00, distance=46m"
-  },
-  "venue_충청남도문화예술회관_15rtr7t": {
-    "venueId": "venue_충청남도문화예술회관_15rtr7t",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "23980185",
-    "officialName": "청양문화예술회관",
-    "roadAddressName": "충남 청양군 청양읍 문화예술로 187",
-    "addressName": "충남 청양군 청양읍 송방리 94-14",
-    "lat": 36.455862245577684,
-    "lng": 126.80104186758257,
-    "phone": "041-940-2734",
-    "url": "http://place.map.kakao.com/23980185",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.8182,
-    "matchedAt": "2026-12-14T16:26:41.774Z",
-    "checkedAt": "2026-12-14T16:26:41.774Z",
-    "query": "충청남도 문화예술회관 충남 청양군",
-    "reason": "name=0.64, address=1.00, distance=0m"
   },
   "venue_한바탕_1kdfv0j": {
     "venueId": "venue_한바탕_1kdfv0j",
