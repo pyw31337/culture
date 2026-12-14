@@ -15,7 +15,7 @@
 // 사용법: node scripts/validate-collection-contract.mjs [--status <path>]
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 const ROOT = process.cwd();
 const CONTRACT_PATH = 'scripts/collection-contract.json';
@@ -147,7 +147,7 @@ function judgeSource(source, contract) {
 }
 
 function writeStatus(statusPath, status) {
-  const absPath = join(ROOT, statusPath);
+  const absPath = resolve(ROOT, statusPath);
   mkdirSync(dirname(absPath), { recursive: true });
   const tmpPath = `${absPath}.tmp`;
   writeFileSync(tmpPath, `${JSON.stringify(status, null, 2)}\n`);
