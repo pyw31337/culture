@@ -13,3 +13,4 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - 2026-12-07~14 예약이 전부 skip(`issue #29`)였던 원인은 체크아웃에 남은 구버전 로컬 편집이었고, 2026-12-14 정리·최신화 뒤 light 실행이 정상 발행하며 이슈가 닫혔습니다.
 - 다음 호스트: 집 iMac `~/Developer/CultureFlow` — 체크아웃·`npm ci`·plist 설치(비활성)까지 2026-12-14에 준비. 컷오버에는 `.env.local`(KOPIS_API_KEY·KOBIS_API_KEY·KCISA_API_KEY·TMDB_API_KEY·KAKAO_REST_API_KEY) 입력과 `scripts/install-local-data-update.sh` 실행, 그 뒤 맥미니 라벨 `disable`+`bootout`이 필요합니다.
 - 절차·되돌리기: https://github.com/pyw31337/macmini-workflow-handoff/blob/main/docs/CULTURE_LOCAL_SCHEDULER_IMAC_20261214.md
+- 아이맥에서는 Playwright CDN 다운로드가 진행되지 않아(`chromium-1200`이 428KB 껍데기) `.env.local`에 `PUPPETEER_EXECUTABLE_PATH=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`와 `SKIP_PLAYWRIGHT_INSTALL=1`을 둔다. 2026-12-14 이 조합으로 interpark·yes24-exclusive 수집 성공을 확인했습니다.
