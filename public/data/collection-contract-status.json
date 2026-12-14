@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-14T13:46:59.641Z",
+  "checkedAt": "2026-12-14T16:28:47.928Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -20,9 +20,9 @@
       "key": "interpark",
       "file": "interpark.json",
       "allowEmpty": false,
-      "count": 731,
+      "count": 706,
       "baseline": 731,
-      "ratio": 1,
+      "ratio": 0.9658,
       "verdict": "ok",
       "reasons": []
     },
@@ -234,9 +234,9 @@
       "key": "kopis",
       "file": "kopis-performances.json",
       "allowEmpty": false,
-      "count": 3901,
+      "count": 3871,
       "baseline": 3901,
-      "ratio": 1,
+      "ratio": 0.9923,
       "verdict": "ok",
       "reasons": []
     },
