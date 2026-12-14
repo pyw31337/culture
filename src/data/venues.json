@@ -83870,7 +83870,7 @@
     "phone": "063-280-7000",
     "homepage": "http://www.jt.or.kr/",
     "facilityType": "공공(문예회관)",
-    "seatScale": "774",
+    "seatScale": "759",
     "theaterCount": "4",
     "openedAt": "2002",
     "amenities": [
@@ -111274,7 +111274,21 @@
     "address": "정보 없음",
     "district": "",
     "lat": 35.8119872,
-    "lng": 127.15849300000002
+    "lng": 127.15849300000002,
+    "phone": "063-280-7000",
+    "homepage": "http://www.jt.or.kr/",
+    "facilityType": "공공(문예회관)",
+    "seatScale": "759",
+    "theaterCount": "4",
+    "openedAt": "2002",
+    "amenities": [
+      "장애인 주차",
+      "장애인 화장실",
+      "엘리베이터"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(문예회관) · 장애인 엘리베이터 운행"
   },
   "남군산교회": {
     "name": "남군산교회",

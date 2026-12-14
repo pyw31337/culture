@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-13T23:04:54.668Z",
+  "checkedAt": "2026-12-14T08:03:09.795Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8157,
-  "verified": 7496,
+  "total": 8215,
+  "verified": 7554,
   "unavailable": 661,
   "pending": 0,
   "recoveredFromAlternate": 125,
@@ -1039,13 +1039,6 @@
       "failure": "http-403, http-403"
     },
     {
-      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
-      "title": "허선구 고가에서 나누는 특별한 하루",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_맛있는_견과류_스콘_쉽게_만들기_얼그레이도가능",
       "title": "맛있는 견과류 스콘 쉽게 만들기(얼그레이도가능)",
       "source": "remote",
@@ -1060,6 +1053,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/50cf9dc22f28413e98b284539a558471.jpg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
+      "title": "허선구 고가에서 나누는 특별한 하루",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_훈스짐_8회_PT",

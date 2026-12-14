@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T07:48:14.133Z",
-  "runId": "49081631396",
-  "commit": "222dc9e640a3228ef387f45c7bf1ecdab2cf6cb4",
+  "generatedAt": "2026-12-14T08:03:01.266Z",
+  "runId": "49237249490",
+  "commit": "eaea087d4042b15a4d453689aca2327c027c2229",
   "failures": [
     {
       "source": "umclass",
@@ -32,16 +32,16 @@
     {
       "source": "kopis",
       "sample": 120,
-      "missingPrice": 3,
-      "missingAge": 3,
-      "missingRuntime": 4,
+      "missingPrice": 2,
+      "missingAge": 2,
+      "missingRuntime": 3,
       "policy": "warn-and-report-in-github-fallback"
     },
     {
       "source": "interpark",
       "sample": 120,
       "missingPrice": 15,
-      "missingAge": 107,
+      "missingAge": 110,
       "missingRuntime": 111,
       "policy": "warn-and-report"
     }

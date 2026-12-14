@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "mode": "shadow",
+  "blocked": false,
+  "wouldBlock": false,
+  "verdict": "ok",
+  "checkedAt": "2026-12-14T08:05:08.553Z",
+  "dateRequired": false,
+  "contract": "scripts/collection-contract.json",
+  "summary": {
+    "sources": 32,
+    "ok": 32,
+    "warning": 0,
+    "hold": 0,
+    "emptyAllowed": 2
+  },
+  "contractIssues": [],
+  "sources": [
+    {
+      "key": "interpark",
+      "file": "interpark.json",
+      "allowEmpty": false,
+      "count": 731,
+      "baseline": 731,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "yes24-exclusive",
+      "file": "yes24-exclusive.json",
+      "allowEmpty": false,
+      "count": 250,
+      "baseline": 250,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "timeticket",
+      "file": "timeticket.json",
+      "allowEmpty": false,
+      "count": 182,
+      "baseline": 182,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "festival",
+      "file": "festivals.json",
+      "allowEmpty": false,
+      "count": 32,
+      "baseline": 31,
+      "ratio": 1.0323,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "volleyball",
+      "file": "kovo.json",
+      "allowEmpty": true,
+      "count": 176,
+      "baseline": 178,
+      "ratio": 0.9888,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "basketball",
+      "file": "kbl.json",
+      "allowEmpty": true,
+      "count": 236,
+      "baseline": 239,
+      "ratio": 0.9874,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "baseball",
+      "file": "kbo.json",
+      "allowEmpty": false,
+      "count": 1668,
+      "baseline": 1668,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "handball",
+      "file": "handball.json",
+      "allowEmpty": true,
+      "count": 0,
+      "baseline": 0,
+      "ratio": null,
+      "verdict": "ok",
+      "reasons": [
+        "empty_allowed"
+      ]
+    },
+    {
+      "key": "football",
+      "file": "kleague.json",
+      "allowEmpty": false,
+      "count": 505,
+      "baseline": 505,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "movie",
+      "file": "movies.json",
+      "allowEmpty": false,
+      "count": 64,
+      "baseline": 64,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "myrealtrip-kids",
+      "file": "myrealtrip-kids.json",
+      "allowEmpty": false,
+      "count": 146,
+      "baseline": 146,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "sssd-class",
+      "file": "sssd-class.json",
+      "allowEmpty": true,
+      "count": 0,
+      "baseline": 0,
+      "ratio": null,
+      "verdict": "ok",
+      "reasons": [
+        "empty_allowed"
+      ]
+    },
+    {
+      "key": "umclass",
+      "file": "umclass.json",
+      "allowEmpty": false,
+      "count": 575,
+      "baseline": 575,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "mochaclass",
+      "file": "mochaclass.json",
+      "allowEmpty": false,
+      "count": 1238,
+      "baseline": 1238,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "seoul",
+      "file": "seoul-culture.json",
+      "allowEmpty": false,
+      "count": 255,
+      "baseline": 255,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "culture-portal",
+      "file": "culture-portal.json",
+      "allowEmpty": false,
+      "count": 100,
+      "baseline": 100,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "mommom",
+      "file": "mommom.json",
+      "allowEmpty": false,
+      "count": 1093,
+      "baseline": 1093,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "mommom-activity",
+      "file": "mommom-activities.json",
+      "allowEmpty": false,
+      "count": 364,
+      "baseline": 364,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "mommom-exhibition",
+      "file": "mommom-exb.json",
+      "allowEmpty": false,
+      "count": 435,
+      "baseline": 435,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "mommom-product",
+      "file": "mommom-products.json",
+      "allowEmpty": false,
+      "count": 364,
+      "baseline": 364,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "museum",
+      "file": "museum.json",
+      "allowEmpty": true,
+      "count": 1,
+      "baseline": 1,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "kopis",
+      "file": "kopis-performances.json",
+      "allowEmpty": false,
+      "count": 3843,
+      "baseline": 3787,
+      "ratio": 1.0148,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "tourism",
+      "file": "tourism.json",
+      "allowEmpty": false,
+      "count": 351,
+      "baseline": 351,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "coex",
+      "file": "coex-exhibitions.json",
+      "allowEmpty": true,
+      "count": 10,
+      "baseline": 10,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "kintex",
+      "file": "kintex-exhibitions.json",
+      "allowEmpty": true,
+      "count": 9,
+      "baseline": 9,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "bexco",
+      "file": "bexco-exhibitions.json",
+      "allowEmpty": true,
+      "count": 12,
+      "baseline": 12,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "setec",
+      "file": "setec-exhibitions.json",
+      "allowEmpty": true,
+      "count": 8,
+      "baseline": 8,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "gocamping",
+      "file": "gocamping.json",
+      "allowEmpty": false,
+      "count": 20,
+      "baseline": 20,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "templestay",
+      "file": "templestays.json",
+      "allowEmpty": false,
+      "count": 12,
+      "baseline": 12,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "popup-store",
+      "file": "popup-stores.json",
+      "allowEmpty": true,
+      "count": 12,
+      "baseline": 12,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "klook-deal",
+      "file": "klook-deals.json",
+      "allowEmpty": true,
+      "count": 8,
+      "baseline": 8,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    },
+    {
+      "key": "heritage",
+      "file": "heritage-events.json",
+      "allowEmpty": false,
+      "count": 843,
+      "baseline": 843,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
+    }
+  ]
+}
