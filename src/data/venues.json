@@ -2639,9 +2639,9 @@
     "theaterCount": "1",
     "openedAt": "2013",
     "amenities": [],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외)"
+    "parking": "주차장: Y",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "강북문화예술회관 강북소나무홀": {
     "name": "강북문화예술회관",
@@ -9132,10 +9132,10 @@
   },
   "P&F 씨어터": {
     "name": "P&F 씨어터",
-    "address": "인천광역시 중구 차이나타운로52번길 3(선린동)",
-    "lat": 37.4749371,
-    "lng": 126.6184396,
-    "district": "중구",
+    "address": "인천광역시 제물포구 차이나타운로52번길 15 (선린동)",
+    "lat": 37.475004,
+    "lng": 126.617836,
+    "district": "",
     "facilityType": "민간(대학로 외)",
     "seatScale": "0",
     "theaterCount": "1",
@@ -26096,11 +26096,18 @@
   },
   "아트스페이스 흥학관": {
     "name": "아트스페이스 흥학관",
-    "address": "광주 동구 문화전당로35번길 16-4",
+    "address": "전남광주통합특별시 동구 문화전당로35번길 16-4 (광산동)",
+    "lat": 35.1455317,
+    "lng": 126.9175805,
     "district": "동구",
-    "mapped_region_id": "gwangju",
-    "lat": 35.1455326,
-    "lng": 126.9175809
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "150",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "광주예술의전당 대극장": {
     "name": "광주예술의전당",
@@ -50873,9 +50880,18 @@
   "프라움악기박물관": {
     "name": "프라움악기박물관",
     "address": "경기도 남양주시 와부읍 경강로 756",
-    "lat": 37.56850845,
-    "lng": 127.2270492,
-    "district": "남양주시"
+    "lat": 37.568373,
+    "lng": 127.22737,
+    "district": "남양주시",
+    "homepage": "http://www.praum.or.kr/index.jspx",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "안산어촌민속박물관": {
     "name": "안산어촌민속박물관",
@@ -69677,10 +69693,23 @@
   },
   "대전청소년위캔센터": {
     "name": "대전청소년위캔센터",
-    "address": "대전광역시 동구 대전천동로 508",
+    "address": "대전광역시 동구 대전천동로 508 (원동)",
     "lat": 36.3270782,
     "lng": 127.43300569999997,
-    "district": "동구"
+    "district": "동구",
+    "phone": "042-222-0924",
+    "homepage": "https://www.wecancenter.kr/",
+    "facilityType": "공공(기타)",
+    "seatScale": "402",
+    "theaterCount": "1",
+    "openedAt": "2015",
+    "amenities": [
+      "카페",
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타) · 편의시설: 카페"
   },
   "필슈파스 [부산진구]": {
     "name": "필슈파스 [부산진구]",
@@ -69836,9 +69865,9 @@
     "theaterCount": "1",
     "openedAt": "2013",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "후케즈": {
     "name": "후케즈",
@@ -69980,10 +70009,19 @@
   },
   "플랫폼 엘": {
     "name": "플랫폼 엘",
-    "address": "서울특별시 강남구 언주로133길 11",
+    "address": "서울특별시 강남구 언주로133길 11 (논현동)",
     "lat": 37.516139,
     "lng": 127.034267,
-    "district": "강남구"
+    "district": "강남구",
+    "homepage": "https://platform-l.org/",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
   },
   "도곡2문화센터": {
     "name": "도곡2문화센터",
@@ -71279,10 +71317,22 @@
   },
   "성음아트센터": {
     "name": "성음아트센터",
-    "address": "경기도 성남시 분당구 판교역로14번길 15",
+    "address": "경기도 성남시 분당구 판교역로14번길 15 (백현동)",
     "lat": 37.3850359,
     "lng": 127.1109981,
-    "district": "성남시"
+    "district": "성남시",
+    "phone": "031-703-2064",
+    "homepage": "http://searts.or.kr/",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "372",
+    "theaterCount": "3",
+    "openedAt": "2019",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외) · 편의시설: 카페"
   },
   "북항친수공원": {
     "name": "북항친수공원",
@@ -76913,9 +76963,9 @@
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "무민랜드 제주": {
     "name": "무민랜드 제주",
@@ -80822,7 +80872,19 @@
     "address": "대전 동구 대전천동로 508",
     "district": "동구",
     "lat": 36.327026709675,
-    "lng": 127.432924662283
+    "lng": 127.432924662283,
+    "phone": "042-222-0924",
+    "homepage": "https://www.wecancenter.kr/",
+    "facilityType": "공공(기타)",
+    "seatScale": "402",
+    "theaterCount": "1",
+    "openedAt": "2015",
+    "amenities": [
+      "카페",
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "facilities": "시설 특성: 공공(기타) · 편의시설: 카페"
   },
   "구미시문화예술회관 소공연장": {
     "name": "구미시문화예술회관 소공연장",
@@ -82143,7 +82205,12 @@
     "address": "서울 성북구 동소문로 65-2",
     "district": "성북구",
     "lat": 37.5917802899184,
-    "lng": 127.012609109541
+    "lng": 127.012609109541,
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "고암 이응노생가기념관": {
     "name": "고암 이응노생가기념관",
@@ -83001,10 +83068,18 @@
   },
   "스타인웨이 갤러리 서울": {
     "name": "스타인웨이 갤러리 서울",
-    "address": "서울 서초구 반포대로 25",
+    "address": "서울특별시 서초구 반포대로 25(서초동)",
+    "lat": 37.4826551,
+    "lng": 127.0113819,
     "district": "서초구",
-    "lat": 37.4826494085014,
-    "lng": 127.011711113734
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
   },
   "경기국악원": {
     "name": "경기국악원",
@@ -83037,10 +83112,20 @@
   },
   "덕호아트홀": {
     "name": "덕호아트홀",
-    "address": "대구 수성구 명덕로 443-3",
+    "address": "대구광역시 수성구 명덕로 443-3 (수성동3가)",
+    "lat": 35.8545433,
+    "lng": 128.61852729999998,
     "district": "",
-    "lat": 35.8547730526422,
-    "lng": 128.618548993453
+    "phone": "053-744-2001",
+    "homepage": "https://blog.naver.com/dukhoart",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "120",
+    "theaterCount": "1",
+    "openedAt": "2013",
+    "amenities": [],
+    "parking": "주차장: Y",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "목포문화예술회관": {
     "name": "목포문화예술회관",
@@ -84321,10 +84406,22 @@
   },
   "동우아트홀": {
     "name": "동우아트홀",
-    "address": "전북특별자치도 군산시 내항1길 4",
+    "address": "전라북도 군산시 내항1길 4(장미동)",
+    "lat": 35.9882182,
+    "lng": 126.7183654,
     "district": "",
-    "lat": 35.9882070907302,
-    "lng": 126.718372344042
+    "phone": "063-445-3510",
+    "homepage": "http://dongwoocf.or.kr/?page_id=1175",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "220",
+    "theaterCount": "1",
+    "openedAt": "2019",
+    "amenities": [
+      "장애인 주차"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "청양문화예술회관 소공연장": {
     "name": "청양문화예술회관 소공연장",
@@ -86081,7 +86178,15 @@
     "address": "부산 남구 동명로92번길 76",
     "district": "",
     "lat": 35.1155326286888,
-    "lng": 129.106344174451
+    "lng": 129.106344174451,
+    "phone": "010-3946-0223",
+    "homepage": "http://blog.naver.com/yemoonhall",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "2019",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "천안시시민문화여성회관 성환분관(성환문화회관)": {
     "name": "천안시시민문화여성회관 성환분관(성환문화회관)",
@@ -87938,9 +88043,21 @@
   "청정아트홀": {
     "name": "청정아트홀",
     "address": "강원특별자치도 춘천시 서면 툇골길 209",
+    "lat": 37.938326,
+    "lng": 127.682179,
     "district": "",
-    "lat": 37.938326612288,
-    "lng": 127.682179519869
+    "phone": "033-244-1009",
+    "homepage": "https://blog.naver.com/chungjung_arthall",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "2025",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: Y",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외) · 편의시설: 카페"
   },
   "충주박물관": {
     "name": "충주박물관",
@@ -107180,9 +107297,9 @@
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로 외)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "광주서구문화센터": {
     "name": "광주서구문화센터",
@@ -107817,9 +107934,9 @@
       "식당",
       "엘리베이터"
     ],
-    "parking": "Y",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "공공(문예회관) · 식당, 엘리베이터"
+    "parking": "주차장: Y",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(문예회관) · 장애인 엘리베이터 운행 · 편의시설: 식당"
   },
   "공감센터": {
     "name": "공감센터",
@@ -125874,5 +125991,358 @@
     "parking": "주차장: N",
     "restrooms": "",
     "facilities": "시설 특성: 공공(기타)"
+  },
+  "예문아트홀": {
+    "name": "예문아트홀",
+    "address": "울산광역시 남구 신복로72번길 6-16 (무거동)",
+    "lat": 35.5499225,
+    "lng": 129.2556684,
+    "district": "",
+    "phone": "010-3946-0223",
+    "homepage": "http://blog.naver.com/yemoonhall",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "2019",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "프로젝트그룹 낙타 스튜디오": {
+    "name": "프로젝트그룹 낙타 스튜디오",
+    "address": "서울특별시 강북구 솔샘로 270-1 (미아동)",
+    "lat": 37.618877,
+    "lng": 127.022499,
+    "district": "강북구",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "카페 어게인 74": {
+    "name": "카페 어게인 74",
+    "address": "대구광역시 달서구 평리로 74 (용산동)",
+    "lat": 35.858555,
+    "lng": 128.532413,
+    "district": "",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "46",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "애기똥풀 인형극장": {
+    "name": "애기똥풀 인형극장",
+    "address": "경기도 수원시 팔달구 팔달로 167 (화서동)",
+    "lat": 37.2831,
+    "lng": 127.00622,
+    "district": "수원시",
+    "homepage": "https://www.facebook.com/agiddongpul",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "아리스타인 아트홀": {
+    "name": "아리스타인 아트홀",
+    "address": "서울특별시 서초구 남부순환로317길 84 (서초동)",
+    "lat": 37.483386,
+    "lng": 127.010579,
+    "district": "서초구",
+    "homepage": "https://www.instagram.com/aristeinarthall",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "60",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "벨지움 재즈카페": {
+    "name": "벨지움 재즈카페",
+    "address": "서울특별시 강남구 테헤란로83길 20(삼성동)",
+    "lat": 37.5087971,
+    "lng": 127.0576399,
+    "district": "강남구",
+    "phone": "02-555-3371",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [
+      "식당",
+      "카페"
+    ],
+    "parking": "주차장: Y",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 식당, 카페"
+  },
+  "신불당아트센터": {
+    "name": "신불당아트센터",
+    "address": "충청남도 천안시 서북구 불당34길 3-16 (불당동)",
+    "lat": 36.8062413,
+    "lng": 127.105567,
+    "district": "",
+    "homepage": "http://www.xn--ok1b63rk1c60br1eixzmoc.com/75",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "50",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외) · 편의시설: 카페"
+  },
+  "로컬문화기지 안락": {
+    "name": "로컬문화기지 안락",
+    "address": "경상북도 안동시 중앙로 67 (동부동)",
+    "lat": 36.565091,
+    "lng": 128.733985,
+    "district": "",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "50",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "챗 베이커 [안성]": {
+    "name": "챗 베이커 [안성]",
+    "address": "경기도 안성시 공도읍 서동대로 4391",
+    "lat": 37.006795,
+    "lng": 127.189942,
+    "district": "안성시",
+    "homepage": "https://www.instagram.com/chat_baker",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "송도문화마루": {
+    "name": "송도문화마루",
+    "address": "인천광역시 연수구 랜드마크로94번길 21 (송도동)",
+    "lat": 37.41618,
+    "lng": 126.617483,
+    "district": "연수구",
+    "phone": "032-858-6036",
+    "homepage": "https://www.ysfac.or.kr/user/contents.php?sq=162",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "퀴어페미연극센터": {
+    "name": "퀴어페미연극센터",
+    "address": "서울특별시 성북구 동소문로 65-2 (동소문동4가)",
+    "lat": 37.59178,
+    "lng": 127.012609,
+    "district": "성북구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "사운드시티": {
+    "name": "사운드시티",
+    "address": "서울특별시 서대문구 명물길 40 (창천동)",
+    "lat": 37.558349,
+    "lng": 126.938896,
+    "district": "서대문구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "200",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "선릉문화공간 제이드409": {
+    "name": "선릉문화공간 제이드409",
+    "address": "서울특별시 강남구 테헤란로 409(삼성동)",
+    "lat": 37.5053601,
+    "lng": 127.0503869,
+    "district": "강남구",
+    "phone": "02-557-7937",
+    "homepage": "https://jade409.modoo.at/",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "2022",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "아르케아트홀": {
+    "name": "아르케아트홀",
+    "address": "경기도 수원시 권선구 금곡로 205 (금곡동)",
+    "lat": 37.274317,
+    "lng": 126.953146,
+    "district": "수원시",
+    "homepage": "https://www.instagram.com/arke_art_hall",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "소천권태호 음악관": {
+    "name": "소천권태호 음악관",
+    "address": "경상북도 안동시 관광단지로 303 (성곡동)",
+    "lat": 36.569185,
+    "lng": 128.772528,
+    "district": "",
+    "phone": "054-821-7779",
+    "homepage": "http://socheonmusic.kr/htm/main.htm",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "300",
+    "theaterCount": "1",
+    "openedAt": "2014",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "e편한세상시티부평역오피스텔": {
+    "name": "e편한세상시티부평역오피스텔",
+    "address": "인천광역시 부평구 경원대로1344번길 34 (부평동)",
+    "lat": 37.490311,
+    "lng": 126.719054,
+    "district": "부평구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "3",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "대흥씨어터": {
+    "name": "대흥씨어터",
+    "address": "대전광역시 중구 중앙로130번길 35 (대흥동)",
+    "lat": 36.326621,
+    "lng": 127.425147,
+    "district": "중구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "약사동제방유적전시관": {
+    "name": "약사동제방유적전시관",
+    "address": "울산광역시 중구 종가14길 22-28 약사동제방유적전시관",
+    "district": "중구",
+    "lat": 35.5762564,
+    "lng": 129.3369722
+  },
+  "남원향토박물관": {
+    "name": "남원향토박물관",
+    "address": "전북특별자치도 남원시 양림길 14-9",
+    "district": "",
+    "lat": 35.4017971,
+    "lng": 127.3870909
+  },
+  "한빛에너지팜": {
+    "name": "한빛에너지팜",
+    "address": "전남광주통합특별시 영광군 홍농읍 홍농로 846",
+    "district": "",
+    "lat": 35.4210439,
+    "lng": 126.4286354
+  },
+  "순천시립뿌리깊은나무박물관": {
+    "name": "순천시립뿌리깊은나무박물관",
+    "address": "전남광주통합특별시 순천시 낙안면 평촌3길 45",
+    "district": "",
+    "lat": 34.903665,
+    "lng": 127.340008
+  },
+  "갑재민속전시관": {
+    "name": "갑재민속전시관",
+    "address": "전남광주통합특별시 고흥군 두원면 두원운석길 9",
+    "district": "",
+    "lat": 34.6520348,
+    "lng": 127.3125574
+  },
+  "여수민속전시관": {
+    "name": "여수민속전시관",
+    "address": "전남광주통합특별시 여수시 율촌면 서부로 1442 율촌중앙초등학교",
+    "district": "",
+    "lat": 34.8472402,
+    "lng": 127.5571896
+  },
+  "전주한옥마을역사관": {
+    "name": "전주한옥마을역사관",
+    "address": "전북특별자치도 전주시 완산구 최명희길 17-10",
+    "district": "",
+    "lat": 35.815892,
+    "lng": 127.153043
+  },
+  "금오산랜드": {
+    "name": "금오산랜드",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "무주덕유산리조트": {
+    "name": "무주덕유산리조트",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "라풀어드벤처": {
+    "name": "라풀어드벤처",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "완도 청해포구 촬영장": {
+    "name": "완도 청해포구 촬영장",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "토이빌리지": {
+    "name": "토이빌리지",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "파라다이스도고": {
+    "name": "파라다이스도고",
+    "address": "정보 없음",
+    "district": ""
   }
 }

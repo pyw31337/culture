@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T08:03:09.795Z",
+  "checkedAt": "2026-12-14T10:43:00.663Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8215,
-  "verified": 7554,
-  "unavailable": 661,
+  "total": 8481,
+  "verified": 7804,
+  "unavailable": 677,
   "pending": 0,
-  "recoveredFromAlternate": 125,
+  "recoveredFromAlternate": 126,
   "unavailableSamples": [
     {
       "id": "class_라틴댄스_바차타_신규체험_만원이벤트_1일",
@@ -98,13 +98,6 @@
       "failure": "http-403"
     },
     {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_플랜트_레터랙_만들기",
       "title": "플랜트 레터랙 만들기",
       "source": "remote",
@@ -119,6 +112,27 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/caf6cafea1984524ab44ec4c1580b41f.jpg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "movie_감옥의_맛",
+      "title": "감옥의 맛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "movie_극장판_사랑과_전쟁_그녀의_첼로마크",
@@ -155,13 +169,6 @@
       "failure": "http-403"
     },
     {
-      "id": "movie_듄_파트_2_특별판",
-      "title": "듄: 파트 2 특별판",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_투명_비누_만들기_MP_이색_비누_클래스",
       "title": "투명 비누 만들기_MP 이색 비누 클래스",
       "source": "remote",
@@ -178,6 +185,20 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_듄_파트_2_특별판",
+      "title": "듄: 파트 2 특별판",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_부산_쌀르뱅쿠키_만들기_클래스",
       "title": "부산 쌀르뱅쿠키 만들기 클래스",
       "source": "remote",
@@ -186,13 +207,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
-    },
-    {
-      "id": "movie_비스트헌터_배틀정글",
-      "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_커피와즐기는_미술_원데이클래스",
@@ -221,6 +235,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c84141200f504bd684bf37ff4120d2ed.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "movie_비스트헌터_배틀정글",
+      "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_부산전포_쌀파운드2종_소보루쑥팥파운드_초코마블파운드",
@@ -407,6 +428,13 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_칵테일_초급반",
       "title": "칵테일 초급반",
       "source": "remote",
@@ -443,13 +471,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
-      "title": "전주제야축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_라탄_모빌_만들기_원데이_클래스",
       "title": "라탄 모빌 만들기 원데이 클래스",
       "source": "remote",
@@ -457,13 +478,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/33b743384e9d4286b9bf16509d9b73a4.jpeg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
-      "title": "광진구 아차산 새해맞이 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_홈_취미_창업_원데이_베이킹꿀래스",
@@ -718,6 +732,13 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
+      "title": "전주제야축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_퍼포먼스_미술_수강권_아동_성인_노인_전연령가능",
       "title": "퍼포먼스 미술 수강권(아동,성인,노인 전연령가능)",
       "source": "remote",
@@ -741,6 +762,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/be85934af35d402cb9f7cd0f820bc109.jpeg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
+      "title": "광진구 아차산 새해맞이 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_수입가죽으로_만드는_명함지갑_카드지갑_가죽공예_원데이클래",
@@ -801,6 +829,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "museum_달마다_새롭게_10회_과정_한국사_역사체험_탐험대",
+      "title": "달마다 새롭게 10회 과정! 한국사 역사체험 탐험대",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_공기정화식물을_품은_강아지_토피어리_만들기",
@@ -1055,13 +1090,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
-      "title": "허선구 고가에서 나누는 특별한 하루",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_훈스짐_8회_PT",
       "title": "훈스짐 8회 PT",
       "source": "remote",
@@ -1069,57 +1097,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e343e86fafd9423a951ad3374bd916be.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "class_레진아티스트의_작업실에서_배우는_문트레이_만들기_원데이클래스",
-      "title": "레진아티스트의 작업실에서 배우는 '문트레이' 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7ffec9bab17248d4bf2e0555243056ff.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c415d7bac0544d6998a96f955be01ea.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/081086498ed8488b8b141319a61b50af.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5cedafb9946d4fc48715c758201d0b2d.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/32b00f4fce5948cab94a41ac9c8f559a.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/24be6279b50b4c8d9788481271db416e.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b87af8756bf94bc7b64f404fb2b3dbc9.png",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ebcd27c1ba6b4c8b994711b44e5e0d90.png"
-      ],
-      "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "class_우쿨렐레_초급부터_중급_혹은_원데이",
-      "title": "우쿨렐레 초급부터 중급 혹은 원데이",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/af22ce0e505f4f7f82a59fde71dfc39b.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_라라별찌_케이크_마카롱_캔들_클래스_이색_체험",
-      "title": "라라별찌 케이크+마카롱 캔들 클래스 이색 체험",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8dc22ccbf0574411aabc9ae96371a047.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8976baff9c114228a5035892eb876568.jpeg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
-      "id": "class_보울_면기_만들기",
-      "title": "보울/면기 만들기",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/0f08689677504a2dadec9f4852ab1412.PNG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/69a9dfc69b2744c3a8b6bb75102a5877.PNG",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/69c3114a42b24c1da10f20724bbf93fe.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/3fa3e424903f4ba69c9a2dcfb3b1d876.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b5ad61d7427a4cc192ccf299fa80679c.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/901288875cf5488484245fdf1648d866.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/67f6b5a1f6034c648dcb9b80f1607081.jpeg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/05cf849933bd4b299a34e64b57d8cfa1.jpg"
-      ],
-      "failure": "http-403, http-403, http-403"
     }
   ],
   "pendingSamples": []
