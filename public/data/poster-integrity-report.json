@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-14T10:43:00.663Z",
+  "checkedAt": "2026-12-14T13:45:14.274Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8481,
-  "verified": 7804,
-  "unavailable": 677,
+  "total": 8475,
+  "verified": 7808,
+  "unavailable": 667,
   "pending": 0,
   "recoveredFromAlternate": 126,
   "unavailableSamples": [
@@ -416,6 +416,13 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_유행하는_방송댄스를_배워보자",
       "title": "유행하는 방송댄스를 배워보자!",
       "source": "remote",
@@ -426,13 +433,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5712911b8bb64d7cb0f9375a32efe250.png"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_칵테일_초급반",
@@ -739,6 +739,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
+      "title": "광진구 아차산 새해맞이 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_퍼포먼스_미술_수강권_아동_성인_노인_전연령가능",
       "title": "퍼포먼스 미술 수강권(아동,성인,노인 전연령가능)",
       "source": "remote",
@@ -762,13 +769,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/be85934af35d402cb9f7cd0f820bc109.jpeg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
-      "title": "광진구 아차산 새해맞이 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_수입가죽으로_만드는_명함지갑_카드지갑_가죽공예_원데이클래",
@@ -829,13 +829,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
-    },
-    {
-      "id": "museum_달마다_새롭게_10회_과정_한국사_역사체험_탐험대",
-      "title": "달마다 새롭게 10회 과정! 한국사 역사체험 탐험대",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_공기정화식물을_품은_강아지_토피어리_만들기",
@@ -1097,6 +1090,22 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e343e86fafd9423a951ad3374bd916be.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "class_레진아티스트의_작업실에서_배우는_문트레이_만들기_원데이클래스",
+      "title": "레진아티스트의 작업실에서 배우는 '문트레이' 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7ffec9bab17248d4bf2e0555243056ff.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c415d7bac0544d6998a96f955be01ea.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/081086498ed8488b8b141319a61b50af.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5cedafb9946d4fc48715c758201d0b2d.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/32b00f4fce5948cab94a41ac9c8f559a.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/24be6279b50b4c8d9788481271db416e.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b87af8756bf94bc7b64f404fb2b3dbc9.png",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/ebcd27c1ba6b4c8b994711b44e5e0d90.png"
+      ],
+      "failure": "http-403, http-403, http-403"
     }
   ],
   "pendingSamples": []
