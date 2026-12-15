@@ -20,7 +20,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.993Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.235Z"
   },
   {
     "id": "setec_2264",
@@ -43,7 +43,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.994Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.456Z"
   },
   {
     "id": "setec_2309",
@@ -66,7 +66,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.994Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.735Z"
   },
   {
     "id": "setec_2323",
@@ -89,7 +89,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.995Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.780Z"
   },
   {
     "id": "setec_2297",
@@ -112,7 +112,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.995Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.831Z"
   },
   {
     "id": "setec_2296",
@@ -135,7 +135,30 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.995Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.874Z"
+  },
+  {
+    "id": "setec_2335",
+    "title": "제1회 더파크골프쇼",
+    "venue": "세텍 제1전시실",
+    "venueKey": "세텍 제1전시실",
+    "address": "서울 강남구 남부순환로 3104",
+    "lat": 37.4968,
+    "lng": 127.0628,
+    "region": "seoul",
+    "date": "2027.01.22 ~ 2027.01.24",
+    "image": "/images/posters/setec/setec_2335.webp",
+    "poster": "/images/posters/setec/setec_2335.webp",
+    "backupPoster": "/images/posters/setec/setec_2335.webp",
+    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2335",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "02-2222-3811",
+    "website": "https://www.setec.or.kr/",
+    "source": "setec",
+    "dataCollectedAt": "2026-12-15T10:31:12.917Z"
   },
   {
     "id": "setec_2326",
@@ -158,7 +181,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.995Z"
+    "dataCollectedAt": "2026-12-15T10:31:12.986Z"
   },
   {
     "id": "setec_2333",
@@ -181,7 +204,7 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.996Z"
+    "dataCollectedAt": "2026-12-15T10:31:13.089Z"
   },
   {
     "id": "setec_2330",
@@ -204,7 +227,30 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.996Z"
+    "dataCollectedAt": "2026-12-15T10:31:13.132Z"
+  },
+  {
+    "id": "setec_2338",
+    "title": "2027년 제11회 대한민국 곤충경진대회",
+    "venue": "세텍 제3전시실",
+    "venueKey": "세텍 제3전시실",
+    "address": "서울 강남구 남부순환로 3104",
+    "lat": 37.4968,
+    "lng": 127.0628,
+    "region": "seoul",
+    "date": "2027.06.11 ~ 2027.06.13",
+    "image": "/images/posters/setec/setec_2338.webp",
+    "poster": "/images/posters/setec/setec_2338.webp",
+    "backupPoster": "/images/posters/setec/setec_2338.webp",
+    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2338",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "02-2222-3811",
+    "website": "https://www.setec.or.kr/",
+    "source": "setec",
+    "dataCollectedAt": "2026-12-15T10:31:13.175Z"
   },
   {
     "id": "setec_2332",
@@ -227,52 +273,6 @@
     "contact": "02-2222-3811",
     "website": "https://www.setec.or.kr/",
     "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.996Z"
-  },
-  {
-    "id": "setec_2327",
-    "title": "2027 하반기 서울 해외 유학박람회 / 이민박람회",
-    "venue": "세텍 제1전시실, 제2전시실, 제3전시실",
-    "venueKey": "세텍 제1전시실, 제2전시실, 제3전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2027.10.02 ~ 2027.10.03",
-    "image": "/images/posters/setec/setec_2327.webp",
-    "poster": "/images/posters/setec/setec_2327.webp",
-    "backupPoster": "/images/posters/setec/setec_2327.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2327",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.997Z"
-  },
-  {
-    "id": "setec_2329",
-    "title": "서울게임위크 2027",
-    "venue": "세텍 제1전시실, 제2전시실, 제3전시실",
-    "venueKey": "세텍 제1전시실, 제2전시실, 제3전시실",
-    "address": "서울 강남구 남부순환로 3104",
-    "lat": 37.4968,
-    "lng": 127.0628,
-    "region": "seoul",
-    "date": "2027.11.05 ~ 2027.11.07",
-    "image": "/images/posters/setec/setec_2329.webp",
-    "poster": "/images/posters/setec/setec_2329.webp",
-    "backupPoster": "/images/posters/setec/setec_2329.webp",
-    "link": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2329",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "02-2222-3811",
-    "website": "https://www.setec.or.kr/",
-    "source": "setec",
-    "dataCollectedAt": "2026-12-14T13:43:10.997Z"
+    "dataCollectedAt": "2026-12-15T10:31:13.217Z"
   }
 ]

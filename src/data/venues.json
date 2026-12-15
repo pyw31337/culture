@@ -73172,10 +73172,25 @@
   },
   "시흥시청 늠내홀": {
     "name": "시흥시청 늠내홀",
-    "address": "경기도 시흥시 시청로 20",
+    "address": "경기도 시흥시 시청로 20 (장현동)",
     "lat": 37.3799424,
     "lng": 126.8031815,
-    "district": "시흥시"
+    "district": "시흥시",
+    "phone": "031-310-2945",
+    "homepage": "https://www.siheung.go.kr/main.do",
+    "facilityType": "공공(기타)",
+    "seatScale": "364",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [
+      "장애인 주차",
+      "장애인 화장실",
+      "장애인 경사로",
+      "엘리베이터"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(기타) · 휠체어 경사로 설치 · 장애인 엘리베이터 운행"
   },
   "자라섬 (가화로)": {
     "name": "자라섬 (가화로)",
@@ -107556,9 +107571,9 @@
     "theaterCount": "1",
     "openedAt": "2023",
     "amenities": [],
-    "parking": "N",
-    "restrooms": "장애인 화장실, 수유실",
-    "facilities": "민간(대학로)"
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로)"
   },
   "문화공간터틀 검단": {
     "name": "문화공간터틀 검단",
@@ -110439,7 +110454,12 @@
     "address": "정보 없음",
     "district": "",
     "lat": 37.5990163,
-    "lng": 126.8641725
+    "lng": 126.8641725,
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "50",
+    "theaterCount": "1",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 민간(대학로 외)"
   },
   "인천어린이과학관 1층 공연장": {
     "name": "인천어린이과학관 1층 공연장",
@@ -126342,6 +126362,72 @@
   },
   "파라다이스도고": {
     "name": "파라다이스도고",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "KOTE(코트)": {
+    "name": "KOTE(코트)",
+    "address": "서울특별시 종로구 인사동길 7 (인사동)",
+    "lat": 37.5715579,
+    "lng": 126.9868358,
+    "district": "종로구",
+    "phone": "02-2138-8351",
+    "homepage": "https://www.kote.kr/Rent_kote_live",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "오브레멘 [포항]": {
+    "name": "오브레멘 [포항]",
+    "address": "경상북도 포항시 북구 해안로 191-1 (두호동)",
+    "lat": 36.064422,
+    "lng": 129.384227,
+    "district": "",
+    "homepage": "https://www.instagram.com/ohbremen/",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "2",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "서울XR센터": {
+    "name": "서울XR센터",
+    "address": "서울특별시 마포구 매봉산로 37 (상암동)",
+    "lat": 37.576046,
+    "lng": 126.890599,
+    "district": "마포구",
+    "homepage": "https://seoulxrcenter.kr/index.php",
+    "facilityType": "공공(기타)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 공공(기타)"
+  },
+  "산타클로스우체국 대한민국 본점": {
+    "name": "산타클로스우체국 대한민국 본점",
+    "address": "강원특별자치도 화천군 화천읍 산수화로 10 산타클로스 우체국,드림스타트센터",
+    "district": "",
+    "lat": 38.1071258,
+    "lng": 127.7060656
+  },
+  "요트와": {
+    "name": "요트와",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "상상체험 키즈월드": {
+    "name": "상상체험 키즈월드",
     "address": "정보 없음",
     "district": ""
   }
