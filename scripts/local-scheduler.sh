@@ -41,6 +41,19 @@ SCHED_LOG="$LOG_DIR/scheduler-$(date '+%Y%m').log"
 GITHUB_REPO="${CULTUREFLOW_GITHUB_REPO:-pyw31337/culture}"
 ISSUE_LABEL="local-pipeline-failure"
 
+# gh 로그인이 없는 호스트(2026-12-15 옮긴 집 아이맥)에서도 이슈 기록·media-ledger
+# 릴리스 업로드가 되도록, git 자격증명에서 토큰을 그 자리에서 만들어 쓴다.
+# 값은 저장하지도, 출력하지도 않는다.
+if command -v gh >/dev/null 2>&1 && ! gh auth status >/dev/null 2>&1; then
+  cred="$(printf 'protocol=https\nhost=github.com\n\n' | git credential fill 2>/dev/null | sed -n 's/^password=//p')"
+  if [ -n "$cred" ]; then
+    GH_TOKEN="$cred"
+    export GH_TOKEN
+    unset cred
+    echo "[scheduler] gh 로그인이 없어 git 자격증명으로 GH_TOKEN을 임시로 사용합니다"
+  fi
+fi
+
 # Window / budget knobs (minutes since midnight KST).
 WEEKDAY_BLOCK_START="${SCHED_WEEKDAY_BLOCK_START:-480}"   # 08:00
 WEEKDAY_BLOCK_END="${SCHED_WEEKDAY_BLOCK_END:-1080}"      # 18:00
