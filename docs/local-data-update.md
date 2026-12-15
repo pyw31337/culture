@@ -104,6 +104,22 @@ scripts/run-local-data-update.sh
 - Last run status: `logs/data-update/last-run-status.json`
 - Last scraper failures: `logs/data-update/last-scrape-failures.txt`
 
+## Media bundle (posters and thumbnails)
+
+Poster images are not stored in git. The local run packs `public/images/posters` and
+`public/images/thumbs` into `/tmp/culture_media_bundle.tar.gz` and uploads it to the
+`media-ledger` release; `deploy.yml` restores that asset into `public/images` before
+`npm run validate:posters`. When the upload is skipped, the deployed data references
+images the runner never receives and the build fails with `verified-without-local`
+(2026-12-15: three deploys in a row, 3,614–3,647 records).
+
+- The run therefore **stops before pushing** when the bundle cannot be published: no `gh`,
+  no `gh auth` and no git credential, `tar` failure, or upload failure. The site stays on
+  the last good build and the run is reported as failed instead of publishing dead links.
+- On a host without `gh auth login` (the iMac, 2026-12-15) the upload uses `GH_TOKEN`
+  derived from `git credential fill` for that command only; nothing is stored or printed.
+- Manual repair: `cd ~/Developer/CultureFlow && tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs && gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber`, then re-run the failed `Deploy to GitHub Pages` run.
+
 ## Notes
 
 - Leftover generated data from an interrupted run (only `src/data`, `public/data`, posters, thumbs)
