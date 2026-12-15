@@ -245,6 +245,53 @@ wait_for_ci_idle() {
   done
 }
 
+# git 자격증명만 있고 gh 로그인이 없는 호스트에서 릴리스 업로드에 쓸 토큰을
+# 저장하지 않고 그 자리에서 가져온다(값은 출력하지 않는다).
+media_ledger_token() {
+  printf 'protocol=https\nhost=github.com\n\n' | git credential fill 2>/dev/null | sed -n 's/^password=//p'
+}
+
+# 포스터 이미지는 git에 없고 릴리스 자산(media-ledger)으로 배포된다. deploy.yml이
+# 이 번들을 public/images에 풀어 poster-integrity를 검사하므로, 업로드가 빠지면
+# 배포가 verified-without-local로 실패한다(2026-12-15 3연속 실패). 그래서 업로드가
+# 불가능하면 조용히 넘어가지 않고, 데이터를 푸시하지 않은 채 이 실행을 실패로 남긴다.
+publish_media_bundle() {
+  local token
+
+  if ! command -v gh >/dev/null 2>&1; then
+    echo "[local-update] ERROR: gh CLI가 없어 media-ledger 번들을 업로드할 수 없습니다. 이번 데이터는 푸시하지 않습니다."
+    return 1
+  fi
+  if ! gh auth status >/dev/null 2>&1; then
+    token="$(media_ledger_token)"
+    if [ -n "$token" ]; then
+      GH_TOKEN="$token"
+      export GH_TOKEN
+      unset token
+      echo "[local-update] gh 로그인이 없어 git 자격증명으로 media-ledger 업로드를 진행합니다"
+    else
+      echo "[local-update] ERROR: gh가 인증되지 않았고 git 자격증명도 없습니다(gh auth login 필요). 이번 데이터는 푸시하지 않습니다."
+      return 1
+    fi
+  fi
+
+  rm -f /tmp/culture_media_bundle.tar.gz
+  if ! tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs; then
+    echo "[local-update] ERROR: media-ledger 번들 생성에 실패했습니다. 이번 데이터는 푸시하지 않습니다."
+    return 1
+  fi
+  if ! gh release view media-ledger >/dev/null 2>&1; then
+    gh release create media-ledger --title 'CultureFlow Media Bundle (rolling)' --notes 'Cached posters & thumbnails stored outside git objects.' >/dev/null 2>&1 || true
+  fi
+  if ! gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber; then
+    rm -f /tmp/culture_media_bundle.tar.gz
+    echo "[local-update] ERROR: media-ledger 업로드에 실패했습니다. 이번 데이터는 푸시하지 않습니다(gh auth login 또는 git 자격증명 확인)."
+    return 1
+  fi
+  rm -f /tmp/culture_media_bundle.tar.gz
+  echo "[local-update] media-ledger 번들 업로드 완료"
+}
+
 # Every step uses "|| return 1" because this function is also called from
 # inside publish_changes, where "set -e" is not in effect.
 regenerate_and_validate() {
@@ -264,12 +311,7 @@ regenerate_and_validate() {
   npm run generate:thumbs || return 1
   npm run prune:posters || return 1
   npm run validate:posters || return 1
-  if command -v gh >/dev/null 2>&1 && gh auth status >/dev/null 2>&1; then
-    tar -czf /tmp/culture_media_bundle.tar.gz -C public/images posters thumbs && \
-      (gh release view media-ledger >/dev/null 2>&1 || gh release create media-ledger --title 'CultureFlow Media Bundle (rolling)' --notes 'Cached posters & thumbnails stored outside git objects.') && \
-      gh release upload media-ledger /tmp/culture_media_bundle.tar.gz --clobber && \
-      rm -f /tmp/culture_media_bundle.tar.gz || echo "[local-update] warn: media-ledger upload skipped"
-  fi
+  publish_media_bundle || return 1
   npm run validate:content || return 1
   npm run validate:details || return 1
   npm run validate:search || return 1
