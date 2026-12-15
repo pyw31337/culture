@@ -58,7 +58,7 @@
     "source": "mommom-product",
     "description": "63 스카이피크닉에서 제공하는 맘맘 핫딜 상품입니다.",
     "priceDetail": "정상가: 18,500원\n판매가: 18,500원",
-    "feesAndPrograms": "상품 유형: DEFAULT\n잔여 재고: 19,954개",
+    "feesAndPrograms": "상품 유형: DEFAULT\n잔여 재고: 19,950개",
     "bookingNotice": "",
     "reservationInfo": "",
     "sourceUpdatedAt": "2026.05.29",
@@ -72,7 +72,7 @@
     "sellerAddress": "",
     "rawVenue": "63 스카이피크닉",
     "tags": [],
-    "stockInfo": "19,954개",
+    "stockInfo": "19,950개",
     "reviewCount": 0,
     "likeCount": 0
   },
@@ -219,7 +219,7 @@
     "source": "mommom-product",
     "description": "아산 스파비스에서 제공하는 맘맘 핫딜 상품입니다.",
     "priceDetail": "정상가: 50,000원\n상품 할인: -29,000원\n판매가: 21,000원",
-    "feesAndPrograms": "판매/이용 기간: 2024.12.01 ~ 2026.12.31\n상품 유형: DEFAULT\n잔여 재고: 1,450개\n관심: 40명",
+    "feesAndPrograms": "판매/이용 기간: 2024.12.01 ~ 2026.12.31\n상품 유형: DEFAULT\n잔여 재고: 1,446개\n관심: 40명",
     "bookingNotice": "판매/이용 기간: 2024.12.01 ~ 2026.12.31",
     "reservationInfo": "",
     "sourceUpdatedAt": "2024.12.01",
@@ -233,7 +233,7 @@
     "sellerAddress": "",
     "rawVenue": "아산 스파비스",
     "tags": [],
-    "stockInfo": "1,450개",
+    "stockInfo": "1,446개",
     "reviewCount": 0,
     "likeCount": 40,
     "discountAmount": 29000
@@ -478,7 +478,7 @@
     "source": "mommom-product",
     "description": "페인터즈에서 제공하는 맘맘 핫딜 상품입니다.",
     "priceDetail": "정상가: 50,000원\n상품 할인: -25,000원\n판매가: 25,000원",
-    "feesAndPrograms": "상품 유형: DEFAULT\n혜택/라벨: 멤버십\n잔여 재고: 2,455개",
+    "feesAndPrograms": "상품 유형: DEFAULT\n혜택/라벨: 멤버십\n잔여 재고: 2,453개",
     "bookingNotice": "",
     "reservationInfo": "",
     "sourceUpdatedAt": "2026.03.12",
@@ -494,7 +494,7 @@
     "tags": [
       "멤버십"
     ],
-    "stockInfo": "2,455개",
+    "stockInfo": "2,453개",
     "reviewCount": 0,
     "likeCount": 0,
     "discountAmount": 25000

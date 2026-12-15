@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T10:33:06.917Z",
+  "checkedAt": "2026-12-15T13:41:34.784Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8496,
-  "verified": 7798,
+  "total": 8558,
+  "verified": 7860,
   "unavailable": 698,
   "pending": 0,
   "recoveredFromAlternate": 3,
@@ -217,15 +217,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
-      "title": "온천천 빛축제",
+      "id": "movie_극장판_사랑과_전쟁_그녀의_첼로마크",
+      "title": "극장판 사랑과 전쟁: 그녀의 첼로마크",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_극장판_사랑과_전쟁_그녀의_첼로마크",
-      "title": "극장판 사랑과 전쟁: 그녀의 첼로마크",
+      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
+      "title": "온천천 빛축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -322,13 +322,6 @@
       "failure": "http-403, http-403"
     },
     {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_오일_파스텔화와_여유_한잔_드로잉_클래스",
       "title": "오일 파스텔화와 여유 한잔 드로잉 클래스",
       "source": "remote",
@@ -336,13 +329,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/9c9854b201954aea9f5f24fbb9542868.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_은반지_만들기_원데이_클래스",
@@ -359,6 +345,20 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13cce0e9c52a4c5b892403f2fd704251.jpg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_특별_한정_보컬_원데이클래스_체험",
@@ -442,13 +442,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
-      "title": "수성빛예술제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_나만의_감성소품_라탄_동물_트레이_만들기",
       "title": "나만의 감성소품, 라탄 동물 트레이 만들기",
       "source": "remote",
@@ -456,6 +449,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1754a80c931e44148330efa88c58e300.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
+      "title": "수성빛예술제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_공기정화_모스이끼_led액자_만들기",
@@ -524,20 +524,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
-      "title": "청계천의 빛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
-      "title": "서울라이트 광화문",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_개인PT_원데이_클래스",
       "title": "개인PT 원데이 클래스",
       "source": "remote",
@@ -588,6 +574,20 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
+      "title": "청계천의 빛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
+      "title": "서울라이트 광화문",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_최상급_프랑스_향료로_배우는_조향_정규_과정_1개월",
       "title": "최상급 프랑스 향료로 배우는 조향 정규 과정 [1개월]",
       "source": "remote",
@@ -620,13 +620,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/1ec8f321982d4ba49948c041e9ebecf8.jpeg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_순은_99_9_은점토로_나만의_반지_목걸이_만들기",
@@ -707,6 +700,13 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_위빙_행잉_원데이클래스",
       "title": "위빙 행잉 원데이클래스",
       "source": "remote",
@@ -776,13 +776,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_운정호수공원_불꽃축제_경기도_파주시_20261031",
-      "title": "운정호수공원 불꽃축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_화과자_만들기",
       "title": "화과자 만들기",
       "source": "remote",
@@ -807,6 +800,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_운정호수공원_불꽃축제_경기도_파주시_20261031",
+      "title": "운정호수공원 불꽃축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_키즈_원형or캐릭터_마카롱_원데이_클래스",
@@ -885,34 +885,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
-      "title": "전주제야축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
-      "title": "서천 마량진항 해넘이 해돋이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_간절곶_해맞이_울산광역시_울주군_20261231",
-      "title": "간절곶 해맞이",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_나만의_굿즈_만들기_캘리그라피_1개월",
       "title": "나만의 굿즈 만들기 캘리그라피 [1개월]",
       "source": "remote",
@@ -920,13 +892,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a81a8bd46930435e83efb2f70053ad66.jpeg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
-      "title": "광진구 아차산 새해맞이 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_내방의_작은바_칵테일캔들_딸기캔들만들기_원데이_클래스",
@@ -945,6 +910,20 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
+      "title": "전주제야축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_떡케이크_컵설기_앙금플라워_클래스",
       "title": "떡케이크 컵설기 앙금플라워 클래스",
       "source": "remote",
@@ -961,8 +940,22 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
+      "title": "서천 마량진항 해넘이 해돋이 행사",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_마이펫_모루키링_인형_만들기",
       "title": "마이펫 모루키링/ 인형 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_간절곶_해맞이_울산광역시_울주군_20261231",
+      "title": "간절곶 해맞이",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -982,6 +975,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2cb43cebcef84a7fbd5689fb61e2c4c9.jpeg"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
+      "title": "광진구 아차산 새해맞이 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_필라테스_1회_정규_쿠폰",
