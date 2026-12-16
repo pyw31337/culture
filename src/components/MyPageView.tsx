@@ -74,7 +74,7 @@ function Card({
                 <a href={`${BASE}/#p=${encodeURIComponent(id)}`} className="plink" aria-label={`${title} 보기`}>
                     {thumb ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={`${BASE}${thumb}`} alt="" loading="lazy" />
+                        <img src={/^https?:\/\//.test(thumb) ? thumb : `${BASE}${thumb}`} alt="" loading="lazy" />
                     ) : null}
                 </a>
                 <button

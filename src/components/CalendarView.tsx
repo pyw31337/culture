@@ -656,7 +656,7 @@ export default function CalendarView({
                                     key={genre.id}
                                     disabled={isDisabled}
                                     aria-disabled={isDisabled}
-                                    title={genre.offseason ? `${genre.label.replace(' (비시즌)', '')}은 현재 비시즌이라 수집된 경기가 없습니다.` : undefined}
+                                    title={genre.hint}
                                     onClick={() => {
                                         if (isDisabled) return;
                                         setLocalGenre(genre.id);

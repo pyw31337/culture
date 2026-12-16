@@ -182,8 +182,21 @@ function getBaseballBookingProvider(performance: Pick<Performance, 'homeTeam' | 
     };
 }
 
+const SPORTS_LEAGUE_QUERY: Record<string, string> = {
+    soccer: 'K리그',
+    basketball: 'KBL',
+    volleyball: 'V리그',
+    handball: '핸드볼 H리그',
+};
+
 function getSportsBookingProvider(performance: Pick<Performance, 'genre' | 'homeTeam' | 'awayTeam' | 'venue'>) {
     if (performance.genre === 'baseball') return getBaseballBookingProvider(performance);
+    // 리그 전체 검색("KBL 농구 예매")보다 홈팀 기준 검색이 실제 예매 페이지(구단/티켓링크/인터파크)를 더 정확히 보여준다.
+    const homeTeam = compactText(performance.homeTeam);
+    const league = SPORTS_LEAGUE_QUERY[performance.genre || ''];
+    if (homeTeam && league) {
+        return { provider: `${homeTeam} 예매처 검색`, url: naverSearchUrl(`${homeTeam} ${league} 홈경기 예매`) };
+    }
     return SPORTS_BOOKING_BY_GENRE[performance.genre || ''] || null;
 }
 

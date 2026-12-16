@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 수집 계약 검증 (shadow 모드)
 //
-// scripts/collection-contract.json에 등록된 32개 소스(src/lib/source-registry.ts의
+// scripts/collection-contract.json에 등록된 31개 소스(src/lib/source-registry.ts의
 // SOURCE_REGISTRY와 일치해야 함)에 대해 다음만 판정한다.
 //   - 파일 존재/JSON 파싱 가능 여부
 //   - 빈 목록 허용 여부 (allow_empty 차등: 허용 소스만 빈 목록이 정상)

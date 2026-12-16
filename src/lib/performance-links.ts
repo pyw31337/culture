@@ -1,6 +1,7 @@
 import type { Performance } from '@/types';
 import { toMobileUrl } from '@/lib/utils';
 import { getSportsBookingUrl, isSportsPerformance } from '@/lib/sports-ticketing';
+import { normalizeBookingUrl } from '@/lib/booking-url';
 
 const MOMMOM_SOURCES = new Set(['mommom', 'mommom-activity', 'mommom-product', 'museum']);
 
@@ -12,10 +13,8 @@ export function getExternalContentLink(
     performance: Pick<Performance, 'genre' | 'title' | 'link' | 'website' | 'source' | 'date' | 'homeTeam' | 'awayTeam' | 'venue'>,
     options: { mobile?: boolean } = {}
 ): string {
-    let url = performance.link?.trim() || performance.website?.trim() || '';
-    if (url === '#') {
-        url = '';
-    }
+    // 오래된 http 예매 주소는 https로, 서비스가 끝난 도메인은 빈 값으로 정리한다.
+    let url = normalizeBookingUrl(performance.link) || normalizeBookingUrl(performance.website) || '';
 
     if (isSportsPerformance(performance)) {
         // Honor the data-supplied schedule URL first. K-League rows ship a
@@ -33,7 +32,9 @@ export function getExternalContentLink(
     } else if (!url) {
         url = MOMMOM_SOURCES.has(performance.source || '')
             ? `https://mom-mom.net/search?q=${encodeURIComponent(performance.title)}`
-            : buildNaverSearchUrl(`${performance.title} 예매`);
+            : performance.source === 'tourism'
+                ? buildNaverSearchUrl([performance.title, performance.venue].filter(Boolean).join(' '))
+                : buildNaverSearchUrl(`${performance.title} 예매`);
     }
 
     return options.mobile ? toMobileUrl(url) : url;
