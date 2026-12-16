@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-16T21:48:12.458Z",
+  "checkedAt": "2026-12-16T22:05:44.037Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -20,9 +20,9 @@
       "key": "interpark",
       "file": "interpark.json",
       "allowEmpty": false,
-      "count": 696,
+      "count": 1055,
       "baseline": 696,
-      "ratio": 1,
+      "ratio": 1.5158,
       "verdict": "ok",
       "reasons": []
     },
@@ -40,9 +40,9 @@
       "key": "timeticket",
       "file": "timeticket.json",
       "allowEmpty": false,
-      "count": 182,
+      "count": 224,
       "baseline": 182,
-      "ratio": 1,
+      "ratio": 1.2308,
       "verdict": "ok",
       "reasons": []
     },

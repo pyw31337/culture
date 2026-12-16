@@ -5227,15 +5227,6 @@
     "query": "서울 서대문구 서울 서대문구",
     "reason": "name=0.00, address=0.55, distance=227m"
   },
-  "venue_대구중구봉산문화길951층markcollection_1attqxh": {
-    "venueId": "venue_대구중구봉산문화길951층markcollection_1attqxh",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T00:08:23.381Z",
-    "query": "대구 중구 봉산문화길 95 1층 markcollection 대구 중구",
-    "reason": "no candidates returned"
-  },
   "venue_마포아트센터_9tziww": {
     "venueId": "venue_마포아트센터_9tziww",
     "status": "matched",
@@ -5430,15 +5421,6 @@
     "query": "부산 부산 해운대구",
     "reason": "name=0.18, address=0.55, distance=138m"
   },
-  "venue_서울성동구왕십리로10길561층와플목공방_17u56zh": {
-    "venueId": "venue_서울성동구왕십리로10길561층와플목공방_17u56zh",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:03:57.672Z",
-    "query": "서울 성동구 왕십리로10길 5-6 1층 와플목공방 서울 성동구",
-    "reason": "no candidates returned"
-  },
   "venue_한국소리문화의전당_l4826v": {
     "venueId": "venue_한국소리문화의전당_l4826v",
     "status": "matched",
@@ -5476,15 +5458,6 @@
     "checkedAt": "2026-05-14T01:03:57.672Z",
     "query": "국립국악원 서울 서초구",
     "reason": "name=1.00, address=1.00, distance=36m"
-  },
-  "venue_서울강북구삼양로3691층리우공방_1cebl2q": {
-    "venueId": "venue_서울강북구삼양로3691층리우공방_1cebl2q",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:03:57.672Z",
-    "query": "서울 강북구 삼양로 369 1층 리우공방 서울 강북구",
-    "reason": "no candidates returned"
   },
   "venue_서울강서구_82qsyu": {
     "venueId": "venue_서울강서구_82qsyu",
@@ -5674,15 +5647,6 @@
     "query": "금호아트홀 연세 서울 서대문구",
     "reason": "name=1.00, address=0.88, distance=5m"
   },
-  "venue_서울동작구양녕로29길56지하1층_qzn9a3": {
-    "venueId": "venue_서울동작구양녕로29길56지하1층_qzn9a3",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:03:57.672Z",
-    "query": "서울 동작구 양녕로29길 56 지하 1층 서울 동작구",
-    "reason": "no candidates returned"
-  },
   "venue_양천문화회관_1rc9q46": {
     "venueId": "venue_양천문화회관_1rc9q46",
     "status": "matched",
@@ -5835,15 +5799,6 @@
     "query": "복사골문화센터 경기 부천시",
     "reason": "name=1.00, address=1.00, distance=19m"
   },
-  "venue_서울마포구마포대로33오피스텔1804호_1aik4fb": {
-    "venueId": "venue_서울마포구마포대로33오피스텔1804호_1aik4fb",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:03:57.672Z",
-    "query": "서울 마포구 마포대로 33 오피스텔 1804호 서울 마포구",
-    "reason": "no candidates returned"
-  },
   "venue_창덕궁_1gvfc5r": {
     "venueId": "venue_창덕궁_1gvfc5r",
     "status": "matched",
@@ -5993,24 +5948,6 @@
     "checkedAt": "2026-05-14T01:27:12.819Z",
     "query": "서대문자연사박물관 서울 서대문구",
     "reason": "name=1.00, address=1.00, distance=277m"
-  },
-  "venue_서울강서구마곡동80015610호_195d0rv": {
-    "venueId": "venue_서울강서구마곡동80015610호_195d0rv",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:27:12.819Z",
-    "query": "서울 강서구 마곡동 800-15 610호 서울 강서구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구망원동38419201호그린나무공방_gb98jf": {
-    "venueId": "venue_서울마포구망원동38419201호그린나무공방_gb98jf",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:27:12.819Z",
-    "query": "서울 마포구 망원동 384-19 201호 그린나무공방 서울 마포구",
-    "reason": "no candidates returned"
   },
   "venue_서울역사박물관_1o7nfkc": {
     "venueId": "venue_서울역사박물관_1o7nfkc",
@@ -6723,15 +6660,6 @@
     "query": "부천시민회관 경기 부천시",
     "reason": "name=1.00, address=1.00, distance=26m"
   },
-  "venue_서울광진구능동로50상가208호무드킨댄스학원_ckdn9h": {
-    "venueId": "venue_서울광진구능동로50상가208호무드킨댄스학원_ckdn9h",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 광진구 능동로 50 상가 208호 무드킨댄스학원 서울 광진구",
-    "reason": "no candidates returned"
-  },
   "venue_서울동대문구_9d6x6g": {
     "venueId": "venue_서울동대문구_9d6x6g",
     "status": "needs_review",
@@ -6751,15 +6679,6 @@
     "query": "서울 동대문구 서울 동대문구",
     "reason": "name=0.40, address=0.55, distance=337m"
   },
-  "venue_서울마포구연남로413층아트스튜디오이젤_1sagp80": {
-    "venueId": "venue_서울마포구연남로413층아트스튜디오이젤_1sagp80",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 마포구 연남로 41 3층 아트스튜디오이젤 서울 마포구",
-    "reason": "no candidates returned"
-  },
   "venue_서울성북구_19is5lc": {
     "venueId": "venue_서울성북구_19is5lc",
     "status": "needs_review",
@@ -6778,24 +6697,6 @@
     "checkedAt": "2026-05-14T01:29:35.060Z",
     "query": "서울 성북구 서울 성북구",
     "reason": "name=0.36, address=0.55, distance=781m"
-  },
-  "venue_서울양천구목동로11길51층카페화목토제빈꽃_1i8apgl": {
-    "venueId": "venue_서울양천구목동로11길51층카페화목토제빈꽃_1i8apgl",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 양천구 목동로11길 5 1층 카페화목토 제빈꽃 서울 양천구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울용산구신흥로11나길33101호_j6mfst": {
-    "venueId": "venue_서울용산구신흥로11나길33101호_j6mfst",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 용산구 신흥로11나길 33 101호 서울 용산구",
-    "reason": "no candidates returned"
   },
   "venue_서울공예박물관_17mne4o": {
     "venueId": "venue_서울공예박물관_17mne4o",
@@ -8066,25 +7967,6 @@
     "query": "남해유배문학관 경남 남해군",
     "reason": "name=1.00, address=0.88, distance=14m"
   },
-  "venue_다이아몬드릴리_1pgzv7c": {
-    "venueId": "venue_다이아몬드릴리_1pgzv7c",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1323862703",
-    "officialName": "다이아몬드릴리",
-    "roadAddressName": "서울 강남구 선릉로 711",
-    "addressName": "서울 강남구 논현동 111",
-    "lat": 37.5184012378611,
-    "lng": 127.040600091204,
-    "phone": "0507-1340-0146",
-    "url": "http://place.map.kakao.com/1323862703",
-    "categoryName": "가정,생활 > 꽃집,꽃배달",
-    "confidence": 0.958,
-    "matchedAt": "2026-05-14T01:29:35.060Z",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "다이아몬드릴리 서울 강남구",
-    "reason": "name=1.00, address=0.88, distance=1m"
-  },
   "venue_닥터메포츠사우나_헬스_2nrf12": {
     "venueId": "venue_닥터메포츠사우나_헬스_2nrf12",
     "status": "matched",
@@ -8993,43 +8875,6 @@
     "checkedAt": "2026-05-14T01:29:35.060Z",
     "query": "서귀포잠수함 제주 서귀포시",
     "reason": "name=1.00, address=1.00, distance=19m"
-  },
-  "venue_서울서대문구연희동410291층좌측5hstudio_etkg6b": {
-    "venueId": "venue_서울서대문구연희동410291층좌측5hstudio_etkg6b",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 서대문구 연희동 410-29 1층 좌측 5h Studio 서울 서대문구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울서초구서초대로3565층드로잉클럽스튜디오_oizfed": {
-    "venueId": "venue_서울서초구서초대로3565층드로잉클럽스튜디오_oizfed",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 서초구 서초대로 356 5층 드로잉클럽 스튜디오 서울 서초구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울용산구한남동72326비푸머스_2vh882": {
-    "venueId": "venue_서울용산구한남동72326비푸머스_2vh882",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "444099153",
-    "officialName": "비푸머스",
-    "roadAddressName": "서울 용산구 한남대로28가길 11",
-    "addressName": "서울 용산구 한남동 723-26",
-    "lat": 37.53792287352851,
-    "lng": 127.00576370146803,
-    "phone": "02-6083-3553",
-    "url": "http://place.map.kakao.com/444099153",
-    "categoryName": "가정,생활 > 미용 > 화장품 > 향수",
-    "confidence": 0.6333,
-    "matchedAt": "",
-    "checkedAt": "2026-05-14T01:29:35.060Z",
-    "query": "서울 용산구 한남동 723-26 비푸머스 서울 용산구",
-    "reason": "name=0.27, address=1.00, distance=0m"
   },
   "venue_서울생활사박물관_177guth": {
     "venueId": "venue_서울생활사박물관_177guth",
@@ -15396,7 +15241,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-16T21:46:05.691Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15522,7 +15367,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-16T21:46:05.691Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15790,112 +15635,6 @@
     "query": "08호 서울 서초구",
     "reason": "name=0.27, address=0.55, distance=unknown"
   },
-  "venue_부산연제구중앙대로10513층_14damju": {
-    "venueId": "venue_부산연제구중앙대로10513층_14damju",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "연제롯데캐슬데시앙 지하<b>3층</b> 106동 A06기둥 전기차충전소:부산광역시 연제구 월드컵대로 55",
-    "officialName": "연제롯데캐슬데시앙 지하3층 106동 A06기둥 전기차충전소",
-    "roadAddressName": "부산광역시 연제구 월드컵대로 55",
-    "addressName": "부산광역시 연제구 연산동 2341",
-    "lat": 35.1795703,
-    "lng": 129.0832241,
-    "categoryName": "교통,운수서비스>전기차충전소",
-    "confidence": 0.3175,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T00:37:41.422Z",
-    "query": "3층 부산 연제구",
-    "reason": "name=0.25, address=0.55, distance=unknown"
-  },
-  "venue_부산해운대구달맞이길117번다길165젬마하우스_1fx4meh": {
-    "venueId": "venue_부산해운대구달맞이길117번다길165젬마하우스_1fx4meh",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://blog.naver.com/jemmahouse",
-    "officialName": "젬마하우스",
-    "roadAddressName": "부산광역시 해운대구 달맞이길117번다길 139 삼안스튜디오1차 젬마하우스",
-    "addressName": "부산광역시 해운대구 중동 1485-9 삼안스튜디오1차 젬마하우스",
-    "lat": 35.1604261,
-    "lng": 129.1813526,
-    "url": "https://blog.naver.com/jemmahouse",
-    "categoryName": "생활,편의>공방",
-    "confidence": 0.3061,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T00:56:36.403Z",
-    "query": "젬마하우스 부산 해운대구",
-    "reason": "name=0.23, address=0.55, distance=unknown"
-  },
-  "venue_부산수영구광남로1592층베이킹하루_nkgs9d": {
-    "venueId": "venue_부산수영구광남로1592층베이킹하루_nkgs9d",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T00:37:41.422Z",
-    "query": "2층 베이킹하루 부산 수영구",
-    "reason": "no candidates returned"
-  },
-  "venue_경기김포시김포한강8로17388마산동한강신도시동일스위트더파크_1uyg3cs": {
-    "venueId": "venue_경기김포시김포한강8로17388마산동한강신도시동일스위트더파크_1uyg3cs",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1992296706",
-    "officialName": "한강신도시동일스위트더파크뷰1단지아파트",
-    "roadAddressName": "경기 김포시 김포한강8로 173-88",
-    "addressName": "경기 김포시 마산동 638-4",
-    "lat": 37.63723438722476,
-    "lng": 126.634135344639,
-    "url": "http://place.map.kakao.com/1992296706",
-    "categoryName": "부동산 > 주거시설 > 아파트",
-    "confidence": 0.6349,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "마산동, 한강신도시 동일스위트 더파크뷰 1단지 경기 김포시",
-    "reason": "name=0.65, address=0.88, distance=unknown"
-  },
-  "venue_경기안양시만안구박달로542번길46b1층_4ruwhq": {
-    "venueId": "venue_경기안양시만안구박달로542번길46b1층_4ruwhq",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "경기 안양시 만안구 박달로542번길 46 B1층 경기 안양시",
-    "reason": "no candidates returned"
-  },
-  "venue_대구남구대명동200794층아르떼스튜디오_ifta0l": {
-    "venueId": "venue_대구남구대명동200794층아르떼스튜디오_ifta0l",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "대구 남구 대명동 2007-9 4층 아르떼스튜디오 대구 남구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산동래구충렬대로237번길135메종드아나캔들_천연작업실_1dz8hxs": {
-    "venueId": "venue_부산동래구충렬대로237번길135메종드아나캔들_천연작업실_1dz8hxs",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "메종드아나 캔들&천연작업실 부산 동래구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산연제구과정로191번가길8카페스토리쿡_zo3xhm": {
-    "venueId": "venue_부산연제구과정로191번가길8카페스토리쿡_zo3xhm",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>카페스토리쿡</b>:부산광역시 동래구 명륜로98번길 121 가운데상가",
-    "officialName": "카페스토리쿡",
-    "roadAddressName": "부산광역시 동래구 명륜로98번길 121 가운데상가",
-    "addressName": "부산광역시 동래구 칠산동 310-2 가운데상가",
-    "lat": 35.2013741,
-    "lng": 129.0898987,
-    "categoryName": "카페,디저트>베이커리",
-    "confidence": 0.1579,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "카페 스토리쿡 부산 연제구",
-    "reason": "name=0.32, address=0.00, distance=unknown"
-  },
   "venue_수료심화_15woamp": {
     "venueId": "venue_수료심화_15woamp",
     "status": "not_found",
@@ -15905,15 +15644,6 @@
     "query": "수료 심화 서울 남부기술교육원",
     "reason": "no candidates returned"
   },
-  "venue_인천서구청라동1611202호_1akktgt": {
-    "venueId": "venue_인천서구청라동1611202호_1akktgt",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "인천 서구 청라동 161-1 202호 인천 서구",
-    "reason": "no candidates returned"
-  },
   "venue_장골목1층_1ipx84k": {
     "venueId": "venue_장골목1층_1ipx84k",
     "status": "not_found",
@@ -15921,15 +15651,6 @@
     "matchedAt": "",
     "checkedAt": "2026-05-26T09:36:26.079Z",
     "query": "장골목 1층 서울 마포구",
-    "reason": "no candidates returned"
-  },
-  "venue_전북군산시궁포안2길27지플레이스dm5층_1i0wc83": {
-    "venueId": "venue_전북군산시궁포안2길27지플레이스dm5층_1i0wc83",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "지플레이스DM 5층 전북 군산시",
     "reason": "no candidates returned"
   },
   "venue_층목마름공방_92kxeo": {
@@ -15960,25 +15681,6 @@
     "query": "K2 수상레저 경기 가평군",
     "reason": "name=1.00, address=0.55, distance=unknown"
   },
-  "venue_tolab_1n7xj19": {
-    "venueId": "venue_tolab_1n7xj19",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "935585364",
-    "officialName": "이또컬러랩",
-    "roadAddressName": "강원특별자치도 강릉시 중앙시장2길 2",
-    "addressName": "강원특별자치도 강릉시 성남동 113-1",
-    "lat": 37.751600586239284,
-    "lng": 128.89534534525586,
-    "phone": "010-2606-2363",
-    "url": "http://place.map.kakao.com/935585364",
-    "categoryName": "서비스,산업 > 전문대행",
-    "confidence": 0.1925,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "To Lab.) 강원 강릉시",
-    "reason": "name=0.00, address=0.55, distance=unknown"
-  },
   "venue_t센터센트러스_1pugpjk": {
     "venueId": "venue_t센터센트러스_1pugpjk",
     "status": "not_found",
@@ -15986,70 +15688,6 @@
     "matchedAt": "",
     "checkedAt": "2026-05-26T09:36:26.079Z",
     "query": "t센터 센트러스 인천 연수구",
-    "reason": "no candidates returned"
-  },
-  "venue_강원강릉시용강동6641층비밀상점_16gm56b": {
-    "venueId": "venue_강원강릉시용강동6641층비밀상점_16gm56b",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "강원 강릉시 용강동 66-4 1층 비밀상점 강원 강릉시",
-    "reason": "no candidates returned"
-  },
-  "venue_강원특별자치도강릉시명주로28선물공작소_7nceyj": {
-    "venueId": "venue_강원특별자치도강릉시명주로28선물공작소_7nceyj",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "강원특별자치도 강릉시 명주로 28 선물공작소 강원 강릉시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기시흥시안현동4926보이즈인더후드_d6pnzu": {
-    "venueId": "venue_경기시흥시안현동4926보이즈인더후드_d6pnzu",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "경기 시흥시 안현동 492-6 보이즈인더후드 경기 시흥시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기하남시미사대로520덕풍동_c동3층349호_덕풍동현대지식_domrcy": {
-    "venueId": "venue_경기하남시미사대로520덕풍동_c동3층349호_덕풍동현대지식_domrcy",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1166510140",
-    "officialName": "솔이아틀리에",
-    "roadAddressName": "경기 하남시 미사대로 520",
-    "addressName": "경기 하남시 덕풍동 831-1",
-    "lat": 37.5588660842528,
-    "lng": 127.20458026537,
-    "phone": "010-5812-7003",
-    "url": "http://place.map.kakao.com/1166510140",
-    "categoryName": "문화,예술 > 미술,공예",
-    "confidence": 0.308,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "C동 3층 349호 경기 하남시",
-    "reason": "name=0.00, address=0.88, distance=unknown"
-  },
-  "venue_경남양산시대평들2길14쌀과밀방앗간_1d30g3r": {
-    "venueId": "venue_경남양산시대평들2길14쌀과밀방앗간_1d30g3r",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "쌀과밀 방앗간 경남 양산시",
-    "reason": "no candidates returned"
-  },
-  "venue_경남양산시물금읍증산역로1774층11호로렌향수공방_13103ge": {
-    "venueId": "venue_경남양산시물금읍증산역로1774층11호로렌향수공방_13103ge",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "경남 양산시 물금읍 증산역로 177 4층 11호 로렌 향수공방 경남 양산시",
     "reason": "no candidates returned"
   },
   "venue_경복궁덕수궁_1tvbyk": {
@@ -16069,15 +15707,6 @@
     "query": "경복궁, 덕수궁 서울 종로구",
     "reason": "name=0.38, address=0.55, distance=unknown"
   },
-  "venue_광주서구풍암순환로183101동2005호_ybswc4": {
-    "venueId": "venue_광주서구풍암순환로183101동2005호_ybswc4",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "101동2005호 광주 서구",
-    "reason": "no candidates returned"
-  },
   "venue_국립중앙박물관외5곳_175iv6w": {
     "venueId": "venue_국립중앙박물관외5곳_175iv6w",
     "status": "not_found",
@@ -16095,23 +15724,6 @@
     "checkedAt": "2026-05-26T09:36:26.079Z",
     "query": "근처 가치그림공방입니다. 광주 서구청",
     "reason": "no candidates returned"
-  },
-  "venue_대구북구산격동141242층_9fekmw": {
-    "venueId": "venue_대구북구산격동141242층_9fekmw",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "산격2차 청구맨션 전체동의 지하주차장 1,<b>2층</b> 대피소:대구광역시 북구 대구체육관로4길 2",
-    "officialName": "산격2차 청구맨션 전체동의 지하주차장 1,2층 대피소",
-    "roadAddressName": "대구광역시 북구 대구체육관로4길 2",
-    "addressName": "대구광역시 북구 산격동 1404-19",
-    "lat": 35.8910924,
-    "lng": 128.6024109,
-    "categoryName": "민방위대피시설",
-    "confidence": 0.3664,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "대구 북구 산격동 1412-4 2층 대구 북구",
-    "reason": "name=0.35, address=0.55, distance=unknown"
   },
   "venue_랜드해가든1층127호_y3eip4": {
     "venueId": "venue_랜드해가든1층127호_y3eip4",
@@ -16166,188 +15778,6 @@
     "checkedAt": "2026-05-26T09:36:26.079Z",
     "query": "베타레저 서울 광진구",
     "reason": "name=1.00, address=0.88, distance=unknown"
-  },
-  "venue_부산기장군일광읍삼성리7797아이프라자2차202호_spdff4": {
-    "venueId": "venue_부산기장군일광읍삼성리7797아이프라자2차202호_spdff4",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "부산 기장군 일광읍 삼성리 779-7 아이프라자2차202호 부산 기장군",
-    "reason": "no candidates returned"
-  },
-  "venue_부산남구대연동5041층뮤게_1q76k8d": {
-    "venueId": "venue_부산남구대연동5041층뮤게_1q76k8d",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "부산 남구 대연동 504 1층 뮤게 부산 남구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산남구못골로41번길3511마이페이보릿센트향수공방_1gapxs2": {
-    "venueId": "venue_부산남구못골로41번길3511마이페이보릿센트향수공방_1gapxs2",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1522950428",
-    "officialName": "마이페이보릿센트 향수공방",
-    "roadAddressName": "부산 수영구 광안해변로 122",
-    "addressName": "부산 수영구 남천동 148-5",
-    "lat": 35.14579283154695,
-    "lng": 129.11496507045237,
-    "phone": "0507-1390-1054",
-    "url": "http://place.map.kakao.com/1522950428",
-    "categoryName": "가정,생활 > 미용 > 화장품 > 향수",
-    "confidence": 0.24,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "마이페이보릿센트 향수공방 부산 남구",
-    "reason": "name=0.48, address=0.00, distance=unknown"
-  },
-  "venue_부산동래구명륜로98번길121카페스토리쿡_f0pqsv": {
-    "venueId": "venue_부산동래구명륜로98번길121카페스토리쿡_f0pqsv",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>카페스토리쿡</b>:부산광역시 동래구 명륜로98번길 121 가운데상가",
-    "officialName": "카페스토리쿡",
-    "roadAddressName": "부산광역시 동래구 명륜로98번길 121 가운데상가",
-    "addressName": "부산광역시 동래구 칠산동 310-2 가운데상가",
-    "lat": 35.2013741,
-    "lng": 129.0898987,
-    "categoryName": "카페,디저트>베이커리",
-    "confidence": 0.3504,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "카페 스토리쿡 부산 동래구",
-    "reason": "name=0.32, address=0.55, distance=unknown"
-  },
-  "venue_부산북구만덕2로211하동돌솥밥건물2층하늘미술공방_fn6z0l": {
-    "venueId": "venue_부산북구만덕2로211하동돌솥밥건물2층하늘미술공방_fn6z0l",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "하동돌솥밥 건물 2층 하늘미술공방 부산 북구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산북구산성로48번길7화명동돈호빌딩_3층화명핫바디댄스학원__1eycks7": {
-    "venueId": "venue_부산북구산성로48번길7화명동돈호빌딩_3층화명핫바디댄스학원__1eycks7",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "화명동, 돈호빌딩) 3층 화명핫바디댄스학원 부산 북구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산수영구연수로357번길8메이시스_i46ch4": {
-    "venueId": "venue_부산수영구연수로357번길8메이시스_i46ch4",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "250380374",
-    "officialName": "메이시스",
-    "roadAddressName": "부산 수영구 남천동로22번길 27",
-    "addressName": "부산 수영구 남천동 21-6",
-    "lat": 35.141156665096744,
-    "lng": 129.11004103606297,
-    "phone": "0503-7153-9475",
-    "url": "http://place.map.kakao.com/250380374",
-    "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
-    "confidence": 0.3175,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "메이시스 부산 수영구",
-    "reason": "name=0.25, address=0.55, distance=unknown"
-  },
-  "venue_부산연제구연산동360133층_78wuww": {
-    "venueId": "venue_부산연제구연산동360133층_78wuww",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "연제롯데캐슬데시앙 지하<b>3층</b> 106동 A06기둥 전기차충전소:부산광역시 연제구 월드컵대로 55",
-    "officialName": "연제롯데캐슬데시앙 지하3층 106동 A06기둥 전기차충전소",
-    "roadAddressName": "부산광역시 연제구 월드컵대로 55",
-    "addressName": "부산광역시 연제구 연산동 2341",
-    "lat": 35.1795703,
-    "lng": 129.0832241,
-    "categoryName": "교통,운수서비스>전기차충전소",
-    "confidence": 0.3525,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "부산 연제구 연산동 360-13 3층 부산 연제구",
-    "reason": "name=0.32, address=0.55, distance=unknown"
-  },
-  "venue_부산해운대구달맞이길117번가길30도자공방가원_izqmfs": {
-    "venueId": "venue_부산해운대구달맞이길117번가길30도자공방가원_izqmfs",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1207481673",
-    "officialName": "도자공방 가원",
-    "roadAddressName": "부산 해운대구 달맞이길117번가길 30",
-    "addressName": "부산 해운대구 중동 1507-5",
-    "lat": 35.1592697402463,
-    "lng": 129.17634263406,
-    "phone": "010-2573-5015",
-    "url": "http://place.map.kakao.com/1207481673",
-    "categoryName": "문화,예술 > 미술,공예",
-    "confidence": 0.4444,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "도자공방가원 부산 해운대구",
-    "reason": "name=0.27, address=0.88, distance=unknown"
-  },
-  "venue_부산해운대구달맞이길117번다길139304호젬마하우스_5cqzie": {
-    "venueId": "venue_부산해운대구달맞이길117번다길139304호젬마하우스_5cqzie",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "304호 젬마하우스 부산 해운대구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산해운대구마린시티3로46지하상가1106호_1pi1q1i": {
-    "venueId": "venue_부산해운대구마린시티3로46지하상가1106호_1pi1q1i",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "지하상가 110-6호 부산 해운대구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산해운대구센텀서로30방송국1층디블름플라워_17tf6b9": {
-    "venueId": "venue_부산해운대구센텀서로30방송국1층디블름플라워_17tf6b9",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "방송국1층 디블름 플라워 부산 해운대구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산해운대구좌동순환로503중동웰비치_ggaup1": {
-    "venueId": "venue_부산해운대구좌동순환로503중동웰비치_ggaup1",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "8542719",
-    "officialName": "웰비치부동산",
-    "roadAddressName": "부산 해운대구 좌동순환로 503",
-    "addressName": "부산 해운대구 중동 1768-4",
-    "lat": 35.165399267849,
-    "lng": 129.168407347751,
-    "phone": "051-704-7900",
-    "url": "http://place.map.kakao.com/8542719",
-    "categoryName": "부동산 > 부동산서비스 > 부동산중개업",
-    "confidence": 0.4747,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "중동, 웰비치 부산 해운대구",
-    "reason": "name=0.33, address=0.88, distance=unknown"
-  },
-  "venue_부산해운대구해운대로469번길190센텀현대아파트상가103호니_4nfnbv": {
-    "venueId": "venue_부산해운대구해운대로469번길190센텀현대아파트상가103호니_4nfnbv",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "센텀현대아파트상가 103호 니니제과 부산 해운대구",
-    "reason": "no candidates returned"
   },
   "venue_부산광역시남구대연5동290112층쥬아트미술학원_16jkndz": {
     "venueId": "venue_부산광역시남구대연5동290112층쥬아트미술학원_16jkndz",
@@ -16450,61 +15880,6 @@
     "query": "양평 패러글라이딩 경기 양평군",
     "reason": "name=0.80, address=1.00, distance=unknown"
   },
-  "venue_울산동구문재2길32늘푸른빌라상가1층_80dxy9": {
-    "venueId": "venue_울산동구문재2길32늘푸른빌라상가1층_80dxy9",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "392797443",
-    "officialName": "빵아빵아 꽃바위점",
-    "roadAddressName": "울산 동구 문재2길 32",
-    "addressName": "울산 동구 방어동 1135-4",
-    "lat": 35.4847295166966,
-    "lng": 129.416329873981,
-    "url": "http://place.map.kakao.com/392797443",
-    "categoryName": "음식점 > 간식 > 제과,베이커리 > 빵아빵아",
-    "confidence": 0.308,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "늘푸른빌라상가 1층 울산 동구",
-    "reason": "name=0.00, address=0.88, distance=unknown"
-  },
-  "venue_울산울주군서생면진하해변길40서프홀릭울산_1mhvcue": {
-    "venueId": "venue_울산울주군서생면진하해변길40서프홀릭울산_1mhvcue",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "242551534",
-    "officialName": "서프홀릭 울산점",
-    "roadAddressName": "울산 울주군 서생면 진하해변길 40",
-    "addressName": "울산 울주군 서생면 진하리 75-18",
-    "lat": 35.3866574325564,
-    "lng": 129.346775493468,
-    "phone": "052-237-8584",
-    "url": "http://place.map.kakao.com/242551534",
-    "categoryName": "스포츠,레저 > 수영,수상 > 수상스포츠",
-    "confidence": 0.4747,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "울산 울주군 서생면 진하해변길 40 서프홀릭 울산 울산 울주군",
-    "reason": "name=0.33, address=0.88, distance=unknown"
-  },
-  "venue_인천동구화평동40111층잼잼청_17x0z0m": {
-    "venueId": "venue_인천동구화평동40111층잼잼청_17x0z0m",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "인천 동구 화평동 401-1 1층 잼잼청 인천 동구",
-    "reason": "no candidates returned"
-  },
-  "venue_인천미추홀구경인로372지하1층1064호바닥에초록색스티커따라_1y5boax": {
-    "venueId": "venue_인천미추홀구경인로372지하1층1064호바닥에초록색스티커따라_1y5boax",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "지하1층 1064호 바닥에 초록색 스티커 따라 문 밖으로 나오시면 됩니다. 인천 미추홀구",
-    "reason": "no candidates returned"
-  },
   "venue_인천광역시서구청라동143한신더휴커낼웨이상가b동1층105_nys3ph": {
     "venueId": "venue_인천광역시서구청라동143한신더휴커낼웨이상가b동1층105_nys3ph",
     "status": "not_found",
@@ -16521,15 +15896,6 @@
     "matchedAt": "",
     "checkedAt": "2026-05-26T09:36:26.079Z",
     "query": "인천광역시 서구 청라동 157-21 한신더휴커낼웨이 상가 B동 1층 105호 인천 서구",
-    "reason": "no candidates returned"
-  },
-  "venue_전북전주시완산구홍산북로8420k2빌딩4층르메디필라테스_17wresf": {
-    "venueId": "venue_전북전주시완산구홍산북로8420k2빌딩4층르메디필라테스_17wresf",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "전북 전주시 완산구 홍산북로 84-20 k2빌딩 4층, 르메디필라테스 전북 전주시",
     "reason": "no candidates returned"
   },
   "venue_층a55호지하1층160호_c72uy6": {
@@ -16875,15 +16241,6 @@
     "query": "방탈출카페 탈출브라더스 서울 영등포구",
     "reason": "name=1.00, address=0.88, distance=1490m"
   },
-  "venue_서울강남구선릉로89길7502namstarvocalstudi_l6vljs": {
-    "venueId": "venue_서울강남구선릉로89길7502namstarvocalstudi_l6vljs",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-05-26T09:36:26.079Z",
-    "query": "502, namstar vocal studio 서울 강남구",
-    "reason": "no candidates returned"
-  },
   "venue_서울마포구동교동홍대입구역_8etiby": {
     "venueId": "venue_서울마포구동교동홍대입구역_8etiby",
     "status": "needs_review",
@@ -17020,72 +16377,6 @@
     "query": "허선구고가 경남 진주시",
     "reason": "name=1.00, address=0.88, distance=unknown"
   },
-  "venue_부산부산진구서전로68번길104이담_h4w242": {
-    "venueId": "venue_부산부산진구서전로68번길104이담_h4w242",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "404807820",
-    "officialName": "이담",
-    "roadAddressName": "부산 부산진구 서전로68번길 104",
-    "addressName": "부산 부산진구 전포동 347-8",
-    "lat": 35.153175849550024,
-    "lng": 129.0671632257111,
-    "phone": "010-4819-3242",
-    "url": "http://place.map.kakao.com/404807820",
-    "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
-    "confidence": 0.0714,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "이담 부산진구 서전로68번길",
-    "reason": "name=0.14, address=0.00, distance=unknown"
-  },
-  "venue_부산부산진구서전로68번길104전포동_이담_전포역6번출구부근_1uolo3i": {
-    "venueId": "venue_부산부산진구서전로68번길104전포동_이담_전포역6번출구부근_1uolo3i",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "404807820",
-    "officialName": "이담",
-    "roadAddressName": "부산 부산진구 서전로68번길 104",
-    "addressName": "부산 부산진구 전포동 347-8",
-    "lat": 35.153175849550024,
-    "lng": 129.0671632257111,
-    "phone": "010-4819-3242",
-    "url": "http://place.map.kakao.com/404807820",
-    "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
-    "confidence": 0.0357,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "이담 부산진구 서전로68번길",
-    "reason": "name=0.07, address=0.00, distance=unknown"
-  },
-  "venue_부산부산진구서전로68번길104전포동_백설공주이야기2층_전포_9i9t6h": {
-    "venueId": "venue_부산부산진구서전로68번길104전포동_백설공주이야기2층_전포_9i9t6h",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "백설공주이야기 2층 부산진구 서전로68번길",
-    "reason": "no candidates returned"
-  },
-  "venue_부산사상구백양대로494번길30최상희피아노스튜디오_176il3j": {
-    "venueId": "venue_부산사상구백양대로494번길30최상희피아노스튜디오_176il3j",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1870851241",
-    "officialName": "최상희 피아노스튜디오학원",
-    "roadAddressName": "부산 사상구 백양대로494번길 30",
-    "addressName": "부산 사상구 주례동 955-2",
-    "lat": 35.1548979727267,
-    "lng": 128.998658169111,
-    "phone": "051-313-3211",
-    "url": "http://place.map.kakao.com/1870851241",
-    "categoryName": "교육,학문 > 학원 > 음악학원 > 피아노학원",
-    "confidence": 0.5163,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "최상희피아노스튜디오 부산 사상구",
-    "reason": "name=0.42, address=0.88, distance=unknown"
-  },
   "venue_테마파크툰_prv7w4": {
     "venueId": "venue_테마파크툰_prv7w4",
     "status": "matched",
@@ -17159,33 +16450,6 @@
     "query": "가202호 광주 서구",
     "reason": "no candidates returned"
   },
-  "venue_경북포항시남구오천읍남원로28포항스파이더클럽_1cvcz04": {
-    "venueId": "venue_경북포항시남구오천읍남원로28포항스파이더클럽_1cvcz04",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "경북 포항시 남구 오천읍 남원로 28 포항스파이더클럽 경북 포항시",
-    "reason": "no candidates returned"
-  },
-  "venue_경북포항시북구흥해읍용한길244번길5212서프홀릭포항_f7egav": {
-    "venueId": "venue_경북포항시북구흥해읍용한길244번길5212서프홀릭포항_f7egav",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "경북 포항시 북구 흥해읍 용한길244번길 52-12 서프홀릭 포항 경북 포항시",
-    "reason": "no candidates returned"
-  },
-  "venue_광주북구양일1로31110동1001호_juy096": {
-    "venueId": "venue_광주북구양일1로31110동1001호_juy096",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "110동1001호 광주 북구",
-    "reason": "no candidates returned"
-  },
   "venue_광주광역시남구임암동674월광주조_1bsnyr8": {
     "venueId": "venue_광주광역시남구임암동674월광주조_1bsnyr8",
     "status": "needs_review",
@@ -17230,24 +16494,6 @@
     "matchedAt": "",
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "그중에서도 지금까지 그려온 다양한 '자화상'을 보며, 과거의 '나'를 떠올려 봅니다. 그중에서도 지금까지",
-    "reason": "no candidates returned"
-  },
-  "venue_대구달성군구지면국가산단대로70길17103동102호_n6ol19": {
-    "venueId": "venue_대구달성군구지면국가산단대로70길17103동102호_n6ol19",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "대구 달성군 구지면 국가산단대로70길 17 103동 102호 대구 달성군",
-    "reason": "no candidates returned"
-  },
-  "venue_대전서구복수동280목화2차상가1층플로리포레_t9ofqx": {
-    "venueId": "venue_대전서구복수동280목화2차상가1층플로리포레_t9ofqx",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "대전 서구 복수동 280 목화2차 상가 1층 플로리포레 대전 서구",
     "reason": "no candidates returned"
   },
   "venue_더시에나프리모까보스코레스토랑_17kz13u": {
@@ -17321,87 +16567,6 @@
     "matchedAt": "",
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "민화지도사 1급 자격을 보유하고 있으며, 다수의 전시와 공모전 수상 경력을 바탕으로 누구나 쉽고 즐겁게 전통 그림을 경험할 수 있는 클래스를 진행하고 있습니다. 민화지도사 1급",
-    "reason": "no candidates returned"
-  },
-  "venue_부산남구수영로283101동_bxv55t": {
-    "venueId": "venue_부산남구수영로283101동_bxv55t",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "26666872",
-    "officialName": "LG메트로시티1차아파트 101동",
-    "roadAddressName": "부산 남구 분포로 111",
-    "addressName": "부산 남구 용호동 176-30",
-    "lat": 35.1256023915299,
-    "lng": 129.11207683439173,
-    "url": "http://place.map.kakao.com/26666872",
-    "categoryName": "부동산 > 주거시설 > 아파트 > 아파트 동",
-    "confidence": 0.2925,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "101동 부산 남구",
-    "reason": "name=0.20, address=0.55, distance=unknown"
-  },
-  "venue_부산동래구충렬대로91골목입구4층나봄컬러_9qvqzs": {
-    "venueId": "venue_부산동래구충렬대로91골목입구4층나봄컬러_9qvqzs",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "골목입구 4층, 나봄컬러 부산 동래구",
-    "reason": "no candidates returned"
-  },
-  "venue_부산부산진구동평로353카페스토리쿡_l77ns9": {
-    "venueId": "venue_부산부산진구동평로353카페스토리쿡_l77ns9",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "카페 스토리쿡 부산진구 동평로",
-    "reason": "no candidates returned"
-  },
-  "venue_부산부산진구신천대로108지하1층_wgp2zn": {
-    "venueId": "venue_부산부산진구신천대로108지하1층_wgp2zn",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "200100040",
-    "officialName": "제이굿즈 부산서면점",
-    "roadAddressName": "부산 부산진구 신천대로50번길 65",
-    "addressName": "부산 부산진구 부전동 196-2",
-    "lat": 35.1536849057594,
-    "lng": 129.059764207893,
-    "url": "http://place.map.kakao.com/200100040",
-    "categoryName": "가정,생활 > 유아 > 장난감,완구",
-    "confidence": 0.0476,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "지하1층 부산진구 신천대로",
-    "reason": "name=0.10, address=0.00, distance=unknown"
-  },
-  "venue_부산부산진구양지로54스포츠센터풀장_1hn9q3n": {
-    "venueId": "venue_부산부산진구양지로54스포츠센터풀장_1hn9q3n",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "스포츠센터 풀장 부산진구 양지로",
-    "reason": "no candidates returned"
-  },
-  "venue_부산부산진구전포대로205큰도로쪽1층핸드메이드미뉴_1mp28oz": {
-    "venueId": "venue_부산부산진구전포대로205큰도로쪽1층핸드메이드미뉴_1mp28oz",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "큰도로쪽 1층 핸드메이드, 미뉴 부산진구 전포대로",
-    "reason": "no candidates returned"
-  },
-  "venue_부산부산진구전포동68825대로변1층노랑문_rhadyp": {
-    "venueId": "venue_부산부산진구전포동68825대로변1층노랑문_rhadyp",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "부산 부산진구 전포동 688-25 대로변 1층 노랑문 부산진구 전포동",
     "reason": "no candidates returned"
   },
   "venue_부산광역시기장군일광면삼성리795_ugiynv": {
@@ -17594,24 +16759,6 @@
     "query": "완성도 있는 커피강의를 설계하여 완성도 있는",
     "reason": "no candidates returned"
   },
-  "venue_울산남구옥동2651톡톡스트리트1층102호_pukjnx": {
-    "venueId": "venue_울산남구옥동2651톡톡스트리트1층102호_pukjnx",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "울산 남구 옥동 265-1 톡톡스트리트 1층 102호 울산 남구",
-    "reason": "no candidates returned"
-  },
-  "venue_울산동구문재3길31한라한아름상가_81y3tt": {
-    "venueId": "venue_울산동구문재3길31한라한아름상가_81y3tt",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "한라한아름상가 울산 동구",
-    "reason": "no candidates returned"
-  },
   "venue_인도에서온전문가들이한자리에서선보이는_1kt32vn": {
     "venueId": "venue_인도에서온전문가들이한자리에서선보이는_1kt32vn",
     "status": "not_found",
@@ -17685,24 +16832,6 @@
     "query": "전남광주통합특별시 광주미술관 gwangju 전남광주통합특별시",
     "reason": "name=1.00, address=0.00, distance=unknown"
   },
-  "venue_전북무주군설천면만선로185나인먼스스키_스쿨_bvn6ji": {
-    "venueId": "venue_전북무주군설천면만선로185나인먼스스키_스쿨_bvn6ji",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "전북 무주군 설천면 만선로 185 나인먼스 스키&스쿨 전북 무주군",
-    "reason": "no candidates returned"
-  },
-  "venue_전북전주시완산구홍산북로84204층르메디필라테스_1llxzv7": {
-    "venueId": "venue_전북전주시완산구홍산북로84204층르메디필라테스_1llxzv7",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "전북 전주시 완산구 홍산북로 84-20 4층 르메디필라테스 전북 전주시",
-    "reason": "no candidates returned"
-  },
   "venue_집_스튜디오_qnuhu1": {
     "venueId": "venue_집_스튜디오_qnuhu1",
     "status": "needs_review",
@@ -17720,15 +16849,6 @@
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "집! 스튜디오 부산 전포동",
     "reason": "name=0.83, address=0.00, distance=unknown"
-  },
-  "venue_충남아산시남부로3426명호빌딩2층_33ui68": {
-    "venueId": "venue_충남아산시남부로3426명호빌딩2층_33ui68",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "명호빌딩 2층 충남 아산시",
-    "reason": "no candidates returned"
   },
   "venue_충청북도충주시염밭로_l3webl": {
     "venueId": "venue_충청북도충주시염밭로_l3webl",
@@ -17764,24 +16884,6 @@
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "층 화실 긞 부산 금정구",
     "reason": "no candidates returned"
-  },
-  "venue_평산동양산삼성명가타운_t27rfj": {
-    "venueId": "venue_평산동양산삼성명가타운_t27rfj",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "11361268",
-    "officialName": "양산삼성명가타운아파트",
-    "roadAddressName": "경남 양산시 평산중앙로 81",
-    "addressName": "경남 양산시 평산동 41",
-    "lat": 35.3867616586615,
-    "lng": 129.151329156369,
-    "url": "http://place.map.kakao.com/11361268",
-    "categoryName": "부동산 > 주거시설 > 아파트",
-    "confidence": 0.6157,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "평산동, 양산삼성명가타운 경남 양산시",
-    "reason": "name=0.62, address=0.88, distance=unknown"
   },
   "venue_한아트랩데자뷰취미미술화실입니다_1r5c2ck": {
     "venueId": "venue_한아트랩데자뷰취미미술화실입니다_1r5c2ck",
@@ -17864,23 +16966,6 @@
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "어댑터씨어터 어댑터씨어터 1관",
     "reason": "name=0.75, address=0.00, distance=0m"
-  },
-  "venue_솜씨당클래스_17ivp82": {
-    "venueId": "venue_솜씨당클래스_17ivp82",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "<b>솜씨당클래스</b>콕:경기도 고양시 덕양구 고양대로 1955 (동산동, 스타필드 고양)",
-    "officialName": "솜씨당클래스콕",
-    "roadAddressName": "경기도 고양시 덕양구 고양대로 1955 (동산동, 스타필드 고양)",
-    "addressName": "경기도 고양시 덕양구 동산동 370 스타필드 고양",
-    "lat": 37.6469771,
-    "lng": 126.894778,
-    "categoryName": "생활,편의>공방",
-    "confidence": 0.8866,
-    "matchedAt": "2026-11-16T11:16:50.796Z",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "솜씨당 클래스 경기 고양시",
-    "reason": "name=0.86, address=0.88, distance=0m"
   },
   "venue_예술의전당_1vdyqbl": {
     "venueId": "venue_예술의전당_1vdyqbl",
@@ -19964,33 +19049,6 @@
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "서강대 메리홀 서울 마포구",
     "reason": "name=0.75, address=1.00, distance=2m"
-  },
-  "venue_서울노원구초안산로7종합상가동2층211호_16oxyoi": {
-    "venueId": "venue_서울노원구초안산로7종합상가동2층211호_16oxyoi",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "종합상가동 2층 211호 서울 노원구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구연남로11길29b1_129542a": {
-    "venueId": "venue_서울마포구연남로11길29b1_129542a",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://twitter.com/_studio_b1_",
-    "officialName": "스튜디오B1",
-    "roadAddressName": "서울특별시 마포구 월드컵북로4길 61 지하1층",
-    "addressName": "서울특별시 마포구 동교동 204-36 지하1층",
-    "lat": 37.5588007,
-    "lng": 126.9222612,
-    "url": "https://twitter.com/_studio_b1_",
-    "categoryName": "문화,예술>갤러리,화랑",
-    "confidence": 0.3267,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "B1 서울 마포구",
-    "reason": "name=0.13, address=0.55, distance=843m"
   },
   "venue_서울남산국악당_1xlak89": {
     "venueId": "venue_서울남산국악당_1xlak89",
@@ -23084,34 +22142,6 @@
     "query": "서연아트홀 구. 인아소극장 서울 종로구",
     "reason": "name=0.45, address=0.88, distance=4m"
   },
-  "venue_서울강남구논현로332_a8v7ey": {
-    "venueId": "venue_서울강남구논현로332_a8v7ey",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "논현로 332 서울 강남구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울송파구올림픽로35가길11한신코아오피스텔819호_f5l807": {
-    "venueId": "venue_서울송파구올림픽로35가길11한신코아오피스텔819호_f5l807",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1020499558",
-    "officialName": "한슬가죽공방",
-    "roadAddressName": "서울 송파구 올림픽로35가길 11",
-    "addressName": "서울 송파구 신천동 11-9",
-    "lat": 37.51608002941435,
-    "lng": 127.10418013265289,
-    "phone": "0507-1356-7636",
-    "url": "http://place.map.kakao.com/1020499558",
-    "categoryName": "문화,예술 > 미술,공예 > 가죽공예",
-    "confidence": 0.537,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "한신코아오피스텔 819호 서울 송파구",
-    "reason": "name=0.07, address=1.00, distance=30m"
-  },
   "venue_서울특별시강남구역삼동81962층밍글몰트_1ydosga": {
     "venueId": "venue_서울특별시강남구역삼동81962층밍글몰트_1ydosga",
     "status": "not_found",
@@ -23786,24 +22816,6 @@
     "checkedAt": "2026-11-16T14:14:05.100Z",
     "query": "강진아트홀 전남광주통합특별시 강진군",
     "reason": "name=1.00, address=1.00, distance=12m"
-  },
-  "venue_경기고양시덕양구화신로260번길375층오드리하우스_2qrsep": {
-    "venueId": "venue_경기고양시덕양구화신로260번길375층오드리하우스_2qrsep",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "경기 고양시 덕양구 화신로260번길 37 5층 오드리하우스 경기 고양시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기용인시수지구만현로1134층르하임스터디카페스터디룸_107jlz8": {
-    "venueId": "venue_경기용인시수지구만현로1134층르하임스터디카페스터디룸_107jlz8",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "경기 용인시 수지구 만현로 113 4층 르하임스터디카페 스터디룸 경기 용인시",
-    "reason": "no candidates returned"
   },
   "venue_계명아트센터_1c1yjs0": {
     "venueId": "venue_계명아트센터_1c1yjs0",
@@ -25349,15 +24361,6 @@
     "query": "보노마루 경기 안산시",
     "reason": "name=0.57, address=0.88, distance=13m"
   },
-  "venue_부산강서구명지오션시티11로22위브포세이든아파트단지내상가_1nonj11": {
-    "venueId": "venue_부산강서구명지오션시티11로22위브포세이든아파트단지내상가_1nonj11",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "위브포세이든아파트 단지내 상가 부산 강서구",
-    "reason": "no candidates returned"
-  },
   "venue_부산광역시남구대연동582한라빌딩5층_1udvl9k": {
     "venueId": "venue_부산광역시남구대연동582한라빌딩5층_1udvl9k",
     "status": "not_found",
@@ -25562,79 +24565,6 @@
     "checkedAt": "2026-11-16T16:31:39.780Z",
     "query": "서래마을 휴리재 서울 서초구",
     "reason": "name=0.33, address=1.00, distance=0m"
-  },
-  "venue_서울강남구강남대로154길16신사빌딩_17nu9vw": {
-    "venueId": "venue_서울강남구강남대로154길16신사빌딩_17nu9vw",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "2102952958",
-    "officialName": "신사빌딩",
-    "roadAddressName": "서울 강남구 도산대로 118",
-    "addressName": "서울 강남구 논현동 3-1",
-    "lat": 37.5166690828235,
-    "lng": 127.021727085103,
-    "url": "http://place.map.kakao.com/2102952958",
-    "categoryName": "부동산 > 빌딩",
-    "confidence": 0.4271,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "신사빌딩 서울 강남구",
-    "reason": "name=0.24, address=0.55, distance=147m"
-  },
-  "venue_서울동작구대방동4033와이든커피1층_1mt9y0s": {
-    "venueId": "venue_서울동작구대방동4033와이든커피1층_1mt9y0s",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "서울 동작구 대방동 403-3 와이든커피 1층 서울 동작구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구동교로27272층202호_1fv4lyh": {
-    "venueId": "venue_서울마포구동교로27272층202호_1fv4lyh",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1740205595",
-    "officialName": "세븐스타코인노래연습장 마포구청역점",
-    "roadAddressName": "서울 마포구 월드컵로 196",
-    "addressName": "서울 마포구 성산동 591-4",
-    "lat": 37.56479938352657,
-    "lng": 126.90275043946562,
-    "phone": "010-9441-0477",
-    "url": "http://place.map.kakao.com/1740205595",
-    "categoryName": "가정,생활 > 여가시설 > 노래방 > 코인노래방 > 세븐스타코인노래연습장",
-    "confidence": 0.2525,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "2층, 202호 서울 마포구",
-    "reason": "name=0.12, address=0.55, distance=2077m"
-  },
-  "venue_서울성동구왕십리로16길97층아름별컬러_1vc0kkz": {
-    "venueId": "venue_서울성동구왕십리로16길97층아름별컬러_1vc0kkz",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "7층, 아름별컬러 서울 성동구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울송파구올림픽로25잠실다이빙풀_1k5t35g": {
-    "venueId": "venue_서울송파구올림픽로25잠실다이빙풀_1k5t35g",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://blog.naver.com/skyendlesspools",
-    "officialName": "스카이 엔드리스풀",
-    "roadAddressName": "서울특별시 송파구 가락로 76 지하 1층 전체",
-    "addressName": "서울특별시 송파구 석촌동 255-5 지하 1층 전체",
-    "lat": 37.4999502,
-    "lng": 127.1046909,
-    "url": "https://blog.naver.com/skyendlesspools",
-    "categoryName": "스포츠,오락>수영장",
-    "confidence": 0.2425,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "잠실 다이빙풀 서울 송파구",
-    "reason": "name=0.10, address=0.55, distance=3114m"
   },
   "venue_서울광장_1j864zb": {
     "venueId": "venue_서울광장_1j864zb",
@@ -29357,131 +28287,6 @@
     "checkedAt": "2026-11-19T10:54:49.202Z",
     "query": "경교장 서울 종로구",
     "reason": "name=1.00, address=0.88, distance=27m"
-  },
-  "venue_경기고양시덕양구신원로1길371층예술의공간_rnpml0": {
-    "venueId": "venue_경기고양시덕양구신원로1길371층예술의공간_rnpml0",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 고양시 덕양구 신원로1길 37 1층 예술의 공간 경기 고양시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기고양시일산동구정발산동12595지하1층_1pgzm4z": {
-    "venueId": "venue_경기고양시일산동구정발산동12595지하1층_1pgzm4z",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "http://www.peoplecar.co.kr",
-    "officialName": "피플카 SK엠시티오피스텔 지하1층 주차장",
-    "roadAddressName": "경기도 고양시 일산동구 호수로 596 엠비씨드림센터",
-    "addressName": "경기도 고양시 일산동구 장항동 869 엠비씨드림센터",
-    "lat": 37.6549182,
-    "lng": 126.7707319,
-    "url": "http://www.peoplecar.co.kr",
-    "categoryName": "임대,대여>카셰어링",
-    "confidence": 0.2787,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 고양시 일산동구 정발산동 1259-5 지하 1층 경기 고양시",
-    "reason": "name=0.17, address=0.55, distance=2298m"
-  },
-  "venue_경기고양시일산서구일산로636번길372915층_k27hd2": {
-    "venueId": "venue_경기고양시일산서구일산로636번길372915층_k27hd2",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 고양시 일산서구 일산로636번길 37-29 1.5층 경기 고양시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기부천시괴안동1141018층_8shygp": {
-    "venueId": "venue_경기부천시괴안동1141018층_8shygp",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 부천시 괴안동 114-10 18층 경기 부천시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기부천시조마루로47해그늘체육공원x게임장_nn2u1t": {
-    "venueId": "venue_경기부천시조마루로47해그늘체육공원x게임장_nn2u1t",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>해그늘체육공원X</b><b>게임장</b>:경기도 부천시 원미구",
-    "officialName": "해그늘체육공원X게임장",
-    "roadAddressName": "경기도 부천시 원미구",
-    "addressName": "경기도 부천시 원미구 상동",
-    "lat": 37.5017669,
-    "lng": 126.7472961,
-    "categoryName": "도시,테마공원>부속시설",
-    "confidence": 0.7,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "해그늘 체육공원 x-게임장 경기 부천시",
-    "reason": "name=0.55, address=0.88, distance=140m"
-  },
-  "venue_경기성남시분당구장미로156번길10지하1층_llovz4": {
-    "venueId": "venue_경기성남시분당구장미로156번길10지하1층_llovz4",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 성남시 분당구 장미로156번길 10 지하1층 경기 성남시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기수원시영통구대학3로4번길151층107호_0wv4bc": {
-    "venueId": "venue_경기수원시영통구대학3로4번길151층107호_0wv4bc",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 수원시 영통구 대학3로4번길 15 1층 107호 경기 수원시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기수원시영통구매탄동19973지하1층수원이지드럼_0q1lbp": {
-    "venueId": "venue_경기수원시영통구매탄동19973지하1층수원이지드럼_0q1lbp",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 수원시 영통구 매탄동 199-73 지하1층 수원 이지드럼 경기 수원시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기수원시장안구파장동47612층꽃향기캘리_8g1w5e": {
-    "venueId": "venue_경기수원시장안구파장동47612층꽃향기캘리_8g1w5e",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 수원시 장안구 파장동 476-1 2층 꽃향기캘리 경기 수원시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기수원시팔달구권광로2085층오하운폴댄스학원_3zfquj": {
-    "venueId": "venue_경기수원시팔달구권광로2085층오하운폴댄스학원_3zfquj",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 수원시 팔달구 권광로 208 5층, 오하운폴댄스학원 경기 수원시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기수원시팔달구월드컵로310다이빙풀장_1imna29": {
-    "venueId": "venue_경기수원시팔달구월드컵로310다이빙풀장_1imna29",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 수원시 팔달구 월드컵로 310 다이빙풀장 경기 수원시",
-    "reason": "no candidates returned"
-  },
-  "venue_경기안산시상록구원당골길211201호_13493dg": {
-    "venueId": "venue_경기안산시상록구원당골길211201호_13493dg",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T10:54:49.202Z",
-    "query": "경기 안산시 상록구 원당골길 21-1 201호 경기 안산시",
-    "reason": "no candidates returned"
   },
   "venue_경기과학고등학교경기도교육청미래과학교육원_aohau9": {
     "venueId": "venue_경기과학고등학교경기도교육청미래과학교육원_aohau9",
@@ -35814,15 +34619,6 @@
     "query": "봉수산 곤충생태관 충청남도 예산군",
     "reason": "name=0.80, address=0.00, distance=116m"
   },
-  "venue_부산강서구명지오션시티10로114114동108gh2층비이스튜_1tutmxw": {
-    "venueId": "venue_부산강서구명지오션시티10로114114동108gh2층비이스튜_1tutmxw",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "114동 108gh 2층 비이스튜디오 부산 강서구",
-    "reason": "no candidates returned"
-  },
   "venue_부산부산진구전포동6637203호복도끝검정문_1hokyvj": {
     "venueId": "venue_부산부산진구전포동6637203호복도끝검정문_1hokyvj",
     "status": "not_found",
@@ -37431,51 +36227,6 @@
     "query": "서소문성지역사박물관 서울 중구",
     "reason": "name=1.00, address=0.88, distance=69m"
   },
-  "venue_서울강남구강남대로298_12aq8gg": {
-    "venueId": "venue_서울강남구강남대로298_12aq8gg",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "549088984",
-    "officialName": "서울 강남구 역삼KB라이프타워 전기차충전소",
-    "roadAddressName": "서울 강남구 강남대로 298",
-    "addressName": "서울 강남구 역삼동 838",
-    "lat": 37.4900618082958,
-    "lng": 127.032167472258,
-    "url": "http://place.map.kakao.com/549088984",
-    "categoryName": "교통,수송 > 자동차 > 전기차 충전소",
-    "confidence": 0.6042,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "강남대로 298 서울 강남구",
-    "reason": "name=0.21, address=1.00, distance=0m"
-  },
-  "venue_서울강남구봉은사로2길37혜인빌딩5층반지공방8그램_1k31x59": {
-    "venueId": "venue_서울강남구봉은사로2길37혜인빌딩5층반지공방8그램_1k31x59",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "혜인빌딩 5층 반지공방8그램 서울 강남구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울강남구언주로329b1밸류온피트니스_yrrxta": {
-    "venueId": "venue_서울강남구언주로329b1밸류온피트니스_yrrxta",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "B1 밸류온피트니스 서울 강남구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울강남구테헤란로1길2811강남역11번출구인근2층모임공간c_7oj9v0": {
-    "venueId": "venue_서울강남구테헤란로1길2811강남역11번출구인근2층모임공간c_7oj9v0",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "강남역 11번 출구 인근 2층 모임공간 CMAX 스터디룸 서울 강남구",
-    "reason": "no candidates returned"
-  },
   "venue_서울강북구수유동수유역_3jilvv": {
     "venueId": "venue_서울강북구수유동수유역_3jilvv",
     "status": "needs_review",
@@ -37495,282 +36246,6 @@
     "query": "서울 강북구 수유동 수유역 서울 강북구",
     "reason": "name=0.33, address=0.55, distance=64m"
   },
-  "venue_서울강서구공항동3435401호달보컬스튜디오_1pgvefx": {
-    "venueId": "venue_서울강서구공항동3435401호달보컬스튜디오_1pgvefx",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 강서구 공항동 34-35 401호 달보컬스튜디오 서울 강서구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울광진구강변북로2326서울윈드서핑장17_hvqlq9": {
-    "venueId": "venue_서울광진구강변북로2326서울윈드서핑장17_hvqlq9",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울윈드서핑장17 서울 광진구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울광진구천호대로141길107서울지역방문레슨_1x0787j": {
-    "venueId": "venue_서울광진구천호대로141길107서울지역방문레슨_1x0787j",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://blog.naver.com/premiermusic84",
-    "officialName": "프리미어뮤직 광진",
-    "roadAddressName": "서울특별시 광진구 광나루로56길 85 5층 비007호46",
-    "addressName": "서울특별시 광진구 구의동 546-4 5층 비007호46",
-    "lat": 37.5357263,
-    "lng": 127.0957093,
-    "url": "https://blog.naver.com/premiermusic84",
-    "categoryName": "학원 등 교습시설>음악교육",
-    "confidence": 0.231,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 지역 방문 레슨 서울 광진구",
-    "reason": "name=0.08, address=0.55, distance=1325m"
-  },
-  "venue_서울구로구공원로6가길8비즈트위트오렌지오피스텔_jupd98": {
-    "venueId": "venue_서울구로구공원로6가길8비즈트위트오렌지오피스텔_jupd98",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "17912519",
-    "officialName": "비즈트위트오렌지",
-    "roadAddressName": "서울 구로구 공원로6가길 8",
-    "addressName": "서울 구로구 구로동 44-8",
-    "lat": 37.50211317338691,
-    "lng": 126.89138794554998,
-    "url": "http://place.map.kakao.com/17912519",
-    "categoryName": "부동산 > 주거시설 > 도시형생활주택",
-    "confidence": 0.6818,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "비즈트위트 오렌지 오피스텔 서울 구로구",
-    "reason": "name=0.36, address=1.00, distance=4m"
-  },
-  "venue_서울금천구독산로72층1호알티댄스_14uxlwf": {
-    "venueId": "venue_서울금천구독산로72층1호알티댄스_14uxlwf",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "2층1호 알티댄스 서울 금천구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울노원구동일로217가길27_1ug1bev": {
-    "venueId": "venue_서울노원구동일로217가길27_1ug1bev",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "동일로217가길 27 서울 노원구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울도봉구도당로13라길6612옥상_77r4b9": {
-    "venueId": "venue_서울도봉구도당로13라길6612옥상_77r4b9",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://www.instagram.com/rooftop204_dobong",
-    "officialName": "ROOFTOP204",
-    "roadAddressName": "서울특별시 도봉구 도봉로 710 호텔베이204 15층",
-    "addressName": "서울특별시 도봉구 방학동 705-13 호텔베이204 15층",
-    "lat": 37.6677978,
-    "lng": 127.043655,
-    "url": "https://www.instagram.com/rooftop204_dobong",
-    "categoryName": "술집>바(BAR)",
-    "confidence": 0.285,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "옥상 서울 도봉구",
-    "reason": "name=0.05, address=0.55, distance=571m"
-  },
-  "venue_서울동작구알마타길37201호하마공방_1sbg7ox": {
-    "venueId": "venue_서울동작구알마타길37201호하마공방_1sbg7ox",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "201호 하마공방 서울 동작구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구공덕동249292층_is5di9": {
-    "venueId": "venue_서울마포구공덕동249292층_is5di9",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "프론트원 지하<b>2층</b> 전기차충전소:서울특별시 마포구 마포대로 122",
-    "officialName": "프론트원 지하2층 전기차충전소",
-    "roadAddressName": "서울특별시 마포구 마포대로 122",
-    "addressName": "서울특별시 마포구 공덕동 254-5 신용보증기금빌딩",
-    "lat": 37.5454804,
-    "lng": 126.9526437,
-    "categoryName": "교통,운수서비스>전기차충전소",
-    "confidence": 0.3571,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 마포구 공덕동 249-29 2층 서울 마포구",
-    "reason": "name=0.10, address=0.55, distance=180m"
-  },
-  "venue_서울마포구공덕동463현대하이엘_uvdtub": {
-    "venueId": "venue_서울마포구공덕동463현대하이엘_uvdtub",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "마포<b>현대하이엘</b>오피스텔입구:서울특별시 마포구 공덕동",
-    "officialName": "마포현대하이엘오피스텔입구",
-    "addressName": "서울특별시 마포구 공덕동",
-    "lat": 37.5499345,
-    "lng": 126.9546761,
-    "categoryName": "도로시설>방면정보",
-    "confidence": 0.6685,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 마포구 공덕동 463 현대하이엘 서울 마포구",
-    "reason": "name=0.42, address=0.88, distance=25m"
-  },
-  "venue_서울마포구상수동336171층로비듀_y667n0": {
-    "venueId": "venue_서울마포구상수동336171층로비듀_y667n0",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 마포구 상수동 336-17 1층 로비듀 서울 마포구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구양화로지하160홍대빛합정역인근연습실_1oj41j7": {
-    "venueId": "venue_서울마포구양화로지하160홍대빛합정역인근연습실_1oj41j7",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 마포구 양화로 지하 160 홍대 빛 합정역 인근 연습실 서울 마포구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구와우산로33길23비푸머스_13tn4rm": {
-    "venueId": "venue_서울마포구와우산로33길23비푸머스_13tn4rm",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "비푸머스 서울 마포구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울마포구월드컵로11길14b1_tonfxp": {
-    "venueId": "venue_서울마포구월드컵로11길14b1_tonfxp",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "687040133",
-    "officialName": "숲터 그로브 허브 망원",
-    "roadAddressName": "서울 마포구 희우정로12길 39",
-    "addressName": "서울 마포구 망원동 399-42",
-    "lat": 37.5540975111066,
-    "lng": 126.905170369035,
-    "phone": "070-8019-1666",
-    "url": "http://place.map.kakao.com/687040133",
-    "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
-    "confidence": 0.2878,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "B1 서울 마포구",
-    "reason": "name=0.06, address=0.55, distance=446m"
-  },
-  "venue_서울마포구합정동37124지하1층_ejxoo2": {
-    "venueId": "venue_서울마포구합정동37124지하1층_ejxoo2",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "우리 KB<b>합정동</b>사옥<b>지하1층</b> ATM:서울특별시 마포구 양화로 19",
-    "officialName": "우리 KB합정동사옥지하1층 ATM",
-    "roadAddressName": "서울특별시 마포구 양화로 19",
-    "addressName": "서울특별시 마포구 합정동 471",
-    "lat": 37.549138,
-    "lng": 126.9112476,
-    "categoryName": "금융,보험>현금인출기",
-    "confidence": 0.4122,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 마포구 합정동 371-24 지하1층 서울 마포구",
-    "reason": "name=0.30, address=0.55, distance=367m"
-  },
-  "venue_서울서대문구홍제동90201층_4zwxr1": {
-    "venueId": "venue_서울서대문구홍제동90201층_4zwxr1",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "홍제한양아파트 제7주차장 지하<b>1층</b> 대피소:서울특별시 서대문구 통일로25길 30",
-    "officialName": "홍제한양아파트 제7주차장 지하1층 대피소",
-    "roadAddressName": "서울특별시 서대문구 통일로25길 30",
-    "addressName": "서울특별시 서대문구 홍제동 82",
-    "lat": 37.5828677,
-    "lng": 126.94852,
-    "categoryName": "민방위대피시설",
-    "confidence": 0.4425,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 서대문구 홍제동 90-20 1층 서울 서대문구",
-    "reason": "name=0.20, address=0.55, distance=70m"
-  },
-  "venue_서울서초구강남대로65길10코지스테이스터디룸_1ff1xlm": {
-    "venueId": "venue_서울서초구강남대로65길10코지스테이스터디룸_1ff1xlm",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "코지스테이 스터디룸 서울 서초구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울서초구반포대로7길17석영빌딩5층_1u3j1j4": {
-    "venueId": "venue_서울서초구반포대로7길17석영빌딩5층_1u3j1j4",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1736203751",
-    "officialName": "한국여행상담사협회",
-    "roadAddressName": "서울 강남구 도곡로13길 6",
-    "addressName": "서울 강남구 역삼동 799",
-    "lat": 37.4915849848208,
-    "lng": 127.036722864105,
-    "url": "http://place.map.kakao.com/1736203751",
-    "categoryName": "사회,공공기관 > 단체,협회",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "석영빌딩 5층 서울 서초구",
-    "reason": "name=0.00, address=0.00, distance=2491m"
-  },
-  "venue_서울송파구백제고분로390지하1층웯우드스튜디오_17q72y5": {
-    "venueId": "venue_서울송파구백제고분로390지하1층웯우드스튜디오_17q72y5",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "지하1층 웯우드스튜디오 서울 송파구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울송파구송파대로345_6s4e1l": {
-    "venueId": "venue_서울송파구송파대로345_6s4e1l",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1717697154",
-    "officialName": "서울명리담원",
-    "roadAddressName": "서울 송파구 송파대로 345",
-    "addressName": "서울 송파구 가락동 913",
-    "lat": 37.4995063877186,
-    "lng": 127.111700127055,
-    "phone": "010-4251-0328",
-    "url": "http://place.map.kakao.com/1717697154",
-    "categoryName": "가정,생활 > 운명감정 > 철학원",
-    "confidence": 0.4889,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "송파대로 345 서울 송파구",
-    "reason": "name=0.14, address=1.00, distance=836m"
-  },
-  "venue_서울송파구송파동932지하1층팔로우스튜디오_2ist19": {
-    "venueId": "venue_서울송파구송파동932지하1층팔로우스튜디오_2ist19",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 송파구 송파동 93-2 지하1층 팔로우 스튜디오 서울 송파구",
-    "reason": "no candidates returned"
-  },
   "venue_서울약령시한의약박물관_19lmuiu": {
     "venueId": "venue_서울약령시한의약박물관_19lmuiu",
     "status": "matched",
@@ -37789,106 +36264,6 @@
     "checkedAt": "2026-11-19T16:29:33.864Z",
     "query": "서울 약령시 한의약 박물관 서울 동대문구",
     "reason": "name=1.00, address=0.88, distance=4m"
-  },
-  "venue_서울영등포구당산동3가1703층302호_2n12ri": {
-    "venueId": "venue_서울영등포구당산동3가1703층302호_2n12ri",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 영등포구 당산동3가 170 3층 302호 서울 영등포구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울영등포구당산로222지하110호_n6i3z0": {
-    "venueId": "venue_서울영등포구당산로222지하110호_n6i3z0",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1984259214",
-    "officialName": "아이엠박스 영등포양평점",
-    "roadAddressName": "서울 영등포구 문래북로 8",
-    "addressName": "서울 영등포구 문래동6가 33",
-    "lat": 37.5213154636747,
-    "lng": 126.885758328928,
-    "phone": "1877-7912",
-    "url": "http://place.map.kakao.com/1984259214",
-    "categoryName": "서비스,산업 > 보관,저장 > 물품보관소 > 무인보관함 > 아이엠박스",
-    "confidence": 0.2639,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "지하110호 서울 영등포구",
-    "reason": "name=0.14, address=0.55, distance=1971m"
-  },
-  "venue_서울용산구소월로38길30보호리카_c9gvzy": {
-    "venueId": "venue_서울용산구소월로38길30보호리카_c9gvzy",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "보호리카 서울 용산구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울종로구계동길37북촌문화센터안방_1q51mmn": {
-    "venueId": "venue_서울종로구계동길37북촌문화센터안방_1q51mmn",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "북촌문화센터 안방 서울 종로구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울종로구관철동18107층_nzwj40": {
-    "venueId": "venue_서울종로구관철동18107층_nzwj40",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>서울</b>대학교병원본관 <b>7층</b> 회의실:서울특별시 종로구",
-    "officialName": "서울대학교병원본관 7층 회의실",
-    "roadAddressName": "서울특별시 종로구",
-    "addressName": "서울특별시 종로구 연건동",
-    "lat": 37.5794818,
-    "lng": 126.9986715,
-    "categoryName": "특수지도>실내지도>교육,문화시설>회의실>회의실명칭",
-    "confidence": 0.4216,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울 종로구 관철동 18-10 7층 서울 종로구",
-    "reason": "name=0.23, address=0.88, distance=1643m"
-  },
-  "venue_서울종로구평창문화로70서울아트센터3층도암갤러리내아카데미룸_z49ckv": {
-    "venueId": "venue_서울종로구평창문화로70서울아트센터3층도암갤러리내아카데미룸_z49ckv",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "서울아트센터 3층 도암갤러리내 아카데미룸 서울 종로구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울중랑구봉우재로113아오연습실_h3pm4n": {
-    "venueId": "venue_서울중랑구봉우재로113아오연습실_h3pm4n",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "1907550772",
-    "officialName": "아오 연습실",
-    "roadAddressName": "서울 중랑구 봉우재로 113",
-    "addressName": "서울 중랑구 상봉동 109-31",
-    "lat": 37.5927239178712,
-    "lng": 127.085570004332,
-    "phone": "0507-1455-8552",
-    "url": "http://place.map.kakao.com/1907550772",
-    "categoryName": "서비스,산업 > 전문대행 > 공간대여",
-    "confidence": 0.6667,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "아오 연습실 서울 중랑구",
-    "reason": "name=0.33, address=1.00, distance=0m"
-  },
-  "venue_서울중랑구중랑역로21길28b동1층스너그솝_1v1eiuh": {
-    "venueId": "venue_서울중랑구중랑역로21길28b동1층스너그솝_1v1eiuh",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "B동 1층 스너그솝 서울 중랑구",
-    "reason": "no candidates returned"
   },
   "venue_서울클레이_x7hnex": {
     "venueId": "venue_서울클레이_x7hnex",
@@ -44568,25 +42943,6 @@
     "checkedAt": "2026-11-20T14:15:52.441Z",
     "query": "인천 공룡월드 인천 연수구",
     "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_인천부평구장제로45102동1022호_1t8l6da": {
-    "venueId": "venue_인천부평구장제로45102동1022호_1t8l6da",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "740492891",
-    "officialName": "애드모먼트",
-    "roadAddressName": "인천 부평구 장제로 45",
-    "addressName": "인천 부평구 부평동 539-2",
-    "lat": 37.489669583745545,
-    "lng": 126.72813068546657,
-    "phone": "010-6836-4992",
-    "url": "http://place.map.kakao.com/740492891",
-    "categoryName": "문화,예술 > 미술,공예",
-    "confidence": 0.5,
-    "matchedAt": "",
-    "checkedAt": "2026-11-20T14:15:52.441Z",
-    "query": "102동 1022호 인천 부평구",
-    "reason": "name=0.00, address=1.00, distance=71m"
   },
   "venue_인천개항장근대건축전시관_pquf34": {
     "venueId": "venue_인천개항장근대건축전시관_pquf34",
@@ -61362,6 +59718,163 @@
     "matchedAt": "",
     "checkedAt": "2026-12-16T16:26:38.555Z",
     "query": "킨텍스 전시홀 6C , 전시홀 7 , 전시홀 8 , 전시홀 9 , 전시홀 10A 경기 고양시",
+    "reason": "no candidates returned"
+  },
+  "venue_티켓링크라이브아레나핸드볼경기장_0jycvd": {
+    "venueId": "venue_티켓링크라이브아레나핸드볼경기장_0jycvd",
+    "status": "matched",
+    "provider": "naver",
+    "providerPlaceId": "https://olympicpark.kspo.or.kr:441",
+    "officialName": "티켓링크 라이브 아레나(핸드볼경기장)",
+    "roadAddressName": "서울특별시 송파구 올림픽로 424",
+    "addressName": "서울특별시 송파구 방이동 88",
+    "lat": 37.517375,
+    "lng": 127.1263567,
+    "url": "https://olympicpark.kspo.or.kr:441",
+    "categoryName": "스포츠,오락>경기장",
+    "confidence": 0.73,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "티켓링크 라이브 아레나 핸드볼경기장 서울 송파구",
+    "reason": "name=0.63, address=1.00, distance=997m"
+  },
+  "venue_광명시민체육관_7ztqei": {
+    "venueId": "venue_광명시민체육관_7ztqei",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "11029552",
+    "officialName": "광명시민체육관",
+    "roadAddressName": "경기 광명시 오리로 703",
+    "addressName": "경기 광명시 하안동 577",
+    "lat": 37.46341488696885,
+    "lng": 126.87081290343576,
+    "phone": "02-2680-6990",
+    "url": "http://place.map.kakao.com/11029552",
+    "categoryName": "스포츠,레저 > 스포츠시설 > 체육관",
+    "confidence": 1,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "광명 시민체육관 경기 광명시",
+    "reason": "name=1.00, address=1.00, distance=0m"
+  },
+  "venue_보령종합체육관_18pvpp5": {
+    "venueId": "venue_보령종합체육관_18pvpp5",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "27398894",
+    "officialName": "보령종합체육관",
+    "roadAddressName": "충남 보령시 남포면 보령남로 339",
+    "addressName": "충남 보령시 남포면 창동리 671",
+    "lat": 36.3150350431938,
+    "lng": 126.603803543699,
+    "phone": "041-930-0961",
+    "url": "http://place.map.kakao.com/27398894",
+    "categoryName": "스포츠,레저 > 스포츠시설 > 운동장 > 종합운동장",
+    "confidence": 1,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "보령종합체육관 충남 보령시",
+    "reason": "name=1.00, address=1.00, distance=0m"
+  },
+  "venue_부산기장체육관_aiy332": {
+    "venueId": "venue_부산기장체육관_aiy332",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "8237362",
+    "officialName": "기장체육관",
+    "roadAddressName": "부산 기장군 기장읍 기장대로 650",
+    "addressName": "부산 기장군 기장읍 동부리 1",
+    "lat": 35.2521159134471,
+    "lng": 129.223475910615,
+    "phone": "051-720-1212",
+    "url": "http://place.map.kakao.com/8237362",
+    "categoryName": "스포츠,레저 > 스포츠시설 > 체육관",
+    "confidence": 1,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "부산 기장체육관 부산 기장군",
+    "reason": "name=1.00, address=1.00, distance=12m"
+  },
+  "venue_삼척시민체육관_epdp5j": {
+    "venueId": "venue_삼척시민체육관_epdp5j",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1304033663",
+    "officialName": "삼척시민체육관",
+    "roadAddressName": "강원특별자치도 삼척시 뒷나루길 153",
+    "addressName": "강원특별자치도 삼척시 교동 산 209",
+    "lat": 37.459363849833146,
+    "lng": 129.17393029532795,
+    "phone": "033-571-2763",
+    "url": "http://place.map.kakao.com/1304033663",
+    "categoryName": "스포츠,레저 > 스포츠시설 > 체육관",
+    "confidence": 1,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "삼척 시민체육관 강원 삼척시",
+    "reason": "name=1.00, address=1.00, distance=19m"
+  },
+  "venue_여수진남체육관_1yqmrmv": {
+    "venueId": "venue_여수진남체육관_1yqmrmv",
+    "status": "matched",
+    "provider": "naver",
+    "providerPlaceId": "http://tour.yeosu.go.kr/tour/travel/info_each_area?mode=view&idx=258",
+    "officialName": "진남체육관",
+    "roadAddressName": "전남광주통합특별시 여수시 진남체육관길 74",
+    "addressName": "전남광주통합특별시 여수시 오림동 123-1",
+    "lat": 34.7627282,
+    "lng": 127.7257695,
+    "url": "http://tour.yeosu.go.kr/tour/travel/info_each_area?mode=view&idx=258",
+    "categoryName": "스포츠,오락>실내체육관",
+    "confidence": 0.8571,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "여수진남체육관 전남광주통합특별시 여수시",
+    "reason": "name=0.71, address=1.00, distance=2m"
+  },
+  "venue_광주빛고을체육관_5q5zhd": {
+    "venueId": "venue_광주빛고을체육관_5q5zhd",
+    "status": "needs_review",
+    "provider": "naver",
+    "providerPlaceId": "<b>빛고을체육관</b>:전남광주통합특별시 서구 금화로 278 빛고을체육관",
+    "officialName": "빛고을체육관",
+    "roadAddressName": "전남광주통합특별시 서구 금화로 278 빛고을체육관",
+    "addressName": "전남광주통합특별시 서구 풍암동 423-2 빛고을체육관",
+    "lat": 35.1368103,
+    "lng": 126.8790595,
+    "categoryName": "장소대여>공유누리 개방자원",
+    "confidence": 0.65,
+    "matchedAt": "",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "광주 빛고을체육관 광주 서구",
+    "reason": "name=1.00, address=0.00, distance=0m"
+  },
+  "venue_인천선학체육관_1ayzagp": {
+    "venueId": "venue_인천선학체육관_1ayzagp",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "20459660",
+    "officialName": "선학체육관",
+    "roadAddressName": "인천 연수구 경원대로 526",
+    "addressName": "인천 연수구 선학동 426",
+    "lat": 37.4295788797357,
+    "lng": 126.703531378626,
+    "phone": "032-821-5639",
+    "url": "http://place.map.kakao.com/20459660",
+    "categoryName": "스포츠,레저 > 스포츠시설 > 체육관",
+    "confidence": 1,
+    "matchedAt": "2026-12-16T22:03:45.801Z",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "인천선학체육관 인천 연수구",
+    "reason": "name=1.00, address=1.00, distance=6m"
+  },
+  "venue_층leon음악연습실_17r0qtx": {
+    "venueId": "venue_층leon음악연습실_17r0qtx",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-16T22:03:45.801Z",
+    "query": "층 leon 음악 연습실 서울 서대문구",
     "reason": "no candidates returned"
   }
 }

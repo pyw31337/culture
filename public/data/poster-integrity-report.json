@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T21:46:22.375Z",
+  "checkedAt": "2026-12-16T22:04:07.384Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7748,
-  "verified": 7597,
+  "total": 7758,
+  "verified": 7607,
   "unavailable": 151,
   "pending": 0,
-  "recoveredFromAlternate": 116,
+  "recoveredFromAlternate": 118,
   "unavailableSamples": [
     {
       "id": "perf_레이아에덴_REIACH_EDEN_홀리데이_팝업_해운대구_우동1로38번가길_20261217",
