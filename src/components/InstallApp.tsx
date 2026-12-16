@@ -8,6 +8,24 @@ export default function InstallApp() {
     const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
     const [isVisible, setIsVisible] = useState(false);
 
+    // PWA 서비스워커 등록 — next-pwa(workbox)가 만든 /culture/sw.js.
+    // Next 앱에는 등록 코드가 없어 런타임 등록이 0건이었다(2026-12-17).
+    useEffect(() => {
+        if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
+        const go = () => {
+            try {
+                const mf = document.querySelector('link[rel="manifest"]')?.getAttribute('href') || '/culture/manifest.json';
+                const manifestUrl = new URL(mf, location.href);
+                const swUrl = new URL('./sw.js', manifestUrl).href;
+                const scope = new URL('./', manifestUrl).href;
+                navigator.serviceWorker.register(swUrl, { scope }).catch(() => {});
+            } catch { /* ignore */ }
+        };
+        if (document.readyState === 'complete') go();
+        else window.addEventListener('load', go, { once: true });
+        return () => window.removeEventListener('load', go);
+    }, []);
+
     useEffect(() => {
         // Check if user has already dismissed or installed
         const hasDismissed = safeStorage.get('culture_install_dismissed', false);
