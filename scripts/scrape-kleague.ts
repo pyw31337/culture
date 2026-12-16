@@ -92,7 +92,8 @@ async function scrapeKLeague() {
     console.log('Starting K League 2026 Scraper...');
 
     const allMatches: any[] = [];
-    const months = ['02', '03', '04', '05', '06', '07', '08', '09', '10', '11'];
+    // 12월에는 리그 최종 라운드와 승강 플레이오프(예: 2026-12-09, 12-12)가 열린다. 1~12월을 모두 본다.
+    const months = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'];
     const leagues = ['1', '2']; // K1, K2
 
     try {
@@ -134,7 +135,8 @@ async function scrapeKLeague() {
 
                         const title = `${homeTeam} vs ${awayTeam}`;
                         const id = `kleague_${dateRaw}_${league}_${slugify(title)}`;
-                        const leagueLabel = league === '1' ? 'K League 1' : 'K League 2';
+                        const meetName = String(match.meetName || '');
+                        const leagueLabel = meetName.includes('승강') ? 'K리그 승강 플레이오프' : (league === '1' ? 'K League 1' : 'K League 2');
                         const date = `${dateStr} ${timeStr}`;
                         const homeTeamLogo = getLogoUrl(homeTeam);
                         const awayTeamLogo = getLogoUrl(awayTeam);

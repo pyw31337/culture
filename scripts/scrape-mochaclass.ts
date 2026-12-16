@@ -51,6 +51,62 @@ const SELECTOR_TIMEOUT_MS = positiveInt(process.env.MOCHACLASS_SELECTOR_TIMEOUT_
 const POST_LOAD_DELAY_MS = positiveInt(process.env.MOCHACLASS_POST_LOAD_DELAY_MS, 1200);
 const RETAIN_UNSEEN_EXISTING = process.env.MOCHACLASS_RETAIN_UNSEEN_EXISTING === '1';
 
+const SITEMAP_URL = 'https://mochaclass.com/sitemap-b2c.xml';
+const SITEMAP_MIN_LINKS = positiveInt(process.env.MOCHACLASS_SITEMAP_MIN_LINKS, 200);
+const SITEMAP_NEW_LIMIT = positiveInt(process.env.MOCHACLASS_SITEMAP_NEW_LIMIT, 400);
+const FETCH_HEADERS = { 'User-Agent': 'Mozilla/5.0 CultureFlowBot', 'Accept-Language': 'ko-KR,ko;q=0.9' };
+
+export function normalizeMochaLink(link: string): string {
+    const m = String(link || '').match(/mochaclass\.com\/class\/([A-Za-z0-9]+)/);
+    return m ? 'https://mochaclass.com/class/' + m[1] : String(link || '').trim();
+}
+
+// 모카클래스가 공개하는 사이트맵(sitemap-b2c.xml)에는 지금 공개 중인 클래스 상세 주소만 들어 있다.
+// 목록 화면(클라이언트 렌더링)의 클래스명이 바뀌어 셀렉터가 빗나가도 이 목록으로
+// 살아 있는 클래스를 알 수 있고, 여기에 없는(삭제·비공개된) 클래스는 데이터에서 내보낸다.
+export function parseMochaSitemap(xml: string): Set<string> {
+    const links = new Set<string>();
+    for (const m of String(xml || '').matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)) {
+        if (/\/class\/[A-Za-z0-9]+/.test(m[1])) links.add(normalizeMochaLink(m[1]));
+    }
+    return links;
+}
+
+async function fetchMochaSitemapLinks(): Promise<Set<string> | null> {
+    try {
+        const res = await fetch(SITEMAP_URL, { headers: FETCH_HEADERS });
+        if (!res.ok) { console.warn('MochaClass sitemap HTTP ' + res.status); return null; }
+        return parseMochaSitemap(await res.text());
+    } catch (e) {
+        console.warn('MochaClass sitemap fetch failed: ' + e);
+        return null;
+    }
+}
+
+function decodeHtmlEntities(text: string) {
+    return text.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+}
+
+export function parseMochaOg(html: string): { title: string, image: string } | null {
+    const og = (prop: string) => {
+        const m = html.match(new RegExp('<meta[^>]+property="' + prop + '"[^>]+content="([^"]*)"'));
+        return m ? decodeHtmlEntities(m[1]).trim() : '';
+    };
+    const title = og('og:title').replace(/\s*\|\s*모카클래스\s*$/, '').trim();
+    if (!title || title === '모카클래스') return null;
+    return { title, image: og('og:image') };
+}
+
+async function fetchMochaOgSummary(link: string): Promise<{ title: string, image: string } | null> {
+    try {
+        const res = await fetch(link, { headers: FETCH_HEADERS });
+        if (!res.ok) return null;
+        return parseMochaOg(await res.text());
+    } catch {
+        return null;
+    }
+}
+
 async function preparePageForEvaluate(page: any) {
     await page.evaluateOnNewDocument(BROWSER_EVAL_BOOTSTRAP);
 }
@@ -313,6 +369,46 @@ async function scrapeMochaClass() {
 
     console.log(`  Total unique classes found: ${pendingItems.length}`);
     await page.close();
+
+    // Phase 1b: 공개 사이트맵으로 지금 살아 있는 클래스 목록을 맞춘다.
+    const sitemapLinks = await fetchMochaSitemapLinks();
+    if (sitemapLinks && sitemapLinks.size >= SITEMAP_MIN_LINKS) {
+        let dropped = 0;
+        for (const link of Array.from(existingMap.keys())) {
+            if (!sitemapLinks.has(normalizeMochaLink(link))) {
+                existingMap.delete(link);
+                dropped++;
+            }
+        }
+        pendingItems = pendingItems.filter((item) => sitemapLinks.has(normalizeMochaLink(item.link)));
+        const listed = new Set(pendingItems.map((item) => normalizeMochaLink(item.link)));
+        const existingByNorm = new Map(Array.from(existingMap.values()).map((item) => [normalizeMochaLink(item.link), item] as const));
+        const newLinks: string[] = [];
+        for (const link of sitemapLinks) {
+            if (listed.has(link)) continue;
+            const ex = existingByNorm.get(link);
+            if (ex) {
+                pendingItems.push({ link: ex.link, title: ex.title, image: ex.image, price: ex.price || '', originalPrice: ex.originalPrice || '' });
+            } else {
+                newLinks.push(link);
+            }
+        }
+        let added = 0;
+        const targets = newLinks.slice(0, SITEMAP_NEW_LIMIT);
+        for (let i = 0; i < targets.length; i += 4) {
+            const chunk = targets.slice(i, i + 4);
+            const summaries = await Promise.all(chunk.map((link) => fetchMochaOgSummary(link)));
+            summaries.forEach((summary, idx) => {
+                if (!summary) return;
+                pendingItems.push({ link: chunk[idx], title: summary.title, image: summary.image, price: '', originalPrice: '' });
+                added++;
+            });
+        }
+        pendingItems.forEach((item) => seenLinks.add(item.link));
+        console.log('  Sitemap: ' + sitemapLinks.size + ' live classes; dropped ' + dropped + ' deleted/hidden; added ' + added + ' new (of ' + newLinks.length + ' unknown). Pending now ' + pendingItems.length + '.');
+    } else {
+        console.warn('  Sitemap unavailable or too small (' + (sitemapLinks ? sitemapLinks.size : 'error') + '); keeping list-page results only.');
+    }
     if (pendingItems.length === 0) {
         // The list page is client-rendered and its class names can change without
         // notice. Never discard a known-good dataset or fail the whole local
@@ -688,7 +784,7 @@ async function scrapeMochaClass() {
     saveData(allItems);
 }
 
-scrapeMochaClass()
+if (process.argv[1] && /scrape-mochaclass/.test(process.argv[1])) scrapeMochaClass()
     .then(() => process.exit(0))
     .catch((error) => {
         console.error(error);

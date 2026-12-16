@@ -98,7 +98,7 @@ async function scrapeGGTour(maxPages = 230) {
                         date: '상시',
                         image: item.image ? (item.image.startsWith('http') ? item.image : `${BASE_URL}${item.image}`) : '',
                         poster: item.image ? (item.image.startsWith('http') ? item.image : `${BASE_URL}${item.image}`) : '',
-                        link: `${BASE_URL}/travel-info/tourism-info/${item.contentId}`,
+                        link: `${BASE_URL}/travel-info/tourism-info/${item.cotId}`, // 2026 하반기부터 상세 주소는 UUID(cotId)
                         genre: 'tourism',
                         category: '관광/여행',
                         description: details?.description || '',

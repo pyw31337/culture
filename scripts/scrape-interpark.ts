@@ -9,7 +9,7 @@ import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import crypto from 'crypto';
 import cliProgress from 'cli-progress';
 import { atomicWriteJson, atomicWriteJsonPreserve } from './utils/scraper-utils';
-import { fetchInterparkApiEnrichment, getInterparkApiStats, type InterparkSession } from './utils/interpark-api';
+import { fetchInterparkApiEnrichment, fetchInterparkSummary, getInterparkApiStats, type InterparkSession } from './utils/interpark-api';
 
 puppeteer.use(StealthPlugin());
 
@@ -395,15 +395,8 @@ function extractGoodsCode(linkOrId?: string | null): string | null {
 }
 
 async function fetchGoodsSummary(goodsCode: string): Promise<any | null> {
-    try {
-        const { data } = await axios.get(`https://api-ticketfront.interpark.com/v1/goods/${goodsCode}/summary`, {
-            headers: NOL_API_HEADERS,
-            timeout: 15000,
-        });
-        return data?.data || null;
-    } catch {
-        return null;
-    }
+    // 예전 api-ticketfront 호스트는 NOL 이전으로 사라졌다. NOL 상품 페이지의 공개 데이터를 쓴다.
+    return fetchInterparkSummary(goodsCode);
 }
 
 async function hydrateGoodsCode(goodsCode: string, seed?: Partial<Performance>): Promise<Performance | null> {
