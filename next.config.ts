@@ -239,7 +239,9 @@ const pwaOptions = {
   dest: 'public',
   register: true,
   skipWaiting: true,
-  disable: !isProd,
+  // 2026-12-17: next-pwa(Workbox 4) 생성 sw.js 가 /culture/ 하위 배포에서 깨져(잘못된 importScripts 경로·접두사 없는 프리캐시 목록)
+  // 서비스워커 설치가 실패했다. 생성은 끄고 public/sw.js 의 자체 셸 캐시 워커를 그대로 배포한다.
+  disable: true,
   runtimeCaching,
   globIgnores: [
     'public/data/**/*.json',
