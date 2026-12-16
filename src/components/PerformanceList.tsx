@@ -722,7 +722,7 @@ export default function PerformanceList({
 
             {/* 1. Header & Alarm Panel */}
             <header className="relative z-40 bg-transparent border-b border-transparent light:border-transparent">
-                <div className="max-w-7xl mx-auto px-4 h-16 sm:h-20 flex items-center justify-between">
+                <div className="max-w-7xl mx-auto px-5 h-16 sm:h-20 flex items-center justify-between">
                     <Link
                         href="/"
                         className="flex items-center gap-3 cursor-pointer group pointer-events-auto"
@@ -849,7 +849,7 @@ export default function PerformanceList({
 
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
-                <div className="max-w-7xl mx-auto mt-8 px-4 space-y-14 relative z-10">
+                <div className="max-w-7xl mx-auto mt-8 px-5 space-y-14 relative z-10">
                     {isDataFullyLoaded && keywordItems.length > 0 && <KeywordSection keywordItems={keywordItems} onDetail={handleDetailOpen} onDetailPrepare={handleDetailPrepare} searchMode={searchMode} />}
                     <PersonalizedSection
                         items={personalizedItems}
@@ -873,7 +873,7 @@ export default function PerformanceList({
             )}
 
             {/* 3. Main Content */}
-            <main id="culture-results" className="max-w-7xl mx-auto px-4 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
+            <main id="culture-results" className="max-w-7xl mx-auto px-5 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
                 <div className="px-[1.6%]">
                     <ResultsHeader
                         viewMode={viewMode} activeLocation={activeLocation} searchLocation={searchLocation} searchText={searchText}
