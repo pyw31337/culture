@@ -127,3 +127,7 @@ docs/.bkit-memory.json
 docs/.pdca-status.json
 venue_report 2.*
 server.log
+
+# Derived at build time by scripts/build-search-index.mjs
+public/data/search-index.json
+public/data/map-index.json
