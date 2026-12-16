@@ -15396,7 +15396,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-16T16:26:38.555Z",
+    "checkedAt": "2026-12-16T20:26:47.612Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15522,7 +15522,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-16T16:26:38.555Z",
+    "checkedAt": "2026-12-16T20:26:47.612Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -25349,24 +25349,6 @@
     "query": "보노마루 경기 안산시",
     "reason": "name=0.57, address=0.88, distance=13m"
   },
-  "venue_본동어울마당_1hwdt3n": {
-    "venueId": "venue_본동어울마당_1hwdt3n",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1157820892",
-    "officialName": "본동 어울마당 아트홀",
-    "roadAddressName": "서울 동작구 노량진로32길 79",
-    "addressName": "서울 동작구 본동 16-3",
-    "lat": 37.5105309824196,
-    "lng": 126.956894360999,
-    "url": "http://place.map.kakao.com/1157820892",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.8333,
-    "matchedAt": "2026-11-16T16:31:39.780Z",
-    "checkedAt": "2026-11-16T16:31:39.780Z",
-    "query": "본동어울마당 서울 동작구",
-    "reason": "name=0.67, address=1.00, distance=0m"
-  },
   "venue_부산강서구명지오션시티11로22위브포세이든아파트단지내상가_1nonj11": {
     "venueId": "venue_부산강서구명지오션시티11로22위브포세이든아파트단지내상가_1nonj11",
     "status": "not_found",
@@ -31093,23 +31075,6 @@
     "query": "서울시립미술관 서소문본관 서울 중구",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
-  "venue_서초문화예술회관_1kodojd": {
-    "venueId": "venue_서초문화예술회관_1kodojd",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "<b>서초문화예술회관</b>:서울특별시 서초구 강남대로 201 서초문화예술회관",
-    "officialName": "서초문화예술회관",
-    "roadAddressName": "서울특별시 서초구 강남대로 201 서초문화예술회관",
-    "addressName": "서울특별시 서초구 양재동 25 서초문화예술회관",
-    "lat": 37.4818717,
-    "lng": 127.0359751,
-    "categoryName": "문화,예술>문화,예술회관",
-    "confidence": 1,
-    "matchedAt": "2026-11-19T14:22:00.795Z",
-    "checkedAt": "2026-11-19T14:22:00.795Z",
-    "query": "서초문화예술회관 서울 서초구",
-    "reason": "name=1.00, address=1.00, distance=5m"
-  },
   "venue_엠피엠지2층loungem_dajsh7": {
     "venueId": "venue_엠피엠지2층loungem_dajsh7",
     "status": "not_found",
@@ -32914,25 +32879,6 @@
     "checkedAt": "2026-11-19T14:22:00.795Z",
     "query": "대구미술관 대구 수성구",
     "reason": "name=1.00, address=0.88, distance=12m"
-  },
-  "venue_대구생활문화센터_fuk85f": {
-    "venueId": "venue_대구생활문화센터_fuk85f",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "2005836309",
-    "officialName": "대구생활문화센터",
-    "roadAddressName": "대구 수성구 만촌로 153",
-    "addressName": "대구 수성구 만촌동 1417-1",
-    "lat": 35.8723097400786,
-    "lng": 128.640166663318,
-    "phone": "053-430-5629",
-    "url": "http://place.map.kakao.com/2005836309",
-    "categoryName": "교육,학문 > 문화센터",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-19T14:22:00.795Z",
-    "checkedAt": "2026-11-19T14:22:00.795Z",
-    "query": "대구생활문화센터 대구 수성구",
-    "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_대구섬유박물관_5t5cd6": {
     "venueId": "venue_대구섬유박물관_5t5cd6",
@@ -56771,25 +56717,6 @@
     "query": "밀양아리랑아트센터 경남 밀양시",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
-  "venue_성남성남아트센터_3zh347": {
-    "venueId": "venue_성남성남아트센터_3zh347",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "7940504",
-    "officialName": "성남아트센터",
-    "roadAddressName": "경기 성남시 분당구 성남대로 808",
-    "addressName": "경기 성남시 분당구 야탑동 757",
-    "lat": 37.40288359621435,
-    "lng": 127.13096361465827,
-    "phone": "031-783-8000",
-    "url": "http://place.map.kakao.com/7940504",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-12-06T20:26:25.321Z",
-    "checkedAt": "2026-12-06T20:26:25.321Z",
-    "query": "성남 성남아트센터 경기 성남시",
-    "reason": "name=1.00, address=1.00, distance=0m"
-  },
   "venue_exco지하2층특별전시장_w7tw3n": {
     "venueId": "venue_exco지하2층특별전시장_w7tw3n",
     "status": "not_found",
@@ -59605,25 +59532,6 @@
     "query": "예문아트홀 울산 남구",
     "reason": "name=1.00, address=0.88, distance=0m"
   },
-  "venue_와이아트갤러리_1s03kv3": {
-    "venueId": "venue_와이아트갤러리_1s03kv3",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1064285404",
-    "officialName": "와이아트갤러리",
-    "roadAddressName": "서울 중구 퇴계로27길 28",
-    "addressName": "서울 중구 충무로3가 57-8",
-    "lat": 37.5623929373323,
-    "lng": 126.991669667578,
-    "phone": "02-579-6881",
-    "url": "http://place.map.kakao.com/1064285404",
-    "categoryName": "문화,예술 > 미술,공예 > 화랑",
-    "confidence": 1,
-    "matchedAt": "2026-12-14T13:41:01.484Z",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "와이아트 갤러리 서울 중구",
-    "reason": "name=1.00, address=1.00, distance=3m"
-  },
   "venue_운현궁기획전시실_1iiwv2k": {
     "venueId": "venue_운현궁기획전시실_1iiwv2k",
     "status": "needs_review",
@@ -60094,25 +60002,6 @@
     "matchedAt": "2026-12-14T16:26:41.774Z",
     "checkedAt": "2026-12-14T16:26:41.774Z",
     "query": "e편한세상시티부평역오피스텔 인천 부평구",
-    "reason": "name=1.00, address=0.88, distance=0m"
-  },
-  "venue_소천권태호음악관_1xh1b1r": {
-    "venueId": "venue_소천권태호음악관_1xh1b1r",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "25445926",
-    "officialName": "소천권태호음악관",
-    "roadAddressName": "경북 안동시 관광단지로 303",
-    "addressName": "경북 안동시 성곡동 1531",
-    "lat": 36.5691850111014,
-    "lng": 128.772528541636,
-    "phone": "054-821-7779",
-    "url": "http://place.map.kakao.com/25445926",
-    "categoryName": "사회,공공기관 > 단체,협회",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-14T16:26:41.774Z",
-    "checkedAt": "2026-12-14T16:26:41.774Z",
-    "query": "소천권태호 음악관 경북 안동시",
     "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_에스팩토리_x3kbgw": {
@@ -60677,15 +60566,6 @@
     "checkedAt": "2026-12-15T16:26:31.794Z",
     "query": "오브레멘 경북 포항시",
     "reason": "name=1.00, address=0.88, distance=0m"
-  },
-  "venue_경복궁집결지확인필수_xzcys9": {
-    "venueId": "venue_경복궁집결지확인필수_xzcys9",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-15T20:26:48.182Z",
-    "query": "경복궁 집결지 확인 필수 서울 종로구",
-    "reason": "no candidates returned"
   },
   "venue_벡스코제2전시장4_lxnn06": {
     "venueId": "venue_벡스코제2전시장4_lxnn06",
