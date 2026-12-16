@@ -21,6 +21,7 @@
     { "name": "seoul-culture", "priority": "optional", "command": "npx tsx scripts/scrape-seoul-culture.ts" },
     { "name": "culture-portal", "priority": "optional", "command": "npx tsx scripts/scrape-culture-portal.ts" },
     { "name": "tourism", "priority": "optional", "command": "npx tsx scripts/scrape-visitkorea-expanded.ts" },
+    { "name": "ggtour-links", "priority": "optional", "command": "node scripts/fix-ggtour-links.mjs" },
     { "name": "venue-places", "priority": "optional", "command": "npx tsx scripts/enrich-venue-places.ts" },
     { "name": "coex", "priority": "optional", "command": "npx tsx scripts/scrape-coex.ts" },
     { "name": "conventions", "priority": "optional", "command": "npx tsx scripts/scrape-conventions.ts" },
@@ -53,6 +54,7 @@
     { "name": "seoul-culture", "priority": "optional", "command": "npx tsx scripts/scrape-seoul-culture.ts" },
     { "name": "culture-portal", "priority": "optional", "command": "npx tsx scripts/scrape-culture-portal.ts" },
     { "name": "tourism", "priority": "optional", "command": "npx tsx scripts/scrape-visitkorea-expanded.ts" },
+    { "name": "ggtour-links", "priority": "optional", "command": "node scripts/fix-ggtour-links.mjs" },
     { "name": "build-venues", "priority": "critical", "command": "npx tsx scripts/build-venues.ts" },
     { "name": "venue-places", "priority": "optional", "command": "npx tsx scripts/enrich-venue-places.ts" },
     { "name": "coex", "priority": "optional", "command": "npx tsx scripts/scrape-coex.ts" },
@@ -71,6 +73,7 @@
     { "name": "heritage-events", "priority": "optional", "command": "npx tsx scripts/scrape-heritage-events.ts" },
     { "name": "cinemas", "priority": "optional", "command": "npx tsx scripts/scrape-cinemas.ts" },
     { "name": "cinema-relay-ids", "priority": "optional", "command": "npx tsx scripts/map-cinema-relay-ids.ts" },
+    { "name": "ggtour-links", "priority": "optional", "command": "node scripts/fix-ggtour-links.mjs" },
     { "name": "build-venues", "priority": "critical", "command": "npx tsx scripts/build-venues.ts" },
     { "name": "venue-places", "priority": "optional", "command": "npx tsx scripts/enrich-venue-places.ts" }
   ],
