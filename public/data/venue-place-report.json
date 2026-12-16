@@ -1,15 +1,16 @@
 {
-  "checkedAt": "2026-12-16T20:51:51.872Z",
+  "checkedAt": "2026-12-16T20:27:00.710Z",
   "status": "warn",
-  "venueCount": 3880,
-  "matchedCount": 2266,
-  "highConfidenceMatchCount": 1753,
+  "venueCount": 4092,
+  "matchedCount": 2268,
+  "highConfidenceMatchCount": 1755,
   "needsReviewCount": 20,
-  "notFoundCount": 610,
-  "pendingLookupCount": 11,
-  "insufficientIdentityCount": 296,
+  "notFoundCount": 700,
+  "pendingLookupCount": 2,
+  "insufficientIdentityCount": 313,
   "lookupReady": true,
   "providersConfigured": [
+    "kakao",
     "naver"
   ],
   "queue": [
@@ -42,150 +43,6 @@
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
       ]
-    },
-    {
-      "venueId": "venue_티켓링크라이브아레나핸드볼경기장_0jycvd",
-      "officialName": "티켓링크 라이브 아레나 핸드볼경기장",
-      "address": "서울 송파구 올림픽로 424",
-      "query": "티켓링크 라이브 아레나 핸드볼경기장 서울 송파구",
-      "priority": 200,
-      "performanceCount": 26,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "SK호크스 vs 인천도시공사",
-        "충청남도개발공사 vs 서울시청",
-        "삼척시청 vs 대구광역시청"
-      ]
-    },
-    {
-      "venueId": "venue_광명시민체육관_7ztqei",
-      "officialName": "광명 시민체육관",
-      "address": "경기 광명시 오리로 703",
-      "query": "광명 시민체육관 경기 광명시",
-      "priority": 168,
-      "performanceCount": 21,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "삼척시청 vs 부산시설공단",
-        "SK슈가글라이더즈 vs 대구광역시청",
-        "서울시청 vs 인천광역시청"
-      ]
-    },
-    {
-      "venueId": "venue_보령종합체육관_18pvpp5",
-      "officialName": "보령종합체육관",
-      "address": "충남 보령시 남포면 보령남로 339",
-      "query": "보령종합체육관 충남 보령시",
-      "priority": 168,
-      "performanceCount": 21,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "경남개발공사 vs 부산시설공단",
-        "충청남도개발공사 vs 인천광역시청",
-        "SK슈가글라이더즈 vs 대구광역시청"
-      ]
-    },
-    {
-      "venueId": "venue_부산기장체육관_aiy332",
-      "officialName": "부산 기장체육관",
-      "address": "부산 기장군 기장읍 기장대로 650",
-      "query": "부산 기장체육관 부산 기장군",
-      "priority": 168,
-      "performanceCount": 21,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "두산 vs SK호크스",
-        "충남도청 vs 하남시청",
-        "상무 피닉스 vs 인천도시공사"
-      ]
-    },
-    {
-      "venueId": "venue_삼척시민체육관_epdp5j",
-      "officialName": "삼척 시민체육관",
-      "address": "강원 삼척시 뒷나루길 153",
-      "query": "삼척 시민체육관 강원 삼척시",
-      "priority": 168,
-      "performanceCount": 21,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "하남시청 vs SK호크스",
-        "두산 vs 인천도시공사",
-        "삼척시청 vs 충청남도개발공사"
-      ]
-    },
-    {
-      "venueId": "venue_여수진남체육관_1yqmrmv",
-      "officialName": "여수진남체육관",
-      "address": "전남광주통합특별시 여수시 진남체육관길 74",
-      "query": "여수진남체육관 전남광주통합특별시 여수시",
-      "priority": 168,
-      "performanceCount": 21,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "두산 vs 충남도청",
-        "하남시청 vs 상무 피닉스",
-        "SK호크스 vs 인천도시공사"
-      ]
-    },
-    {
-      "venueId": "venue_광주빛고을체육관_5q5zhd",
-      "officialName": "광주 빛고을체육관",
-      "address": "광주 서구 금화로 278",
-      "query": "광주 빛고을체육관 광주 서구",
-      "priority": 120,
-      "performanceCount": 15,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "정규 6위 vs 정규 9위",
-        "정규 8위 vs 정규 5위",
-        "정규 3위 vs 정규 1위"
-      ]
-    },
-    {
-      "venueId": "venue_인천선학체육관_1ayzagp",
-      "officialName": "인천선학체육관",
-      "address": "인천 연수구 경원대로 526",
-      "query": "인천선학체육관 인천 연수구",
-      "priority": 72,
-      "performanceCount": 9,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "인천도시공사 vs 하남시청",
-        "상무 피닉스 vs 충남도청",
-        "인천도시공사 vs 두산"
-      ]
-    },
-    {
-      "venueId": "venue_층leon음악연습실_17r0qtx",
-      "officialName": "층 leon 음악 연습실",
-      "address": "서울특별시 서대문구 대현동 이화여대5길 2 3층 leon 음악 연습실",
-      "query": "층 leon 음악 연습실 서울 서대문구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "노래에 대한 모든 꿀팁! 쉽고 재밌게 알려드립니다."
-      ]
     }
   ],
   "insufficientIdentityQueue": [
@@ -195,7 +52,7 @@
       "address": "",
       "query": "장소 확인 필요",
       "priority": 200,
-      "performanceCount": 331,
+      "performanceCount": 327,
       "reviewFlags": [
         "invalid_coordinate",
         "missing_detailed_address",
@@ -214,7 +71,7 @@
       "address": "경기 ·",
       "query": "경기 · 경기 ·",
       "priority": 200,
-      "performanceCount": 84,
+      "performanceCount": 83,
       "reviewFlags": [
         "invalid_coordinate",
         "missing_detailed_address",
@@ -285,6 +142,23 @@
       ]
     },
     {
+      "venueId": "venue_서울강남구강남대로110길381층프랑꼬아트랩_unp5jo",
+      "officialName": "서울 강남구 강남대로110길 38 1층 프랑꼬아트랩",
+      "address": "서울 강남구 강남대로110길 38",
+      "query": "1층 프랑꼬아트랩 서울 강남구",
+      "priority": 48,
+      "performanceCount": 6,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "원데이 키즈 클래스/키즈 팔찌 만들기",
+        "원 앤 온리 특별한 목걸이 만들기",
+        "우리만의 팔찌 만들기 (원데이 커플/우정 클래스)"
+      ]
+    },
+    {
       "venueId": "venue_경북_1gzqc36",
       "officialName": "경북 ·",
       "address": "경북 ·",
@@ -337,6 +211,24 @@
         "<뮤지컬> 어린왕자 - 성남 (26/12/19 ~ 26/12/20)",
         "<뮤지컬> 다이노 - 성남 (26/12/25)",
         "<뮤지컬> 어린이 마술쇼 - 성남 (26/12/26)"
+      ]
+    },
+    {
+      "venueId": "venue_부산사하구_1dugcvn",
+      "officialName": "부산 사하구",
+      "address": "부산 사하구 서포로30번길 26 (구평동, e편한세상 사하1차) 1(상세주소는 수업신청완료후 안내)",
+      "query": "부산 사하구 부산 사하구",
+      "priority": 32,
+      "performanceCount": 4,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "촉촉한 건강식 수제오란다 원데이클래스",
+        "바삭쫀득꼬끄 + 부드러운 크림 마카롱원데이클래스",
+        "악마의에그타르트 원데이클래스(겉빠속촉)"
       ]
     },
     {
@@ -459,6 +351,23 @@
         "<행사> 별마당도서관 크리스마스 '도깨비 산타와 크리스마스'(26/11/13 ~ 27/01/31)",
         "<팝업> 스타필드 코엑스몰 크리스마스 홀리데이 마켓(26/12/14 ~ 12/27)",
         "<축제> 2026 강남아이즈 미디어 윈터페스타(26/12/03 ~ 12/27)"
+      ]
+    },
+    {
+      "venueId": "venue_서울강남구도곡동4133_z3kq6w",
+      "officialName": "서울 강남구 도곡동 413-3",
+      "address": "서울 강남구 도곡동 413-3",
+      "query": "서울 강남구 도곡동 413-3 서울 강남구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "나만의 오브제 그릇 만들기 (물레) 이색 체험 데이트",
+        "나만의 캐릭터 그릇 만들기 (핸드빌딩) 이색 체험",
+        "나만의 오브제 그릇 만들기 (핸드빌딩) 이색 체험"
       ]
     },
     {
@@ -758,6 +667,24 @@
       ]
     },
     {
+      "venueId": "venue_대구중구_14xafqe",
+      "officialName": "대구 중구",
+      "address": "대구 중구",
+      "query": "대구 중구 대구 중구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "missing_detailed_address",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "가죽공예 키링 만들기",
+        "나만의 카드지갑만들기"
+      ]
+    },
+    {
       "venueId": "venue_대전서구_10cpu7u",
       "officialName": "대전 서구",
       "address": "대전광역시 서구 만년동 396 (둔산대로 201)",
@@ -874,10 +801,10 @@
       ]
     },
     {
-      "venueId": "venue_서울강남구_7p5dnq",
-      "officialName": "서울 강남구",
-      "address": "서울 강남구 선릉로 704",
-      "query": "서울 강남구 서울 강남구",
+      "venueId": "venue_서울강남구밤고개로1길10807호_8jjrzg",
+      "officialName": "서울 강남구 밤고개로1길 10 807호",
+      "address": "서울 강남구 밤고개로1길 10",
+      "query": "서울 강남구 밤고개로1길 10 서울 강남구",
       "priority": 16,
       "performanceCount": 2,
       "reviewFlags": [
@@ -885,8 +812,40 @@
         "insufficient_place_identity"
       ],
       "sampleTitles": [
-        "세상에 하나뿐인 나만의 머그컵 만들기_도자기",
-        "컬러클레이 플레이트 만들기_도자기"
+        "내 마음을 알고 싶어요(MMPI-2)",
+        "커플성격분석 에니어그램"
+      ]
+    },
+    {
+      "venueId": "venue_서울강남구봉은사로1길65층5189호_155eq4g",
+      "officialName": "서울 강남구 봉은사로1길 6 5층 5189호",
+      "address": "서울 강남구 봉은사로1길 6",
+      "query": "5층 5189호 서울 강남구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "꽃으로 만드는 젤캔들홀더 클래스 티라이트와 홀더만들기",
+        "반짝반짝 향기가득 보석방향제 만들기"
+      ]
+    },
+    {
+      "venueId": "venue_서울강남구삼성로119길253층_j35z61",
+      "officialName": "서울 강남구 삼성로119길 25 3층",
+      "address": "서울 강남구 삼성로119길 25",
+      "query": "서울 강남구 삼성로119길 25 서울 강남구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "소마틱 필라테스 Somatics 1:1 월8회권",
+        "소마틱 필라테스 Somatics 1:1 체험수업"
       ]
     },
     {
@@ -2006,97 +1965,6 @@
       "sampleTitles": [
         "<뮤지컬> 반짝반짝 빛나는 마술사의 방(파주) (26/12/26)"
       ]
-    },
-    {
-      "venueId": "venue_경기파주시_1hryhb",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 탄현면 헤이리로 16",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<축제> 2026 국립극장 쏙쏙들이페스티벌 (26/03/14 ~ 26/12/26)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_u5wr99",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 와석순환로515번길 70",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<행사> 스타필드 빌리지 운정 크리스마스 'Winter Balloon'(26/11/18 ~27/01/19)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_13sff7f",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 탄현면 헤이리로 30",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<전시> 위시캣 매직카드가 왔다냥 (26/05/05 ~ 28/12/31)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_g4i4hv",
-      "officialName": "경기 파주시",
-      "address": "경기도 파주시 탄현면 필승로 200",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<행사> 파주 프리미엄 아울렛 '자이언트 산타 빌리지'(26/11/20 ~)"
-      ]
-    },
-    {
-      "venueId": "venue_경기파주시_1q59h0w",
-      "officialName": "경기 파주시",
-      "address": "경기 파주시 탄현면 헤이리마을길 59-58",
-      "query": "경기 파주시 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "헤이리 93뮤지엄 에로틱 성박물관"
-      ]
-    },
-    {
-      "venueId": "venue_경기평택시_ddthcw",
-      "officialName": "경기 평택시",
-      "address": "경기도 평택시 경기대로 1366 (서정동 800)",
-      "query": "경기 평택시 경기 평택시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 빨간모자와 늑대 - 평택북부 (26/12/26 ~ 26/12/27)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -2118,6 +1986,24 @@
       "checkedAt": "2026-12-16T20:26:47.612Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
+    },
+    {
+      "venueId": "venue_서울서초구반포대로7길17석영빌딩5층_1u3j1j4",
+      "status": "needs_review",
+      "provider": "kakao",
+      "providerPlaceId": "1736203751",
+      "officialName": "한국여행상담사협회",
+      "roadAddressName": "서울 강남구 도곡로13길 6",
+      "addressName": "서울 강남구 역삼동 799",
+      "lat": 37.4915849848208,
+      "lng": 127.036722864105,
+      "url": "http://place.map.kakao.com/1736203751",
+      "categoryName": "사회,공공기관 > 단체,협회",
+      "confidence": 0,
+      "matchedAt": "",
+      "checkedAt": "2026-11-19T16:29:33.864Z",
+      "query": "석영빌딩 5층 서울 서초구",
+      "reason": "name=0.00, address=0.00, distance=2491m"
     },
     {
       "venueId": "venue_스퀘어2층52호_oylipi",
@@ -2155,6 +2041,43 @@
       "checkedAt": "2026-11-20T14:15:52.441Z",
       "query": "층 201호 서울 영등포구",
       "reason": "name=0.00, address=0.00, distance=4123m"
+    },
+    {
+      "venueId": "venue_부산부산진구서전로68번길104전포동_이담_전포역6번출구부근_1uolo3i",
+      "status": "needs_review",
+      "provider": "kakao",
+      "providerPlaceId": "404807820",
+      "officialName": "이담",
+      "roadAddressName": "부산 부산진구 서전로68번길 104",
+      "addressName": "부산 부산진구 전포동 347-8",
+      "lat": 35.153175849550024,
+      "lng": 129.0671632257111,
+      "phone": "010-4819-3242",
+      "url": "http://place.map.kakao.com/404807820",
+      "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
+      "confidence": 0.0357,
+      "matchedAt": "",
+      "checkedAt": "2026-11-16T11:16:50.796Z",
+      "query": "이담 부산진구 서전로68번길",
+      "reason": "name=0.07, address=0.00, distance=unknown"
+    },
+    {
+      "venueId": "venue_부산부산진구신천대로108지하1층_wgp2zn",
+      "status": "needs_review",
+      "provider": "kakao",
+      "providerPlaceId": "200100040",
+      "officialName": "제이굿즈 부산서면점",
+      "roadAddressName": "부산 부산진구 신천대로50번길 65",
+      "addressName": "부산 부산진구 부전동 196-2",
+      "lat": 35.1536849057594,
+      "lng": 129.059764207893,
+      "url": "http://place.map.kakao.com/200100040",
+      "categoryName": "가정,생활 > 유아 > 장난감,완구",
+      "confidence": 0.0476,
+      "matchedAt": "",
+      "checkedAt": "2026-11-16T11:16:50.796Z",
+      "query": "지하1층 부산진구 신천대로",
+      "reason": "name=0.10, address=0.00, distance=unknown"
     },
     {
       "venueId": "venue_부산광역시부산진구전포동서전로47번길27_44sdk2",
@@ -2226,6 +2149,25 @@
       "checkedAt": "2026-11-16T11:16:50.796Z",
       "query": "충청북도 · 충주시 · 염밭로 충청북도 ·",
       "reason": "name=0.13, address=0.00, distance=unknown"
+    },
+    {
+      "venueId": "venue_부산부산진구서전로68번길104이담_h4w242",
+      "status": "needs_review",
+      "provider": "kakao",
+      "providerPlaceId": "404807820",
+      "officialName": "이담",
+      "roadAddressName": "부산 부산진구 서전로68번길 104",
+      "addressName": "부산 부산진구 전포동 347-8",
+      "lat": 35.153175849550024,
+      "lng": 129.0671632257111,
+      "phone": "010-4819-3242",
+      "url": "http://place.map.kakao.com/404807820",
+      "categoryName": "음식점 > 카페 > 테마카페 > 디저트카페",
+      "confidence": 0.0714,
+      "matchedAt": "",
+      "checkedAt": "2026-11-16T11:16:50.796Z",
+      "query": "이담 부산진구 서전로68번길",
+      "reason": "name=0.14, address=0.00, distance=unknown"
     },
     {
       "venueId": "venue_부산영화의전당_c8qk2h",
@@ -2368,92 +2310,21 @@
       "checkedAt": "2026-05-13T09:33:48.090Z",
       "query": "안산 구봉도 안산 구봉도",
       "reason": "name=0.00, address=0.00, distance=77m"
-    },
-    {
-      "venueId": "venue_안산대부도_1er5yf1",
-      "status": "needs_review",
-      "provider": "naver",
-      "providerPlaceId": "https://www.kbox.co.kr/",
-      "officialName": "대부도칼국수 디비비",
-      "roadAddressName": "경기도 안산시 단원구 구봉길 59 1층",
-      "addressName": "경기도 안산시 단원구 대부북동 1865-126 1층",
-      "lat": 37.2716972,
-      "lng": 126.5631059,
-      "url": "https://www.kbox.co.kr/",
-      "categoryName": "한식>칼국수,만두",
-      "confidence": 0.15,
-      "matchedAt": "",
-      "checkedAt": "2026-05-13T09:33:48.090Z",
-      "query": "안산 대부도 안산 대부도",
-      "reason": "name=0.30, address=0.00, distance=3257m"
-    },
-    {
-      "venueId": "venue_수원수원문화원_vs24le",
-      "status": "needs_review",
-      "provider": "naver",
-      "providerPlaceId": "http://school.homeplus.co.kr/",
-      "officialName": "홈플러스 문화센터 서수원점",
-      "roadAddressName": "경기도 수원시 권선구 금곡로 236",
-      "addressName": "경기도 수원시 권선구 금곡동 1116",
-      "lat": 37.2743656,
-      "lng": 126.9558955,
-      "url": "http://school.homeplus.co.kr/",
-      "categoryName": "교육원,교육센터>문화센터",
-      "confidence": 0.1667,
-      "matchedAt": "",
-      "checkedAt": "2026-05-13T09:33:48.090Z",
-      "query": "수원 수원문화원 수원 수원문화원",
-      "reason": "name=0.33, address=0.00, distance=1004m"
-    },
-    {
-      "venueId": "venue_안산안산식물원_4481rb",
-      "status": "needs_review",
-      "provider": "naver",
-      "providerPlaceId": "https://blog.naver.com/hj_cafe",
-      "officialName": "꽃우물식물원카페",
-      "roadAddressName": "경기도 안산시 단원구 꽃우물길 27 1 2층",
-      "addressName": "경기도 안산시 단원구 화정동 435-5 1 2층",
-      "lat": 37.3532743,
-      "lng": 126.8214751,
-      "url": "https://blog.naver.com/hj_cafe",
-      "categoryName": "음식점>카페,디저트",
-      "confidence": 0.1667,
-      "matchedAt": "",
-      "checkedAt": "2026-05-13T09:33:48.090Z",
-      "query": "안산 안산식물원 안산 안산식물원",
-      "reason": "name=0.33, address=0.00, distance=5540m"
-    },
-    {
-      "venueId": "venue_안양안양문화원_1kvevmc",
-      "status": "needs_review",
-      "provider": "naver",
-      "providerPlaceId": "http://sjacc.org",
-      "officialName": "새중앙문화학원",
-      "roadAddressName": "경기도 안양시 동안구 귀인로 301 비전센터 4층",
-      "addressName": "경기도 안양시 동안구 평촌동 158-3 비전센터 4층",
-      "lat": 37.388794,
-      "lng": 126.971663,
-      "url": "http://sjacc.org",
-      "categoryName": "교육,학문>문화센터",
-      "confidence": 0.1667,
-      "matchedAt": "",
-      "checkedAt": "2026-05-13T09:33:48.090Z",
-      "query": "안양 안양문화원 안양 안양문화원",
-      "reason": "name=0.33, address=0.00, distance=4056m"
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-16T20:51:51.872Z",
+    "checkedAt": "2026-12-16T20:27:00.710Z",
     "status": "warn",
-    "venueCount": 3880,
-    "matchedCount": 2266,
-    "highConfidenceMatchCount": 1753,
+    "venueCount": 4092,
+    "matchedCount": 2268,
+    "highConfidenceMatchCount": 1755,
     "needsReviewCount": 20,
-    "notFoundCount": 610,
-    "pendingLookupCount": 11,
-    "insufficientIdentityCount": 296,
+    "notFoundCount": 700,
+    "pendingLookupCount": 2,
+    "insufficientIdentityCount": 313,
     "lookupReady": true,
     "providersConfigured": [
+      "kakao",
       "naver"
     ],
     "staleCacheCount": 0,
@@ -2487,136 +2358,6 @@
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
         ]
-      },
-      {
-        "venueId": "venue_티켓링크라이브아레나핸드볼경기장_0jycvd",
-        "officialName": "티켓링크 라이브 아레나 핸드볼경기장",
-        "address": "서울 송파구 올림픽로 424",
-        "query": "티켓링크 라이브 아레나 핸드볼경기장 서울 송파구",
-        "priority": 200,
-        "performanceCount": 26,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "SK호크스 vs 인천도시공사",
-          "충청남도개발공사 vs 서울시청",
-          "삼척시청 vs 대구광역시청"
-        ]
-      },
-      {
-        "venueId": "venue_광명시민체육관_7ztqei",
-        "officialName": "광명 시민체육관",
-        "address": "경기 광명시 오리로 703",
-        "query": "광명 시민체육관 경기 광명시",
-        "priority": 168,
-        "performanceCount": 21,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "삼척시청 vs 부산시설공단",
-          "SK슈가글라이더즈 vs 대구광역시청",
-          "서울시청 vs 인천광역시청"
-        ]
-      },
-      {
-        "venueId": "venue_보령종합체육관_18pvpp5",
-        "officialName": "보령종합체육관",
-        "address": "충남 보령시 남포면 보령남로 339",
-        "query": "보령종합체육관 충남 보령시",
-        "priority": 168,
-        "performanceCount": 21,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "경남개발공사 vs 부산시설공단",
-          "충청남도개발공사 vs 인천광역시청",
-          "SK슈가글라이더즈 vs 대구광역시청"
-        ]
-      },
-      {
-        "venueId": "venue_부산기장체육관_aiy332",
-        "officialName": "부산 기장체육관",
-        "address": "부산 기장군 기장읍 기장대로 650",
-        "query": "부산 기장체육관 부산 기장군",
-        "priority": 168,
-        "performanceCount": 21,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "두산 vs SK호크스",
-          "충남도청 vs 하남시청",
-          "상무 피닉스 vs 인천도시공사"
-        ]
-      },
-      {
-        "venueId": "venue_삼척시민체육관_epdp5j",
-        "officialName": "삼척 시민체육관",
-        "address": "강원 삼척시 뒷나루길 153",
-        "query": "삼척 시민체육관 강원 삼척시",
-        "priority": 168,
-        "performanceCount": 21,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "하남시청 vs SK호크스",
-          "두산 vs 인천도시공사",
-          "삼척시청 vs 충청남도개발공사"
-        ]
-      },
-      {
-        "venueId": "venue_여수진남체육관_1yqmrmv",
-        "officialName": "여수진남체육관",
-        "address": "전남광주통합특별시 여수시 진남체육관길 74",
-        "query": "여수진남체육관 전남광주통합특별시 여수시",
-        "priority": 168,
-        "performanceCount": 21,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "두산 vs 충남도청",
-          "하남시청 vs 상무 피닉스",
-          "SK호크스 vs 인천도시공사"
-        ]
-      },
-      {
-        "venueId": "venue_광주빛고을체육관_5q5zhd",
-        "officialName": "광주 빛고을체육관",
-        "address": "광주 서구 금화로 278",
-        "query": "광주 빛고을체육관 광주 서구",
-        "priority": 120,
-        "performanceCount": 15,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "정규 6위 vs 정규 9위",
-          "정규 8위 vs 정규 5위",
-          "정규 3위 vs 정규 1위"
-        ]
-      },
-      {
-        "venueId": "venue_인천선학체육관_1ayzagp",
-        "officialName": "인천선학체육관",
-        "address": "인천 연수구 경원대로 526",
-        "query": "인천선학체육관 인천 연수구",
-        "priority": 72,
-        "performanceCount": 9,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "인천도시공사 vs 하남시청",
-          "상무 피닉스 vs 충남도청",
-          "인천도시공사 vs 두산"
-        ]
       }
     ],
     "topInsufficientIdentityQueue": [
@@ -2626,7 +2367,7 @@
         "address": "",
         "query": "장소 확인 필요",
         "priority": 200,
-        "performanceCount": 331,
+        "performanceCount": 327,
         "reviewFlags": [
           "invalid_coordinate",
           "missing_detailed_address",
@@ -2645,7 +2386,7 @@
         "address": "경기 ·",
         "query": "경기 · 경기 ·",
         "priority": 200,
-        "performanceCount": 84,
+        "performanceCount": 83,
         "reviewFlags": [
           "invalid_coordinate",
           "missing_detailed_address",
@@ -2716,6 +2457,23 @@
         ]
       },
       {
+        "venueId": "venue_서울강남구강남대로110길381층프랑꼬아트랩_unp5jo",
+        "officialName": "서울 강남구 강남대로110길 38 1층 프랑꼬아트랩",
+        "address": "서울 강남구 강남대로110길 38",
+        "query": "1층 프랑꼬아트랩 서울 강남구",
+        "priority": 48,
+        "performanceCount": 6,
+        "reviewFlags": [
+          "needs_official_place_lookup",
+          "insufficient_place_identity"
+        ],
+        "sampleTitles": [
+          "원데이 키즈 클래스/키즈 팔찌 만들기",
+          "원 앤 온리 특별한 목걸이 만들기",
+          "우리만의 팔찌 만들기 (원데이 커플/우정 클래스)"
+        ]
+      },
+      {
         "venueId": "venue_경북_1gzqc36",
         "officialName": "경북 ·",
         "address": "경북 ·",
@@ -2771,39 +2529,21 @@
         ]
       },
       {
-        "venueId": "venue_전북_1n6425r",
-        "officialName": "전북 ·",
-        "address": "전북 ·",
-        "query": "전북 · 전북 ·",
+        "venueId": "venue_부산사하구_1dugcvn",
+        "officialName": "부산 사하구",
+        "address": "부산 사하구 서포로30번길 26 (구평동, e편한세상 사하1차) 1(상세주소는 수업신청완료후 안내)",
+        "query": "부산 사하구 부산 사하구",
         "priority": 32,
         "performanceCount": 4,
         "reviewFlags": [
           "invalid_coordinate",
-          "missing_detailed_address",
           "needs_official_place_lookup",
           "insufficient_place_identity"
         ],
         "sampleTitles": [
-          "전주 힙팟클래스",
-          "오가닉으로 건강한 샴푸바 올인원바 만들기",
-          "시그니처 오가닉 천연향수 원데이클래스"
-        ]
-      },
-      {
-        "venueId": "venue_경기고양시_cr6aie",
-        "officialName": "경기 고양시",
-        "address": "경기도 고양시 덕양구 어울림로 33(성사동) 별모래극장",
-        "query": "경기 고양시 경기 고양시",
-        "priority": 24,
-        "performanceCount": 3,
-        "reviewFlags": [
-          "needs_official_place_lookup",
-          "insufficient_place_identity"
-        ],
-        "sampleTitles": [
-          "<뮤지컬> 버블J의 스노우버블쇼 - 고양 (26/12/19 ~ 26/12/20)",
-          "<뮤지컬> 겨울이야기 - 고양 (26/12/25 ~ 26/12/26)",
-          "<뮤지컬> 엄마까투리 - 유치원도, 도시도 처음이야 - 고양 (27/01/09 ~ 27/01/10)"
+          "촉촉한 건강식 수제오란다 원데이클래스",
+          "바삭쫀득꼬끄 + 부드러운 크림 마카롱원데이클래스",
+          "악마의에그타르트 원데이클래스(겉빠속촉)"
         ]
       }
     ],
@@ -2821,6 +2561,13 @@
         "reason": "Kakao local search failed: 400 Bad Request"
       },
       {
+        "venueId": "venue_서울서초구반포대로7길17석영빌딩5층_1u3j1j4",
+        "officialName": "한국여행상담사협회",
+        "query": "석영빌딩 5층 서울 서초구",
+        "confidence": 0,
+        "reason": "name=0.00, address=0.00, distance=2491m"
+      },
+      {
         "venueId": "venue_스퀘어2층52호_oylipi",
         "officialName": "서울휴정신건강의학과의원",
         "query": "스퀘어 2층 52호 서울 서대문구",
@@ -2835,32 +2582,25 @@
         "reason": "name=0.00, address=0.00, distance=4123m"
       },
       {
+        "venueId": "venue_부산부산진구서전로68번길104전포동_이담_전포역6번출구부근_1uolo3i",
+        "officialName": "이담",
+        "query": "이담 부산진구 서전로68번길",
+        "confidence": 0.0357,
+        "reason": "name=0.07, address=0.00, distance=unknown"
+      },
+      {
+        "venueId": "venue_부산부산진구신천대로108지하1층_wgp2zn",
+        "officialName": "제이굿즈 부산서면점",
+        "query": "지하1층 부산진구 신천대로",
+        "confidence": 0.0476,
+        "reason": "name=0.10, address=0.00, distance=unknown"
+      },
+      {
         "venueId": "venue_부산광역시부산진구전포동서전로47번길27_44sdk2",
         "officialName": "동행길",
         "query": "부산광역시 부산진구 전포동 서전로47번길 27 부산진구 전포동",
         "confidence": 0.0556,
         "reason": "name=0.11, address=0.00, distance=unknown"
-      },
-      {
-        "venueId": "venue_충청남도공주시월미동길219_7aya57",
-        "officialName": "공주시어린이교통공원 공주시시민재난안전센터",
-        "query": "충청남도 공주시 월미동길 219 충청남도 공주시",
-        "confidence": 0.0556,
-        "reason": "name=0.11, address=0.00, distance=3703m"
-      },
-      {
-        "venueId": "venue_나주중흥골드스파우주드림_1kkov5f",
-        "officialName": "대접나주배닭강정",
-        "query": "나주 중흥골드스파 우주드림 나주 중흥골드스파",
-        "confidence": 0.0625,
-        "reason": "name=0.13, address=0.00, distance=unknown"
-      },
-      {
-        "venueId": "venue_충청북도충주시염밭로_l3webl",
-        "officialName": "남한강마트 충주점",
-        "query": "충청북도 · 충주시 · 염밭로 충청북도 ·",
-        "confidence": 0.0667,
-        "reason": "name=0.13, address=0.00, distance=unknown"
       }
     ]
   }
