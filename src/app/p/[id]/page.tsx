@@ -14,9 +14,21 @@ export const dynamicParams = false;
 
 export async function generateStaticParams() {
     const performances = await getAllPerformances();
-    return pickDetailPageExportCandidates(performances).map((p) => ({
-        id: p.id,
-    }));
+    const candidates = pickDetailPageExportCandidates(performances);
+    // 교차 출처 중복 병합으로 사라진 id로 공유된 예전 /p/{id} 링크도 열리게 한다.
+    // 그 id로는 카드가 없으므로 본문이 ShareRedirect 로 /#p={id} 에 보내고,
+    // 목록은 aliasIds 로 같은 카드를 연다(PerformanceList).
+    if (!candidates.some((p) => (p.aliasIds || []).length > 0)) {
+        return candidates.map((p) => ({ id: p.id }));
+    }
+    const params = new Map<string, { id: string }>();
+    for (const p of candidates) {
+        params.set(p.id, { id: p.id });
+        for (const alias of p.aliasIds || []) {
+            if (!params.has(alias)) params.set(alias, { id: alias });
+        }
+    }
+    return [...params.values()];
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
