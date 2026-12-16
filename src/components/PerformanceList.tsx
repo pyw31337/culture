@@ -849,7 +849,7 @@ export default function PerformanceList({
 
             {/* Data Sections */}
             {(viewMode === 'grid' || viewMode === 'list') && !searchText && !searchLocation && selectedGenre === 'all' && (
-                <div className="max-w-7xl mx-auto mt-8 px-4 space-y-14 relative z-10">
+                <div className="max-w-7xl mx-auto mt-8 px-5 space-y-14 relative z-10">
                     {isDataFullyLoaded && keywordItems.length > 0 && <KeywordSection keywordItems={keywordItems} onDetail={handleDetailOpen} onDetailPrepare={handleDetailPrepare} searchMode={searchMode} />}
                     <PersonalizedSection
                         items={personalizedItems}
