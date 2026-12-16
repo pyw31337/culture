@@ -365,6 +365,7 @@ jobs:
           run_step "Prune Expired Calendar Shards" node scripts/prune-expired-calendar.mjs
           run_step "Auto Repair and Report Pipeline Errors" node scripts/repair-pipeline-errors.mjs
           run_step "Regenerate Repaired Public Data" npm run generate-data
+          run_step "Report Source Freshness" bash -c "node scripts/report-source-freshness.mjs || true"
           run_step "Rebuild Works Registry" node scripts/build-works-registry.mjs
           run_step "Prune Expired Calendar Shards Again" node scripts/prune-expired-calendar.mjs
           run_step "Stabilize Poster Image Cache" bash -c "npm run cache:posters && npm run generate:thumbs && npm run prune:posters && npm run validate:posters"

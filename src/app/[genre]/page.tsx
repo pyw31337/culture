@@ -5,6 +5,8 @@ import { VALID_GENRE_SLUGS, GENRES } from '@/lib/constants';
 import { getAllPerformances, getDataBuildInfo, getLastUpdatedLabel } from '@/lib/performance-data';
 import { buildGenreCounts, getAvailableGenreSlugs, getGenreCount, getGenreFilterFromSlug, isGenreAvailable } from '@/lib/genre-availability';
 import { sortPerformancesForCategoryFeed } from '@/lib/performance-filter';
+import OffSeasonGenre, { isOffSeasonSport } from '@/components/OffSeasonGenre';
+import { SPORTS_GENRES } from '@/lib/constants';
 
 function getGenreCounts() {
     const buildInfo = getDataBuildInfo();
@@ -41,8 +43,10 @@ async function getPerformances(genreFilter: string | string[] | null) {
 export async function generateStaticParams() {
     const genreCounts = getGenreCounts();
     const availableSlugs = getAvailableGenreSlugs(genreCounts);
+    // 비시즌 종목(경기 0건)도 404 대신 안내 페이지를 만든다.
+    const offSeasonSlugs = SPORTS_GENRES.filter((slug) => isOffSeasonSport(slug, genreCounts));
 
-    return availableSlugs.map(genre => ({
+    return Array.from(new Set([...availableSlugs, ...offSeasonSlugs])).map(genre => ({
         genre: genre,
     }));
 }
@@ -67,6 +71,14 @@ export async function generateMetadata({ params }: PageProps) {
 
     // Custom Label for Sports aggregate
     if (genre === 'sports') genreLabel = '스포츠';
+
+    if (isOffSeasonSport(genre, genreCounts)) {
+        return {
+            title: genreLabel + ' (비시즌) | CultureFlow',
+            description: '지금은 ' + genreLabel + ' 비시즌이라 예매할 수 있는 경기가 없습니다. 새 시즌 일정이 수집되면 자동으로 나타납니다.',
+            robots: { index: false, follow: true },
+        };
+    }
 
     if (!VALID_GENRE_SLUGS.includes(genre) || !isGenreAvailable(genreCounts, genre)) {
         return {
@@ -102,6 +114,10 @@ export default async function GenrePage({ params }: PageProps) {
     const { genre } = await params;
     const genreCounts = getGenreCounts();
     const buildInfo = getDataBuildInfo();
+
+    if (isOffSeasonSport(genre, genreCounts)) {
+        return <OffSeasonGenre slug={genre} counts={genreCounts} />;
+    }
 
     if (!VALID_GENRE_SLUGS.includes(genre) || !isGenreAvailable(genreCounts, genre)) {
         notFound();

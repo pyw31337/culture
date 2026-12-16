@@ -204,13 +204,14 @@ PROBE_UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KH
 run_probes() {
   [ "${SCHED_SKIP_PROBES:-0}" = "1" ] && { log "network: probes skipped"; return 0; }
   local interpark heritage yes24 kakao="skipped(no key)"
-  interpark="$(probe -H 'Referer: https://tickets.interpark.com/' 'https://api-ticketfront.interpark.com/v1/goods/26009511/summary')"
+  # 인터파크 티켓은 NOL로 옮겨 갔고 예전 api-ticketfront 호스트는 사라졌다(NXDOMAIN). 수집기가 쓰는 NOL 경로를 확인한다.
+  interpark="$(probe -H 'Referer: https://nol.yanolja.com/ticket' 'https://nol.yanolja.com/ticket/products/26007159')"
   heritage="$(PROBE_TIMEOUT=45 probe 'https://www.khs.go.kr/cha/openapi/selectEventListOpenapi.do?searchYear=2026&searchMonth=1')"
   yes24="$(probe 'https://ticket.yes24.com/')"
   if [ -n "${KAKAO_REST_API_KEY:-}" ]; then
     kakao="$(probe -H "Authorization: KakaoAK ${KAKAO_REST_API_KEY}" 'https://dapi.kakao.com/v2/local/search/keyword.json?query=%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9&size=1')"
   fi
-  log "network: interpark-api=${interpark} khs.go.kr=${heritage} yes24=${yes24} kakao-local=${kakao}"
+  log "network: nol-ticket=${interpark} khs.go.kr=${heritage} yes24=${yes24} kakao-local=${kakao}"
 }
 
 report_issue() {

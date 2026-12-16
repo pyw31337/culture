@@ -306,6 +306,8 @@ regenerate_and_validate() {
   npx tsx scripts/prune-expired-data.ts || return 1
   npx tsx scripts/prune-data.ts || return 1
   npm run generate-data || return 1
+  # 수집처별 신선도 기록(public/data/scraper-health.json). 감시용이라 실패해도 진행한다.
+  node scripts/report-source-freshness.mjs --log "$LOG_FILE" || true
   node scripts/prune-expired-calendar.mjs || return 1
   POSTER_CACHE_INCLUDE_ALL_REMOTE=1 POSTER_CACHE_MAX_NEW_DOWNLOADS="${POSTER_CACHE_MAX_NEW_DOWNLOADS:-8000}" npm run cache:posters || return 1
   npm run generate:thumbs || return 1

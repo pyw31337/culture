@@ -14,3 +14,40 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/data/observability/latest.json
           git diff --staged --quiet || (git commit -m "chore(ops): publish culture observability [skip ci]" && git push origin main)
+
+  # 수집처별 신선도 감시: 매일 03:20 KST에 scraper-health.json을 다시 계산하고,
+  # 문제가 있는 수집처마다 GitHub 이슈를 열거나 갱신하며, 회복한 수집처의 이슈는 닫는다.
+  source-freshness:
+    needs: publish
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Report source freshness
+        run: node scripts/report-source-freshness.mjs --json-flags "$RUNNER_TEMP/freshness-flags.json"
+      - name: Open / update / close per-source issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node scripts/sync-freshness-issues.mjs "$RUNNER_TEMP/freshness-flags.json"
+      - name: Commit scraper-health.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/scraper-health.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(ops): 수집처 신선도 기록 갱신 [skip ci]"
+            for attempt in 1 2 3; do
+              git push origin HEAD:main && break
+              git pull --rebase -X theirs origin main || git rebase --abort || true
+            done
+          fi

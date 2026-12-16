@@ -51,7 +51,7 @@
     "local:install-scheduler": "scripts/install-local-data-update.sh",
     "audit:map-navigation": "npx tsx scripts/audit-map-navigation.ts",
     "cache:posters": "npx tsx scripts/cache-remote-posters.ts",
-    "report:health": "npx tsx scripts/report-scraper-health.ts",
+    "report:health": "node scripts/report-source-freshness.mjs",
     "fix:regions": "npx tsx scripts/fix-region-mismatches.ts",
     "fix:regions:write": "npx tsx scripts/fix-region-mismatches.ts --write",
     "cleanup:junk": "bash scripts/cleanup-repo-junk.sh",
