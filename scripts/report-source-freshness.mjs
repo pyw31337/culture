@@ -67,7 +67,8 @@ export const FALLBACK_PATTERNS = [
   /skipping file save/i,
   /restoring its data checkpoint/i,
   /no items collected/i,
-  /found 0 items/i,
+  /found 0 items(?! on page (?:[2-9]|\d{2,}))/i, // 2쪽 이후 0건은 페이지 끝이라 정상
+  /found 0 (?:unique )?(?:performances|classes|places)/i,
   /stopping api enrichment/i,
   /kept their previous data/i,
   /Total collected: 0\b/i,
