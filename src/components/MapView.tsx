@@ -5,7 +5,7 @@ import { GENRES, GENRE_STYLES, SPORTS_GENRES } from '@/lib/constants';
 import { getDistanceFromLatLonInKm } from '@/lib/utils';
 import { clsx } from 'clsx';
 import { Performance, FavoriteVenuePreference } from '@/types';
-import { X, Heart, RotateCw, Plus, Minus, ExternalLink, Locate, Filter, CloudSun, Calendar, Droplets, Navigation } from 'lucide-react';
+import { X, Heart, RotateCw, Plus, Minus, ExternalLink, Locate, Filter, CloudSun, Calendar, Droplets, Navigation, Search } from 'lucide-react';
 import { useRouter } from 'next/navigation';
 import SearchParamsBridge from './SearchParamsBridge';
 
@@ -14,16 +14,17 @@ import SearchParamsBridge from './SearchParamsBridge';
 const EMPTY_SEARCH_PARAMS = new URLSearchParams();
 import { useUserPreferences } from '@/hooks/useUserPreferences';
 import { usePerformanceData } from '@/hooks/usePerformanceData';
-import { filterPerformances } from '@/lib/performance-filter';
 import { buildGenreCounts, getAvailableGenres, getGenreNavigationItems, isGenreAvailable, type GenreCounts } from '@/lib/genre-availability';
 import type { DataBuildInfo } from '@/lib/build-info';
 import { createFavoriteVenuePreference, favoriteVenueMatchesIdentity } from '@/lib/favorite-venues';
 import { getExternalContentLink } from '@/lib/performance-links';
-import { buildPerformanceLocationKey, getPerformanceVenueKey, resolveVenueInfoForPerformance } from '@/lib/location-display';
 import Portal from './ui/Portal';
 import ImageWithFallback from './ImageWithFallback';
 import { loadKakaoMapSdk } from '@/lib/kakao-map-sdk';
 import CinemaTimetablePanel from './CinemaTimetablePanel';
+import UnifiedSearchResults, { type ResultTab, type UnifiedSelection } from './search/UnifiedSearchResults';
+import { useUnifiedSearch } from '@/hooks/useUnifiedSearch';
+import { addRecentSearch, clearRecentSearches, getRecentSearches, removeRecentSearch, type ContentEntry, type LocationEntry } from '@/lib/unified-search';
 
 // Weather interface
 interface DailyWeather {
@@ -58,6 +59,8 @@ type MapSearchCenter = {
     lat: number;
     lng: number;
     name: string;
+    /** Optional zoom level to apply when the center comes from a search pick. */
+    level?: number;
 };
 
 type VenueGroup = Venue & {
@@ -170,33 +173,114 @@ function normalizeSearchValue(value?: string | null) {
     return (value || '').replace(/\s+/g, '').toLowerCase();
 }
 
+type MapIndexPayload = {
+    v: number;
+    g: Array<{
+        k: string; n: string; vk?: string; a?: string; r?: string; t?: string;
+        lat: number; lng: number; f?: number; p: Array<Record<string, unknown>>;
+    }>;
+};
+
+function hydrateMapIndex(payload: MapIndexPayload): VenueGroup[] {
+    const groups: VenueGroup[] = [];
+    for (const g of payload.g || []) {
+        if (!Number.isFinite(g.lat) || !Number.isFinite(g.lng)) continue;
+        const venueKey = g.vk || g.n;
+        const performances = (g.p || []).map((raw) => ({
+            venue: g.n,
+            venueKey,
+            address: g.a || '',
+            region: g.r || '',
+            lat: g.lat,
+            lng: g.lng,
+            ...raw,
+        }) as unknown as Performance);
+        groups.push({
+            groupKey: g.k,
+            venueName: g.n,
+            venueKey,
+            address: g.a,
+            lat: g.lat,
+            lng: g.lng,
+            type: g.t === 'cinema' ? 'cinema' : 'performance',
+            performances,
+            kakaoLatLng: null,
+            firstAppearanceIndex: g.f ?? 0,
+        });
+    }
+    return groups;
+}
+
+async function fetchMapGroups(): Promise<VenueGroup[]> {
+    // 1) compact, pre-deduplicated index generated at build time (~4.7MB vs ~23MB before)
+    try {
+        const response = await fetch(getBasePath() + '/data/map-index.json');
+        if (response.ok) {
+            const groups = hydrateMapIndex(await response.json() as MapIndexPayload);
+            if (groups.length > 0) return groups;
+        }
+    } catch (error) {
+        console.warn('map-index.json unavailable, falling back to map-venues.json', error);
+    }
+    // 2) legacy venue-grouped payload
+    const response = await fetch(getBasePath() + '/data/map-venues.json');
+    const payload = (response.ok ? await response.json() : []) as MapVenueGroupPayload[];
+    return payload
+        .filter((group) => Number.isFinite(group.lat) && Number.isFinite(group.lng))
+        .map((group) => ({
+            ...group,
+            type: group.type || 'performance',
+            performances: Array.isArray(group.performances) ? group.performances : [],
+            kakaoLatLng: null,
+        } satisfies VenueGroup));
+}
+
 function loadMapVenueGroups() {
     if (mapVenueGroupsCache) return Promise.resolve(mapVenueGroupsCache);
     if (mapVenueGroupsPromise) return mapVenueGroupsPromise;
 
-    mapVenueGroupsPromise = fetch(`${getBasePath()}/data/map-venues.json`)
-        .then((response) => (response.ok ? response.json() : []))
-        .then((payload: MapVenueGroupPayload[]) => {
-            const groups = payload
-                .filter((group) => Number.isFinite(group.lat) && Number.isFinite(group.lng))
-                .map((group) => ({
-                    ...group,
-                    type: group.type || 'performance',
-                    performances: Array.isArray(group.performances) ? group.performances : [],
-                    kakaoLatLng: null,
-                } satisfies VenueGroup));
+    mapVenueGroupsPromise = fetchMapGroups()
+        .then((groups) => {
             mapVenueGroupsCache = groups;
             return groups;
         })
         .catch((error) => {
             console.warn('Failed to load venue-grouped map payload', error);
-            return [];
+            return [] as VenueGroup[];
         })
         .finally(() => {
             mapVenueGroupsPromise = null;
         });
 
     return mapVenueGroupsPromise;
+}
+
+/**
+ * Merge groups that are the same venue (same normalized name within 50m).
+ * O(n) via name buckets – the previous pairwise scan was O(n²) with a regex per
+ * comparison and froze the main thread for ~10s on phones (≈4k groups → ~8M checks).
+ */
+function mergeDuplicateVenueGroups(groupsMap: Map<string, VenueGroup>) {
+    const buckets = new Map<string, VenueGroup[]>();
+    for (const group of Array.from(groupsMap.values())) {
+        if (group.type === 'cinema') continue;
+        const nameKey = normalizeSearchValue(group.venueName);
+        const candidates = buckets.get(nameKey);
+        const duplicate = candidates?.find((candidate) => getDistanceFromLatLonInKm(candidate.lat, candidate.lng, group.lat, group.lng) <= 0.05);
+        if (duplicate) {
+            const seen = new Set(duplicate.performances.map((perf) => perf.id));
+            const additions = group.performances.filter((perf) => !seen.has(perf.id));
+            if (additions.length > 0) duplicate.performances = [...duplicate.performances, ...additions];
+            groupsMap.delete(group.groupKey);
+            continue;
+        }
+        if (candidates) candidates.push(group);
+        else buckets.set(nameKey, [group]);
+    }
+}
+
+function escapeHtml(value: string) {
+    return value.replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch] as string));
 }
 
 function getGenreStyle(genreId?: string): GenreStyle {
@@ -285,6 +369,22 @@ export default function MapView({
     
     // Independent search center for the map - triggers marker reloading
     const [mapSearchCenter, setMapSearchCenter] = useState<MapSearchCenter | null>(null);
+
+    // --- Unified search (contents + locations) ---
+    const [mapQuery, setMapQuery] = useState('');
+    const [hasSearchIntent, setHasSearchIntent] = useState(false);
+    const [isSearchFocused, setIsSearchFocused] = useState(false);
+    const [isSearchPanelOpen, setIsSearchPanelOpen] = useState(false);
+    const [searchTab, setSearchTab] = useState<ResultTab>('all');
+    const [searchActiveIndex, setSearchActiveIndex] = useState(-1);
+    const [recentSearches, setRecentSearches] = useState<string[]>([]);
+    const [highlightPerfId, setHighlightPerfId] = useState<string | null>(null);
+    const searchItemsRef = useRef<UnifiedSelection[]>([]);
+    const searchInputRef = useRef<HTMLInputElement>(null);
+    const pendingFocusPerfRef = useRef<string | null>(null);
+    const handleSearchItemsChange = useCallback((items: UnifiedSelection[]) => {
+        searchItemsRef.current = items;
+    }, []);
 
     const [weatherData, setWeatherData] = useState<DailyWeather[]>([]);
     const [isWeatherLoading, setIsWeatherLoading] = useState(false);
@@ -377,20 +477,37 @@ export default function MapView({
     }, [centerLocation, paramLat, paramLng]);
 
     // Load full data client-side
-    const { allPerformances, cinemas: clientCinemas, venues, isDataFullyLoaded } = usePerformanceData({
+    // The map renders from the compact venue-group index only. It used to also pull
+    // map-items.json + venues.json (another ~11MB) and re-group them on the main thread.
+    const { cinemas: clientCinemas } = usePerformanceData({
         initialPerformances,
-        performanceLoadPolicy: 'full',
-        performanceDataPath: '/data/map-items.json',
+        performanceLoadPolicy: 'initial-only',
         backgroundLoadPriority: 'immediate',
         loadCinemas: true,
-        loadVenues: true,
+        loadVenues: false,
     });
+    const isDataFullyLoaded = precomputedVenueGroups !== null;
+    const unifiedSearch = useUnifiedSearch({
+        query: mapQuery,
+        enabled: hasSearchIntent,
+        genres: selectedMapGenre && selectedMapGenre !== 'all' ? [selectedMapGenre] : null,
+        contentLimit: 60,
+        locationLimit: 30,
+    });
+    const allPerformances = useMemo(() => {
+        if (!precomputedVenueGroups) return initialPerformances;
+        const list: Performance[] = [];
+        for (const group of precomputedVenueGroups) {
+            for (const perf of group.performances) list.push(perf);
+        }
+        return list;
+    }, [initialPerformances, precomputedVenueGroups]);
 
     useEffect(() => {
         let isCancelled = false;
 
         void loadMapVenueGroups().then((groups) => {
-            if (!isCancelled && groups.length > 0) {
+            if (!isCancelled) {
                 setPrecomputedVenueGroups(groups);
             }
         });
@@ -432,19 +549,6 @@ export default function MapView({
         }
     }, [genreCounts, searchParams, selectedMapGenre]);
 
-    // Filter performances based on URL params
-    const performances = useMemo(() => {
-        return filterPerformances(allPerformances, {
-            genre: 'all', // We handle manual filtering below
-            search: searchMode === 'keyword' ? searchText : '',
-            searchMode,
-            lat: mapSearchCenter?.lat || undefined,
-            lng: mapSearchCenter?.lng || undefined,
-        }).filter(p => {
-            if (selectedMapGenre === 'all') return true;
-            return p.genre === selectedMapGenre;
-        });
-    }, [allPerformances, searchMode, searchText, mapSearchCenter, selectedMapGenre]);
 
     // === Map State ===
     const mapRef = useRef<HTMLDivElement>(null);
@@ -552,39 +656,6 @@ export default function MapView({
                     kakaoLatLng: null,
                 });
             }
-        } else if (!isMovieMode || isAllMode) {
-            for (let i = 0; i < performances.length; i++) {
-                const perf = performances[i];
-                if (!isAllMode && perf.genre !== selectedMapGenre) continue;
-                const vName = perf.venue;
-                const venueMeta = venues[vName];
-                const resolvedVenue = resolveVenueInfoForPerformance(perf, venues) as Venue;
-                const venueKey = perf.venueKey || getPerformanceVenueKey(perf, venues);
-                const venueLat = resolvedVenue.lat || venueMeta?.lat || 0;
-                const venueLng = resolvedVenue.lng || venueMeta?.lng || 0;
-                const groupKey = buildPerformanceLocationKey(perf, venues);
-
-                if (vName.includes('투어패스') && venueLat > 37.4 && venueLng > 130.8) continue;
-
-                let group = groupsMap.get(groupKey);
-                if (!group) {
-                    group = {
-                        ...venueMeta,
-                        ...resolvedVenue,
-                        groupKey,
-                        venueName: vName,
-                        venueKey,
-                        performances: [],
-                        lat: venueLat,
-                        lng: venueLng,
-                        type: 'performance',
-                        kakaoLatLng: null,
-                        firstAppearanceIndex: i
-                    };
-                    groupsMap.set(groupKey, group);
-                }
-                group.performances.push(perf);
-            }
         }
 
         if (isMovieMode || isAllMode) {
@@ -611,7 +682,8 @@ export default function MapView({
             }
         }
 
-        const allGroupsForDedup = Array.from(groupsMap.values()); for (let groupIndex = 0; groupIndex < allGroupsForDedup.length; groupIndex++) { const group = allGroupsForDedup[groupIndex]; const earlierDuplicate = allGroupsForDedup.slice(0, groupIndex).find((candidate) => groupsMap.has(candidate.groupKey) && candidate.type !== 'cinema' && group.type !== 'cinema' && normalizeSearchValue(candidate.venueName) === normalizeSearchValue(group.venueName) && getDistanceFromLatLonInKm(candidate.lat, candidate.lng, group.lat, group.lng) <= 0.05); if (earlierDuplicate) { earlierDuplicate.performances.push(...group.performances.filter((perf) => !earlierDuplicate.performances.some((existing) => existing === perf || existing.id === perf.id))); groupsMap.delete(group.groupKey); } } let list = Array.from(groupsMap.values()).filter((venue) => venue.lat && venue.lng);
+        mergeDuplicateVenueGroups(groupsMap);
+        let list = Array.from(groupsMap.values()).filter((venue) => venue.lat && venue.lng);
         let isFallback = false;
 
         // Ensure Map NEVER stays empty even if strict filter yields 0 matches
@@ -627,23 +699,29 @@ export default function MapView({
                     });
                 }
             }
-            const fallbackGroupsForDedup = Array.from(groupsMap.values()); for (let fallbackIndex = 0; fallbackIndex < fallbackGroupsForDedup.length; fallbackIndex++) { const fallbackGroup = fallbackGroupsForDedup[fallbackIndex]; const fallbackDuplicate = fallbackGroupsForDedup.slice(0, fallbackIndex).find((candidate) => groupsMap.has(candidate.groupKey) && candidate.type !== 'cinema' && fallbackGroup.type !== 'cinema' && normalizeSearchValue(candidate.venueName) === normalizeSearchValue(fallbackGroup.venueName) && getDistanceFromLatLonInKm(candidate.lat, candidate.lng, fallbackGroup.lat, fallbackGroup.lng) <= 0.05); if (fallbackDuplicate) { fallbackDuplicate.performances.push(...fallbackGroup.performances.filter((perf) => !fallbackDuplicate.performances.some((existing) => existing === perf || existing.id === perf.id))); groupsMap.delete(fallbackGroup.groupKey); } } list = Array.from(groupsMap.values());
+            mergeDuplicateVenueGroups(groupsMap);
+            list = Array.from(groupsMap.values());
         }
 
         list.sort((a, b) => (a.firstAppearanceIndex ?? 99999) - (b.firstAppearanceIndex ?? 99999));
 
         if (mapSearchCenter && !isNaN(mapSearchCenter.lat) && !isNaN(mapSearchCenter.lng)) {
+            // Equirectangular distance is plenty for ordering and ~10x cheaper than haversine
+            // inside a comparator (which ran it ~2·n·log n times).
             const cLat = mapSearchCenter.lat;
             const cLng = mapSearchCenter.lng;
-            list.sort((a, b) => {
-                if (a.venueName === mapSearchCenter.name) return -1;
-                if (b.venueName === mapSearchCenter.name) return 1;
-                return getDistanceFromLatLonInKm(cLat, cLng, a.lat, a.lng) - getDistanceFromLatLonInKm(cLat, cLng, b.lat, b.lng);
+            const cosLat = Math.cos((cLat * Math.PI) / 180);
+            const keyed = list.map((venue) => {
+                const dx = (venue.lng - cLng) * cosLat;
+                const dy = venue.lat - cLat;
+                return { venue, d: venue.venueName === mapSearchCenter.name ? -1 : dx * dx + dy * dy };
             });
+            keyed.sort((a, b) => a.d - b.d);
+            list = keyed.map((item) => item.venue);
         }
 
         return { groups: Object.fromEntries(groupsMap), list, isFallback };
-    }, [performances, precomputedVenueGroups, cinemas, mapSearchCenter, searchMode, searchText, selectedMapGenre, venues]);
+    }, [precomputedVenueGroups, cinemas, mapSearchCenter, searchMode, searchText, selectedMapGenre]);
 
     useEffect(() => {
         centerLocationRef.current = centerLocation;
@@ -729,6 +807,121 @@ export default function MapView({
         });
         handleSearchHereInternal(mapInstance);
     };
+
+    const getNearbyVenues = useCallback((lat: number, lng: number, firstKey?: string) => {
+        const cosLat = Math.cos((lat * Math.PI) / 180);
+        const keyed = allVenuesList.current.map((venue) => {
+            const dx = (venue.lng - lng) * cosLat;
+            const dy = venue.lat - lat;
+            return { venue, d: venue.groupKey === firstKey ? -1 : dx * dx + dy * dy };
+        });
+        keyed.sort((a, b) => a.d - b.d);
+        return keyed.slice(0, 60).map((item) => item.venue);
+    }, []);
+
+    const closeSearchPanel = useCallback(() => {
+        setIsSearchPanelOpen(false);
+        setIsSearchFocused(false);
+        setSearchActiveIndex(-1);
+        searchInputRef.current?.blur();
+    }, []);
+
+    const revealVenueGroup = useCallback((group: VenueGroup, perfId?: string) => {
+        setHighlightPerfId(perfId ?? null);
+        setPerfVisibleCount(30);
+        setSelectedVenue(group.groupKey);
+        setVisibleVenues(getNearbyVenues(group.lat, group.lng, group.groupKey));
+        setShowSearchHereBtn(false);
+        if (mapInstance && window.kakao?.maps?.LatLng) {
+            const k = window.kakao.maps;
+            if (mapInstance.getLevel() > 4) mapInstance.setLevel(4);
+            mapInstance.setCenter(new k.LatLng(group.lat, group.lng));
+        }
+    }, [getNearbyVenues, mapInstance]);
+
+    const findGroupForPerf = useCallback((perfId: string) => (
+        allVenuesList.current.find((group) => group.performances.some((perf) => perf.id === perfId)) || null
+    ), []);
+
+    const focusSearchContent = useCallback((entry: ContentEntry) => {
+        const group = findGroupForPerf(entry.id);
+        if (group) {
+            revealVenueGroup(group, entry.id);
+            return;
+        }
+        const existsInIndex = precomputedVenueGroups?.some((g) => g.performances.some((perf) => perf.id === entry.id));
+        if (existsInIndex && selectedMapGenre !== 'all') {
+            // Hidden by the current category filter: widen, then focus once regrouped.
+            pendingFocusPerfRef.current = entry.id;
+            setSelectedMapGenre('all');
+            return;
+        }
+        if (entry.lat && entry.lng) {
+            setSelectedVenue(null);
+            setMapSearchCenter({ lat: entry.lat, lng: entry.lng, name: entry.venue || entry.title, level: 4 });
+            return;
+        }
+        // No coordinates at all (online/OTT etc.): open the detail page instead.
+        router.push('/p/' + encodeURIComponent(entry.id) + '/');
+    }, [findGroupForPerf, precomputedVenueGroups, revealVenueGroup, router, selectedMapGenre]);
+
+    const focusSearchLocation = useCallback((entry: LocationEntry) => {
+        const depth = entry.name.split(' ').length;
+        const level = entry.locationKind === 'region'
+            ? (depth <= 1 ? 10 : depth === 2 ? 7 : 5)
+            : 4;
+        setSelectedVenue(null);
+        setHighlightPerfId(null);
+        setShowSearchHereBtn(false);
+        setMapSearchCenter({ lat: entry.lat, lng: entry.lng, name: entry.name, level });
+    }, []);
+
+    const handleSearchSelect = useCallback((selection: UnifiedSelection) => {
+        setRecentSearches(addRecentSearch(mapQuery.trim() || (selection.kind === 'content' ? selection.entry.title : selection.entry.name)));
+        closeSearchPanel();
+        if (selection.kind === 'content') focusSearchContent(selection.entry);
+        else focusSearchLocation(selection.entry);
+    }, [closeSearchPanel, focusSearchContent, focusSearchLocation, mapQuery]);
+
+    useEffect(() => {
+        const pending = pendingFocusPerfRef.current;
+        if (!pending) return;
+        const group = findGroupForPerf(pending);
+        if (!group) return;
+        pendingFocusPerfRef.current = null;
+        revealVenueGroup(group, pending);
+    }, [findGroupForPerf, processedData, revealVenueGroup]);
+
+    const openSearchPanel = useCallback(() => {
+        setHasSearchIntent(true);
+        setIsSearchFocused(true);
+        setIsSearchPanelOpen(true);
+        setRecentSearches(getRecentSearches());
+        setIsCategoryMenuOpen(false);
+    }, []);
+
+    const handleSearchKeyDown = useCallback((event: React.KeyboardEvent<HTMLInputElement>) => {
+        const items = searchItemsRef.current;
+        if (event.key === 'ArrowDown') {
+            event.preventDefault();
+            setIsSearchPanelOpen(true);
+            setSearchActiveIndex((index) => (items.length === 0 ? -1 : (index + 1) % items.length));
+        } else if (event.key === 'ArrowUp') {
+            event.preventDefault();
+            setSearchActiveIndex((index) => (items.length === 0 ? -1 : index <= 0 ? items.length - 1 : index - 1));
+        } else if (event.key === 'Enter') {
+            if (event.nativeEvent.isComposing) return;
+            event.preventDefault();
+            const pick = items[searchActiveIndex] || items[0];
+            if (pick) handleSearchSelect(pick);
+        } else if (event.key === 'Escape') {
+            closeSearchPanel();
+        }
+    }, [closeSearchPanel, handleSearchSelect, searchActiveIndex]);
+
+    useEffect(() => {
+        setSearchActiveIndex(-1);
+    }, [mapQuery, searchTab]);
 
     // SEOUL_STATION is defined above at component level
 
@@ -896,17 +1089,21 @@ export default function MapView({
             lastProcessedCenterRef.current = mapSearchCenter;
 
             if (matchedVenue) {
+                map.setLevel(mapSearchCenter.level ?? 4);
                 map.panTo(new k.LatLng(matchedVenue.lat, matchedVenue.lng));
-                map.setLevel(4);
                 setSelectedVenue(matchedVenue.groupKey);
+                setVisibleVenues(getNearbyVenues(matchedVenue.lat, matchedVenue.lng, matchedVenue.groupKey));
             } else {
-                if (mapSearchCenter.name !== '현 위치') {
+                if (mapSearchCenter.level) {
+                    map.setLevel(mapSearchCenter.level);
+                    map.setCenter(loc);
+                } else if (mapSearchCenter.name !== '현 위치') {
                     map.panTo(loc);
                 }
 
                 const content = `<div class="flex flex-col items-center pointer-events-none" style="transform: translateY(-100%); margin-top: 12px;">
                     <div class="inline-flex min-h-[26px] items-center justify-center rounded-lg border border-red-400 bg-red-500 px-3 py-1 text-xs font-extrabold leading-none whitespace-nowrap text-white shadow-md">
-                        ${mapSearchCenter.name || '검색 위치'}
+                        ${escapeHtml(mapSearchCenter.name || '검색 위치')}
                     </div>
                     <div class="w-4 h-4 bg-red-500 border-2 border-white rounded-full shadow-lg relative">
                         <div class="absolute inset-0 bg-red-500 rounded-full animate-ping opacity-50"></div>
@@ -915,7 +1112,11 @@ export default function MapView({
                 const overlay = new k.CustomOverlay({ map, position: loc, content, zIndex: 100 });
                 mapOverlaysRef.current.push(overlay);
 
-                handleSearchHereInternal(map);
+                if (mapSearchCenter.level) {
+                    setVisibleVenues(getNearbyVenues(mapSearchCenter.lat, mapSearchCenter.lng));
+                } else {
+                    handleSearchHereInternal(map);
+                }
             }
         } else if (allVenuesList.current.length > 0) {
             const first = allVenuesList.current[0];
@@ -923,7 +1124,7 @@ export default function MapView({
             map.setLevel(SPORTS_GENRES.includes(selectedMapGenre) ? 6 : 5);
             setSelectedVenue(first.groupKey);
         }
-    }, [handleSearchHereInternal, isMapReady, mapInstance, mapSearchCenter, selectedMapGenre, processedData.list, isDataFullyLoaded]);
+    }, [getNearbyVenues, handleSearchHereInternal, isMapReady, mapInstance, mapSearchCenter, selectedMapGenre, processedData.list, isDataFullyLoaded]);
 
     // --- Markers & Clusterer ---
     const clustererRef = useRef<KakaoClusterer | null>(null);
@@ -1362,18 +1563,21 @@ export default function MapView({
                     className="w-full h-full bg-gray-200 dark:bg-gray-800"
                 />
 
-                {/* Left Controls: Category Filter */}
-                <div className="absolute top-4 left-4 z-[110] flex flex-col gap-2">
-                    <div className="relative">
+                {/* Left Controls: Category Filter + Unified Search */}
+                <div className="absolute top-4 left-4 right-[72px] sm:right-auto sm:w-[min(560px,calc(100%-96px))] z-[110] flex items-start gap-2">
+                    <div className="relative shrink-0">
                         <button
-                            onClick={() => setIsCategoryMenuOpen(!isCategoryMenuOpen)}
+                            onClick={() => { setIsCategoryMenuOpen(!isCategoryMenuOpen); if (isSearchPanelOpen) closeSearchPanel(); }}
+                            aria-haspopup="listbox"
+                            aria-expanded={isCategoryMenuOpen}
                             className={clsx(
-                                "flex items-center gap-2 px-4 py-2 bg-white/80 dark:bg-black/50 text-gray-900 dark:text-white rounded-full hover:bg-white dark:hover:bg-black/70 transition shadow-md border border-gray-200 dark:border-gray-800 font-bold text-sm",
+                                "flex h-11 items-center gap-1.5 px-3.5 sm:px-4 bg-white/90 dark:bg-black/60 text-gray-900 dark:text-white rounded-full hover:bg-white dark:hover:bg-black/70 transition shadow-md border border-gray-200 dark:border-gray-800 font-bold text-sm backdrop-blur",
                                 isCategoryMenuOpen && "ring-2 ring-blue-500"
                             )}
                         >
                         <Filter className="w-4 h-4" />
-                            카테고리 ({genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'})
+                            <span className="hidden sm:inline">카테고리 ({genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'})</span>
+                            <span className="sm:hidden max-w-[4.5rem] truncate">{genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'}</span>
                         </button>
 
                         {isCategoryMenuOpen && (
@@ -1422,8 +1626,94 @@ export default function MapView({
                             </div>
                         )}
                     </div>
+                    <form
+                        role="search"
+                        onSubmit={(event) => event.preventDefault()}
+                        className={clsx(
+                            "relative flex h-11 min-w-0 flex-1 items-center rounded-full border bg-white/95 dark:bg-gray-900/90 shadow-md backdrop-blur transition",
+                            isSearchFocused ? "border-[#7c3aed] ring-2 ring-[#7c3aed]/25" : "border-gray-200 dark:border-gray-800"
+                        )}
+                    >
+                        <Search className="pointer-events-none absolute left-3.5 h-4 w-4 text-[#7c3aed]" aria-hidden="true" />
+                        <input
+                            ref={searchInputRef}
+                            type="search"
+                            inputMode="search"
+                            enterKeyHint="search"
+                            autoComplete="off"
+                            spellCheck={false}
+                            value={mapQuery}
+                            onChange={(event) => { setMapQuery(event.target.value); setIsSearchPanelOpen(true); setSearchTab('all'); }}
+                            onFocus={openSearchPanel}
+                            onBlur={() => setIsSearchFocused(false)}
+                            onKeyDown={handleSearchKeyDown}
+                            placeholder="공연·장소·동네 검색"
+                            aria-label="콘텐츠와 지역 통합 검색"
+                            role="combobox"
+                            aria-expanded={isSearchPanelOpen}
+                            aria-controls="map-unified-search-panel"
+                            aria-activedescendant={searchActiveIndex >= 0 ? 'map-usr-opt-' + searchActiveIndex : undefined}
+                            className="h-full w-full min-w-0 bg-transparent pl-10 pr-9 text-[15px] font-bold text-gray-900 placeholder:text-gray-400 placeholder:font-medium focus:outline-none dark:text-white [&::-webkit-search-cancel-button]:hidden"
+                        />
+                        {mapQuery && (
+                            <button type="button" aria-label="검색어 지우기"
+                                onMouseDown={(event) => event.preventDefault()}
+                                onClick={() => { setMapQuery(''); setIsSearchPanelOpen(true); searchInputRef.current?.focus(); }}
+                                className="absolute right-2 flex h-7 w-7 items-center justify-center rounded-full bg-gray-100 text-gray-500 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-300">
+                                <X className="h-3.5 w-3.5" />
+                            </button>
+                        )}
+                    </form>
                 </div>
 
+                {/* Unified search results – bottom sheet (full height while typing so the keyboard never hides it) */}
+                {isSearchPanelOpen && (
+                    <div
+                        id="map-unified-search-panel"
+                        className={clsx(
+                            "absolute inset-x-0 bottom-0 z-[140] flex flex-col rounded-t-3xl border-t border-white/10 light:border-gray-200 bg-[#141418]/97 light:bg-white/97 shadow-[0_-12px_40px_rgba(0,0,0,0.35)] backdrop-blur-xl transition-[height] duration-300 ease-out",
+                            "lg:inset-x-auto lg:left-4 lg:bottom-4 lg:w-[440px] lg:rounded-3xl lg:border",
+                            isSearchFocused ? "h-[calc(100%-72px)] lg:h-[calc(100%-88px)]" : "h-[58%] lg:h-[calc(100%-88px)]"
+                        )}
+                        onTouchStart={() => { if (isSearchFocused) searchInputRef.current?.blur(); }}
+                        onMouseDown={(event) => { if ((event.target as HTMLElement).closest('button')) event.preventDefault(); }}
+                    >
+                        <div className="flex items-center justify-between px-4 pt-2.5 shrink-0">
+                            <div className="mx-auto h-1 w-10 rounded-full bg-white/20 light:bg-gray-300 lg:hidden" aria-hidden="true" />
+                        </div>
+                        <div className="flex items-center justify-between px-4 pt-1 shrink-0">
+                            <p className="text-sm font-extrabold text-white light:text-gray-900">
+                                {mapQuery.trim() ? <>통합 검색 <span className="text-[#a78bfa] light:text-[#7c3aed]">‘{mapQuery.trim()}’</span></> : '무엇을 찾고 있나요?'}
+                            </p>
+                            <button type="button" onClick={closeSearchPanel} aria-label="검색 결과 닫기"
+                                className="flex h-8 w-8 items-center justify-center rounded-full text-gray-400 hover:bg-white/10 hover:text-white light:hover:bg-gray-100 light:hover:text-black">
+                                <X className="h-4 w-4" />
+                            </button>
+                        </div>
+                        <UnifiedSearchResults
+                            className="min-h-0 flex-1"
+                            idPrefix="map-usr"
+                            layout="tabs"
+                            tab={searchTab}
+                            onTabChange={setSearchTab}
+                            query={mapQuery}
+                            results={unifiedSearch.results}
+                            status={unifiedSearch.status}
+                            isPending={unifiedSearch.isSettling || unifiedSearch.isPlacesLoading}
+                            activeIndex={searchActiveIndex}
+                            onActiveIndexChange={setSearchActiveIndex}
+                            onItemsChange={handleSearchItemsChange}
+                            onSelect={handleSearchSelect}
+                            recentSearches={recentSearches}
+                            onRecentSelect={(term) => { setMapQuery(term); setSearchTab('all'); setIsSearchPanelOpen(true); }}
+                            onRecentRemove={(term) => setRecentSearches(removeRecentSearch(term))}
+                            onRecentClear={() => setRecentSearches(clearRecentSearches())}
+                            distanceFrom={mapInstance ? { lat: mapInstance.getCenter().getLat(), lng: mapInstance.getCenter().getLng() } : null}
+                        />
+                    </div>
+                )}
+
+                {/* Weather Popup */}
                 {/* Weather Popup */}
                 {isWeatherOpen && (
                     <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-[200] w-[90%] max-w-md bg-white/95 dark:bg-gray-900/95 backdrop-blur-md rounded-3xl shadow-2xl border border-white/20 dark:border-white/10 overflow-hidden animate-fade-in-up pointer-events-auto">
@@ -1602,9 +1892,18 @@ export default function MapView({
 
                                     {selectedVenueData.performances.length > 0 && (
                                     <div className="max-h-[240px] overflow-y-auto custom-scrollbar bg-white dark:bg-gray-900 p-2 space-y-2" onScroll={handlePerfScroll}>
-                                        {selectedVenueData.performances.slice(0, perfVisibleCount).map((p) => (
+                                        {(highlightPerfId && selectedVenueData.performances.some((perf) => perf.id === highlightPerfId)
+                                            ? [
+                                                ...selectedVenueData.performances.filter((perf) => perf.id === highlightPerfId),
+                                                ...selectedVenueData.performances.filter((perf) => perf.id !== highlightPerfId),
+                                            ]
+                                            : selectedVenueData.performances
+                                        ).slice(0, perfVisibleCount).map((p) => (
                                             <a key={p.id} href={getExternalContentLink(p)} target="_blank" rel="noopener noreferrer"
-                                                className="flex gap-2 bg-gray-50 dark:bg-gray-800/50 p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 transition border border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-600 group">
+                                                className={clsx(
+                                                    "flex gap-2 bg-gray-50 dark:bg-gray-800/50 p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 transition border border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-600 group",
+                                                    p.id === highlightPerfId && "ring-2 ring-[#7c3aed] border-transparent"
+                                                )}>
                                                 {p.image ? (
                                                     <div className="relative h-14 w-10 shrink-0 overflow-hidden rounded bg-gray-200 dark:bg-gray-950">
                                                         <ImageWithFallback
@@ -1643,6 +1942,7 @@ export default function MapView({
                         </Portal>
                     )}
 
+                <div className={clsx(isSearchPanelOpen && "hidden lg:block")}>
                 <div className="absolute bottom-0 left-0 right-0 z-[90] bg-gradient-to-t from-white/95 dark:from-gray-900 via-white/80 dark:via-gray-900/80 to-transparent pt-16 pb-4 px-4 sm:px-6 pointer-events-none">
                     {showSearchHereBtn && isMapReady && (
                         <div className="absolute top-3 left-1/2 transform -translate-x-1/2 z-[100] w-full flex justify-center pointer-events-none">
@@ -1777,6 +2077,7 @@ export default function MapView({
                             </span>
                         </div>
                     )}
+                </div>
                 </div>
             </div>
         </div>

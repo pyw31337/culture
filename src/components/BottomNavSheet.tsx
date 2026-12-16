@@ -1,6 +1,9 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { clsx } from 'clsx';
 import { X, Search, Grid3X3, List, CalendarDays, Map, LayoutGrid, LayoutList, Mic2, Music, Ticket, Frame, Baby, Star, Moon, Sun, MapPin } from 'lucide-react';
+import UnifiedSearchResults, { type UnifiedSelection } from './search/UnifiedSearchResults';
+import type { UnifiedSearchResults as UnifiedResults } from '@/lib/unified-search';
+import type { UnifiedSearchStatus } from '@/hooks/useUnifiedSearch';
 import { BottomMenuType, ListDetailsIcon } from './BottomNav';
 import { CloverIcon } from './GenreIcons';
 import { GENRES, GENRE_STYLES, REGIONS } from '@/lib/constants';
@@ -48,6 +51,11 @@ interface BottomNavSheetProps {
     activeLocation?: { lat: number, lng: number } | null;
     searchResults?: any[];
     onResultSelect?: (result: any) => void;
+    unifiedResults?: UnifiedResults;
+    unifiedStatus?: UnifiedSearchStatus;
+    isUnifiedPending?: boolean;
+    onSearchActivate?: () => void;
+    onUnifiedSelect?: (selection: UnifiedSelection) => void;
     // New Props for Venue Detail Integration
     venuePerformances?: Performance[];
     hasBackdrop?: boolean;
@@ -84,6 +92,11 @@ export default function BottomNavSheet({
     activeLocation,
     searchResults = [],
     onResultSelect = () => { },
+    unifiedResults,
+    unifiedStatus = 'idle',
+    isUnifiedPending = false,
+    onSearchActivate,
+    onUnifiedSelect,
     venuePerformances = [],
     hasBackdrop = true
 }: BottomNavSheetProps) {
@@ -161,11 +174,6 @@ export default function BottomNavSheet({
         if (e.key === 'Enter') {
             e.preventDefault();
 
-            if (searchMode === 'location' && searchResults?.length > 0 && searchText.trim() !== '') {
-                onResultSelect(searchResults[0]);
-                onClose();
-                return;
-            }
 
             // Check for Choseong (Initial Consonants) or short Korean text
             // Regex for ONLY Choseong (Consonants) and spaces
@@ -361,41 +369,17 @@ export default function BottomNavSheet({
                         <div className="space-y-4">
                             <h3 className="text-xl font-extrabold text-white light:text-black px-1 flex items-center justify-between gap-2 mb-2">
                                 <div className="flex items-center gap-2">
-                                    <span className={clsx(searchMode === 'location' ? "text-emerald-400" : "text-purple-400")}>#</span> 위치 및 검색
+                                    <span className="text-purple-400">#</span> 검색
                                 </div>
 
-                                {/* Search Mode Toggle (New Location) */}
-                                <div className="flex bg-gray-800 light:bg-gray-200 p-1 rounded-full border border-white/10 light:border-black/5">
-                                    <button
-                                        onClick={() => onSearchModeChange && onSearchModeChange('location')}
-                                        className={clsx(
-                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
-                                            searchMode === 'location' ? "bg-emerald-600 text-white shadow-md light:bg-white light:text-emerald-600" : "text-gray-400 hover:text-gray-200 light:text-gray-500 light:hover:text-gray-700"
-                                        )}
-                                    >
-                                        <MapPin size={14} className={clsx(searchMode === 'location' ? "text-white light:text-emerald-600" : "")} />
-                                        <span className="text-xs font-extrabold">위치검색</span>
-                                    </button>
-                                    <button
-                                        onClick={() => onSearchModeChange && onSearchModeChange('keyword')}
-                                        className={clsx(
-                                            "p-2 rounded-full transition-all duration-300 flex items-center gap-2 px-3",
-                                            searchMode === 'keyword' ? "bg-purple-600 text-white shadow-md light:bg-white light:text-purple-600" : "text-gray-400 hover:text-gray-200 light:text-gray-500 light:hover:text-gray-700"
-                                        )}
-                                    >
-                                        <Search size={14} className={clsx(searchMode === 'keyword' ? "text-white light:text-purple-600" : "")} />
-                                        <span className="text-xs font-extrabold">키워드</span>
-                                    </button>
-                                </div>
+                                <span className="text-xs font-bold text-gray-400 light:text-gray-500">공연·장소·동네 통합검색</span>
                             </h3>
 
                             {/* Search Bar - Unified Style */}
                             <div className="w-full relative group z-10">
                                 <div className={clsx(
                                     "p-[3px] rounded-full transition-all duration-300 shadow-lg opacity-90 group-focus-within:opacity-100 group-focus-within:scale-[1.01]",
-                                    searchMode === 'location'
-                                        ? "bg-gradient-to-r from-[#55df99] to-[#0090f5] shadow-emerald-500/20"
-                                        : "bg-gradient-to-r from-[#a78bfa] via-purple-500 to-[#f472b6] shadow-purple-500/20"
+                                    "bg-gradient-to-r from-[#a78bfa] via-purple-500 to-[#f472b6] shadow-purple-500/20"
                                 )}>
                                     <div ref={searchContainerRef} className="bg-[#0a0a0a] light:bg-white rounded-full flex items-center p-1 relative">
 
@@ -404,14 +388,17 @@ export default function BottomNavSheet({
                                             <input
                                                 type="text"
                                                 value={searchText}
-                                                onFocus={() => setIsSearchDropdownOpen(true)}
+                                                onFocus={() => { setIsSearchDropdownOpen(true); onSearchActivate?.(); }}
+                                                aria-label="공연·전시·장소·지역 통합 검색"
+                                                autoComplete="off"
+                                                enterKeyHint="search"
                                                 onClick={() => setIsSearchDropdownOpen(true)}
                                                 onChange={(e) => {
                                                     onSearchChange(e.target.value);
                                                     if (!isSearchDropdownOpen) setIsSearchDropdownOpen(true);
                                                 }}
                                                 onKeyDown={handleKeyDown}
-                                                placeholder={searchMode === 'location' ? "지역, 장소 검색..." : "콘텐츠명, 장소, 출연진 검색..."}
+                                                placeholder="공연·출연진·장소·동네 검색"
                                                 className="bg-transparent border-none text-white light:text-black text-base font-extrabold px-4 py-3 w-full focus:outline-none placeholder-gray-600 light:placeholder-gray-400"
                                             />
                                             {searchText && (
@@ -436,12 +423,11 @@ export default function BottomNavSheet({
                                                 }}
                                                 className={clsx(
                                                     "p-3 rounded-full text-white shadow-md hover:scale-105 active:scale-95 transition-all outline-none ml-1",
-                                                    searchMode === 'location'
-                                                        ? "bg-gradient-to-br from-[#55df99] to-[#0090f5] shadow-emerald-500/30 text-white"
-                                                        : "bg-gradient-to-r from-[#a78bfa] to-[#f472b6] text-white"
+                                                    "bg-gradient-to-r from-[#a78bfa] to-[#f472b6] text-white"
                                                 )}
+                                                aria-label="검색"
                                             >
-                                                {searchMode === 'location' ? <MapPin size={20} /> : <Search size={20} />}
+                                                <Search size={20} />
                                             </button>
                                         </div>
                                     </div>
@@ -449,8 +435,31 @@ export default function BottomNavSheet({
                             </div>
 
 
-                            {/* Search Results List (Inserted) */}
-                            {isSearchDropdownOpen && (
+                            {/* Unified Search Results (콘텐츠 / 지역) */}
+                            {isSearchDropdownOpen && unifiedResults && onUnifiedSelect && (
+                                <div className="w-full max-h-[420px] flex flex-col my-2 bg-[#141418] light:bg-white border border-white/10 light:border-black/5 rounded-2xl overflow-hidden">
+                                    <UnifiedSearchResults
+                                        className="min-h-0 flex-1"
+                                        idPrefix="sheet-usr"
+                                        layout="sections"
+                                        query={searchText}
+                                        results={unifiedResults}
+                                        status={unifiedStatus}
+                                        isPending={isUnifiedPending}
+                                        activeIndex={-1}
+                                        onSelect={(selection) => {
+                                            setIsSearchDropdownOpen(false);
+                                            onUnifiedSelect(selection);
+                                            onClose();
+                                        }}
+                                        recentSearches={keywords}
+                                        onRecentSelect={(term) => onSearchChange(term)}
+                                        onRecentRemove={onKeywordRemove}
+                                    />
+                                </div>
+                            )}
+                            {/* Legacy flat list (only when unified results are not wired) */}
+                            {isSearchDropdownOpen && !(unifiedResults && onUnifiedSelect) && (
                                 <div className="w-full flex flex-col gap-1 max-h-[300px] overflow-y-auto custom-scrollbar my-2 p-1 bg-gray-50 dark:bg-black/40 border border-black/5 dark:border-white/10 rounded-2xl animate-in fade-in slide-in-from-top-2 duration-200">
                                     {searchResults.length > 0 && searchText.trim().length > 0 ? (
                                         searchResults.map((result, idx) => (
