@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-15T20:27:18.188Z",
+  "checkedAt": "2026-12-16T09:48:14.476Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -30,9 +30,9 @@
       "key": "yes24-exclusive",
       "file": "yes24-exclusive.json",
       "allowEmpty": false,
-      "count": 261,
+      "count": 262,
       "baseline": 261,
-      "ratio": 1,
+      "ratio": 1.0038,
       "verdict": "ok",
       "reasons": []
     },

@@ -1,41 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-15T20:27:03.902Z",
+  "checkedAt": "2026-12-16T09:46:53.160Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8503,
-  "verified": 7805,
-  "unavailable": 698,
+  "total": 8133,
+  "verified": 7443,
+  "unavailable": 690,
   "pending": 0,
-  "recoveredFromAlternate": 3,
+  "recoveredFromAlternate": 2,
   "unavailableSamples": [
-    {
-      "id": "perf_불편한_편의점2_후암씨어터_OPEN",
-      "title": "불편한 편의점2",
-      "source": "remote",
-      "candidates": [
-        "https://timeticket.co.kr/wys2/file_attach_thumb/6000/6900/6925/6925-01-260915b5-700x700.jpg",
-        "https://timeticket.co.kr/wys2/file_attach_thumb/6000/6900/6925/6925-01-26032564-700x700.jpg"
-      ],
-      "failure": "http-404, http-404"
-    },
-    {
-      "id": "perf_아빠와_딸_세우아트센터_2관_OPEN",
-      "title": "아빠와 딸",
-      "source": "remote",
-      "candidates": [
-        "https://timeticket.co.kr/wys2/file_attach_thumb/6000/6600/6627/6627-01-2512085e-700x700.jpg"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "perf_페인터즈_광화문전용관",
-      "title": "페인터즈(광화문전용관)",
-      "source": "remote",
-      "candidates": [
-        "https://timeticket.co.kr/wys2/file_attach_thumb/5000/5600/5636/5636-01-260213e6-700x700.jpg"
-      ],
-      "failure": "http-404"
-    },
     {
       "id": "perf_서울라이트_DDP_겨울_서울특별시_중구_20261217",
       "title": "서울라이트 DDP 겨울",
@@ -177,6 +149,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_함평_겨울빛축제_전남광주통합특별시_함평군_20261218",
+      "title": "함평 겨울빛축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_포슬린_취미반_1개월",
       "title": "포슬린 취미반 [1개월]",
       "source": "remote",
@@ -195,13 +174,6 @@
     {
       "id": "movie_극장판_사랑과_전쟁_그녀의_첼로마크",
       "title": "극장판 사랑과 전쟁: 그녀의 첼로마크",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_함평_겨울빛축제_전남광주통합특별시_함평군_20261218",
-      "title": "함평 겨울빛축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -297,6 +269,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_오산_원동_쿠나블라폴댄스",
       "title": "오산 원동 쿠나블라폴댄스",
       "source": "remote",
@@ -311,13 +290,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/2cb43cebcef84a7fbd5689fb61e2c4c9.jpeg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_크리스마스_우드박스_센터피스",
@@ -450,13 +422,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_크리스마스_콘서트_유키_구라모토와_친구들",
-      "title": "크리스마스 콘서트 - 유키 구라모토와 친구들",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_아임N필라테스_1회_수강권",
       "title": "아임N필라테스 1회 수강권",
       "source": "remote",
@@ -473,6 +438,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/d16b65c32eea48c99069a16f8b95fd89.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
+      "title": "수성빛예술제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_1_1_집밥영어_영어회화_편안하게_왕초보_초보",
@@ -501,13 +473,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/60c6d390657b4bbc8ecb599ce4ac3d86.png"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
-      "title": "수성빛예술제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_뚱카롱_만들기_원데이_클래스",
@@ -560,13 +525,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_소월아트홀_크리스마스_발레_호두까기_인형_소월아트홀_20261218",
-      "title": "소월아트홀 크리스마스 발레 ‘호두까기 인형’",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_99_9_순은_silver_반지대학_커플링_만들기",
       "title": "99.9% 순은(silver) 반지대학 커플링 만들기",
       "source": "remote",
@@ -609,6 +567,13 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
+      "title": "청계천의 빛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_애플워치_스트랩_클래스_갤럭시_워치_가능",
       "title": "애플워치 스트랩 클래스 (갤럭시 워치 가능)",
       "source": "remote",
@@ -634,6 +599,13 @@
       "failure": "http-403"
     },
     {
+      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
+      "title": "서울라이트 광화문",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_알록달록_나만의_유리타일_코스터_만들기",
       "title": "알록달록 나만의 유리타일 코스터 만들기",
       "source": "remote",
@@ -649,13 +621,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6eb8988ae18746be95775ece36083719.jpeg"
       ],
       "failure": "http-403, http-403"
-    },
-    {
-      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
-      "title": "청계천의 빛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_마이펫_모루키링_인형_만들기",
@@ -690,15 +655,8 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
-      "title": "서울라이트 광화문",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_대니_구_크리스마스_콘서트_HOME_영도문화예술회관_봉래홀_대공연장_20261219",
-      "title": "대니 구 크리스마스 콘서트 〈HOME〉",
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,13 +686,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/43b5d6c4e489496f98519338bb6a5caa.jpg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_미술_원데이_클래스_드로잉_수채화_아크릴_펜화_팝아트_백드롭",
@@ -828,6 +779,13 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "perf_운정호수공원_불꽃축제_경기도_파주시_20261031",
+      "title": "운정호수공원 불꽃축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_비건이_왔어요_얼려먹는_비건맘모스쌀빵_3종_베이킹",
       "title": "비건이 왔어요 얼려먹는 비건맘모스쌀빵 3종 베이킹",
       "source": "remote",
@@ -869,13 +827,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/743817feba6c4141a81fce5d1e7ff6e7.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_운정호수공원_불꽃축제_경기도_파주시_20261031",
-      "title": "운정호수공원 불꽃축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_재즈피아노_1개월_50분",
@@ -926,25 +877,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "class_인센스_수제_아로마향_만들기",
-      "title": "인센스(수제 아로마향 만들기)",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b662d11532164e2eb37a58c767a608fd.jpg"
-      ],
-      "failure": "http-403"
-    },
-    {
-      "id": "class_현무암빵_먹물크림치즈_식빵_만들기_원데이_클래스",
-      "title": "현무암빵, 먹물크림치즈 식빵 만들기 원데이 클래스",
-      "source": "remote",
-      "candidates": [
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8bc492c605814fe5964551981dc741d3.jpg",
-        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
-      ],
-      "failure": "http-403, http-403"
-    },
-    {
       "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
       "title": "서천 마량진항 해넘이 해돋이 행사",
       "source": "remote",
@@ -959,6 +891,15 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_인센스_수제_아로마향_만들기",
+      "title": "인센스(수제 아로마향 만들기)",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/b662d11532164e2eb37a58c767a608fd.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
       "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
       "title": "전주제야축제",
       "source": "remote",
@@ -968,6 +909,23 @@
     {
       "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
       "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_현무암빵_먹물크림치즈_식빵_만들기_원데이_클래스",
+      "title": "현무암빵, 먹물크림치즈 식빵 만들기 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/8bc492c605814fe5964551981dc741d3.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
+      "title": "광진구 아차산 새해맞이 축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -987,13 +945,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dbeae679933f450681f3e7bde17c2ba0.jpg"
       ],
       "failure": "http-403, http-403, http-403"
-    },
-    {
-      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
-      "title": "광진구 아차산 새해맞이 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_나만의_컵_만들기_전사지_원데이_클래스",
@@ -1052,6 +1003,63 @@
       "source": "remote",
       "candidates": [
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/adc6e50ec9344655a0d7abf02939221b.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_드럼정규클래스",
+      "title": "드럼정규클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/50bd5be2fa4740fdbd42e968228a7a01.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a2bfdad8e4ec44e7bceba1cf2235af9c.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "class_내_마음을_알고_싶어요_MMPI_2",
+      "title": "내 마음을 알고 싶어요(MMPI-2)",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/c0f9fdd0e79d4cd388aafbc4c458a3ea.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5038126e2a5d4e26ba207e0a7d416b0d.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a63b5702fc57479e84a481b9c57a52d5.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5cf8a22e23bc4bcfae9f9eab58091b56.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a466b36b71434353a9ed3f78a8a51475.jpg"
+      ],
+      "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "class_미니캔버스_페인팅_원데이_클래스",
+      "title": "미니캔버스 페인팅 원데이 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/7cd67da23045434184b2cab1cfbafe4f.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "class_미술원데이_아크릴화_클레이특강",
+      "title": "미술원데이 아크릴화&클레이특강",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/4c48e1386f39482db32063aaf9072dd1.jpg"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "perf_서울빛초롱축제_서울특별시_중구_20261211",
+      "title": "서울빛초롱축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_까눌레_휘낭시에_원데이_베이킹_클래스",
+      "title": "까눌레+휘낭시에 원데이 베이킹 클래스",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/45f16c8f33104039b33fff33d88a8279.jpg"
       ],
       "failure": "http-403"
     }
