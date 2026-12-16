@@ -1388,7 +1388,7 @@ export default function MapView({
                                                 key={genre.id}
                                                 disabled={genre.disabled}
                                                 aria-disabled={genre.disabled}
-                                                title={genre.offseason ? `${genre.label.replace(' (비시즌)', '')}은 현재 비시즌이라 수집된 경기가 없습니다.` : undefined}
+                                                title={genre.hint}
                                                 onClick={() => {
                                                     if (genre.disabled) return;
                                                     setSelectedMapGenre(genre.id);
