@@ -44,7 +44,7 @@ const runtimeCaching: RuntimeCachingEntry[] = [
     },
   },
   {
-    urlPattern: /\/data\/(?:performances|home-feed|map-items|map-venues|calendar-items|cinemas|venues|movies|ott)\.json(?:\?.*)?$/i,
+    urlPattern: /\/data\/(?:performances|home-feed|map-items|map-venues|map-index|search-index|calendar-items|cinemas|venues|movies|ott)\.json(?:\?.*)?$/i,
     handler: 'StaleWhileRevalidate',
     options: {
       cacheName: 'runtime-data-payloads',

@@ -46,7 +46,8 @@ import { lockBodyScroll } from '@/lib/body-scroll-lock';
 // Custom Hooks
 import { useUserPreferences } from '@/hooks/useUserPreferences';
 import { usePerformanceData } from '@/hooks/usePerformanceData';
-import { useSearchLogic } from '@/hooks/useSearchLogic';
+import { selectionToLegacyResult, useSearchLogic, type LegacySearchResult } from '@/hooks/useSearchLogic';
+import type { UnifiedSelection } from '@/components/search/UnifiedSearchResults';
 import { usePerformanceFilters } from '@/hooks/usePerformanceFilters';
 import { useHeroTemplates } from '@/hooks/useHeroTemplates';
 import { useUserActivity } from '@/hooks/useUserActivity';
@@ -149,7 +150,8 @@ export default function PerformanceList({
     const {
         searchText, setSearchText, searchMode, setSearchMode, searchLocation, setSearchLocation,
         userLocation, setUserLocation, userAddress, radius, setRadius, isDropdownOpen, setIsDropdownOpen,
-        highlightedIndex, setHighlightedIndex, searchResults
+        highlightedIndex, setHighlightedIndex, searchResults,
+        unifiedResults, unifiedStatus, isUnifiedPending, activateSearch,
     } = useSearchLogic({ allPerformances: scopedPerformances, initialSearchText: initialQuery });
     const [discoveryContextId, setDiscoveryContextId] = useState<DiscoveryContextId>('all');
 
@@ -474,12 +476,13 @@ export default function PerformanceList({
             setSelectedPriceTier(null);
             setSearchLocation(null);
             setUserLocation(null);
+            setSearchMode('keyword');
             persistRegionSelection('all', 'all', 'all');
 
             if (isCategoryPage) {
                 const params = new URLSearchParams();
                 params.set('q', text.trim());
-                params.set('mode', searchMode);
+                params.set('mode', 'keyword');
                 router.replace(`/?${params.toString()}`);
             }
         } else {
@@ -492,8 +495,8 @@ export default function PerformanceList({
     }, [
         isCategoryPage,
         router,
-        searchMode,
         searchParams,
+        setSearchMode,
         setSearchLocation,
         setSearchText,
         setSelectedDateFilter,
@@ -713,6 +716,58 @@ export default function PerformanceList({
         }
     }, []);
 
+    // --- Unified search handlers (콘텐츠 / 지역) ---
+    const handleHeroSelectResult = (res: LegacySearchResult) => {
+                        setSearchText(res.name);
+
+                        setSelectedGenre('all');
+                        setSelectedRegion('all');
+                        setSelectedDistrict('all');
+                        setSelectedVenue('all');
+
+                        if (res.type === 'location' && typeof res.lat === 'number' && typeof res.lng === 'number' && Number.isFinite(res.lat) && Number.isFinite(res.lng)) {
+                            const nextLocation = { lat: res.lat, lng: res.lng, name: res.name };
+                            setUserLocation(null);
+                            setSearchLocation(nextLocation);
+                            setSearchMode('location');
+                            setIsDropdownOpen(false);
+                            syncSearchToUrl(res.name, 'location', nextLocation, 'all');
+                            return;
+                        }
+
+                        setSearchLocation(null);
+                        setSearchMode('keyword');
+                        setIsDropdownOpen(false);
+                        syncSearchToUrl(res.name, 'keyword', null, 'all');
+                    };
+
+    const applyKeywordSearch = () => {
+        const term = searchText.trim();
+        if (!term) return;
+        addKeyword(term);
+        setIsDropdownOpen(false);
+        setSelectedGenre('all');
+        setSelectedRegion('all');
+        setSelectedDistrict('all');
+        setSelectedVenue('all');
+        setSearchLocation(null);
+        setSearchMode('keyword');
+        syncSearchToUrl(searchText, 'keyword', null, 'all');
+    };
+
+    const handleUnifiedSelect = (selection: UnifiedSelection) => {
+        const typed = searchText.trim();
+        if (typed) addKeyword(typed);
+        const res = selectionToLegacyResult(selection);
+        handleHeroSelectResult(res);
+        if (selection.kind === 'content') {
+            const perf = allPerformances.find((item) => item.id === selection.entry.id)
+                || scopedPerformances.find((item) => item.id === selection.entry.id);
+            if (perf) handleDetailOpen(perf);
+            else router.push('/p/' + encodeURIComponent(selection.entry.id) + '/');
+        }
+    };
+
     return (
         <div className="min-h-screen bg-transparent text-white light:text-black">
             {/* URL searchParams bridge - isolated so the rest of the tree can be
@@ -788,29 +843,12 @@ export default function PerformanceList({
                     setSelectedDistrict={setSelectedDistrict} setSelectedVenue={setSelectedVenue} setUserLocation={setUserLocation}
                     setSearchLocation={setSearchLocation} setRadius={setRadius} setSearchText={setSearchText} onSearchChange={handleSearchChange}
                     setActiveSearchSource={setActiveSearchSource} setIsDropdownOpen={setIsDropdownOpen} handleSearch={() => { }}
-                    handleSelectResult={(res: any) => {
-                        setSearchText(res.name);
-
-                        setSelectedGenre('all');
-                        setSelectedRegion('all');
-                        setSelectedDistrict('all');
-                        setSelectedVenue('all');
-
-                        if (res.type === 'location' && Number.isFinite(res.lat) && Number.isFinite(res.lng)) {
-                            const nextLocation = { lat: res.lat, lng: res.lng, name: res.name };
-                            setUserLocation(null);
-                            setSearchLocation(nextLocation);
-                            setSearchMode('location');
-                            setIsDropdownOpen(false);
-                            syncSearchToUrl(res.name, 'location', nextLocation, 'all');
-                            return;
-                        }
-
-                        setSearchLocation(null);
-                        setSearchMode('keyword');
-                        setIsDropdownOpen(false);
-                        syncSearchToUrl(res.name, 'keyword', null, 'all');
-                    }}
+                    handleSelectResult={handleHeroSelectResult}
+                    onSearchActivate={activateSearch}
+                    unifiedResults={unifiedResults} unifiedStatus={unifiedStatus} isUnifiedPending={isUnifiedPending}
+                    setHighlightedIndex={setHighlightedIndex}
+                    onUnifiedSelect={handleUnifiedSelect}
+                    onSeeAllContents={applyKeywordSearch}
                     handleKeyDown={(e: React.KeyboardEvent) => {
                         if (e.key === 'Enter') {
                             if (searchMode === 'location') {
@@ -998,7 +1036,10 @@ export default function PerformanceList({
                     // Reset pagination/scroll
                     setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 10);
                 }
-            }} searchText={searchText} onSearchChange={handleSearchChange} keywords={savedKeywords} onKeywordAdd={addKeyword} onKeywordRemove={removeKeyword} districts={districts} availableVenues={availableVenues} onSearch={() => { }} searchMode={searchMode} onSearchModeChange={setSearchMode} activeLocation={activeLocation} searchResults={visibleSearchResults} onResultSelect={(res) => {
+            }} searchText={searchText} onSearchChange={handleSearchChange} keywords={savedKeywords} onKeywordAdd={addKeyword} onKeywordRemove={removeKeyword} districts={districts} availableVenues={availableVenues} onSearch={() => { }} searchMode={searchMode} onSearchModeChange={setSearchMode} activeLocation={activeLocation} searchResults={visibleSearchResults}
+                unifiedResults={unifiedResults} unifiedStatus={unifiedStatus} isUnifiedPending={isUnifiedPending} onSearchActivate={activateSearch}
+                onUnifiedSelect={(selection) => { handleUnifiedSelect(selection); setActiveBottomMenu(null); }}
+                onResultSelect={(res) => {
                 setSearchText(res.name);
                 if (res.type === 'location' && Number.isFinite(res.lat) && Number.isFinite(res.lng)) {
                     setSelectedGenre('all');
