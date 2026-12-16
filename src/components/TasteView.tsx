@@ -238,7 +238,7 @@ export default function TasteView({ embedded = false }: { embedded?: boolean } =
     const why = (x.reasons || []).map((r) => `<span>${esc(r.label)}</span>`).join('');
     const on = likes.includes(id);
     return `<article class="row" data-id="${esc(id)}">
-      <a class="thumb" href="${BASE}/#p=${encodeURIComponent(id)}" aria-label="${esc(title)} 보기">${thumb ? `<img src="${esc(BASE + thumb)}" alt="" loading="lazy">` : ''}</a>
+      <a class="thumb" href="${BASE}/#p=${encodeURIComponent(id)}" aria-label="${esc(title)} 보기">${thumb ? `<img src="${esc(/^https?:\/\//.test(thumb) ? thumb : BASE + thumb)}" alt="" loading="lazy">` : ''}</a>
       <div>
         <a class="name" href="${BASE}/#p=${encodeURIComponent(id)}">${esc(title)}</a>
         <p class="meta">${esc(meta)}${venue ? ' · ' + esc(venue) : ''}</p>
