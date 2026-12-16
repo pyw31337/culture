@@ -4,15 +4,15 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-16T20:28:33.249Z",
+  "checkedAt": "2026-12-16T21:48:12.458Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
-    "sources": 32,
-    "ok": 32,
+    "sources": 31,
+    "ok": 31,
     "warning": 0,
     "hold": 0,
-    "emptyAllowed": 2
+    "emptyAllowed": 1
   },
   "contractIssues": [],
   "sources": [
@@ -79,7 +79,7 @@
     {
       "key": "baseball",
       "file": "kbo.json",
-      "allowEmpty": false,
+      "allowEmpty": true,
       "count": 1668,
       "baseline": 1668,
       "ratio": 1,
@@ -90,18 +90,16 @@
       "key": "handball",
       "file": "handball.json",
       "allowEmpty": true,
-      "count": 0,
-      "baseline": 0,
-      "ratio": null,
+      "count": 155,
+      "baseline": 155,
+      "ratio": 1,
       "verdict": "ok",
-      "reasons": [
-        "empty_allowed"
-      ]
+      "reasons": []
     },
     {
       "key": "football",
       "file": "kleague.json",
-      "allowEmpty": false,
+      "allowEmpty": true,
       "count": 505,
       "baseline": 505,
       "ratio": 1,
@@ -139,16 +137,6 @@
       "reasons": [
         "empty_allowed"
       ]
-    },
-    {
-      "key": "umclass",
-      "file": "umclass.json",
-      "allowEmpty": false,
-      "count": 575,
-      "baseline": 575,
-      "ratio": 1,
-      "verdict": "ok",
-      "reasons": []
     },
     {
       "key": "mochaclass",
