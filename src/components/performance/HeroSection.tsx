@@ -1,10 +1,13 @@
 import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { clsx } from 'clsx';
-import { ChevronDown, RotateCcw, Search, X, Star, MapPin, Clock, TrendingUp } from 'lucide-react';
+import { ChevronDown, RotateCcw, Search, X, MapPin } from 'lucide-react';
 import { TypingHero } from './TypingHero';
 import { LocationSelector } from '../LocationSelector';
 import { HeroTemplate } from '../../lib/hero-templates';
 import { getRegionSelectionLabel, getRegionSelectionSentenceLabel, parseRegionSelection } from '../../lib/region-selection';
+import UnifiedSearchResults, { type UnifiedSelection } from '../search/UnifiedSearchResults';
+import { EMPTY_RESULTS, type UnifiedSearchResults as UnifiedResults } from '../../lib/unified-search';
+import type { UnifiedSearchStatus } from '../../hooks/useUnifiedSearch';
 
 interface HeroSectionProps {
     heroText: HeroTemplate;
@@ -60,10 +63,19 @@ interface HeroSectionProps {
     onRemoveRecent: (keyword: string) => void;
     onClearRecent: () => void;
 
-    // Search Mode
+    // Search Mode (applied filter only – the UI no longer has a 공연/지역 switch)
     searchMode: 'keyword' | 'location';
-    onSearchModeChange: (mode: 'keyword' | 'location') => void;
+    onSearchModeChange?: (mode: 'keyword' | 'location') => void;
     onSearchChange: (text: string) => void;
+
+    // Unified search
+    unifiedResults?: UnifiedResults;
+    unifiedStatus?: UnifiedSearchStatus;
+    isUnifiedPending?: boolean;
+    onSearchActivate?: () => void;
+    onUnifiedSelect?: (selection: UnifiedSelection) => void;
+    onSeeAllContents?: () => void;
+    setHighlightedIndex?: (index: number) => void;
 }
 
 export default function HeroSection({
@@ -107,9 +119,19 @@ export default function HeroSection({
     onRemoveRecent,
     onClearRecent,
     searchMode,
-    onSearchModeChange,
+    unifiedResults = EMPTY_RESULTS,
+    unifiedStatus = 'idle',
+    isUnifiedPending = false,
+    onSearchActivate,
+    onUnifiedSelect,
+    onSeeAllContents,
+    setHighlightedIndex,
     onSearchChange
 }: HeroSectionProps) {
+    const heroItemsRef = useRef<UnifiedSelection[]>([]);
+    const handleHeroItemsChange = useCallback((items: UnifiedSelection[]) => {
+        heroItemsRef.current = items;
+    }, []);
     const heroRef = useRef<HTMLDivElement>(null);
     const searchContainerRef = useRef<HTMLDivElement>(null);
 
@@ -508,35 +530,19 @@ export default function HeroSection({
                 {/* Light Mode Static Glow */}
                 <div className={clsx(
                     "hidden light:block absolute -inset-4 blur-2xl rounded-full opacity-70 pointer-events-none transition-colors duration-500",
-                    searchMode === 'location'
-                        ? "bg-gradient-to-r from-[#55df99]/30 to-[#0090f5]/30"
-                        : "bg-gradient-to-r from-purple-400/20 via-pink-400/15 to-purple-400/20"
+                    "bg-gradient-to-r from-purple-400/20 via-pink-400/15 to-purple-400/20"
                 )} />
 
                 {/* Main Container */}
                 <div className={clsx(
                     "p-[3px] rounded-full transition-all duration-300 relative",
-                    searchMode === 'location'
-                        ? "bg-linear-to-r from-[#55df99] to-[#0090f5] light:shadow-[0_4px_30px_rgba(85,223,153,0.35)]"
-                        : "bg-linear-to-r from-[#a78bfa] via-purple-500 to-[#f472b6] light:shadow-[0_4px_30px_rgba(168,85,247,0.25)]"
+                    "bg-linear-to-r from-[#a78bfa] via-purple-500 to-[#f472b6] light:shadow-[0_4px_30px_rgba(168,85,247,0.25)]"
                 )}>
                     <div className="bg-[#0a0a0a] light:bg-white rounded-full flex items-center p-1 relative mix-blend-hard-light light:mix-blend-normal">
-                        {/* Mode Toggle Button (Now on Left) */}
-                        <button
-                            onClick={() => onSearchModeChange(searchMode === 'keyword' ? 'location' : 'keyword')}
-                            className={clsx(
-                                "p-4 rounded-full text-white shadow-md hover:scale-105 active:scale-95 transition-all outline-none flex items-center justify-center shrink-0",
-                                searchMode === 'location'
-                                    ? "bg-gradient-to-br from-[#55df99] to-[#0090f5] shadow-emerald-500/30 text-white"
-                                    : "bg-gradient-to-r from-[#a78bfa] to-[#f472b6] text-white"
-                            )}
-                            title={searchMode === 'location' ? "키워드 검색으로 변경" : "위치 검색으로 변경"}
-                        >
-                            {searchMode === 'location'
-                                ? <MapPin className="w-5 h-5 font-extrabold" />
-                                : <Search className="w-5 h-5 font-extrabold" />
-                            }
-                        </button>
+                        {/* Unified search icon (공연·지역 구분 없는 통합검색) */}
+                        <span aria-hidden="true" className="p-4 rounded-full text-white shadow-md flex items-center justify-center shrink-0 bg-gradient-to-r from-[#a78bfa] to-[#f472b6]">
+                            <Search className="w-5 h-5 font-extrabold" />
+                        </span>
 
                         {/* Input Field (Fill the rest) */}
                         <div className="flex-1 relative">
@@ -546,7 +552,15 @@ export default function HeroSection({
                                 onFocus={() => {
                                     setActiveSearchSource('hero');
                                     setIsDropdownOpen(true);
+                                    onSearchActivate?.();
                                 }}
+                                role="combobox"
+                                aria-label="공연·전시·장소·지역 통합 검색"
+                                aria-expanded={isDropdownOpen && activeSearchSource === 'hero'}
+                                aria-controls="hero-unified-search-results"
+                                aria-activedescendant={highlightedIndex >= 0 ? 'hero-usr-opt-' + highlightedIndex : undefined}
+                                autoComplete="off"
+                                enterKeyHint="search"
                                 onClick={() => setIsDropdownOpen(true)}
                                 onChange={(e) => {
                                     const val = e.target.value;
@@ -554,20 +568,36 @@ export default function HeroSection({
                                     if (!isDropdownOpen) setIsDropdownOpen(true);
                                 }}
                                 onKeyDown={(e) => {
+                                    const items = heroItemsRef.current;
+                                    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                                        e.preventDefault();
+                                        if (!isDropdownOpen) setIsDropdownOpen(true);
+                                        if (items.length === 0) return;
+                                        const next = e.key === 'ArrowDown'
+                                            ? (highlightedIndex + 1) % items.length
+                                            : (highlightedIndex <= 0 ? items.length - 1 : highlightedIndex - 1);
+                                        setHighlightedIndex?.(next);
+                                        return;
+                                    }
+                                    if (e.key === 'Escape') {
+                                        setIsDropdownOpen(false);
+                                        return;
+                                    }
                                     if (e.key === 'Enter') {
-                                        if (searchMode === 'location' && searchResults?.length > 0 && searchText.trim() !== '') {
-                                            handleSelectResult(searchResults[0]);
-                                        } else {
+                                        if (e.nativeEvent.isComposing) return;
+                                        const picked = highlightedIndex >= 0 ? items[highlightedIndex] : null;
+                                        if (picked && onUnifiedSelect) {
+                                            e.preventDefault();
                                             setIsDropdownOpen(false);
-                                            handleKeyDown(e);
+                                            onUnifiedSelect(picked);
+                                            return;
                                         }
+                                        setIsDropdownOpen(false);
+                                        handleKeyDown(e);
                                     }
                                 }}
                                 className="bg-transparent border-none text-white light:text-black text-lg font-extrabold px-5 py-3 w-full lg:w-[480px] focus:outline-none placeholder-gray-600 caret-white light:caret-black"
-                                placeholder={searchMode === 'location'
-                                    ? "위치 검색"
-                                    : "공연·전시·영화 검색 → 결과에서 하트 저장"
-                                }
+                                placeholder="공연·장소·동네 통합검색"
                             />
                             {/* Reset Button (Next to Input) */}
                             {searchText && (
@@ -586,143 +616,32 @@ export default function HeroSection({
                     </div>
                 </div>
 
-                {/* Search Results Dropdown (Attached to Hero Input) */}
+                {/* Unified Search Results (콘텐츠 / 지역) */}
                 {isDropdownOpen && activeSearchSource === 'hero' && (
-                    <div className="absolute top-full left-0 right-0 mt-4 bg-[#1a1a1a]/95 light:bg-white/95 backdrop-blur-md border border-white/10 light:border-gray-200 rounded-2xl shadow-2xl z-[100] overflow-hidden max-h-80 overflow-y-auto animate-in fade-in zoom-in-95 duration-200 pb-4">
-
-                        {/* Case 1: Search Text Exists -> Show Results */}
-                        {searchText.trim() ? (
-                            searchResults.length > 0 ? (
-                                searchResults.map((result, idx) => {
-                                    const addressParts = result.address ? result.address.split(' ') : [];
-                                    const shortAddress = addressParts.length >= 2 ? `${addressParts[0]} ${addressParts[1]}` : result.address;
-
-                                    return (
-                                        <div
-                                            key={`search-hero-${idx}`}
-                                            onClick={() => handleSelectResult(result)}
-                                            className={`px-5 py-4 cursor-pointer flex items-center justify-between gap-4 border-b border-white/5 light:border-gray-100 last:border-0 transition-colors ${idx === highlightedIndex
-                                                ? 'bg-white/10 dark:bg-white/20 light:bg-purple-50'
-                                                : 'bg-[#1a1a1a] light:bg-white hover:bg-white/10 light:hover:bg-gray-50'
-                                                }`}
-                                        >
-                                            <div className="flex items-center gap-3 min-w-0">
-                                                <div className="bg-black/50 light:bg-gray-100 p-3 rounded-full shrink-0 border border-white/10 light:border-gray-200">
-                                                    {result.type === 'location' ? (
-                                                        <MapPin className="w-4 h-4 text-emerald-400 light:text-emerald-600" />
-                                                    ) : result.type === 'video' ? (
-                                                        <Star className="w-4 h-4 text-yellow-500 light:text-yellow-600" />
-                                                    ) : (
-                                                        <Search className="w-4 h-4 text-[#a78bfa] light:text-purple-600" />
-                                                    )}
-                                                </div>
-                                                <div className="text-white light:text-black text-base font-extrabold truncate">
-                                                    {result.name}
-                                                </div>
-                                            </div>
-
-                                            <div className="text-gray-400 light:text-gray-600 text-sm whitespace-nowrap shrink-0">
-                                                {shortAddress}
-                                            </div>
-                                        </div>
-                                    );
-                                })
-                            ) : (
-                                <div className="p-8 text-center flex flex-col items-center gap-3">
-                                    <div className="text-gray-400 light:text-gray-600 text-sm">
-                                        <strong className={searchMode === 'location' ? "text-emerald-500" : "text-purple-500"}>
-                                            {searchMode === 'location' ? '위치' : '키워드'}
-                                        </strong> 검색 결과가 없습니다 😢
-                                    </div>
-                                    <button onClick={() => {
-                                        onSearchModeChange(searchMode === 'location' ? 'keyword' : 'location');
-                                    }} className={`px-4 py-2 rounded-full text-sm font-extrabold text-white transition-all flex items-center gap-2 shadow-lg hover:-translate-y-0.5 ${searchMode === 'location'
-                                        ? 'bg-purple-600 hover:bg-purple-500 shadow-purple-500/20'
-                                        : 'bg-emerald-600 hover:bg-emerald-500 shadow-emerald-500/20'
-                                        }`}>
-                                        {searchMode === 'location' ? <Search size={14} /> : <MapPin size={14} />}
-                                        {searchMode === 'location' ? '키워드 검색 전환' : '위치 검색 전환'}
-                                    </button>
-                                </div>
-                            )
-                        ) : (
-                            /* Case 2: No Search Text -> Show Recent/Popular Keywords */
-                            <div className="p-4 bg-[#1a0b2e]/95 light:bg-white/95 backdrop-blur-3xl">
-                                {/* Recent Keywords */}
-                                <div className="mb-6">
-                                    <div className="flex items-center justify-between mb-3 px-1">
-                                        <h4 className="text-sm font-extrabold text-gray-400 light:text-gray-600 flex items-center gap-2">
-                                            <Clock className="w-3.5 h-3.5" /> 최근 검색어
-                                        </h4>
-                                        {recentKeywords.length > 0 && (
-                                            <button
-                                                onClick={(e) => {
-                                                    e.stopPropagation();
-                                                    onClearRecent();
-                                                }}
-                                                className="text-xs text-gray-500 hover:text-red-400 transition-colors"
-                                            >
-                                                전체 삭제
-                                            </button>
-                                        )}
-                                    </div>
-
-                                    {recentKeywords.length === 0 ? (
-                                        <div className="text-center py-4 text-gray-600 light:text-gray-500 text-sm bg-white/5 light:bg-gray-50 rounded-xl border border-white/5 light:border-gray-100">
-                                            최근 검색 내역이 없습니다.
-                                        </div>
-                                    ) : (
-                                        <div className="flex flex-wrap gap-2">
-                                            {recentKeywords.map((keyword, idx) => (
-                                                <div
-                                                    key={idx}
-                                                    className="group flex items-center gap-2 px-3 py-2 bg-white/5 light:bg-gray-100 hover:bg-white/10 light:hover:bg-gray-200 border border-white/10 light:border-gray-200 rounded-full cursor-pointer transition-all"
-                                                    onClick={() => onKeywordSelect(keyword)}
-                                                >
-                                                    <span className="text-sm text-gray-300 light:text-gray-700 group-hover:text-white light:group-hover:text-black transition-colors">{keyword}</span>
-                                                    <button
-                                                        onClick={(e) => {
-                                                            e.stopPropagation();
-                                                            onRemoveRecent(keyword);
-                                                        }}
-                                                        className="text-gray-500 light:text-gray-400 hover:text-red-400 light:hover:text-red-500 p-0.5 rounded-full hover:bg-white/10 light:hover:bg-white transition-colors"
-                                                    >
-                                                        <X className="w-3 h-3" />
-                                                    </button>
-                                                </div>
-                                            ))}
-                                        </div>
-                                    )}
-                                </div>
-
-                                {/* Popular Keywords */}
-                                <div>
-                                    <h4 className="text-sm font-extrabold text-gray-400 light:text-gray-600 flex items-center gap-2 mb-3 px-1">
-                                        <TrendingUp className="w-3.5 h-3.5 text-red-400" /> 인기 검색어
-                                    </h4>
-                                    <div className="grid grid-cols-2 gap-2">
-                                        {[
-                                            '뮤지컬', '콘서트', '서울', '전시회',
-                                            '아이브', '임영웅', '싸이', '모네',
-                                            '예술의전당', '세종문화회관'
-                                        ].map((keyword, idx) => (
-                                            <div
-                                                key={idx}
-                                                onClick={() => onKeywordSelect(keyword)}
-                                                className="flex items-center gap-3 p-2 rounded-lg hover:bg-white/5 light:hover:bg-gray-50 cursor-pointer group transition-colors"
-                                            >
-                                                <span className={`text-sm font-extrabold w-4 text-center ${idx < 3 ? 'text-[#a78bfa] light:text-purple-600' : 'text-gray-500'}`}>
-                                                    {idx + 1}
-                                                </span>
-                                                <span className="text-sm text-gray-300 light:text-gray-700 group-hover:text-white light:group-hover:text-black transition-colors">
-                                                    {keyword}
-                                                </span>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            </div>
-                        )}
+                    <div id="hero-unified-search-results"
+                        onMouseDown={(event) => { if ((event.target as HTMLElement).closest('button')) event.preventDefault(); }}
+                        className="absolute top-full left-0 right-0 mt-4 bg-[#1a1a1a]/95 light:bg-white/95 backdrop-blur-md border border-white/10 light:border-gray-200 rounded-2xl shadow-2xl z-[100] overflow-hidden max-h-[min(70vh,560px)] flex flex-col animate-in fade-in zoom-in-95 duration-200">
+                        <UnifiedSearchResults
+                            className="min-h-0 flex-1"
+                            idPrefix="hero-usr"
+                            layout="sections"
+                            query={searchText}
+                            results={unifiedResults}
+                            status={unifiedStatus}
+                            isPending={isUnifiedPending}
+                            activeIndex={highlightedIndex}
+                            onActiveIndexChange={setHighlightedIndex}
+                            onItemsChange={handleHeroItemsChange}
+                            onSelect={(selection) => {
+                                setIsDropdownOpen(false);
+                                if (onUnifiedSelect) onUnifiedSelect(selection);
+                            }}
+                            recentSearches={recentKeywords}
+                            onRecentSelect={onKeywordSelect}
+                            onRecentRemove={onRemoveRecent}
+                            onRecentClear={onClearRecent}
+                            onSeeAllContents={onSeeAllContents ? () => { setIsDropdownOpen(false); onSeeAllContents(); } : undefined}
+                        />
                     </div>
                 )}
             </div>
