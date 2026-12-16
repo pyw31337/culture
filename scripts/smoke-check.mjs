@@ -20,6 +20,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
+import { buildErrorDetails, errorCount, splitPageErrors } from './utils/page-error-classifier.mjs';
 
 const args = process.argv.slice(2);
 const argValue = (name, fallback) => {
@@ -42,6 +43,54 @@ const record = (viewport, check, ok, detail) => {
     results.push({ viewport, check, ok, detail });
     const mark = ok ? '  ✓' : '  ✗';
     console.log(`${mark} [${viewport}px] ${check}${detail ? ` — ${detail}` : ''}`);
+};
+
+const warnings = [];
+const warn = (viewport, message) => {
+    warnings.push({ viewport, message });
+    console.log(`  ! [${viewport}px] ${message}`);
+};
+
+const SAME_ORIGIN = new URL(BASE).origin;
+const MAX_DETAILED_FAILURES = 3;
+
+/**
+ * 콘솔·페이지 오류 판정(분류 규칙은 scripts/utils/page-error-classifier.mjs).
+ * 외부 포스터 CDN이 잠깐 503을 준 정도로 배포를 다시 돌리지 않도록,
+ * 일시로 보이는 외부 응답은 한 번 재시도하고 경고만 남긴다.
+ */
+const classifyPageErrors = async (page, viewport, errors, netFailures) => {
+    const split = splitPageErrors({ errors, netFailures, sameOrigin: SAME_ORIGIN });
+
+    // 일시 오류로 보이는 외부 응답은 한 번만 다시 흔들어 본다. 살아 돌아오면 정말 일시.
+    const detailed = [...split.externalTransient, ...split.externalGone];
+    for (const failure of split.externalTransient.slice(0, 5)) {
+        let status = failure.status;
+        try {
+            const retry = await page.request.get(failure.url, { timeout: 15000, failOnStatusCode: false });
+            status = retry.status();
+        } catch (error) {
+            status = String(error).slice(0, 80);
+        }
+        if (Number(status) < 400) {
+            warn(viewport, `외부 리소스 일시 오류(재시도 성공) ${failure.status} → ${status}: ${failure.url}`);
+        } else {
+            warn(viewport, `외부 리소스 오류(재시도도 실패) ${status}: ${failure.url}`);
+        }
+    }
+    for (const failure of split.externalGone.slice(0, 5)) {
+        warn(viewport, `외부 링크 응답 ${failure.status}: ${failure.url}`);
+    }
+    if (detailed.length > 10) {
+        warn(viewport, `외부 리소스 오류가 ${detailed.length}건 — 한 사이트가 통째로 막혔는지 확인하세요`);
+    }
+
+    record(
+        viewport,
+        '콘솔/페이지 에러 0건',
+        errorCount(split) === 0,
+        buildErrorDetails(split, MAX_DETAILED_FAILURES).join(' | '),
+    );
 };
 
 const overlapArea = (a, b) => {
@@ -235,10 +284,17 @@ const run = async () => {
         const context = await browser.newContext({ viewport: { width: viewport, height: 900 } });
         const page = await context.newPage();
         const errors = [];
+        const netFailures = [];
         page.on('console', (msg) => {
             if (msg.type() === 'error') errors.push(`console: ${msg.text().slice(0, 200)}`);
         });
         page.on('pageerror', (err) => errors.push(`pageerror: ${String(err).slice(0, 200)}`));
+        page.on('response', (response) => {
+            if (response.status() >= 400) netFailures.push({ url: response.url(), status: response.status() });
+        });
+        page.on('requestfailed', (request) => {
+            netFailures.push({ url: request.url(), status: request.failure()?.errorText || 'requestfailed' });
+        });
 
         try {
             await runCalendarDaily(page, viewport);
@@ -249,8 +305,7 @@ const run = async () => {
             record(viewport, '검사 수행', false, String(error).slice(0, 300));
         }
 
-        const relevantErrors = errors.filter((e) => !/favicon|ERR_BLOCKED|net::ERR_/i.test(e));
-        record(viewport, '콘솔/페이지 에러 0건', relevantErrors.length === 0, relevantErrors.slice(0, 3).join(' | '));
+        await classifyPageErrors(page, viewport, errors, netFailures);
 
         await context.close();
     }
@@ -265,6 +320,7 @@ const run = async () => {
         total: results.length,
         failed: failed.length,
         failures: failed,
+        warnings,
         results,
     };
     fs.writeFileSync(path.join(SHOTS, 'smoke-report.json'), JSON.stringify(summary, null, 2));
