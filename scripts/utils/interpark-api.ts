@@ -1,25 +1,24 @@
 /**
- * Read-only helpers for Interpark/NOL ticket public JSON endpoints.
+ * Read-only helpers for Interpark/NOL ticket public data.
  *
- * Endpoints (all public, no cookie/login):
- *   GET https://api-ticketfront.interpark.com/v1/goods/{code}/summary
- *   GET https://api-ticketfront.interpark.com/v1/goods/{code}/prices/group
- *   GET https://api-ticketfront.interpark.com/v1/goods/{code}/playSeq?...
+ * 2026-12: 인터파크 티켓이 NOL(놀, nol.yanolja.com/ticket)로 옮겨 가면서 예전 공개 API
+ * 호스트(api-ticketfront.interpark.com)가 DNS에서 사라졌다(NXDOMAIN). 그래서 회차 수집이
+ * 0건이었다. 지금은 NOL 화면이 쓰는 같은 공개 경로를 읽는다(로그인·쿠키 없음).
+ *   - 상품 페이지  GET https://nol.yanolja.com/ticket/products/{goodsCode}
+ *       서버가 그려 준 데이터(goodsDetail)에서 goodsKey(상품:공연장), 관람등급, 공연시간,
+ *       기간, 포스터, 좌석 등급별 기본가를 읽는다.
+ *   - 회차         GET https://nol.yanolja.com/ticket/products/api/schedules
+ *       ?goodsKey={goodsCode}:{placeCode}&playStartDate=YYYY-MM-DD&playEndDate=YYYY-MM-DD
  *
- * The playSeq call follows the k-skill `ticket-availability` guide: schedule
- * only (date/time/sequence). Remaining-seat counts, seat numbers and any booking
- * flow are intentionally NOT collected. Requests are sequential per worker with
- * a polite delay (default 350ms) and never retried aggressively.
+ * Schedule only (date/time/sequence), following the k-skill ticket-availability guide.
+ * Remaining-seat counts, seat numbers and any booking flow are intentionally NOT collected.
+ * Requests are sequential per worker with a polite delay (default 350ms).
  */
 import axios from 'axios';
 
-const API_BASE = 'https://api-ticketfront.interpark.com';
-const HEADERS = {
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
-    Referer: 'https://tickets.interpark.com/',
-    Accept: 'application/json',
-};
-const TIMEOUT_MS = Number(process.env.INTERPARK_API_TIMEOUT_MS || 12000);
+const NOL_ORIGIN = 'https://nol.yanolja.com';
+const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const TIMEOUT_MS = Number(process.env.INTERPARK_API_TIMEOUT_MS || 15000);
 
 export type InterparkSession = {
     /** YYYY-MM-DD (KST) */
@@ -38,29 +37,26 @@ export type InterparkApiEnrichment = {
     priceList?: { label: string; price: string }[];
     sessions?: InterparkSession[];
     sessionsCheckedAt?: string;
-    /** True only when the summary endpoint actually answered (HTTP 200 JSON). */
+    /** True only when the product page actually answered with goods data. */
     detailsReachable?: boolean;
 };
 
-type SummaryData = {
+export type NolGoodsDetail = {
+    goodsKey: string;
+    goodsCode: string;
     goodsName?: string;
+    placeCode?: string;
+    placeName?: string;
+    genreCode?: string;
+    genreName?: string;
     viewRateName?: string;
     runningTime?: string;
     interMissionTime?: string;
-    playTime?: string;
-};
-
-type PriceGroupEntry = {
-    seatGradeName?: string;
-    priceTypeName?: string;
-    priceGradeName?: string;
-    salesPrice?: number;
-};
-
-type PlaySeqEntry = {
-    playSeq?: string;
-    playDate?: string;
-    playTime?: string;
+    playStartDate?: string;
+    playEndDate?: string;
+    posterImageUrl?: string;
+    goodsStatus?: string;
+    prices: { label: string; price: string }[];
 };
 
 const responseStats: Record<string, number> = {};
@@ -73,20 +69,18 @@ export function getInterparkApiStats() {
     return { ...responseStats };
 }
 
-async function getJson<T>(url: string, params?: Record<string, string>): Promise<T | null> {
+async function getRaw(url: string, accept: string, referer: string, params?: Record<string, string>): Promise<{ status: number; data: any; contentType: string } | null> {
     try {
         const response = await axios.get(url, {
-            headers: HEADERS,
+            headers: { 'User-Agent': UA, Accept: accept, Referer: referer, 'Accept-Language': 'ko-KR,ko;q=0.9' },
             params,
             timeout: TIMEOUT_MS,
             validateStatus: () => true,
+            responseType: 'text',
+            transformResponse: (body) => body,
         });
         countResponse(String(response.status));
-        if (response.status !== 200) return null;
-        const contentType = String(response.headers['content-type'] || '');
-        // Unknown paths fall through to the SPA HTML shell with 200.
-        if (!contentType.includes('json') && typeof response.data !== 'object') return null;
-        return response.data as T;
+        return { status: response.status, data: response.data, contentType: String(response.headers['content-type'] || '') };
     } catch {
         countResponse('error');
         return null;
@@ -102,71 +96,139 @@ export function formatRunningTime(runningTime?: string, interMissionTime?: strin
     if (!Number.isFinite(minutes) || minutes <= 0) return undefined;
     const intermission = Number.parseInt(String(interMissionTime || ''), 10);
     if (Number.isFinite(intermission) && intermission > 0) {
-        return `${minutes}분(인터미션 ${intermission}분 포함)`;
+        return minutes + '분(인터미션 ' + intermission + '분 포함)';
     }
-    return `${minutes}분`;
+    return minutes + '분';
 }
 
+/** Parses the server-rendered goodsDetail block of a NOL ticket product page. */
+export function parseNolGoodsDetail(html: string): NolGoodsDetail | null {
+    const text = String(html || '').replace(/\\"/g, '"');
+    const start = text.indexOf('"goodsDetail":{');
+    if (start < 0) return null;
+    const endMarker = text.indexOf('"detail":{', start);
+    const block = text.slice(start, endMarker > start ? endMarker : start + 6000);
+    const field = (key: string) => {
+        const m = block.match(new RegExp('"' + key + '":"([^"]*)"'));
+        return m ? compact(m[1]) : undefined;
+    };
+    const goodsKey = field('goodsKey');
+    const goodsCode = field('goodsCode');
+    if (!goodsKey || !goodsCode) return null;
+
+    const prices: { label: string; price: string }[] = [];
+    const byGrade = new Map<string, { price: number; preferred: boolean }>();
+    const order: string[] = [];
+    for (const m of text.matchAll(/"seatGradeName":"([^"]*)","priceGradeName":"([^"]*)","salesPrice":(\d+)/g)) {
+        const label = compact(m[1]);
+        if (!label) continue;
+        const preferred = /일반|기본/.test(m[2]);
+        const price = Number(m[3]);
+        const current = byGrade.get(label);
+        if (!current) {
+            byGrade.set(label, { price, preferred });
+            order.push(label);
+        } else if (!current.preferred && preferred) {
+            byGrade.set(label, { price, preferred });
+        }
+    }
+    for (const label of order) {
+        const entry = byGrade.get(label)!;
+        prices.push({ label, price: entry.price === 0 ? '무료' : entry.price.toLocaleString('ko-KR') + '원' });
+    }
+
+    return {
+        goodsKey,
+        goodsCode,
+        goodsName: field('goodsName'),
+        placeCode: field('placeCode'),
+        placeName: field('placeName'),
+        genreCode: field('genreCode'),
+        genreName: field('genreName'),
+        viewRateName: field('viewRateName'),
+        runningTime: field('runningTime'),
+        interMissionTime: field('interMissionTime'),
+        playStartDate: field('playStartDate'),
+        playEndDate: field('playEndDate'),
+        posterImageUrl: field('posterImageUrl'),
+        goodsStatus: field('goodsStatus'),
+        prices,
+    };
+}
+
+const detailCache = new Map<string, NolGoodsDetail | null>();
+
+export async function fetchNolGoodsDetail(goodsCode: string): Promise<NolGoodsDetail | null> {
+    if (detailCache.has(goodsCode)) return detailCache.get(goodsCode) || null;
+    const res = await getRaw(NOL_ORIGIN + '/ticket/products/' + encodeURIComponent(goodsCode), 'text/html', NOL_ORIGIN + '/ticket');
+    const detail = res && res.status === 200 ? parseNolGoodsDetail(String(res.data || '')) : null;
+    detailCache.set(goodsCode, detail);
+    return detail;
+}
+
+/** Backwards-compatible summary shape (goodsName, placeName, playStartDate, ...). */
 export async function fetchInterparkSummary(goodsCode: string) {
-    const body = await getJson<{ data?: SummaryData }>(`${API_BASE}/v1/goods/${goodsCode}/summary`);
-    return body?.data || null;
+    const detail = await fetchNolGoodsDetail(goodsCode);
+    if (!detail) return null;
+    return {
+        goodsName: detail.goodsName,
+        placeName: detail.placeName,
+        viewRateName: detail.viewRateName,
+        runningTime: detail.runningTime,
+        interMissionTime: detail.interMissionTime,
+        playStartDate: detail.playStartDate ? detail.playStartDate.replace(/-/g, '') : undefined,
+        playEndDate: detail.playEndDate ? detail.playEndDate.replace(/-/g, '') : undefined,
+        goodsLargeImageUrl: detail.posterImageUrl,
+        genreCode: detail.genreCode,
+        genreName: detail.genreName,
+    };
 }
 
-/**
- * Returns the base price ("기본가") per seat grade, ordered as Interpark lists
- * them. Discount tiers are ignored on purpose: they depend on eligibility.
- */
+/** Base price per seat grade ("일반"/기본 tier first). Discount tiers depend on eligibility, so they are skipped. */
 export async function fetchInterparkBasePrices(goodsCode: string) {
-    const body = await getJson<Record<string, Record<string, PriceGroupEntry[]>>>(
-        `${API_BASE}/v1/goods/${goodsCode}/prices/group`,
-        { goodsCode },
-    );
-    if (!body || typeof body !== 'object' || Array.isArray(body)) return [];
-    const list: { label: string; price: string }[] = [];
-    for (const [seatGrade, tiers] of Object.entries(body)) {
-        if (!tiers || typeof tiers !== 'object') continue;
-        const base = (tiers['기본가'] || []).find((entry) => typeof entry?.salesPrice === 'number');
-        if (!base || typeof base.salesPrice !== 'number') continue;
-        const label = compact(base.seatGradeName || seatGrade);
-        const price = base.salesPrice === 0 ? '무료' : `${base.salesPrice.toLocaleString('ko-KR')}원`;
-        if (label) list.push({ label, price });
-    }
-    return list;
+    const detail = await fetchNolGoodsDetail(goodsCode);
+    return detail ? detail.prices : [];
 }
 
-function toKstYmd(date: Date) {
-    const parts = new Intl.DateTimeFormat('en-CA', {
+function toKstYmdDash(date: Date) {
+    return new Intl.DateTimeFormat('en-CA', {
         timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
     }).format(date);
-    return parts.replace(/-/g, '');
+}
+
+export function parseNolSchedules(body: any): InterparkSession[] | null {
+    if (!body || !Array.isArray(body.content)) return null;
+    const sessions: InterparkSession[] = [];
+    const seen = new Set<string>();
+    for (const entry of body.content) {
+        const date = String(entry?.playDate || '');
+        const rawTime = String(entry?.playTime || '');
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+        const time = /^\d{2}:\d{2}$/.test(rawTime) ? rawTime : (/^\d{4}$/.test(rawTime) ? rawTime.slice(0, 2) + ':' + rawTime.slice(2, 4) : '');
+        const key = date + ' ' + time;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        sessions.push({ date, time, seq: entry?.playSeq ? String(entry.playSeq) : undefined });
+    }
+    return sessions.sort((a, b) => (a.date + ' ' + a.time).localeCompare(b.date + ' ' + b.time));
 }
 
 export async function fetchInterparkSessions(goodsCode: string, lookaheadDays = 120): Promise<InterparkSession[] | null> {
+    const detail = await fetchNolGoodsDetail(goodsCode);
+    if (!detail?.goodsKey) return null;
     const start = new Date();
     const end = new Date(start.getTime() + lookaheadDays * 86400000);
-    const body = await getJson<{ data?: PlaySeqEntry[] }>(`${API_BASE}/v1/goods/${goodsCode}/playSeq`, {
-        goodsCode,
-        isBookableDate: 'true',
-        page: '1',
-        pageSize: '200',
-        startDate: toKstYmd(start),
-        endDate: toKstYmd(end),
+    const res = await getRaw(NOL_ORIGIN + '/ticket/products/api/schedules', 'application/json', NOL_ORIGIN + '/ticket/products/' + encodeURIComponent(goodsCode), {
+        goodsKey: detail.goodsKey,
+        playStartDate: toKstYmdDash(start),
+        playEndDate: toKstYmdDash(end),
     });
-    if (!body || !Array.isArray(body.data)) return null;
-    const sessions: InterparkSession[] = [];
-    const seen = new Set<string>();
-    for (const entry of body.data) {
-        const d = String(entry.playDate || '');
-        const t = String(entry.playTime || '');
-        if (!/^\d{8}$/.test(d)) continue;
-        const date = `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6, 8)}`;
-        const time = /^\d{4}$/.test(t) ? `${t.slice(0, 2)}:${t.slice(2, 4)}` : '';
-        const key = `${date} ${time}`;
-        if (seen.has(key)) continue;
-        seen.add(key);
-        sessions.push({ date, time, seq: entry.playSeq || undefined });
+    if (!res || res.status !== 200) return null;
+    try {
+        return parseNolSchedules(JSON.parse(String(res.data || '')));
+    } catch {
+        return null;
     }
-    return sessions.sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`));
 }
 
 export function sleep(ms: number) {
@@ -183,24 +245,17 @@ export async function fetchInterparkApiEnrichment(
 ): Promise<InterparkApiEnrichment> {
     const result: InterparkApiEnrichment = {};
     if (options.details) {
-        // Read the raw body so a blocked network (403/timeout) can be told apart
-        // from a show that simply has no summary fields.
-        const summaryBody = await getJson<{ data?: SummaryData }>(`${API_BASE}/v1/goods/${goodsCode}/summary`);
-        result.detailsReachable = summaryBody !== null;
-        const summary = summaryBody?.data || null;
-        if (summary) {
-            const runningTime = formatRunningTime(summary.runningTime, summary.interMissionTime);
+        const detail = await fetchNolGoodsDetail(goodsCode);
+        result.detailsReachable = detail !== null;
+        if (detail) {
+            const runningTime = formatRunningTime(detail.runningTime, detail.interMissionTime);
             if (runningTime) result.runningTime = runningTime;
-            const age = compact(summary.viewRateName);
+            const age = compact(detail.viewRateName);
             if (age) result.ageRating = age;
-            const playTime = compact(summary.playTime);
-            if (playTime) result.performanceTime = playTime;
-        }
-        await sleep(options.delayMs);
-        const prices = await fetchInterparkBasePrices(goodsCode);
-        if (prices.length > 0) {
-            result.priceList = prices;
-            result.price = prices.map((item) => `${item.label} ${item.price}`).join('\n');
+            if (detail.prices.length > 0) {
+                result.priceList = detail.prices;
+                result.price = detail.prices.map((item) => item.label + ' ' + item.price).join('\n');
+            }
         }
         if (options.sessions) await sleep(options.delayMs);
     }
