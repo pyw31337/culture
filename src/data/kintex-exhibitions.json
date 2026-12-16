@@ -20,7 +20,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.446Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.504Z"
   },
   {
     "id": "kintex_26112702",
@@ -43,7 +43,30 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.446Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.504Z"
+  },
+  {
+    "id": "kintex_26120801",
+    "title": "문구전 2026 겨울",
+    "venue": "킨텍스 전시홀 6B , 전시홀 6C",
+    "venueKey": "킨텍스 전시홀 6B , 전시홀 6C",
+    "address": "경기 고양시 일산서구 킨텍스로 217-60",
+    "lat": 37.6698,
+    "lng": 126.7471,
+    "region": "gyeonggi",
+    "date": "2026.12.19 ~ 2026.12.20",
+    "image": "/images/posters/kintex/kintex_26120801.webp",
+    "poster": "/images/posters/kintex/kintex_26120801.webp",
+    "backupPoster": "/images/posters/kintex/kintex_26120801.webp",
+    "link": "https://www.kintex.com/web/ko/event/view.do?seq=26120801",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "031-810-8114",
+    "website": "https://www.kintex.com/",
+    "source": "kintex",
+    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
   },
   {
     "id": "kintex_26051501",
@@ -66,7 +89,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.447Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
   },
   {
     "id": "kintex_26101305",
@@ -89,7 +112,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.447Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
   },
   {
     "id": "kintex_26111207",
@@ -112,7 +135,30 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.447Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
+  },
+  {
+    "id": "kintex_26121405",
+    "title": "카운트다운 판타지 2026-2027",
+    "venue": "킨텍스 전시홀 6C , 전시홀 7 , 전시홀 8 , 전시홀 9 , 전시홀 10A",
+    "venueKey": "킨텍스 전시홀 6C , 전시홀 7 , 전시홀 8 , 전시홀 9 , 전시홀 10A",
+    "address": "경기 고양시 일산서구 킨텍스로 217-60",
+    "lat": 37.6698,
+    "lng": 126.7471,
+    "region": "gyeonggi",
+    "date": "2026.12.31 ~ 2027.01.01",
+    "image": "/images/posters/kintex/kintex_26121405.webp",
+    "poster": "/images/posters/kintex/kintex_26121405.webp",
+    "backupPoster": "/images/posters/kintex/kintex_26121405.webp",
+    "link": "https://www.kintex.com/web/ko/event/view.do?seq=26121405",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "031-810-8114",
+    "website": "https://www.kintex.com/",
+    "source": "kintex",
+    "dataCollectedAt": "2026-12-16T13:37:50.729Z"
   },
   {
     "id": "kintex_26091610",
@@ -135,6 +181,29 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-15T13:39:26.447Z"
+    "dataCollectedAt": "2026-12-16T13:37:50.729Z"
+  },
+  {
+    "id": "kintex_26112701",
+    "title": "2027 대한민국라면박람회",
+    "venue": "킨텍스 전시홀 8A",
+    "venueKey": "킨텍스 전시홀 8A",
+    "address": "경기 고양시 일산서구 킨텍스로 217-60",
+    "lat": 37.6698,
+    "lng": 126.7471,
+    "region": "gyeonggi",
+    "date": "2027.04.09 ~ 2027.04.11",
+    "image": "/images/posters/kintex/kintex_26112701.webp",
+    "poster": "/images/posters/kintex/kintex_26112701.webp",
+    "backupPoster": "/images/posters/kintex/kintex_26112701.webp",
+    "link": "https://www.kintex.com/web/ko/event/view.do?seq=26112701",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "031-810-8114",
+    "website": "https://www.kintex.com/",
+    "source": "kintex",
+    "dataCollectedAt": "2026-12-16T13:37:50.870Z"
   }
 ]

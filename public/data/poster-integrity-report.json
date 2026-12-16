@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T09:46:53.160Z",
+  "checkedAt": "2026-12-16T13:40:03.791Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8133,
-  "verified": 7443,
-  "unavailable": 690,
+  "total": 8197,
+  "verified": 7516,
+  "unavailable": 681,
   "pending": 0,
   "recoveredFromAlternate": 2,
   "unavailableSamples": [
@@ -112,13 +112,6 @@
       "failure": "http-403, http-403"
     },
     {
-      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
-      "title": "온천천 빛축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_아이스크림비누_캔디바비누_만들기_MP_이색_비누_클래스",
       "title": "아이스크림비누/캔디바비누 만들기_MP 이색 비누 클래스",
       "source": "remote",
@@ -126,6 +119,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/83985e6f7bea47c08f31e59f58e83481.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
+      "title": "온천천 빛축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "movie_범죄도시5",
@@ -137,20 +137,6 @@
     {
       "id": "movie_감옥의_맛",
       "title": "감옥의 맛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_함평_겨울빛축제_전남광주통합특별시_함평군_20261218",
-      "title": "함평 겨울빛축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -170,6 +156,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f929764c7eae48da9c575167da06ba30.png"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "movie_극장판_사랑과_전쟁_그녀의_첼로마크",
@@ -255,22 +248,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_비스트헌터_배틀정글",
-      "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
+      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -301,6 +280,20 @@
       "failure": "http-403"
     },
     {
+      "id": "movie_비스트헌터_배틀정글",
+      "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_몽롱한_조명속에서_즐기는_멜팅크레파델릭_이색_클래스",
       "title": "몽롱한 조명속에서 즐기는 멜팅크레파델릭 이색 클래스",
       "source": "remote",
@@ -324,6 +317,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dfb0aeb7ff054ede81acb6e1311c673b.png"
       ],
       "failure": "http-403, http-403, http-403"
+    },
+    {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_양산_피아노_레슨_1개월",
@@ -440,13 +440,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
-      "title": "수성빛예술제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_1_1_집밥영어_영어회화_편안하게_왕초보_초보",
       "title": "1:1 집밥영어: 영어회화 편안하게(왕초보/초보)",
       "source": "remote",
@@ -464,6 +457,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/dee9a6f2875a4694bb94c939a21e25d1.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
+      "title": "수성빛예술제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_기초탄탄_첼로클래스",
@@ -567,13 +567,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
-      "title": "청계천의 빛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_애플워치_스트랩_클래스_갤럭시_워치_가능",
       "title": "애플워치 스트랩 클래스 (갤럭시 워치 가능)",
       "source": "remote",
@@ -590,6 +583,13 @@
       "failure": "http-403, http-403, http-403"
     },
     {
+      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
+      "title": "청계천의 빛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_색연필로_그려보는_고양이초상화_1개월",
       "title": "색연필로 그려보는 고양이초상화 [1개월]",
       "source": "remote",
@@ -597,13 +597,6 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/115af26112834fbbb86b80a393934f19.jpg"
       ],
       "failure": "http-403"
-    },
-    {
-      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
-      "title": "서울라이트 광화문",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
     },
     {
       "id": "class_알록달록_나만의_유리타일_코스터_만들기",
@@ -621,6 +614,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6eb8988ae18746be95775ece36083719.jpeg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
+      "title": "서울라이트 광화문",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_마이펫_모루키링_인형_만들기",
@@ -655,13 +655,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_일산_화정_소이캔들_Flower_Soy_Candle",
       "title": "일산, 화정) 소이캔들(Flower Soy Candle)",
       "source": "remote",
@@ -670,6 +663,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/fa8e248c98e2447eb3c822a2c08055bd.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_누구나_쉽게_배우는_수채화_캘리그라피_원데이_클래스_1개월",
@@ -779,13 +779,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_운정호수공원_불꽃축제_경기도_파주시_20261031",
-      "title": "운정호수공원 불꽃축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_비건이_왔어요_얼려먹는_비건맘모스쌀빵_3종_베이킹",
       "title": "비건이 왔어요 얼려먹는 비건맘모스쌀빵 3종 베이킹",
       "source": "remote",
@@ -877,20 +870,6 @@
       "failure": "http-403, http-403, http-403"
     },
     {
-      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
-      "title": "서천 마량진항 해넘이 해돋이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_간절곶_해맞이_울산광역시_울주군_20261231",
-      "title": "간절곶 해맞이",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_인센스_수제_아로마향_만들기",
       "title": "인센스(수제 아로마향 만들기)",
       "source": "remote",
@@ -900,15 +879,15 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
-      "title": "전주제야축제",
+      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
+      "title": "서천 마량진항 해넘이 해돋이 행사",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
+      "title": "전주제야축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -922,6 +901,13 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/13188c9cb4ed46249d168050de8f5e8b.jpg"
       ],
       "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
@@ -1048,13 +1034,6 @@
       "failure": "http-403"
     },
     {
-      "id": "perf_서울빛초롱축제_서울특별시_중구_20261211",
-      "title": "서울빛초롱축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_까눌레_휘낭시에_원데이_베이킹_클래스",
       "title": "까눌레+휘낭시에 원데이 베이킹 클래스",
       "source": "remote",
@@ -1062,6 +1041,39 @@
         "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/45f16c8f33104039b33fff33d88a8279.jpg"
       ],
       "failure": "http-403"
+    },
+    {
+      "id": "class_마음을_달래주는_소리_차르르_자개모빌_만들기",
+      "title": "마음을 달래주는 소리, 차르르 자개모빌 만들기",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/5ce03ea544f94776b8c9683eaad57667.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/6eb8988ae18746be95775ece36083719.jpeg"
+      ],
+      "failure": "http-403, http-403"
+    },
+    {
+      "id": "perf_양평빙송어축제_경기도_양평군_20261205",
+      "title": "양평빙송어축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_젤캔들홀더_플라워캔들",
+      "title": "젤캔들홀더 플라워캔들",
+      "source": "remote",
+      "candidates": [
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/33b50752eb4b4562be8bb45428c5e387.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/cfe49386458b4bfb92212205c3d711a7.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f5aec3b81a5b4bd4935c49d689b34c8d.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f50fe757afc1468f834271363cc5c95f.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/db8a655729a04282ac1d26b0c07f8c72.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/f43a97e468b74d18b769bd40daf818af.jpeg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/e0da8c539d1d4204b8390b30fd48e3bf.jpg",
+        "https://s3.ap-northeast-2.amazonaws.com/umclassuploadboardimg/a3700437e0784f42a8cdd49e38e84f91.jpeg"
+      ],
+      "failure": "http-403, http-403, http-403"
     }
   ],
   "pendingSamples": []

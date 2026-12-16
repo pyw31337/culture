@@ -1,29 +1,5 @@
 [
   {
-    "id": "klook_deal_10389976",
-    "title": "[핫딜] 연말감사제 아쿠아플라넷 여수 '테마PKG'",
-    "venue": "레저 및 체험 전용관",
-    "venueKey": "레저 및 체험 전용관",
-    "address": "SEOUL 관광 명소",
-    "lat": 37.5665,
-    "lng": 126.978,
-    "region": "seoul",
-    "date": "2026.01.01 ~ 2026.12.31",
-    "image": "/images/posters/hotdeals/klook_deal_10389976.webp",
-    "poster": "/images/posters/hotdeals/klook_deal_10389976.webp",
-    "backupPoster": "/images/posters/hotdeals/klook_deal_10389976.webp",
-    "link": "https://leisure-web.yanolja.com/leisure/10389976",
-    "genre": "tourism",
-    "category": "여행",
-    "price": "29,500원~",
-    "priceDetail": "29,500원~ (29% 할인 핫딜)",
-    "contact": "1544-6663",
-    "website": "https://www.dailyhotel.com/",
-    "source": "klook-deal",
-    "description": "연말감사제 아쿠아플라넷 여수 '테마PKG' - 스페셜 할인 핫딜 상품! 할인율: 29%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.843Z"
-  },
-  {
     "id": "klook_deal_10390562",
     "title": "[핫딜] 이월드 연간회원권 12월",
     "venue": "이월드",
@@ -45,7 +21,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "이월드 연간회원권 12월 - 스페셜 할인 핫딜 상품! 할인율: 12%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.843Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.116Z"
   },
   {
     "id": "klook_deal_10389752",
@@ -69,7 +45,31 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "[26년 12월] 키자니아 부산점 예매권 - 스페셜 할인 핫딜 상품! 할인율: 25%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.843Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.117Z"
+  },
+  {
+    "id": "klook_deal_10389804",
+    "title": "[핫딜] [26년 12월] 키자니아 서울점 예매권",
+    "venue": "레저 및 체험 전용관",
+    "venueKey": "레저 및 체험 전용관",
+    "address": "SEOUL 관광 명소",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "region": "seoul",
+    "date": "2026.01.01 ~ 2026.12.31",
+    "image": "/images/posters/hotdeals/klook_deal_10389804.webp",
+    "poster": "/images/posters/hotdeals/klook_deal_10389804.webp",
+    "backupPoster": "/images/posters/hotdeals/klook_deal_10389804.webp",
+    "link": "https://leisure-web.yanolja.com/leisure/10389804",
+    "genre": "tourism",
+    "category": "여행",
+    "price": "12,750원~",
+    "priceDetail": "12,750원~ (25% 할인 핫딜)",
+    "contact": "1544-6663",
+    "website": "https://www.dailyhotel.com/",
+    "source": "klook-deal",
+    "description": "[26년 12월] 키자니아 서울점 예매권 - 스페셜 할인 핫딜 상품! 할인율: 25%.",
+    "dataCollectedAt": "2026-12-16T13:38:37.271Z"
   },
   {
     "id": "klook_deal_10298420",
@@ -93,31 +93,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "롯데월드 아이스링크 - 스페셜 할인 핫딜 상품! 할인율: 9%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.843Z"
-  },
-  {
-    "id": "klook_deal_10085134",
-    "title": "[핫딜] 서울랜드 AFTER4 파크이용권",
-    "venue": "서울랜드",
-    "venueKey": "서울랜드",
-    "address": "경기 과천시 광명로 181",
-    "lat": 37.4363,
-    "lng": 127.021,
-    "region": "gyeonggi",
-    "date": "2026.01.01 ~ 2026.12.31",
-    "image": "/images/posters/hotdeals/klook_deal_10085134.webp",
-    "poster": "/images/posters/hotdeals/klook_deal_10085134.webp",
-    "backupPoster": "/images/posters/hotdeals/klook_deal_10085134.webp",
-    "link": "https://leisure-web.yanolja.com/leisure/10085134",
-    "genre": "tourism",
-    "category": "여행",
-    "price": "26,900원~",
-    "priceDetail": "26,900원~ (40% 할인 핫딜)",
-    "contact": "1544-6663",
-    "website": "https://www.dailyhotel.com/",
-    "source": "klook-deal",
-    "description": "서울랜드 AFTER4 파크이용권 - 스페셜 할인 핫딜 상품! 할인율: 40%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.843Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.272Z"
   },
   {
     "id": "klook_deal_10198660",
@@ -141,7 +117,55 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "서울랜드 종일 파크이용권 - 스페셜 할인 핫딜 상품! 할인율: 36%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.844Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.272Z"
+  },
+  {
+    "id": "klook_deal_10085134",
+    "title": "[핫딜] 서울랜드 AFTER4 파크이용권",
+    "venue": "서울랜드",
+    "venueKey": "서울랜드",
+    "address": "경기 과천시 광명로 181",
+    "lat": 37.4363,
+    "lng": 127.021,
+    "region": "gyeonggi",
+    "date": "2026.01.01 ~ 2026.12.31",
+    "image": "/images/posters/hotdeals/klook_deal_10085134.webp",
+    "poster": "/images/posters/hotdeals/klook_deal_10085134.webp",
+    "backupPoster": "/images/posters/hotdeals/klook_deal_10085134.webp",
+    "link": "https://leisure-web.yanolja.com/leisure/10085134",
+    "genre": "tourism",
+    "category": "여행",
+    "price": "26,900원~",
+    "priceDetail": "26,900원~ (40% 할인 핫딜)",
+    "contact": "1544-6663",
+    "website": "https://www.dailyhotel.com/",
+    "source": "klook-deal",
+    "description": "서울랜드 AFTER4 파크이용권 - 스페셜 할인 핫딜 상품! 할인율: 40%.",
+    "dataCollectedAt": "2026-12-16T13:38:37.272Z"
+  },
+  {
+    "id": "klook_deal_10069817",
+    "title": "[핫딜] 서울랜드 어린이 종일 파크이용권",
+    "venue": "서울랜드",
+    "venueKey": "서울랜드",
+    "address": "경기 과천시 광명로 181",
+    "lat": 37.4363,
+    "lng": 127.021,
+    "region": "gyeonggi",
+    "date": "2026.01.01 ~ 2026.12.31",
+    "image": "/images/posters/hotdeals/klook_deal_10069817.webp",
+    "poster": "/images/posters/hotdeals/klook_deal_10069817.webp",
+    "backupPoster": "/images/posters/hotdeals/klook_deal_10069817.webp",
+    "link": "https://leisure-web.yanolja.com/leisure/10069817",
+    "genre": "tourism",
+    "category": "여행",
+    "price": "26,900원~",
+    "priceDetail": "26,900원~ (37% 할인 핫딜)",
+    "contact": "1544-6663",
+    "website": "https://www.dailyhotel.com/",
+    "source": "klook-deal",
+    "description": "서울랜드 어린이 종일 파크이용권 - 스페셜 할인 핫딜 상품! 할인율: 37%.",
+    "dataCollectedAt": "2026-12-16T13:38:37.317Z"
   },
   {
     "id": "klook_deal_10332119",
@@ -165,31 +189,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "서울대공원 동물원 입장권 (당일사용불가) - 스페셜 할인 핫딜 상품! 할인율: 20%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.844Z"
-  },
-  {
-    "id": "klook_deal_10309766",
-    "title": "[핫딜] 서울랜드 AFTER6 파크이용권",
-    "venue": "서울랜드",
-    "venueKey": "서울랜드",
-    "address": "경기 과천시 광명로 181",
-    "lat": 37.4363,
-    "lng": 127.021,
-    "region": "gyeonggi",
-    "date": "2026.01.01 ~ 2026.12.31",
-    "image": "/images/posters/hotdeals/klook_deal_10309766.webp",
-    "poster": "/images/posters/hotdeals/klook_deal_10309766.webp",
-    "backupPoster": "/images/posters/hotdeals/klook_deal_10309766.webp",
-    "link": "https://leisure-web.yanolja.com/leisure/10309766",
-    "genre": "tourism",
-    "category": "여행",
-    "price": "14,900원~",
-    "priceDetail": "14,900원~ (66% 할인 핫딜)",
-    "contact": "1544-6663",
-    "website": "https://www.dailyhotel.com/",
-    "source": "klook-deal",
-    "description": "서울랜드 AFTER6 파크이용권 - 스페셜 할인 핫딜 상품! 할인율: 66%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.844Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.317Z"
   },
   {
     "id": "klook_deal_10385949",
@@ -213,7 +213,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "[NOL 단독] 26/27 X6+시즌패스 3차 - 스페셜 할인 핫딜 상품! 할인율: 87%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.317Z"
   },
   {
     "id": "klook_deal_10385687",
@@ -237,35 +237,11 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "26/27 비발디파크 스키 시즌패스 - 스페셜 할인 핫딜 상품! 할인율: 특가.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.317Z"
   },
   {
-    "id": "klook_deal_10394678",
-    "title": "[핫딜] [NOL라이브] 롯데월드 어드벤처",
-    "venue": "롯데월드",
-    "venueKey": "롯데월드",
-    "address": "서울 송파구 올림픽로 240",
-    "lat": 37.5111,
-    "lng": 127.0982,
-    "region": "seoul",
-    "date": "2026.01.01 ~ 2026.12.31",
-    "image": "/images/posters/hotdeals/klook_deal_10394678.webp",
-    "poster": "/images/posters/hotdeals/klook_deal_10394678.webp",
-    "backupPoster": "/images/posters/hotdeals/klook_deal_10394678.webp",
-    "link": "https://leisure-web.yanolja.com/leisure/10394678",
-    "genre": "tourism",
-    "category": "여행",
-    "price": "40,000원~",
-    "priceDetail": "40,000원~ (40% 할인 핫딜)",
-    "contact": "1544-6663",
-    "website": "https://www.dailyhotel.com/",
-    "source": "klook-deal",
-    "description": "[NOL라이브] 롯데월드 어드벤처 - 스페셜 할인 핫딜 상품! 할인율: 40%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
-  },
-  {
-    "id": "klook_deal_10388821",
-    "title": "[핫딜] 레저 핫딜 상품",
+    "id": "klook_deal_10394086",
+    "title": "[핫딜] [NOL라이브] 26/27 웰리힐리파크",
     "venue": "레저 및 체험 전용관",
     "venueKey": "레저 및 체험 전용관",
     "address": "SEOUL 관광 명소",
@@ -273,19 +249,43 @@
     "lng": 126.978,
     "region": "seoul",
     "date": "2026.01.01 ~ 2026.12.31",
-    "image": "/images/posters/hotdeals/klook_deal_10388821.webp",
-    "poster": "/images/posters/hotdeals/klook_deal_10388821.webp",
-    "backupPoster": "/images/posters/hotdeals/klook_deal_10388821.webp",
-    "link": "https://leisure-web.yanolja.com/leisure/10388821",
+    "image": "/images/posters/hotdeals/klook_deal_10394086.webp",
+    "poster": "/images/posters/hotdeals/klook_deal_10394086.webp",
+    "backupPoster": "/images/posters/hotdeals/klook_deal_10394086.webp",
+    "link": "https://leisure-web.yanolja.com/leisure/10394086",
     "genre": "tourism",
     "category": "여행",
     "price": "17,000원~",
-    "priceDetail": "17,000원~ (19% 할인 핫딜)",
+    "priceDetail": "17,000원~ (51% 할인 핫딜)",
     "contact": "1544-6663",
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
-    "description": "레저 핫딜 상품 - 스페셜 할인 핫딜 상품! 할인율: 19%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "description": "[NOL라이브] 26/27 웰리힐리파크 - 스페셜 할인 핫딜 상품! 할인율: 51%.",
+    "dataCollectedAt": "2026-12-16T13:38:37.418Z"
+  },
+  {
+    "id": "klook_deal_10394794",
+    "title": "[핫딜] [NOL라이브] 26/27 엘리시안 강촌 리프트권/렌탈PKG/눈썰매",
+    "venue": "레저 및 체험 전용관",
+    "venueKey": "레저 및 체험 전용관",
+    "address": "SEOUL 관광 명소",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "region": "seoul",
+    "date": "2026.01.01 ~ 2026.12.31",
+    "image": "/images/posters/hotdeals/klook_deal_10394794.webp",
+    "poster": "/images/posters/hotdeals/klook_deal_10394794.webp",
+    "backupPoster": "/images/posters/hotdeals/klook_deal_10394794.webp",
+    "link": "https://leisure-web.yanolja.com/leisure/10394794",
+    "genre": "tourism",
+    "category": "여행",
+    "price": "18,600원~",
+    "priceDetail": "18,600원~ (38% 할인 핫딜)",
+    "contact": "1544-6663",
+    "website": "https://www.dailyhotel.com/",
+    "source": "klook-deal",
+    "description": "[NOL라이브] 26/27 엘리시안 강촌 리프트권/렌탈PKG/눈썰매 - 스페셜 할인 핫딜 상품! 할인율: 38%.",
+    "dataCollectedAt": "2026-12-16T13:38:37.505Z"
   },
   {
     "id": "klook_deal_10348487",
@@ -309,7 +309,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "[제주] 오레브 핫 스프링&스파 - 스페셜 할인 핫딜 상품! 할인율: 77%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.505Z"
   },
   {
     "id": "klook_deal_10177758",
@@ -333,7 +333,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "스누피가든, 자연속에서 즐기는 스누피와의 힐링타임 - 스페셜 할인 핫딜 상품! 할인율: 10%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.506Z"
   },
   {
     "id": "klook_deal_10319970",
@@ -357,7 +357,7 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "에코랜드 테마파크 - 스페셜 할인 핫딜 상품! 할인율: 22%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.506Z"
   },
   {
     "id": "klook_deal_10296537",
@@ -381,6 +381,6 @@
     "website": "https://www.dailyhotel.com/",
     "source": "klook-deal",
     "description": "하리보 해피월드 인 제주 (26.01.01~26.12.31) - 스페셜 할인 핫딜 상품! 할인율: 19%.",
-    "dataCollectedAt": "2026-12-15T13:40:07.845Z"
+    "dataCollectedAt": "2026-12-16T13:38:37.506Z"
   }
 ]

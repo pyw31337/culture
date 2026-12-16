@@ -11878,7 +11878,19 @@
     "district": "",
     "lat": 36.5682613,
     "lng": 128.7285323,
-    "mapped_region_id": "gyeongbuk"
+    "mapped_region_id": "gyeongbuk",
+    "phone": "054-840-3651",
+    "facilityType": "공공(기타)",
+    "seatScale": "1298",
+    "theaterCount": "2",
+    "openedAt": "1993",
+    "amenities": [
+      "장애인 주차",
+      "장애인 화장실"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(기타)"
   },
   "계명아트센터": {
     "name": "계명아트센터",
@@ -126430,5 +126442,80 @@
     "name": "상상체험 키즈월드",
     "address": "정보 없음",
     "district": ""
+  },
+  "안동시민회관": {
+    "name": "안동시민회관",
+    "address": "경상북도 안동시 퇴계로 115 (명륜동)",
+    "lat": 36.5682946,
+    "lng": 128.72791099999995,
+    "district": "",
+    "phone": "054-840-3651",
+    "facilityType": "공공(기타)",
+    "seatScale": "1298",
+    "theaterCount": "2",
+    "openedAt": "1993",
+    "amenities": [
+      "장애인 주차",
+      "장애인 화장실"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비",
+    "facilities": "시설 특성: 공공(기타)"
+  },
+  "두잇아카펠라 Abar": {
+    "name": "두잇아카펠라 Abar",
+    "address": "서울특별시 종로구 성균관로 18 (명륜2가)",
+    "lat": 37.5843973,
+    "lng": 126.9976541,
+    "district": "종로구",
+    "phone": "010-7367-7788",
+    "homepage": "http://abar.modoo.at/",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "70",
+    "theaterCount": "1",
+    "openedAt": "2002",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장) · 편의시설: 카페"
+  },
+  "마마랜드": {
+    "name": "마마랜드",
+    "address": "경기도 안양시 동안구 갈산로 64 (호계동)",
+    "lat": 37.377703,
+    "lng": 126.960471,
+    "district": "안양시",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "20",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "보스턴체임버": {
+    "name": "보스턴체임버",
+    "address": "서울특별시 강남구 가로수길 65 (신사동)",
+    "lat": 37.522341,
+    "lng": 127.022477,
+    "district": "강남구",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "용산 전쟁기념관(서울 용산구 이태원로 29) \n1층 안내데스크 앞에서 만나요!": {
+    "name": "용산 전쟁기념관(서울 용산구 이태원로 29) \n1층 안내데스크 앞에서 만나요!",
+    "address": "정보 없음",
+    "district": "용산구",
+    "lat": 37.5323,
+    "lng": 126.9906
   }
 }
