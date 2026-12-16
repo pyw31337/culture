@@ -26,6 +26,7 @@
     "scrape:sssd": "npx tsx scripts/scrape-sssd.ts",
     "validate:images": "npx tsx scripts/validate-images.ts",
     "validate:posters": "npx tsx scripts/validate-poster-integrity.ts",
+    "test": "node --import tsx --test tests/*.test.ts tests/*.test.mjs",
     "validate:content": "npx tsx scripts/validate-content-quality.ts",
     "validate:collection": "node scripts/validate-collection-contract.mjs",
     "validate:details": "npx tsx scripts/validate-detail-completeness.ts",
