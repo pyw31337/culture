@@ -3,12 +3,12 @@ import fs from 'fs';
 import path from 'path';
 
 // Targets that MUST have data
+// (umclass는 2026-07-01 서비스 종료로 빠짐: 빈 파일이 배포를 막지 않도록)
 const CRITICAL_TARGETS = [
     { file: 'movies.json', name: '영화' },
     { file: 'museum.json', name: '미술관/박물관' },
     { file: 'interpark.json', name: '인터파크 공연' },
     { file: 'mochaclass.json', name: '모카클래스' },
-    { file: 'umclass.json', name: '솜씨당/음클래스' },
     { file: 'kbo.json', name: '프로야구' },
     { file: '../lib/performance-filter.ts', name: '필터링 로직', type: 'code' }
 ];
