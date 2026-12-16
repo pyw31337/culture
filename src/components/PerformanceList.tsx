@@ -198,10 +198,16 @@ export default function PerformanceList({
             return initialGenreCounts;
         }
 
-        if (isDataFullyLoaded) return buildGenreCounts(allPerformances);
-        if (initialGenreCounts && Object.keys(initialGenreCounts).length > 0) return initialGenreCounts;
-        return buildGenreCounts(allPerformances);
-    }, [allPerformances, initialGenreCounts, isCategoryPage, isDataFullyLoaded]);
+        // 홈은 처음에 일부(홈 피드)만 받아오므로, 받아온 목록만 세면 영화·클래스처럼
+        // 피드에 없는 카테고리가 '0건'으로 보인다. 빌드 시점 전체 집계와 비교해 큰 값을 쓴다.
+        const loadedCounts = buildGenreCounts(allPerformances);
+        if (!initialGenreCounts || Object.keys(initialGenreCounts).length === 0) return loadedCounts;
+        const merged: GenreCounts = { ...initialGenreCounts };
+        for (const [genre, count] of Object.entries(loadedCounts)) {
+            merged[genre] = Math.max(merged[genre] ?? 0, count);
+        }
+        return merged;
+    }, [allPerformances, initialGenreCounts, isCategoryPage]);
     const availableGenres = useMemo(() => getAvailableGenres(genreCounts), [genreCounts]);
     const genreNavigationItems = useMemo(() => getGenreNavigationItems(genreCounts), [genreCounts]);
     const totalItemCount = useMemo(() => {

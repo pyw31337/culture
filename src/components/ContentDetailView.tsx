@@ -2,13 +2,14 @@
 
 import { Performance } from '@/types';
 import { GENRES, GENRE_STYLES } from '@/lib/constants';
-import { ExternalLink, MapPin, Calendar, Clock, Users, Star, Tag, Ticket, Share2, Check, Sparkles, Film, X, Play, BarChart3, Presentation, Phone, AlertCircle, Info, Coins, Globe, ParkingCircle, Wallet, Layers, Bath, Building2, AtSign, type LucideIcon } from 'lucide-react';
+import { ExternalLink, MapPin, Calendar, Clock, Users, Star, Tag, Ticket, Share2, Check, Sparkles, Film, X, Play, BarChart3, Presentation, Phone, AlertCircle, Info, Coins, Globe, ParkingCircle, Wallet, Layers, Bath, Building2, AtSign, Search, type LucideIcon } from 'lucide-react';
 import { Fragment, useState, useEffect, useMemo, useRef } from 'react';
 import Portal from './ui/Portal';
 import { getOptimizedUrl, formatUnifiedDate, toMobileUrl, decodePunycodeUrl } from '@/lib/utils';
+import { getBookingAction, getOfficialBookingLinks } from '@/lib/booking-action';
 import { useRouter } from 'next/navigation';
-import { getExternalContentLink } from '@/lib/performance-links';
 import { useDdayLabel } from '@/lib/use-dday';
+import { usePosterParallax } from '@/lib/use-poster-parallax';
 import { formatCompactKoreanDateTime } from '@/lib/build-info';
 import { getSourceLabel, getSourceOfficialUrl } from '@/lib/source-registry';
 import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-context';
@@ -290,24 +291,23 @@ export default function ContentDetailView({ performance: p, allPerformances = []
     );
     const sportsTicketingInfo = useMemo(() => getSportsTicketingInfo(p), [p]);
     
-    // Unified Booking Link Logic with Fallback for Missing Data
-    const officialBookingLinks = useMemo(
-        () => (Array.isArray(p.bookingLinks) ? p.bookingLinks.filter((link) => link?.url && link?.name) : []),
-        [p.bookingLinks],
-    );
+    // 예매 버튼의 목적지·문구는 src/lib/booking-action.ts 한 곳에서 정한다(점검 스크립트와 동일 로직).
+    const officialBookingLinks = useMemo(() => getOfficialBookingLinks(p), [p]);
+    const bookingAction = useMemo(() => getBookingAction(p, { mobile: isMobile }), [p, isMobile]);
+    const bookingUrl = bookingAction?.url || '';
 
-    const bookingUrl = useMemo(() => {
-        if (sportsTicketingInfo?.bookingUrl) {
-            return isMobile ? toMobileUrl(sportsTicketingInfo.bookingUrl) : sportsTicketingInfo.bookingUrl;
-        }
-        const external = getExternalContentLink(p, { mobile: isMobile });
-        // KOPIS rows link to the KOPIS database page; prefer the first official booking site.
-        if (officialBookingLinks.length > 0 && (!external || /kopis\.or\.kr/i.test(external))) {
-            const first = officialBookingLinks[0].url;
-            return isMobile ? toMobileUrl(first) : first;
-        }
-        return external;
-    }, [p, isMobile, sportsTicketingInfo, officialBookingLinks]);
+    // 포스터 패럴랙스: 처음엔 포스터 위쪽, 스크롤할수록 아래쪽을 보여준다.
+    const posterFrameRef = useRef<HTMLDivElement | null>(null);
+    const posterImageRef = useRef<HTMLImageElement | null>(null);
+    const outerScrollRef = useRef<HTMLDivElement | null>(null);
+    const contentScrollRef = useRef<HTMLDivElement | null>(null);
+    usePosterParallax({
+        frameRef: posterFrameRef,
+        imageRef: posterImageRef,
+        outerScrollRef,
+        contentScrollRef,
+        deps: [imgSrc, p.id, mode],
+    });
 
     const [shareStatus, setShareStatus] = useState<'idle' | 'copied' | 'shared' | 'error'>('idle');
     const shareTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -410,17 +410,19 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                     <X className="w-6 h-6" />
                 </button>
 
-                <div className={`overflow-y-auto md:overflow-hidden overflow-x-hidden ${mode === 'standalone' ? 'max-h-none' : 'max-h-[85vh] lg:max-h-none md:max-h-none'} scrollbar-hide`}>
+                <div ref={outerScrollRef} className={`overflow-y-auto md:overflow-hidden overflow-x-hidden ${mode === 'standalone' ? 'max-h-none' : 'max-h-[85vh] lg:max-h-none md:max-h-none'} scrollbar-hide`}>
                     <div className="flex flex-col md:flex-row md:min-h-[600px] lg:h-[85vh]">
                     {/* Hero / Poster Section */}
                     {imgSrc && (
-                        <div className={mode === 'standalone' 
+                        <div ref={posterFrameRef} className={mode === 'standalone' 
                             ? "relative w-full md:w-[42%] aspect-[3/4] md:aspect-auto shrink-0 group cursor-default overflow-hidden" 
                             : "relative h-60 sm:h-[450px] lg:h-full lg:w-[42%] w-full group cursor-default overflow-hidden shrink-0"}>
                             <img
+                                ref={posterImageRef}
                                 src={imgSrc}
                                 alt={p.title}
-                                className="w-full h-full object-cover transition-transform duration-700"
+                                className="w-full h-full object-cover object-top transition-transform duration-700"
+                                data-cf-poster-parallax=""
                                 referrerPolicy="no-referrer"
                                 onError={() => {
                                     if (fallbackImgSrc && imgSrc !== fallbackImgSrc) {
@@ -457,7 +459,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                     )}
 
                     {/* Main Content Area */}
-                    <div className={mode === 'standalone' 
+                    <div ref={contentScrollRef} className={mode === 'standalone' 
                         ? "p-6 md:p-8 lg:p-12 space-y-5 flex-1 md:overflow-y-auto md:h-full bg-white dark:bg-gray-900 text-gray-900 dark:text-white" 
                         : "p-6 sm:p-8 lg:p-12 space-y-4 sm:space-y-8 lg:space-y-10 flex-1 lg:overflow-y-auto lg:h-full bg-white text-gray-900 dark:bg-[#070b14] dark:text-white scrollbar-hide"}>
                         
@@ -1228,16 +1230,20 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     </a>
                                 )}
                                 
+                                {bookingAction && (
                                  <a
-                                    href={bookingUrl}
+                                    href={bookingAction.url}
                                     target="_blank"
                                      rel="noopener noreferrer"
                                     className={`flex-1 flex items-center justify-center gap-3 py-4 rounded-2xl text-white font-extrabold text-base ${genreStyle.twBg} shadow-lg relative overflow-hidden group`}
                                     onClick={(e) => e.stopPropagation()}
+                                    title={`${bookingAction.label} 새창열기`}
+                                    data-booking-kind={bookingAction.kind}
                                 >
-                                    <ExternalLink className="w-5 h-5" />
-                                    <span>예매하러 가기</span>
+                                    {bookingAction.kind === 'search' ? <Search className="w-5 h-5" /> : bookingAction.kind === 'official' ? <Globe className="w-5 h-5" /> : <ExternalLink className="w-5 h-5" />}
+                                    <span>{bookingAction.label}</span>
                                 </a>
+                                )}
                             </div>
 
                             {sportsTicketingInfo?.ticketBay && (
