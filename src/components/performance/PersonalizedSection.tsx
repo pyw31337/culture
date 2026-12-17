@@ -5,6 +5,7 @@ import type { Performance } from '@/types';
 import { GENRES } from '@/lib/constants';
 import { cleanTitle } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
+import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
 import { useHorizontalDragScroll } from '@/hooks/useHorizontalDragScroll';
 
 
@@ -171,6 +172,14 @@ export default function PersonalizedSection({
                                     loading="lazy"
                                     fastDisplay
                                     draggable={false}
+                                />
+
+                                {/* Sports cards show both team logos in the space between the genre chip and the text block. */}
+                                <SportsTeamLogoOverlay
+                                    performance={performance}
+                                    className="pointer-events-none absolute inset-x-0 bottom-24 top-11 z-[15] flex items-center justify-between px-3"
+                                    logoClassName="h-full max-h-[104px] w-auto max-w-[42%] aspect-square object-contain drop-shadow-lg"
+                                    vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 
                                 <div className="absolute top-3 left-3 right-3 z-20 flex items-center gap-2 overflow-hidden whitespace-nowrap">

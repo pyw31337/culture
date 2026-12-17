@@ -140,7 +140,19 @@ body {
   font-family: var(--font-noto-sans-kr), var(--font-geist-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
   word-break: keep-all;
+  /* keep-all never breaks inside a Latin token, so long URLs/codes must be allowed to wrap
+     (rule: text may never leave its box). */
+  overflow-wrap: break-word;
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Free-form text from data sources (notices, descriptions, schedules) can contain unbroken
+   URLs; `anywhere` also lets flex/grid items shrink instead of widening their box. */
+.whitespace-pre-line,
+.whitespace-pre-wrap,
+.text-safe-wrap {
+  overflow-wrap: anywhere;
+  min-width: 0;
 }
 
 .scrollbar-hide::-webkit-scrollbar {
