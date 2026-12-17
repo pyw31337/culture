@@ -285,13 +285,6 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent z-[1]" />
 
-                            <SportsTeamLogoOverlay
-                                performance={perf}
-                                className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
-                                logoClassName="w-[42%] max-w-[128px] aspect-square object-contain drop-shadow-lg"
-                                vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
-                            />
-
                             {distLabel && (
                                 <div className="absolute top-2 left-2 z-40 flex min-h-[22px] items-center justify-center gap-1 rounded-full border border-emerald-400/30 bg-emerald-600 px-2 py-1 text-xs font-extrabold leading-none text-white">
                                     <MapPin className="w-3 h-3" />
@@ -299,7 +292,15 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 </div>
                             )}
 
-                            <div className="absolute inset-x-0 bottom-0 z-30 flex flex-col justify-end">
+                            {/* Logos live in the space above the text block (never behind the badges/title), whatever the text height. */}
+                            <div className="pointer-events-none absolute inset-0 z-30 flex flex-col">
+                                <SportsTeamLogoOverlay
+                                    performance={perf}
+                                    className="relative z-10 flex min-h-0 flex-1 items-center justify-between px-3 pb-2 pt-9 pointer-events-none"
+                                    logoClassName="h-full max-h-[128px] w-auto max-w-[42%] aspect-square object-contain drop-shadow-lg"
+                                    vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
+                                />
+                                <div className="pointer-events-auto relative z-30 flex shrink-0 flex-col justify-end">
                                 <div className="relative z-30 w-full p-4 pb-4">
                                     <div className="flex flex-wrap gap-2 mb-2 items-center">
                                         <span className={clsx(
@@ -373,8 +374,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                         </div>
                                     )}
                                 </div>
-
-
+                                </div>
                             </div>
                         </div>
                     )}
