@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:12:37.948Z",
+  "generatedAt": "2026-12-17T00:06:26.016Z",
   "generator": "scripts/report-source-freshness.mjs",
   "logFile": null,
   "totals": {
@@ -22,7 +22,7 @@
       "countDelta": 359,
       "hash": "9fbe0768aa20",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": null,
@@ -44,7 +44,7 @@
       "countDelta": 0,
       "hash": "801a232ebc67",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": null,
@@ -66,7 +66,7 @@
       "countDelta": 42,
       "hash": "f35386ca9ff6",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": null,
@@ -154,7 +154,7 @@
       "countDelta": null,
       "hash": "4d3b2ee91d0d",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 13.7,
+      "ageDays": 13.8,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": null,
@@ -165,7 +165,7 @@
       "flags": [
         {
           "code": "stale",
-          "message": "13.7일째 새 데이터 없음 (기대 주기 7일)"
+          "message": "13.8일째 새 데이터 없음 (기대 주기 7일)"
         }
       ],
       "freshness": "aging"
@@ -181,7 +181,7 @@
       "countDelta": null,
       "hash": "d04c780890cf",
       "lastSuccessAt": "2026-12-16T21:04:38.000Z",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": null,
@@ -268,7 +268,7 @@
       "countDelta": null,
       "hash": "cd0d4cc32346",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 13.7,
+      "ageDays": 13.8,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": null,
@@ -279,7 +279,7 @@
       "flags": [
         {
           "code": "stale",
-          "message": "13.7일째 새 데이터 없음 (기대 주기 7일)"
+          "message": "13.8일째 새 데이터 없음 (기대 주기 7일)"
         }
       ],
       "freshness": "aging"
@@ -295,7 +295,7 @@
       "countDelta": null,
       "hash": "245cf7036cf9",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 13.7,
+      "ageDays": 13.8,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": null,
@@ -306,7 +306,7 @@
       "flags": [
         {
           "code": "stale",
-          "message": "13.7일째 새 데이터 없음 (기대 주기 7일)"
+          "message": "13.8일째 새 데이터 없음 (기대 주기 7일)"
         }
       ],
       "freshness": "aging"
@@ -454,7 +454,7 @@
       "countDelta": null,
       "hash": "fb5461d71c29",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 13.7,
+      "ageDays": 13.8,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": null,
@@ -476,7 +476,7 @@
       "countDelta": null,
       "hash": "9d2c30336b9b",
       "lastSuccessAt": "2026-12-16T16:29:59.000Z",
-      "ageDays": 0.2,
+      "ageDays": 0.3,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": null,
@@ -498,7 +498,7 @@
       "countDelta": 0,
       "hash": "8381c5a9ea1e",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": null,
