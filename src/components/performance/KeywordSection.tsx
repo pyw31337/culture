@@ -25,7 +25,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
     const [showLeftArrow, setShowLeftArrow] = useState(false);
     const [showRightArrow, setShowRightArrow] = useState(true);
 
-    // Native horizontal scroll is significantly cheaper than drag spring animations.
+    // Carousel: no native horizontal scroll; mouse/touch drag (pointer events) moves it.
     const updateArrowState = useCallback(() => {
         const container = containerRef.current;
         if (!container) return;
@@ -121,10 +121,10 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                     ref={containerRef}
                     {...dragHandlers}
                     className={clsx(
-                        "overflow-x-auto overflow-y-visible overscroll-x-contain scrollbar-hide pt-8 -mt-8 pb-12 transition-colors select-none cursor-grab active:cursor-grabbing",
+                        "overflow-x-hidden overflow-y-hidden overscroll-x-none pt-8 -mt-8 pb-12 transition-colors select-none cursor-grab active:cursor-grabbing",
                         isDragging && "cursor-grabbing"
                     )}
-                    style={{ touchAction: 'pan-x pan-y' }}
+                    style={{ touchAction: 'pan-y' }}
                 >
                     <div
                         ref={contentRef}
@@ -152,7 +152,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                             {GENRES.find(g => g.id === perf.genre)?.label || perf.genre}
                                         </div>
                                         {perf.matchedKeyword && (
-                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/20 bg-white/15 px-2 py-0.5 text-xs font-bold leading-none text-white">
+                                            <div className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-yellow-200/80 bg-yellow-300 px-2 py-0.5 text-xs font-extrabold leading-none text-black shadow-sm">
                                                 #{perf.matchedKeyword.replace(/^#/, '')}
                                             </div>
                                         )}
@@ -188,8 +188,8 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                     {/* VS Badge for Sports */}
                                     <SportsTeamLogoOverlay
                                         performance={perf}
-                                        className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
-                                        logoClassName="w-12 h-12 object-contain"
+                                        className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
+                                        logoClassName="h-20 w-20 object-contain drop-shadow-lg sm:h-24 sm:w-24"
                                         vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}
@@ -213,10 +213,10 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
 
                                         <div className="relative z-10 flex flex-col justify-center min-w-0 h-10 overflow-hidden">
                                             <span className="text-white font-extrabold text-sm sm:text-base leading-tight truncate">
-                                                {cleanTitle(perf.title)}
+                                                <HighlightKeyword text={cleanTitle(perf.title)} keyword={perf.matchedKeyword} />
                                             </span>
                                             <span className="text-white/60 font-bold text-xs sm:text-xs leading-tight truncate uppercase tracking-tight">
-                                                {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
+                                                <HighlightKeyword text={getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue || ''} keyword={perf.matchedKeyword} />
                                             </span>
                                         </div>
                                     </div>
@@ -231,3 +231,21 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
 }
 
 export default React.memo(KeywordSection);
+function HighlightKeyword({ text, keyword }: { text: string; keyword?: string }) {
+    const term = keyword?.replace(/^#/, '').trim();
+    if (!term) return <>{text}</>;
+    const lower = text.toLowerCase();
+    const needle = term.toLowerCase();
+    if (!lower.includes(needle)) return <>{text}</>;
+    const parts: React.ReactNode[] = [];
+    let start = 0;
+    let index = lower.indexOf(needle, start);
+    while (index !== -1) {
+        if (index > start) parts.push(text.slice(start, index));
+        parts.push(<mark key={index} className="rounded-sm bg-yellow-300 px-0.5 text-black">{text.slice(index, index + term.length)}</mark>);
+        start = index + term.length;
+        index = lower.indexOf(needle, start);
+    }
+    if (start < text.length) parts.push(text.slice(start));
+    return <>{parts}</>;
+}

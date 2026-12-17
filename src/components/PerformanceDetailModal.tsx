@@ -119,8 +119,8 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         {/* Sports Team Logos Overlay */}
                                         <SportsTeamLogoOverlay
                                             performance={performance}
-                                            className="absolute inset-x-0 top-0 pt-6 px-4 flex justify-between items-start z-20"
-                                            logoFrameClassName="w-24 h-24 bg-white/90 rounded-full p-2 shadow-lg backdrop-blur-sm"
+                                            className="absolute inset-x-0 top-0 z-20 flex items-start justify-between px-3 pt-4"
+                                            logoFrameClassName="h-32 w-32 rounded-full bg-white/90 p-2 shadow-lg backdrop-blur-sm sm:h-36 sm:w-36"
                                             vsClassName="mt-8 text-white/90 font-extrabold text-2xl italic bg-black/30 px-4 py-1 rounded-full backdrop-blur-[1px]"
                                             showTeamNames
                                             teamNameClassName="text-white font-extrabold drop-shadow-md bg-black/50 px-2 rounded-full text-sm"
@@ -157,7 +157,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         <Calendar className="w-5 h-5 text-indigo-400 mt-0.5 shrink-0" />
                                         <div>
                                             <p className="text-xs text-gray-400 mb-0.5">일정</p>
-                                            <p className="text-sm text-gray-200 font-bold">{performance.date}</p>
+                                            <p className="max-w-full break-words text-sm font-bold text-gray-200 [overflow-wrap:anywhere]">{performance.date}</p>
                                         </div>
                                     </div>
 
@@ -178,7 +178,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         <Ticket className="w-5 h-5 text-amber-400 mt-0.5 shrink-0" />
                                         <div className="flex-1">
                                             <p className="text-xs text-gray-400 mb-0.5">가격</p>
-                                            <p className="text-sm text-gray-200 font-bold whitespace-pre-wrap">{performance.price || '가격 정보 없음'}</p>
+                                            <p className="max-w-full break-words text-sm font-bold text-gray-200 [overflow-wrap:anywhere] whitespace-pre-wrap">{performance.price || '가격 정보 없음'}</p>
                                         </div>
                                     </div>
 
