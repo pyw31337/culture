@@ -20,7 +20,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.504Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.657Z"
   },
   {
     "id": "kintex_26112702",
@@ -43,30 +43,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.504Z"
-  },
-  {
-    "id": "kintex_26120801",
-    "title": "문구전 2026 겨울",
-    "venue": "킨텍스 전시홀 6B , 전시홀 6C",
-    "venueKey": "킨텍스 전시홀 6B , 전시홀 6C",
-    "address": "경기 고양시 일산서구 킨텍스로 217-60",
-    "lat": 37.6698,
-    "lng": 126.7471,
-    "region": "gyeonggi",
-    "date": "2026.12.19 ~ 2026.12.20",
-    "image": "/images/posters/kintex/kintex_26120801.webp",
-    "poster": "/images/posters/kintex/kintex_26120801.webp",
-    "backupPoster": "/images/posters/kintex/kintex_26120801.webp",
-    "link": "https://www.kintex.com/web/ko/event/view.do?seq=26120801",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "031-810-8114",
-    "website": "https://www.kintex.com/",
-    "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.658Z"
   },
   {
     "id": "kintex_26051501",
@@ -89,7 +66,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.658Z"
   },
   {
     "id": "kintex_26101305",
@@ -112,7 +89,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.658Z"
   },
   {
     "id": "kintex_26111207",
@@ -135,7 +112,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.632Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.660Z"
   },
   {
     "id": "kintex_26121405",
@@ -158,7 +135,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.729Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.660Z"
   },
   {
     "id": "kintex_26091610",
@@ -181,7 +158,7 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.729Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.660Z"
   },
   {
     "id": "kintex_26112701",
@@ -204,6 +181,6 @@
     "contact": "031-810-8114",
     "website": "https://www.kintex.com/",
     "source": "kintex",
-    "dataCollectedAt": "2026-12-16T13:37:50.870Z"
+    "dataCollectedAt": "2026-12-17T13:43:41.660Z"
   }
 ]

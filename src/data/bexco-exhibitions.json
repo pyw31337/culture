@@ -1,28 +1,5 @@
 [
   {
-    "id": "bexco_17004",
-    "title": "중앙일보 패션브랜드 디너 행사 이벤트 중앙일보 패션브랜드 디너 행사",
-    "venue": "벡스코 누리마루",
-    "venueKey": "벡스코 누리마루",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.12.15 ~ 2026.12.16",
-    "image": "/images/posters/bexco/bexco_17004.webp",
-    "poster": "/images/posters/bexco/bexco_17004.webp",
-    "backupPoster": "/images/posters/bexco/bexco_17004.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=17004",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:52.821Z"
-  },
-  {
     "id": "bexco_16800",
     "title": "뮤지컬 오디세이",
     "venue": "벡스코 오디토리움",
@@ -43,7 +20,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:53.420Z"
+    "dataCollectedAt": "2026-12-17T13:43:43.758Z"
   },
   {
     "id": "bexco_16933",
@@ -66,7 +43,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:54.088Z"
+    "dataCollectedAt": "2026-12-17T13:43:44.466Z"
   },
   {
     "id": "bexco_16481",
@@ -89,7 +66,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:54.727Z"
+    "dataCollectedAt": "2026-12-17T13:43:45.117Z"
   },
   {
     "id": "bexco_17005",
@@ -112,7 +89,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:55.340Z"
+    "dataCollectedAt": "2026-12-17T13:43:45.768Z"
   },
   {
     "id": "bexco_16805",
@@ -135,7 +112,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:55.935Z"
+    "dataCollectedAt": "2026-12-17T13:43:46.426Z"
   },
   {
     "id": "bexco_16846",
@@ -158,7 +135,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:56.535Z"
+    "dataCollectedAt": "2026-12-17T13:43:47.081Z"
   },
   {
     "id": "bexco_16931",
@@ -181,7 +158,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:57.145Z"
+    "dataCollectedAt": "2026-12-17T13:43:47.708Z"
   },
   {
     "id": "bexco_16480",
@@ -204,7 +181,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:57.769Z"
+    "dataCollectedAt": "2026-12-17T13:43:48.357Z"
   },
   {
     "id": "bexco_16993",
@@ -227,7 +204,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:58.405Z"
+    "dataCollectedAt": "2026-12-17T13:43:48.991Z"
   },
   {
     "id": "bexco_16388",
@@ -250,7 +227,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:59.047Z"
+    "dataCollectedAt": "2026-12-17T13:43:49.570Z"
   },
   {
     "id": "bexco_16929",
@@ -273,7 +250,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:37:59.668Z"
+    "dataCollectedAt": "2026-12-17T13:43:50.152Z"
   },
   {
     "id": "bexco_15799",
@@ -288,7 +265,7 @@
     "image": "/images/posters/bexco/bexco_15799.webp",
     "poster": "/images/posters/bexco/bexco_15799.webp",
     "backupPoster": "/images/posters/bexco/bexco_15799.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=15799",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=15799",
     "genre": "exhibition",
     "category": "전시",
     "price": "상세페이지 참고",
@@ -296,7 +273,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:01.411Z"
+    "dataCollectedAt": "2026-12-17T13:43:50.762Z"
   },
   {
     "id": "bexco_16838",
@@ -319,7 +296,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:02.016Z"
+    "dataCollectedAt": "2026-12-17T13:43:52.582Z"
   },
   {
     "id": "bexco_16540",
@@ -342,7 +319,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:02.643Z"
+    "dataCollectedAt": "2026-12-17T13:43:53.146Z"
   },
   {
     "id": "bexco_17006",
@@ -365,7 +342,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:03.319Z"
+    "dataCollectedAt": "2026-12-17T13:43:53.770Z"
   },
   {
     "id": "bexco_16992",
@@ -388,7 +365,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:03.896Z"
+    "dataCollectedAt": "2026-12-17T13:43:54.390Z"
   },
   {
     "id": "bexco_16997",
@@ -411,7 +388,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:04.420Z"
+    "dataCollectedAt": "2026-12-17T13:43:55.015Z"
   },
   {
     "id": "bexco_17031",
@@ -434,7 +411,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:05.169Z"
+    "dataCollectedAt": "2026-12-17T13:43:55.623Z"
   },
   {
     "id": "bexco_16848",
@@ -457,7 +434,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:05.771Z"
+    "dataCollectedAt": "2026-12-17T13:43:56.275Z"
   },
   {
     "id": "bexco_16911",
@@ -480,7 +457,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:06.394Z"
+    "dataCollectedAt": "2026-12-17T13:43:56.924Z"
   },
   {
     "id": "bexco_16832",
@@ -503,7 +480,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:07.007Z"
+    "dataCollectedAt": "2026-12-17T13:43:57.591Z"
   },
   {
     "id": "bexco_16996",
@@ -526,7 +503,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:07.707Z"
+    "dataCollectedAt": "2026-12-17T13:43:58.247Z"
   },
   {
     "id": "bexco_16870",
@@ -549,7 +526,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:08.277Z"
+    "dataCollectedAt": "2026-12-17T13:43:58.864Z"
   },
   {
     "id": "bexco_17007",
@@ -572,7 +549,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:08.991Z"
+    "dataCollectedAt": "2026-12-17T13:43:59.490Z"
   },
   {
     "id": "bexco_16954",
@@ -595,7 +572,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:09.645Z"
+    "dataCollectedAt": "2026-12-17T13:44:00.166Z"
   },
   {
     "id": "bexco_17008",
@@ -618,7 +595,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:10.426Z"
+    "dataCollectedAt": "2026-12-17T13:44:00.782Z"
   },
   {
     "id": "bexco_17009",
@@ -641,6 +618,6 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-16T13:38:11.084Z"
+    "dataCollectedAt": "2026-12-17T13:44:01.396Z"
   }
 ]
