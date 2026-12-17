@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261216T221111Z",
-  "observed_at": "2026-12-16T22:11:11.105167+00:00",
+  "run_id": "culture-20261217T000519Z",
+  "observed_at": "2026-12-17T00:05:19.866343+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar+analysis",
   "stages": {
@@ -38,8 +38,8 @@
   "counts": {
     "records": 7628,
     "increment": 0,
-    "decline": 747,
-    "previous_records": 8375,
+    "decline": 0,
+    "previous_records": 7628,
     "undated": 3010,
     "ending_within_7d": 959,
     "duplicate_title_venue": 185,
@@ -51,7 +51,7 @@
   },
   "analysis": {
     "schema": "lets_culture_analysis_v1",
-    "generated_at": "2026-12-16T22:11:11.268961+00:00",
+    "generated_at": "2026-12-17T00:05:19.969486+00:00",
     "metrics_count": 4,
     "quality": {
       "issue_count": 6,
@@ -319,14 +319,14 @@
         "warning_total": 227
       },
       "sources": {
-        "generated_at": "2026-12-16T21:39:07.495Z",
+        "generated_at": "2026-12-16T22:12:37.948Z",
         "totals": {
           "sources": 31,
-          "ok": 27,
-          "stale": 4,
+          "ok": 28,
+          "stale": 3,
           "warning": 0,
           "failing": 0,
-          "fresh": 27
+          "fresh": 28
         },
         "biggest": [
           {
@@ -354,20 +354,19 @@
             "age_hours": null
           },
           {
+            "key": "interpark",
+            "label": "인터파크 티켓",
+            "count": 1055,
+            "age_hours": null
+          },
+          {
             "key": "heritage",
             "label": "국가유산청 행사",
             "count": 843,
             "age_hours": null
-          },
-          {
-            "key": "interpark",
-            "label": "인터파크 티켓",
-            "count": 696,
-            "age_hours": null
           }
         ],
         "stale_sources": [
-          "timeticket",
           "baseball",
           "sssd-class",
           "mochaclass"
