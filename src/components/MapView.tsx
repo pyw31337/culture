@@ -1,5 +1,6 @@
 'use client';
 
+import { stripBasePath } from '@/lib/base-path';
 import { Suspense, useEffect, useRef, useState, useCallback, useMemo } from 'react';
 import { GENRES, GENRE_STYLES, SPORTS_GENRES } from '@/lib/constants';
 import { getDistanceFromLatLonInKm } from '@/lib/utils';
@@ -358,7 +359,7 @@ export default function MapView({
         const paramGenre = params.get('genre');
         if (paramGenre) return paramGenre;
         if (typeof window !== 'undefined') {
-            const parts = window.location.pathname.split('/').filter(Boolean);
+            const parts = stripBasePath(window.location.pathname).split('/').filter(Boolean);
             if (parts.length > 0 && parts[0] !== 'map' && parts[0] !== 'p' && parts[0] !== 'calendar') {
                 return parts[0];
             }
@@ -397,7 +398,7 @@ export default function MapView({
         const paramGenre = params.get('genre');
         if (paramGenre) return paramGenre;
         if (typeof window !== 'undefined') {
-            const parts = window.location.pathname.split('/').filter(Boolean);
+            const parts = stripBasePath(window.location.pathname).split('/').filter(Boolean);
             if (parts.length > 0 && parts[0] !== 'map' && parts[0] !== 'p' && parts[0] !== 'calendar') {
                 return parts[0];
             }
