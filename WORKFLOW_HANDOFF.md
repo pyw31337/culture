@@ -15,3 +15,10 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - 절차·되돌리기: https://github.com/pyw31337/macmini-workflow-handoff/blob/main/docs/CULTURE_LOCAL_SCHEDULER_IMAC_20261214.md
 - 아이맥에서는 Playwright CDN 다운로드가 진행되지 않아(`chromium-1200`이 428KB 껍데기) `.env.local`에 `PUPPETEER_EXECUTABLE_PATH=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`와 `SKIP_PLAYWRIGHT_INSTALL=1`을 둔다. 2026-12-14 이 조합으로 interpark·yes24-exclusive 수집 성공을 확인했습니다.
 - 수집 계약 검증(shadow): `scripts/collection-contract.json`(등록 소스 32개, allow_empty 차등, date 필수 아님)과 `scripts/validate-collection-contract.mjs`가 daily-update와 로컬 수집에서 판정만 기록한다(`public/data/collection-contract-status.json`). 차단하지 않으며, 실패 사이클에도 상태 파일이 갱신되도록 always() 단계와 로컬 복원 전 기록으로 배선돼 있다. enforce 전환은 별도 결정이 필요하다.
+
+## 생성 데이터 CI 전환 검증 (수동, 읽기 전용)
+
+- `.github/workflows/verify-generated-data.yml`: `workflow_dispatch` 전용. 스케줄·push 트리거, 배포, 커밋/푸시, 시크릿 사용 없음(권한 `contents: read`).
+- `public/data`를 지우고 `npm run generate-data`로 다시 만든 뒤 커밋본과 비교(요약은 Step Summary), `validate:content`·`validate:locations`와 `build:site:ci`가 재생성본으로 통과하는지 확인합니다.
+- 목적은 `docs/DATA_SIZE.md`의 "생성물을 저장소에서 빼기" 전환 전 검증입니다. `deploy.yml`·`daily-update.yml`은 바꾸지 않았습니다. 되돌리기: 이 파일 삭제.
+- 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
