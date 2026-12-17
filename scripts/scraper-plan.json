@@ -83,7 +83,7 @@
     { "file": "src/data/yes24-exclusive.json", "minRatio": 0.5 },
     { "file": "src/data/timeticket.json", "minRatio": 0.5 },
     { "file": "src/data/myrealtrip-kids.json", "minRatio": 0.5 },
-    { "file": "src/data/heritage-events.json", "minRatio": 0.3 },
+    { "file": "src/data/heritage-events.json", "minRatio": 0.3, "activeOnly": true, "dateField": "date" },
     { "file": "src/data/cinemas.json", "minRatio": 0.8 },
     { "file": "src/data/cinema-relay-ids.json", "minRatio": 0.8, "countKey": "items" },
     { "file": "src/data/venues.json", "minRatio": 0.9 },
