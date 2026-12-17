@@ -1,0 +1,96 @@
+name: Verify Generated Data (manual)
+
+# Read-only dry run for the "generate public/data in CI instead of committing it" proposal
+# (docs/DATA_SIZE.md). It never deploys, never pushes and has no schedule or push trigger.
+# It answers: starting from the committed src/data, does CI reproduce the committed public/data,
+# and does the static build still pass on the regenerated copy?
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: verify-generated-data
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: |
+          export PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true
+          npm ci --prefer-offline --no-audit --fund=false
+
+      - name: Snapshot committed public/data
+        run: |
+          mkdir -p /tmp/committed-data
+          cp -a public/data/. /tmp/committed-data/
+          find public/data -type f | wc -l | sed 's/^/committed files: /'
+          du -sm public/data | sed 's/^/committed size MB: /'
+
+      - name: Regenerate public/data from src/data
+        run: |
+          rm -rf public/data
+          npm run generate-data
+
+      - name: Compare regenerated vs committed
+        run: |
+          {
+            echo "## Generated vs committed public/data"
+            echo
+            echo "| | files | MB |"
+            echo "| --- | ---: | ---: |"
+            echo "| committed | $(find /tmp/committed-data -type f | wc -l) | $(du -sm /tmp/committed-data | cut -f1) |"
+            echo "| regenerated | $(find public/data -type f | wc -l) | $(du -sm public/data | cut -f1) |"
+            echo
+          } >> "$GITHUB_STEP_SUMMARY"
+          diff -rq /tmp/committed-data public/data > /tmp/data-diff.txt || true
+          only_committed=$(grep -c '^Only in /tmp/committed-data' /tmp/data-diff.txt || true)
+          only_generated=$(grep -c '^Only in public/data' /tmp/data-diff.txt || true)
+          differ=$(grep -c ' differ$' /tmp/data-diff.txt || true)
+          {
+            echo "- only in committed (not reproduced by generate-data): $only_committed"
+            echo "- only in regenerated: $only_generated"
+            echo "- content differs: $differ"
+            echo
+            echo '<details><summary>first 80 differences</summary>'
+            echo
+            echo '```'
+            head -80 /tmp/data-diff.txt
+            echo '```'
+            echo '</details>'
+          } >> "$GITHUB_STEP_SUMMARY"
+          # Files the daily job produces outside generate-data (poster cache reports, collection
+          # status, observability) show up as "only in committed"; that list is the work to do
+          # before the switch, so it is reported rather than failed on.
+
+      - name: Validate regenerated data
+        run: |
+          npm run validate:content
+          npm run validate:locations
+
+      - name: Build static site from regenerated data
+        env:
+          NEXT_PUBLIC_BASE_PATH: /culture
+          NODE_OPTIONS: '--max-old-space-size=4096'
+          DETAIL_PAGE_EXPORT_LIMIT: '400'
+        run: npm run build:site:ci
+
+      - name: Verify static artifacts
+        run: |
+          for f in out/data/performances.json out/data/build-info.json out/data/pages/manifest.json out/robots.txt out/sitemap.xml out/version.txt; do
+            test -f "$f" || { echo "::error::missing $f"; exit 1; }
+          done
+          echo "- static build from regenerated data: OK" >> "$GITHUB_STEP_SUMMARY"
