@@ -193,8 +193,8 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
                                 <SportsTeamLogoOverlay
                                     performance={perf}
-                                    className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
-                                    logoClassName="w-[30%] max-w-[64px] aspect-square object-contain"
+                                    className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
+                                    logoClassName="w-[38%] max-w-[88px] aspect-square object-contain drop-shadow-lg"
                                     vsClassName="inline-flex min-h-[18px] items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 
@@ -257,7 +257,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                         {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                     </span>
                                     {dDay && <span className="inline-flex min-h-[20px] items-center justify-center rounded-full border border-white/30 px-2 text-xs font-extrabold leading-none tabular-nums text-white">{dDay}</span>}
-                                    {shouldShowDateChip && <span className="text-xs font-extrabold opacity-70">{formattedDate}</span>}
+                                    {shouldShowDateChip && <span className="relative z-20 inline-flex shrink-0 items-center self-center whitespace-nowrap rounded-full bg-black/55 px-2 py-0.5 align-middle text-xs font-extrabold leading-none text-white">{formattedDate}</span>}
                                 </div>
                             </div>
                         </>
@@ -287,8 +287,8 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
                             <SportsTeamLogoOverlay
                                 performance={perf}
-                                className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-4 items-center z-10 pointer-events-none"
-                                logoClassName="w-[35%] max-w-[96px] aspect-square object-contain"
+                                className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-10 pointer-events-none"
+                                logoClassName="w-[42%] max-w-[128px] aspect-square object-contain drop-shadow-lg"
                                 vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
                             />
 
@@ -309,7 +309,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                             {isMovie && perf.rank ? `영화 #${perf.rank}위` : (GENRES.find(g => g.id === perf.genre)?.label || perf.genre)}
                                         </span>
                                         {dDay && <span className="inline-flex min-h-[24px] items-center justify-center rounded-full border border-white/30 bg-transparent px-2 text-xs font-extrabold leading-none tabular-nums text-white">{dDay}</span>}
-                                        {shouldShowDateChip && <span className="text-xs text-gray-300 font-semibold">{formattedDate}</span>}
+                                        {shouldShowDateChip && <span className="relative z-20 inline-flex shrink-0 items-center self-center whitespace-nowrap rounded-full bg-black/55 px-2 py-0.5 align-middle text-xs font-semibold leading-none text-gray-100">{formattedDate}</span>}
                                     </div>
 
                                     <h2 className="text-lg md:text-xl font-[800] tracking-tighter text-white mb-0.5 leading-tight line-clamp-2">
@@ -348,12 +348,12 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                 )}
                                                 {perf.discount && <span className="text-red-500 font-extrabold text-lg sm:text-xl leading-none pb-1">{perf.discount}</span>}
                                             </div>
-                                            <div className="flex flex-col items-end min-w-0">
-                                                {perf.originalPrice && perf.originalPrice !== perf.price && <span className="text-gray-500 text-xs line-through mb-0.5">{perf.originalPrice}</span>}
-                                                <div className="flex items-baseline gap-1 text-white">
+                                            <div className="flex max-w-[70%] flex-col items-end overflow-hidden min-w-0">
+                                                {perf.originalPrice && perf.originalPrice !== perf.price && <span className="mb-0.5 max-w-full break-words text-right text-xs text-gray-500 line-through [overflow-wrap:anywhere]">{perf.originalPrice}</span>}
+                                                <div className="flex max-w-full min-w-0 items-baseline gap-1 text-white">
                                                     {(() => {
                                                         const extracted = extractFirstPrice(priceText);
-                                                        if (!extracted) return <span className="text-sm font-extrabold text-white/85 text-right">{priceText || priceFallbackText}</span>;
+                                                        if (!extracted) return <span className="block max-w-full min-w-0 break-words text-right text-sm font-extrabold leading-snug text-white/85 [overflow-wrap:anywhere] line-clamp-3">{priceText || priceFallbackText}</span>;
                                                         return (
                                                             <div className="leading-none text-right">
                                                                 {extracted.price === '무료' ? (
