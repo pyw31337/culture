@@ -276,14 +276,14 @@ async function scrapeMochaClass() {
             await page.evaluate(BROWSER_EVAL_BOOTSTRAP).catch(() => undefined);
 
             try {
-                await page.waitForSelector('.MuiGrid-root.css-2xazwd', { timeout: 10000 });
+                await page.waitForSelector('.MuiGrid-root', { timeout: 10000 });
             } catch (e) {
                 console.log(`    No list container found on page ${currentPage}. Ending or Timeout.`);
                 break;
             }
 
             const pageItems = await page.evaluate(() => {
-                const grids = document.querySelectorAll('.MuiGrid-root.css-2xazwd');
+                const grids = document.querySelectorAll('.MuiGrid-root');
                 let targetGrid: Element | null = null;
                 grids.forEach((g: any) => {
                     if (!targetGrid || g.querySelectorAll('a').length > targetGrid.querySelectorAll('a').length) {
@@ -300,14 +300,14 @@ async function scrapeMochaClass() {
                     const link = anchor.href;
                     if (!link || !link.includes('/class/')) return;
 
-                    const titleElem = anchor.querySelector('div > div.css-76zbcf > p');
-                    const title = titleElem ? titleElem.textContent?.trim() : '';
+                    const titleElem = anchor.querySelector('div > div.css-76zbcf > p') || anchor.querySelector('p') || anchor.querySelector('img');
+                    const title = titleElem ? (titleElem.textContent?.trim() || titleElem.getAttribute?.('alt')?.trim() || '') : '';
                     if (!title) return;
 
-                    const imgElem = anchor.querySelector('div > div.css-11udqdf > img');
+                    const imgElem = anchor.querySelector('div > div.css-11udqdf > img') || anchor.querySelector('img');
                     const image = imgElem ? imgElem.getAttribute('src') || '' : '';
 
-                    const priceContainer = anchor.querySelector('div > div.css-76zbcf > div.css-1k8tf8v');
+                    const priceContainer = anchor.querySelector('div > div.css-76zbcf > div.css-1k8tf8v') || anchor;
                     let price = '';
                     let originalPrice = '';
 

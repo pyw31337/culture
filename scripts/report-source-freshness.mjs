@@ -170,8 +170,8 @@ function daysBetween(aIso, b) {
 }
 
 export function evaluateSource({ entry, itemCount, prev, allowEmpty, lastSuccessAt, fallbackNow, now }) {
-  const freshDays = entry.freshDays ?? (entry.seasonal ? DEFAULT_SEASONAL_FRESH_DAYS : DEFAULT_FRESH_DAYS);
-  const staleDays = entry.staleDays ?? DEFAULT_STALE_DAYS;
+  const inOffseason = Array.isArray(entry.offseasonMonths) && entry.offseasonMonths.includes(now.getUTCMonth() + 1); const freshDays = inOffseason ? 120 : (entry.freshDays ?? (entry.seasonal ? DEFAULT_SEASONAL_FRESH_DAYS : DEFAULT_FRESH_DAYS));
+  const staleDays = inOffseason ? 150 : (entry.staleDays ?? DEFAULT_STALE_DAYS);
   const ageDays = daysBetween(lastSuccessAt, now);
   const prevCount = typeof prev?.itemCount === 'number' ? prev.itemCount : null;
   const flags = [];
