@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T20:28:40.803Z",
+  "generatedAt": "2026-12-17T22:07:20.305Z",
   "generator": "scripts/report-source-freshness.mjs",
-  "logFile": "local-data-update-20261218-051706.log",
+  "logFile": null,
   "totals": {
     "sources": 31,
     "ok": 27,
@@ -21,8 +21,8 @@
       "prevCount": 1062,
       "countDelta": 0,
       "hash": "8816fd2d2bf6",
-      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
-      "ageDays": 0,
+      "lastSuccessAt": "2026-12-17T20:30:08.000Z",
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -47,8 +47,8 @@
       "prevCount": 265,
       "countDelta": 0,
       "hash": "c9cae1461a2c",
-      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
-      "ageDays": 0,
+      "lastSuccessAt": "2026-12-17T20:30:08.000Z",
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -73,8 +73,8 @@
       "prevCount": 229,
       "countDelta": 0,
       "hash": "381b4f3dd854",
-      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
-      "ageDays": 0,
+      "lastSuccessAt": "2026-12-17T20:30:08.000Z",
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -593,7 +593,7 @@
       "countDelta": 0,
       "hash": "8381c5a9ea1e",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0.9,
+      "ageDays": 1,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -835,7 +835,7 @@
       "countDelta": null,
       "hash": "d666214f3a31",
       "lastSuccessAt": "2026-12-13T23:12:49.000Z",
-      "ageDays": 3.9,
+      "ageDays": 4,
       "freshDays": 14,
       "staleDays": 60,
       "lastRun": {
