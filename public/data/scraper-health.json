@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T16:30:54.419Z",
+  "generatedAt": "2026-12-17T20:28:40.803Z",
   "generator": "scripts/report-source-freshness.mjs",
-  "logFile": "local-data-update-20261218-011706.log",
+  "logFile": "local-data-update-20261218-051706.log",
   "totals": {
     "sources": 31,
     "ok": 27,
@@ -18,15 +18,15 @@
       "homepage": "https://tickets.interpark.com/",
       "seasonal": false,
       "itemCount": 1062,
-      "prevCount": 1067,
-      "countDelta": -5,
-      "hash": "9b59a47bd143",
-      "lastSuccessAt": "2026-12-17T16:30:54.419Z",
+      "prevCount": 1062,
+      "countDelta": 0,
+      "hash": "8816fd2d2bf6",
+      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
       "ageDays": 0,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
-        "at": "2026-12-17T16:30:54.419Z",
+        "at": "2026-12-17T20:28:40.803Z",
         "exit": 0,
         "fallback": []
       },
@@ -46,13 +46,13 @@
       "itemCount": 265,
       "prevCount": 265,
       "countDelta": 0,
-      "hash": "237038b199b6",
-      "lastSuccessAt": "2026-12-17T16:30:54.419Z",
+      "hash": "c9cae1461a2c",
+      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
       "ageDays": 0,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
-        "at": "2026-12-17T16:30:54.419Z",
+        "at": "2026-12-17T20:28:40.803Z",
         "exit": 0,
         "fallback": []
       },
@@ -70,15 +70,15 @@
       "homepage": "https://www.timeticket.co.kr/",
       "seasonal": false,
       "itemCount": 229,
-      "prevCount": 228,
-      "countDelta": 1,
-      "hash": "4b6ed6c85893",
-      "lastSuccessAt": "2026-12-17T16:30:54.419Z",
+      "prevCount": 229,
+      "countDelta": 0,
+      "hash": "381b4f3dd854",
+      "lastSuccessAt": "2026-12-17T20:28:40.803Z",
       "ageDays": 0,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
-        "at": "2026-12-17T16:30:54.419Z",
+        "at": "2026-12-17T20:28:40.803Z",
         "exit": 0,
         "fallback": []
       },
@@ -100,7 +100,7 @@
       "countDelta": null,
       "hash": "f919f1a8a3d8",
       "lastSuccessAt": "2026-12-17T13:45:59.495Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -126,7 +126,7 @@
       "countDelta": -2,
       "hash": "3b5be79a64fd",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -152,7 +152,7 @@
       "countDelta": -3,
       "hash": "b13df7e434c7",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -178,7 +178,7 @@
       "countDelta": null,
       "hash": "4d3b2ee91d0d",
       "lastSuccessAt": "2026-12-17T13:45:59.495Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 120,
       "staleDays": 150,
       "lastRun": {
@@ -204,7 +204,7 @@
       "countDelta": null,
       "hash": "d04c780890cf",
       "lastSuccessAt": "2026-12-17T13:45:59.495Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -230,7 +230,7 @@
       "countDelta": 11,
       "hash": "1e4125e17b17",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 120,
       "staleDays": 150,
       "lastRun": {
@@ -255,7 +255,7 @@
       "countDelta": -1,
       "hash": "600945bd4d2a",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -281,7 +281,7 @@
       "countDelta": 0,
       "hash": "8f4ae4f482f4",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -307,7 +307,7 @@
       "countDelta": null,
       "hash": "cd0d4cc32346",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 14.5,
+      "ageDays": 14.7,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -326,7 +326,7 @@
       "flags": [
         {
           "code": "stale",
-          "message": "14.5일째 새 데이터 없음 (기대 주기 7일)"
+          "message": "14.7일째 새 데이터 없음 (기대 주기 7일)"
         },
         {
           "code": "fallback",
@@ -346,7 +346,7 @@
       "countDelta": 140,
       "hash": "6b0e6246bd1e",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -372,7 +372,7 @@
       "countDelta": 8,
       "hash": "42a7f9e81c74",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -398,7 +398,7 @@
       "countDelta": 0,
       "hash": "2fefc1c86642",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -424,7 +424,7 @@
       "countDelta": 0,
       "hash": "e4d08a8e6b01",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -450,7 +450,7 @@
       "countDelta": 2,
       "hash": "a23aa56010f4",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -476,7 +476,7 @@
       "countDelta": 10,
       "hash": "68837fde43b5",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -502,7 +502,7 @@
       "countDelta": 2,
       "hash": "a98f705eb54b",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -528,7 +528,7 @@
       "countDelta": null,
       "hash": "fb5461d71c29",
       "lastSuccessAt": "2026-12-03T04:44:15.000Z",
-      "ageDays": 14.5,
+      "ageDays": 14.7,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -547,7 +547,7 @@
       "flags": [
         {
           "code": "stale",
-          "message": "14.5일째 새 데이터 없음 (기대 주기 14일)"
+          "message": "14.7일째 새 데이터 없음 (기대 주기 14일)"
         },
         {
           "code": "fallback",
@@ -566,8 +566,8 @@
       "prevCount": 4041,
       "countDelta": -54,
       "hash": "7f0e431e628b",
-      "lastSuccessAt": "2026-12-17T16:30:54.419Z",
-      "ageDays": 0,
+      "lastSuccessAt": "2026-12-17T16:32:12.000Z",
+      "ageDays": 0.2,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -593,7 +593,7 @@
       "countDelta": 0,
       "hash": "8381c5a9ea1e",
       "lastSuccessAt": "2026-12-16T22:05:46.000Z",
-      "ageDays": 0.8,
+      "ageDays": 0.9,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -627,7 +627,7 @@
       "countDelta": 0,
       "hash": "2d788ad0ef22",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -653,7 +653,7 @@
       "countDelta": -1,
       "hash": "5fe2b3ed5485",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -679,7 +679,7 @@
       "countDelta": -1,
       "hash": "76bca4aa787d",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -705,7 +705,7 @@
       "countDelta": 0,
       "hash": "a331358a272b",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -731,7 +731,7 @@
       "countDelta": 0,
       "hash": "c19d511f0bbd",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -757,7 +757,7 @@
       "countDelta": 0,
       "hash": "b95cb496b8f4",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -783,7 +783,7 @@
       "countDelta": 0,
       "hash": "3f4235b03eb1",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -809,7 +809,7 @@
       "countDelta": 0,
       "hash": "f342b7f7c2da",
       "lastSuccessAt": "2026-12-17T13:47:29.000Z",
-      "ageDays": 0.1,
+      "ageDays": 0.3,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -835,18 +835,18 @@
       "countDelta": null,
       "hash": "d666214f3a31",
       "lastSuccessAt": "2026-12-13T23:12:49.000Z",
-      "ageDays": 3.7,
+      "ageDays": 3.9,
       "freshDays": 14,
       "staleDays": 60,
       "lastRun": {
-        "at": "2026-12-17T16:30:54.419Z",
+        "at": "2026-12-17T20:28:40.803Z",
         "exit": 0,
         "fallback": [
           "[retain-guard] src/data/heritage-events.json: record count dropped 843 → 17 (< 30%); restored the HEAD version so the last good data is kept."
         ]
       },
-      "fallbackStreak": 2,
-      "lastFallbackAt": "2026-12-17T16:30:54.419Z",
+      "fallbackStreak": 3,
+      "lastFallbackAt": "2026-12-17T20:28:40.803Z",
       "lastFallbackReason": "[retain-guard] src/data/heritage-events.json: record count dropped 843 → 17 (< 30%); restored the HEAD version so the last good data is kept.",
       "status": "warning",
       "flags": [

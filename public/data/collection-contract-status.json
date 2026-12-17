@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-17T16:32:10.806Z",
+  "checkedAt": "2026-12-17T20:30:06.354Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -21,8 +21,8 @@
       "file": "interpark.json",
       "allowEmpty": false,
       "count": 1062,
-      "baseline": 1067,
-      "ratio": 0.9953,
+      "baseline": 1062,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -41,8 +41,8 @@
       "file": "timeticket.json",
       "allowEmpty": false,
       "count": 229,
-      "baseline": 228,
-      "ratio": 1.0044,
+      "baseline": 229,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -223,8 +223,8 @@
       "file": "kopis-performances.json",
       "allowEmpty": false,
       "count": 3987,
-      "baseline": 4041,
-      "ratio": 0.9866,
+      "baseline": 3987,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },

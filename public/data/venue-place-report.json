@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T16:30:51.808Z",
+  "checkedAt": "2026-12-17T20:28:38.086Z",
   "status": "warn",
   "venueCount": 3953,
-  "matchedCount": 2267,
-  "highConfidenceMatchCount": 1760,
+  "matchedCount": 2269,
+  "highConfidenceMatchCount": 1762,
   "needsReviewCount": 20,
   "notFoundCount": 673,
-  "pendingLookupCount": 5,
+  "pendingLookupCount": 2,
   "insufficientIdentityCount": 300,
   "lookupReady": true,
   "providersConfigured": [
@@ -42,56 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_벡스코제2전시장4_lxnn06",
-      "officialName": "벡스코 오디토리움",
-      "address": "부산 해운대구 APEC로 55",
-      "query": "벡스코 오디토리움 부산 해운대구",
-      "priority": 200,
-      "performanceCount": 25,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "대연 디아이엘 입주박람회(일반)_1차",
-        "포켓몬 카드 게임 2027코리안리그 시즌2",
-        "제39회 부산 드림 베이비페어"
-      ]
-    },
-    {
-      "venueId": "venue_크레디아클래식클럽_roh91n",
-      "officialName": "크레디아 클래식 클럽",
-      "address": "서울 종로구 자하문로9길 8",
-      "query": "크레디아 클래식 클럽 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "간송과 베토벤을 듣다: 간송탄신 120주년 기념",
-        "［서촌풍류］2026 을유문화사 ‘현대 예술의 거장’_시즌 2"
-      ]
-    },
-    {
-      "venueId": "venue_뚝섬한강공원한강플플_nh078k",
-      "officialName": "뚝섬한강공원 한강플플",
-      "address": "서울특별시 광진구 강변북로 2202",
-      "query": "뚝섬한강공원 한강플플 서울 광진구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026 한강플플 크리스마스 캔디케인"
       ]
     }
   ],
@@ -2012,7 +1962,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-17T16:29:12.379Z",
+      "checkedAt": "2026-12-17T20:28:25.096Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2021,7 +1971,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-17T16:29:12.379Z",
+      "checkedAt": "2026-12-17T20:28:25.096Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2348,14 +2298,14 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-17T16:30:51.808Z",
+    "checkedAt": "2026-12-17T20:28:38.086Z",
     "status": "warn",
     "venueCount": 3953,
-    "matchedCount": 2267,
-    "highConfidenceMatchCount": 1760,
+    "matchedCount": 2269,
+    "highConfidenceMatchCount": 1762,
     "needsReviewCount": 20,
     "notFoundCount": 673,
-    "pendingLookupCount": 5,
+    "pendingLookupCount": 2,
     "insufficientIdentityCount": 300,
     "lookupReady": true,
     "providersConfigured": [
@@ -2392,56 +2342,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_벡스코제2전시장4_lxnn06",
-        "officialName": "벡스코 오디토리움",
-        "address": "부산 해운대구 APEC로 55",
-        "query": "벡스코 오디토리움 부산 해운대구",
-        "priority": 200,
-        "performanceCount": 25,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "대연 디아이엘 입주박람회(일반)_1차",
-          "포켓몬 카드 게임 2027코리안리그 시즌2",
-          "제39회 부산 드림 베이비페어"
-        ]
-      },
-      {
-        "venueId": "venue_크레디아클래식클럽_roh91n",
-        "officialName": "크레디아 클래식 클럽",
-        "address": "서울 종로구 자하문로9길 8",
-        "query": "크레디아 클래식 클럽 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "간송과 베토벤을 듣다: 간송탄신 120주년 기념",
-          "［서촌풍류］2026 을유문화사 ‘현대 예술의 거장’_시즌 2"
-        ]
-      },
-      {
-        "venueId": "venue_뚝섬한강공원한강플플_nh078k",
-        "officialName": "뚝섬한강공원 한강플플",
-        "address": "서울특별시 광진구 강변북로 2202",
-        "query": "뚝섬한강공원 한강플플 서울 광진구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "2026 한강플플 크리스마스 캔디케인"
         ]
       }
     ],
