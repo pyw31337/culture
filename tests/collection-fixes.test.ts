@@ -60,5 +60,5 @@ test('mochaclass: sitemap defines live classes', () => {
     assert.deepEqual([...links], ['https://mochaclass.com/class/6b212d3295ab64c8f1d45860']);
     assert.equal(normalizeMochaLink('https://mochaclass.com/class/abc123?x=1'), 'https://mochaclass.com/class/abc123');
     assert.deepEqual(parseMochaOg('<meta property="og:title" content="뜨개 클래스 | 모카클래스"><meta property="og:image" content="https://i/x.jpg">'), { title: '뜨개 클래스', image: 'https://i/x.jpg' });
-    assert.equal(parseMochaOg('<meta property="og:title" content="모카클래스">'), null);
+    assert.equal(parseMochaOg('<meta property="og:title" content="모카클래스">'), null); }); test('freshness: offseason seasonal source is not stale, in-season is', () => { const entry = { key: 'baseball', seasonal: true, offseasonMonths: [12, 1, 2] }; const dec = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastSuccessAt: '2026-12-03T04:44:15.000Z', fallbackNow: [], now: new Date('2026-12-17T00:06:26.000Z') }); assert.equal(dec.status, 'ok'); const jun = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastSuccessAt: '2026-06-03T04:44:15.000Z', fallbackNow: [], now: new Date('2026-06-17T00:06:26.000Z') }); assert.equal(jun.status, 'stale');
 });
