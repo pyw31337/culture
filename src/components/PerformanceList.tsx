@@ -41,6 +41,7 @@ import { getFeaturedPerformances } from '@/lib/performance-filter';
 import { buildCuratedDiscoveryItems, buildPersonalizedRecommendations, DISCOVERY_CONTEXTS } from '@/lib/discovery';
 import { warmPosterImages } from '@/lib/poster-preload';
 import { persistRegionSelection } from '@/lib/region-selection';
+import { stripBasePath } from '@/lib/base-path';
 import { lockBodyScroll } from '@/lib/body-scroll-lock';
 
 // Custom Hooks
@@ -488,8 +489,8 @@ export default function PerformanceList({
         } else {
             // If cleared manually, remove from URL
             if (searchParams.has('q')) {
-                const path = window.location.pathname;
-                router.replace(path);
+                // The router adds the basePath itself; window.location.pathname already has it.
+                router.replace(stripBasePath(window.location.pathname));
             }
         }
     }, [
