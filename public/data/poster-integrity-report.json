@@ -1,93 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-16T22:04:07.384Z",
+  "checkedAt": "2026-12-17T09:50:09.013Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7758,
-  "verified": 7607,
-  "unavailable": 151,
+  "total": 7767,
+  "verified": 7632,
+  "unavailable": 135,
   "pending": 0,
-  "recoveredFromAlternate": 118,
+  "recoveredFromAlternate": 5,
   "unavailableSamples": [
     {
-      "id": "perf_레이아에덴_REIACH_EDEN_홀리데이_팝업_해운대구_우동1로38번가길_20261217",
-      "title": "레이아에덴(REIACH EDEN) 홀리데이 팝업",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_도쿄_리벤저스_팝업스토어_마이키마트_부산_부산진구_중앙대로_20261218",
-      "title": "도쿄卍리벤저스 팝업스토어 ‘마이키마트’ 부산",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_행복한바오밥_팝업_크리스마스_마켓_마포구_양화로_20261218",
-      "title": "행복한바오밥 팝업 - 크리스마스 마켓",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_ACC_윈터_페스타_전남광주통합특별시_동구_20261218",
-      "title": "ACC 윈터 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_케스타_팝업_INSADONG_POP_UP_STORE_종로구_율곡로_20261218",
-      "title": "케스타 팝업 - INSADONG POP-UP STORE",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_에코랜드_테마파크",
-      "title": "에코랜드 테마파크",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_26_27_X6_시즌패스_3차",
-      "title": "26/27 X6+시즌패스 3차",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_26_27_엘리시안_강촌_리프트권_렌탈PKG_눈썰매",
-      "title": "26/27 엘리시안 강촌 리프트권/렌탈PKG/눈썰매",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_하리보_해피월드_인_제주_26_01_01_26_12_31",
-      "title": "하리보 해피월드 인 제주 (26.01.01~26.12.31)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_키자니아_서울점_예매권",
-      "title": "키자니아 서울점 예매권",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_스누피가든_자연속에서_즐기는_스누피와의_힐링타임",
-      "title": "스누피가든, 자연속에서 즐기는 스누피와의 힐링타임",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_26_27_비발디파크_스키_시즌패스",
-      "title": "26/27 비발디파크 스키 시즌패스",
+      "id": "perf_서울라이트_DDP_겨울_서울특별시_중구_20261217",
+      "title": "서울라이트 DDP 겨울",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -100,22 +23,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "tourism_26_27_웰리힐리파크",
-      "title": "26/27 웰리힐리파크",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_감옥의_맛",
       "title": "감옥의 맛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "tourism_오레브_핫_스프링_스파",
-      "title": "오레브 핫 스프링&스파",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -135,15 +44,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_듄_파트_2_특별판",
-      "title": "듄: 파트 2 특별판",
+      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
+      "title": "온천천 빛축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_IDP_수능유학박람회_코엑스_컨퍼런스룸_남_3F_20261219",
-      "title": "IDP 수능유학박람회",
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_듄_파트_2_특별판",
+      "title": "듄: 파트 2 특별판",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -163,13 +79,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_타이니빌_슈퍼마켓_윈터_페스타_팝업_영등포_영등포구_영중로_20261219",
-      "title": "타이니빌 슈퍼마켓 윈터 페스타 팝업 @영등포",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
       "source": "remote",
@@ -177,50 +86,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_코드기아스_시리즈_20주년_기념_팝업_마포구_양화로_20261211",
-      "title": "코드기아스 시리즈 20주년 기념 팝업",
+      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
+      "title": "서울라이트 광화문",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_성수_피더린_블루_크리스마스_팝업_성수_혼약국_성동구_성수동2가_20261225",
-      "title": "성수 피더린 블루 크리스마스 팝업 (성수 혼약국)",
+      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
+      "title": "청계천의 빛",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_벨벳바니_X_무신사_뷰티_팝업_크리스마스_시크릿_성동구_연무장길_20261216",
-      "title": "벨벳바니 X 무신사 뷰티 팝업 - 크리스마스 시크릿",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_알랭_뒤카스_쇼콜라_파리_홀리데이_팝업_강남_서초구_신반포로_20261211",
-      "title": "알랭 뒤카스 쇼콜라 파리 홀리데이 팝업 @강남",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_알랭_뒤카스_쇼콜라_파리_홀리데이_팝업_여의도_영등포구_여의대로_20261211",
-      "title": "알랭 뒤카스 쇼콜라 파리 홀리데이 팝업 @여의도",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_알랭_뒤카스_쇼콜라_파리_홀리데이_팝업_잠실_송파구_올림픽로_20261211",
-      "title": "알랭 뒤카스 쇼콜라 파리 홀리데이 팝업 @잠실",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_타이니빌_슈퍼마켓_윈터_페스타_팝업_부산_부산진구_가야대로_20261211",
-      "title": "타이니빌 슈퍼마켓 윈터 페스타 팝업 @부산",
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -233,8 +114,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_카운트다운_판타지_2026_2027_킨텍스_전시홀_6C_전시홀_7_전시홀_8_전시홀_9_213361fe",
-      "title": "카운트다운 판타지 2026-2027",
+      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
+      "title": "서천 마량진항 해넘이 해돋이 행사",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -254,8 +142,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_탁월한_쇼맨_탁재훈_SHOW_부산_벡스코_오디토리움_20270109",
-      "title": "탁월한 쇼맨 - 탁재훈 SHOW '부산'",
+      "id": "perf_양평빙송어축제_경기도_양평군_20261205",
+      "title": "양평빙송어축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -724,6 +612,122 @@
     {
       "id": "ott_naver_시스터",
       "title": "시스터",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_아너:그녀들의법정",
+      "title": "아너 : 그녀들의 법정",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_안나(ANNA)",
+      "title": "안나 (ANNA)",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20220614_243%2F16551650723299uM2q_JPEG%2F9870a3bf0f5a62824ff42d679a2636b0.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_야구여왕",
+      "title": "야구여왕",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class1",
+      "title": "약한영웅 Class 1",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class2",
+      "title": "약한영웅 Class 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어느날",
+      "title": "어느 날",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어쩔수가없다",
+      "title": "어쩔수가없다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_언더커버미쓰홍",
+      "title": "언더커버 미쓰홍",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_얼굴",
+      "title": "얼굴",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_오은영리포트-결혼지옥",
+      "title": "오은영 리포트 - 결혼 지옥",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_우주를줄게",
+      "title": "우주를 줄게",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_운명전쟁49",
+      "title": "운명전쟁49",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_원경",
+      "title": "원경",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_은애하는도적님아",
+      "title": "은애하는 도적님아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이사랑통역되나요?",
+      "title": "이 사랑 통역 되나요?",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
