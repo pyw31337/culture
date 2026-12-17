@@ -3,7 +3,7 @@ export interface SourceRegistryEntry {
     file: string;
     label: string;
     homepage?: string;
-    seasonal?: boolean;
+    seasonal?: boolean; offseasonMonths?: number[];
     freshDays?: number;
     staleDays?: number;
 }
@@ -15,9 +15,9 @@ export const SOURCE_REGISTRY: SourceRegistryEntry[] = [
     { key: 'festival', file: 'festivals.json', label: '대한민국 구석구석', homepage: 'https://korean.visitkorea.or.kr/' },
     { key: 'volleyball', file: 'kovo.json', label: 'KOVO', homepage: 'https://www.kovo.co.kr/', seasonal: true },
     { key: 'basketball', file: 'kbl.json', label: 'KBL', homepage: 'https://www.kbl.or.kr/', seasonal: true },
-    { key: 'baseball', file: 'kbo.json', label: 'KBO', homepage: 'https://www.koreabaseball.com/', seasonal: true },
+    { key: 'baseball', file: 'kbo.json', label: 'KBO', homepage: 'https://www.koreabaseball.com/', seasonal: true, offseasonMonths: [12, 1, 2] },
     { key: 'handball', file: 'handball.json', label: '한국핸드볼연맹(H리그)', homepage: 'https://www.koreahandball.com/game/schedule_list.php', seasonal: true },
-    { key: 'football', file: 'kleague.json', label: 'K리그', homepage: 'https://www.kleague.com/', seasonal: true },
+    { key: 'football', file: 'kleague.json', label: 'K리그', homepage: 'https://www.kleague.com/', seasonal: true, offseasonMonths: [12, 1, 2] },
     { key: 'movie', file: 'movies.json', label: '영화' },
     { key: 'myrealtrip-kids', file: 'myrealtrip-kids.json', label: '마이리얼트립 키즈', homepage: 'https://www.myrealtrip.com/', freshDays: 7, staleDays: 60 },
     { key: 'sssd-class', file: 'sssd-class.json', label: '솜씨당', homepage: 'https://www.sssd.co.kr/', freshDays: 7, staleDays: 60 },

@@ -421,7 +421,7 @@ async function scrape() {
             fs.mkdirSync(dir, { recursive: true });
         }
 
-        atomicWriteJson(OUTPUT_FILE, results);
+        if (results.length === 0) { const retained = Array.from(existingDataMap.values()); if (retained.length > 0) { console.warn('SSSD list scrape found 0 items; retaining ' + retained.length + ' existing items for the next retry.'); atomicWriteJson(OUTPUT_FILE, retained); } else { throw new Error('SSSD list scrape found 0 items and no existing dataset is available.'); } } else { atomicWriteJson(OUTPUT_FILE, results); }
 
     } catch (e) {
         console.error('Fatal Error:', e);
