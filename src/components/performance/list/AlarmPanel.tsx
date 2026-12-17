@@ -76,13 +76,13 @@ export const AlarmPanel = ({
             <div
                 role="dialog"
                 aria-label="키워드 알림"
-                className="absolute right-0 top-[calc(100%+10px)] z-50 w-[min(22rem,calc(100vw-2rem))] rounded-2xl border border-purple-500/20 bg-[#1a0b2e]/98 shadow-2xl backdrop-blur-3xl animate-in fade-in zoom-in-95 duration-200 light:border-black/5 light:bg-white/98"
+                className="absolute right-0 top-[calc(100%+10px)] z-50 w-[min(22rem,calc(100vw-2rem))] overflow-x-clip rounded-2xl border border-purple-500/20 bg-[#1a0b2e]/98 shadow-2xl backdrop-blur-3xl animate-in fade-in zoom-in-95 duration-200 light:border-black/5 light:bg-white/98"
             >
                 <div className="p-5">
                     <div className="mb-3 flex items-center justify-between">
-                        <h3 className="flex items-center gap-2 text-base font-extrabold text-white light:text-black">
-                            <Bell size={18} className="text-purple-400 light:text-purple-600" />
-                            <span className="text-purple-100 light:text-gray-800">키워드 알림</span>
+                        <h3 className="flex items-center gap-2 align-middle text-base font-extrabold leading-none text-white light:text-black">
+                            <Bell size={18} className="shrink-0 align-middle text-purple-400 light:text-purple-600" />
+                            <span className="align-middle leading-none text-purple-100 light:text-gray-800">키워드 알림</span>
                             <SectionInfoPopover
                                 title="키워드 알림 안내"
                                 description={
@@ -131,14 +131,14 @@ export const AlarmPanel = ({
                                 키워드를 등록해보세요.
                             </div>
                         ) : (
-                            <div className="flex flex-wrap gap-2 max-h-[120px] overflow-y-auto custom-scrollbar">
+                            <div className="flex flex-wrap gap-2 max-h-[120px] overflow-x-hidden overflow-y-auto custom-scrollbar">
                                 {savedKeywords.map(k => (
-                                    <div key={k} className="flex items-center gap-2 bg-gray-800 light:bg-white text-white light:text-black pl-3 pr-2 py-2 rounded-full border border-gray-700 light:border-gray-300 hover:border-purple-500/30 transition-all">
-                                        <span className="text-xs font-semibold">{k}</span>
+                                    <div key={k} className="flex max-w-full min-w-0 items-center gap-2 bg-gray-800 light:bg-white text-white light:text-black pl-3 pr-2 py-2 rounded-full border border-gray-700 light:border-gray-300 hover:border-purple-500/30 transition-all">
+                                        <span className="min-w-0 break-all align-middle text-xs font-semibold leading-none">{k}</span>
                                         <button
                                             onClick={() => handleRemove(k)}
                                             aria-label={`‘${k}’ 키워드 삭제`}
-                                            className="touch-44 touch-44-sm p-0.5 rounded-full text-gray-500 hover:text-red-400 hover:bg-red-500/10 transition-colors"
+                                            className="touch-44 touch-44-sm inline-flex shrink-0 items-center justify-center self-center align-middle p-0.5 rounded-full text-gray-500 hover:text-red-400 hover:bg-red-500/10 transition-colors"
                                         >
                                             <X size={12} />
                                         </button>
