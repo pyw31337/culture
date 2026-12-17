@@ -12,6 +12,7 @@
  *   - the record count dropped below minRatio (and by at least MIN_DROP rows), or
  *   - a listed enrichment field (e.g. interpark sessions/priceList) dropped
  *     below minRatio of the committed coverage (only when coverage >= MIN_FIELD_BASE).
+ *   - activeOnly: true 규칙은 끝난 행사(date의 마지막 날짜 < 오늘 KST)를 빼고 센다.
  *
  * Usage: node scripts/guard-retained-data.mjs [--ref HEAD] [--dry-run]
  * Exit code is always 0 unless the plan itself is unreadable; restorations are
@@ -64,6 +65,29 @@ function records(json, countKey) {
   return [];
 }
 
+// activeOnly 규칙: 이미 끝난 행사는 세지 않는다.
+// 예전 파일에 끝난 행사가 쌓여 있으면 정상 수집(진행 중만)이 '급감'으로 보여 매번 되돌려졌다
+// (국가유산 행사: 10-11 수집 843건 중 진행 중 1건 vs 새 수집 17건 → 2개월 넘게 갱신 안 됨).
+const TODAY = (() => {
+  const kst = new Date(Date.now() + 9 * 3600 * 1000);
+  return Number(kst.toISOString().slice(0, 10).replace(/-/g, ''));
+})();
+function endDateNumber(item, dateField) {
+  const text = String(item?.[dateField] ?? '');
+  const all = [...text.matchAll(/(\d{4})[.\-/](\d{1,2})[.\-/](\d{1,2})/g)];
+  if (!all.length) return null;
+  const [, y, m, d] = all[all.length - 1];
+  return Number(`${y}${m.padStart(2, '0')}${d.padStart(2, '0')}`);
+}
+function activeRecords(list, rule) {
+  if (!rule.activeOnly) return list;
+  const dateField = rule.dateField || 'date';
+  return list.filter((item) => {
+    const end = endDateNumber(item, dateField);
+    return end === null || end >= TODAY;
+  });
+}
+
 function fieldCoverage(list, field) {
   return list.reduce((count, item) => {
     const value = item?.[field];
@@ -85,8 +109,8 @@ for (const rule of rules) {
   if (current.missing) reason = 'file disappeared';
   else if (current.invalid) reason = 'file is not valid JSON';
   else {
-    const before = records(committed.json, rule.countKey);
-    const after = records(current.json, rule.countKey);
+    const before = activeRecords(records(committed.json, rule.countKey), rule);
+    const after = activeRecords(records(current.json, rule.countKey), rule);
     if (before.length > 0 && after.length < before.length * minRatio && before.length - after.length >= MIN_DROP) {
       reason = `record count dropped ${before.length} → ${after.length} (< ${Math.round(minRatio * 100)}%)`;
     }
