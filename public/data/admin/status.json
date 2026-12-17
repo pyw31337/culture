@@ -3,10 +3,10 @@
  "service_id": "culture",
  "service_name": "컬처플로우",
  "repo": "pyw31337/culture",
- "generated_at": "2026-12-17T00:05:20+00:00",
+ "generated_at": "2026-12-17T22:06:00+00:00",
  "build": {
-  "id": "culture-20261217T000519Z",
-  "built_at": "2026-12-17T00:05:20+00:00"
+  "id": "culture-20261217T220559Z",
+  "built_at": "2026-12-17T22:06:00+00:00"
  },
  "overall": {
   "level": "attn",
@@ -18,31 +18,31 @@
   {
    "key": "records",
    "label": "게시 일정",
-   "value": 7628,
+   "value": 7791,
    "unit": "건"
   },
   {
    "key": "week",
    "label": "7일 내 종료",
-   "value": 959,
+   "value": 1076,
    "unit": "건"
   },
   {
    "key": "month",
    "label": "30일 내 종료",
-   "value": 2933,
+   "value": 2995,
    "unit": "건"
   },
   {
    "key": "quality",
    "label": "품질 경고",
-   "value": 227,
+   "value": 232,
    "unit": "건"
   },
   {
    "key": "dup",
    "label": "중복 의심",
-   "value": 185,
+   "value": 184,
    "unit": "건"
   }
  ],
@@ -52,9 +52,9 @@
    "label": "문화 일정(게시본)",
    "paths": "calendar-items.json",
    "files": 1,
-   "bytes": 11582190,
-   "records": 7628,
-   "last_at": "2026-12-17T00:05:19.350989+00:00",
+   "bytes": 12183147,
+   "records": 7791,
+   "last_at": "2026-12-17T22:05:59.136715+00:00",
    "stale": null
   },
   {
@@ -62,9 +62,9 @@
    "label": "품질 리포트",
    "paths": "data-integrity-report.json",
    "files": 1,
-   "bytes": 9871,
-   "records": 7628,
-   "last_at": "2026-12-17T00:05:19.549392+00:00",
+   "bytes": 10156,
+   "records": 7791,
+   "last_at": "2026-12-17T22:05:59.387884+00:00",
    "stale": null
   },
   {
@@ -72,9 +72,9 @@
    "label": "수집기 상태",
    "paths": "scraper-health.json",
    "files": 1,
-   "bytes": 18699,
+   "bytes": 23346,
    "records": 5,
-   "last_at": "2026-12-17T00:05:19.653988+00:00",
+   "last_at": "2026-12-17T22:05:59.496713+00:00",
    "stale": null
   },
   {
@@ -82,9 +82,9 @@
    "label": "장소 원장",
    "paths": "venue-master.json",
    "files": 1,
-   "bytes": 2542428,
-   "records": 3871,
-   "last_at": "2026-12-17T00:05:19.664988+00:00",
+   "bytes": 2604603,
+   "records": 3953,
+   "last_at": "2026-12-17T22:05:59.508713+00:00",
    "stale": null
   }
  ],
@@ -93,13 +93,13 @@
    "id": "calendar",
    "label": "게시 일정을 열어 셈",
    "ok": true,
-   "detail": "7628건 · 날짜 없음 3010 · 종료 지난 32"
+   "detail": "7791건 · 날짜 없음 3135 · 종료 지난 30"
   },
   {
    "id": "quality",
    "label": "품질 리포트",
    "ok": true,
-   "detail": "차단 0 · 경고 227"
+   "detail": "차단 0 · 경고 232"
   },
   {
    "id": "analyze",
@@ -111,7 +111,7 @@
    "id": "obs",
    "label": "관측 원장",
    "ok": true,
-   "detail": "run_id=culture-20261217T000519Z"
+   "detail": "run_id=culture-20261217T220559Z"
   }
  ],
  "coverage": [],
@@ -119,46 +119,46 @@
   "stages": {
    "collect": {
     "status": "success",
-    "ok": 7628,
+    "ok": 7791,
     "artifact": true
    },
    "analyze": {
     "status": "success",
-    "ok": 7628,
+    "ok": 7791,
     "metrics": 4,
     "quality_issue_count": 6,
     "detail": "일정 구성·품질 리포트·수집기·파이프라인 분석"
    },
    "quality": {
     "status": "degraded",
-    "quality_issue_count": 227,
+    "quality_issue_count": 232,
     "blocking_issue_count": 0,
     "warning_counts": {
      "bracketLocationMismatchCount": 3,
-     "unknownPriceCount": 102,
+     "unknownPriceCount": 105,
      "invalidDateCount": 2,
-     "outOfSeasonCount": 120
+     "outOfSeasonCount": 122
     },
-    "checked_at": "2026-12-16T22:04:04.887Z",
-    "checked_item_count": 7628
+    "checked_at": "2026-12-17T20:28:39.069Z",
+    "checked_item_count": 7791
    },
    "publish": {
     "status": "success",
     "artifact": true
    }
   },
-  "last_success_at": "2026-12-17T00:05:19.866343+00:00",
-  "observed_at": "2026-12-17T00:05:19.866343+00:00",
-  "run_id": "culture-20261217T000519Z",
+  "last_success_at": "2026-12-17T22:05:59.876508+00:00",
+  "observed_at": "2026-12-17T22:05:59.876508+00:00",
+  "run_id": "culture-20261217T220559Z",
   "counts": {
-   "records": 7628,
-   "increment": 0,
+   "records": 7791,
+   "increment": 163,
    "decline": 0,
    "previous_records": 7628,
-   "undated": 3010,
-   "ending_within_7d": 959,
-   "duplicate_title_venue": 185,
-   "quality_warnings": 227,
+   "undated": 3135,
+   "ending_within_7d": 1076,
+   "duplicate_title_venue": 184,
+   "quality_warnings": 232,
    "analysis_issues": 6
   }
  },
@@ -168,36 +168,36 @@
    "severity": "low",
    "key": "past",
    "title": "종료일이 지난 일정이 게시되고 있어요",
-   "detail": "32건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-   "count": 32
+   "detail": "30건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+   "count": 30
   },
   {
    "severity": "medium",
    "key": "dup",
    "title": "같은 제목·장소가 두 번 이상 있어요",
-   "detail": "185건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.",
-   "count": 185
+   "detail": "184건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.",
+   "count": 184
   },
   {
    "severity": "medium",
    "key": "coords",
    "title": "좌표가 없어 지도에 못 놓는 일정",
-   "detail": "715건 — 위치 검색·지도 화면에서 빠집니다.",
-   "count": 715
+   "detail": "875건 — 위치 검색·지도 화면에서 빠집니다.",
+   "count": 875
   },
   {
    "severity": "low",
    "key": "undated",
    "title": "날짜를 읽을 수 없는 일정",
-   "detail": "3010건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.",
-   "count": 3010
+   "detail": "3135건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.",
+   "count": 3135
   },
   {
    "severity": "medium",
    "key": "quality",
    "title": "품질 경고가 남아 있어요",
-   "detail": "outOfSeason 120, unknownPrice 102, bracketLocationMismatch 3, invalidDate 2",
-   "count": 227
+   "detail": "outOfSeason 122, unknownPrice 105, bracketLocationMismatch 3, invalidDate 2",
+   "count": 232
   },
   {
    "severity": "medium",
@@ -221,7 +221,7 @@
  },
  "analysis": {
   "schema": "lets_culture_analysis_v1",
-  "generated_at": "2026-12-17T00:05:19.969486+00:00",
+  "generated_at": "2026-12-17T22:06:00.006906+00:00",
   "metrics_count": 4,
   "quality_issue_count": 6
  }
