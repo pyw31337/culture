@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T13:46:00.623Z",
+  "checkedAt": "2026-12-17T16:30:55.754Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8010,
-  "verified": 7896,
+  "total": 7920,
+  "verified": 7806,
   "unavailable": 114,
   "pending": 0,
   "recoveredFromAlternate": 322,
   "unavailableSamples": [
     {
-      "id": "perf_서울라이트_DDP_겨울_서울특별시_중구_20261217",
-      "title": "서울라이트 DDP 겨울",
+      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
+      "title": "온천천 빛축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -18,6 +18,20 @@
     {
       "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -44,13 +58,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
-      "title": "온천천 빛축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_임영웅_아임_히어로_더_스타디움_2",
       "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
@@ -58,50 +65,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
-      "title": "서울라이트 광화문",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
-      "title": "청계천의 빛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
-      "title": "전주제야축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -121,8 +86,50 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
+      "title": "전주제야축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_서울라이트_DDP_겨울_서울특별시_중구_20261217",
+      "title": "서울라이트 DDP 겨울",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
+      "title": "서울라이트 광화문",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
+      "title": "청계천의 빛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
       "title": "광진구 아차산 새해맞이 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
+      "title": "수성빛예술제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -727,13 +734,6 @@
     {
       "id": "ott_naver_프로젝트Y",
       "title": "프로젝트 Y",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_하얀차를탄여자",
-      "title": "하얀 차를 탄 여자",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
