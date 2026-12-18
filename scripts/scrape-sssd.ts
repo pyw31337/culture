@@ -65,12 +65,12 @@ async function extractListItems(page: any, listSelector: string) {
     return await page.evaluate((selector: string) => {
         const elements = Array.from(document.querySelectorAll(selector));
         return elements.map(el => {
-            const linkEl = el.querySelector('a');
+            const linkEl = el.tagName === 'A' ? el : el.querySelector('a');
             if (!linkEl) return null;
 
             const link = linkEl.href;
             const titleEl = linkEl.querySelector('div:nth-child(3)');
-            const title = titleEl ? (titleEl as HTMLElement).innerText.trim() : '';
+            const title = titleEl ? (titleEl as HTMLElement).innerText.trim() : ((linkEl as HTMLElement).innerText || '').trim().split(String.fromCharCode(10))[0].trim();
 
             const imgDiv = linkEl.querySelector('div > div');
             let image = '';
@@ -257,7 +257,7 @@ async function scrape() {
     const existingDataMap = loadExistingData();
     console.log(`Loaded ${existingDataMap.size} existing items for incremental scraping.`);
 
-    const listSelector = '.class-search-result li';
+    const listSelector = '.class-search-result li, a[href*=class], a[href*=detail]';
 
     try {
         // Collect items from all categories
@@ -289,9 +289,7 @@ async function scrape() {
                     try {
                         await page.waitForSelector(listSelector, { timeout: 15000 });
                     } catch (e) {
-                        console.log(`  No items found, skipping...`);
-                        success = true; // Treated as success (empty category)
-                        continue;
+                        throw new Error('SSSD list not found (SPA or error page); retaining existing data.');
                     }
 
                     await scrollToLoadAll(page, listSelector);
