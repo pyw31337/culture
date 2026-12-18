@@ -149,7 +149,7 @@ for (const perf of Array.isArray(performances) ? performances : []) {
         round5(lat),
         round5(lng),
         String(perf.region || ''),
-        String(perf.date || '').slice(0, 40),
+        String(perf.date || '').slice(0, 40), String(perf.address || ''),
     ]);
 
     const venueName = String(perf.venue || '').trim();
