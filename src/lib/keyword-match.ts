@@ -50,7 +50,7 @@ export function findMatchedKeyword(performance: Performance, keywords: string[])
         const normalizedKeyword = normalizeText(cleanedKeyword);
         if (!normalizedKeyword) continue;
 
-        const isMatch = searchableFields.some((field) => field.includes(normalizedKeyword));
+        const isMatch = searchableFields.some((field) => field.replace(/개구리|자구리|너구리/g, '').includes(normalizedKeyword));
         if (isMatch) return cleanedKeyword;
     }
 
