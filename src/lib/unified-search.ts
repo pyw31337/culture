@@ -27,7 +27,7 @@ export type ContentEntry = {
     lat: number;
     lng: number;
     region: string;
-    dateText: string;
+    dateText: string; address?: string; nAddress?: string; bAddress?: Boundary;
     // precomputed
     nTitle: string;
     cTitle: string;
@@ -171,7 +171,7 @@ const HANGUL_RE = /[가-힣]/;
 type RawIndex = {
     v: number;
     generatedAt?: string;
-    c: Array<[string, string, string, string, string, string, string, string, number, number, string, string]>;
+    c: Array<[string, string, string, string, string, string, string, string, number, number, string, string, string?]>;
     l: Array<[string, string, number, number, number, string]>;
 };
 
@@ -200,7 +200,7 @@ export function buildLocationEntry(input: {
 
 export function hydrateSearchIndex(raw: RawIndex): SearchIndex {
     const contents: ContentEntry[] = (raw.c || []).map((row) => {
-        const [id, title, venue, genre, start, end, image, cast, lat, lng, region, dateText] = row;
+        const [id, title, venue, genre, start, end, image, cast, lat, lng, region, dateText, address] = row;
         const castList = cast ? cast.split('|') : [];
         const nTitle = normalizeText(title);
         return {
@@ -218,7 +218,7 @@ export function hydrateSearchIndex(raw: RawIndex): SearchIndex {
             nGenre: normalizeText(GENRE_LABELS[genre] || ''),
             tokens: tokenize(title),
             bTitle: toBoundary(title),
-            bVenue: toBoundary(venue),
+            bVenue: toBoundary(venue), address: address || '', nAddress: normalizeText(address || ''), bAddress: toBoundary(address || ''),
         };
     });
     const locations = (raw.l || []).map(([name, address, lat, lng, count, kind]) =>
@@ -313,7 +313,7 @@ export function searchUnified(index: SearchIndex | null, rawQuery: string, optio
             if (entry.nVenue === q) score = 520;
             else if (entry.nVenue.startsWith(q) || boundaryIncludes(entry.bVenue, q)) score = 450;
             if (score) matchedOn = 'venue';
-            else if (q.length >= 2 && entry.nCast.some((c) => c === q || c.startsWith(q))) {
+            else if (q.length >= 2 && entry.bAddress && boundaryIncludes(entry.bAddress, q)) { score = 440; matchedOn = 'venue'; } else if (q.length >= 2 && entry.nCast.some((c) => c === q || c.startsWith(q))) {
                 score = 420;
                 matchedOn = 'cast';
             } else if (entry.nGenre && entry.nGenre.startsWith(q)) {
