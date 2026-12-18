@@ -9,7 +9,10 @@
  *
  * 이 스크립트는 수집처마다 다음을 기록하고(public/data/scraper-health.json), 문제를 표시한다.
  *   - lastSuccessAt  마지막으로 "제대로" 수집된 시각
- *                    (데이터 내용이 바뀐 커밋 시각, 또는 이번 로컬 실행 로그에서 대체 동작 없이 끝난 시각)
+ *                    항목에 수집 시각(dataCollectedAt 등)이 있으면 그중 가장 최근 값(실제 수집 시각)을 쓴다.
+ *                    없을 때만 데이터 내용이 바뀐 커밋 시각, 또는 이번 로컬 실행 로그에서 대체 동작 없이 끝난 시각.
+ *                    (커밋 시각은 옛 데이터 보존·링크 정리 커밋에도 갱신돼 '최신'으로 잘못 보였다)
+ *   - lastSuccessBasis 'collected'(실제 수집 시각) | 'commit'(커밋·로그 기준)
  *   - itemCount / prevCount / countDelta  건수와 직전 기록 대비 변화
  *   - flags          stale(기대 주기 안에 갱신 안 됨) · zero(0건) · drop(급감) · fallback(기존 데이터 유지로 대체)
  *
@@ -21,6 +24,7 @@ import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { execFileSync } from 'child_process';
+import { latestCollectedAt } from './utils/collected-at.mjs';
 
 const root = process.cwd();
 const args = process.argv.slice(2);
@@ -227,7 +231,9 @@ async function main() {
     const rel = 'src/data/' + entry.file;
     const abs = path.join(root, rel);
     const exists = fs.existsSync(abs);
-    const itemCount = exists ? countItems(readJson(abs, [])) : 0;
+    const data = exists ? readJson(abs, []) : [];
+    const itemCount = exists ? countItems(data) : 0;
+    const collectedAt = exists ? latestCollectedAt(data, NOW) : null;
     const hash = exists ? fileHash(abs) : null;
     const prev = prevByKey.get(entry.key);
     const run = runByKey.get(entry.key);
@@ -236,7 +242,9 @@ async function main() {
     if (exists && changedSinceHead(rel) && (!run || run.fallback.length === 0)) candidates.push(NOW.toISOString());
     else candidates.push(lastCommitChange(rel));
     if (run && run.exit === 0 && run.fallback.length === 0) candidates.push(logRanAt);
-    const lastSuccessAt = candidates.filter(Boolean).sort().pop() || null;
+    // 항목에 실제 수집 시각이 있으면 그것만 믿는다(직전 기록·커밋 시각은 보존·정리 커밋으로 부풀려질 수 있다).
+    const lastSuccessBasis = collectedAt ? 'collected' : 'commit';
+    const lastSuccessAt = collectedAt || candidates.filter(Boolean).sort().pop() || null;
 
     const fallbackNow = run ? run.fallback : [];
     let fallbackStreak = prev?.fallbackStreak || 0;
@@ -277,6 +285,7 @@ async function main() {
       countDelta: prevCount === null ? null : itemCount - prevCount,
       hash,
       lastSuccessAt,
+      lastSuccessBasis,
       ageDays: verdict.ageDays,
       freshDays: verdict.freshDays,
       staleDays: verdict.staleDays,
