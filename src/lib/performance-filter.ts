@@ -456,7 +456,7 @@ export function filterPerformances(performances: Performance[], options: FilterO
         if (p.genre === 'movie') return true;
 
         const venueInfo = getResolvedVenue(p);
-        if ((venueInfo.lat && venueInfo.lng) || (p.lat && p.lng && p.lat !== 0 && p.lng !== 0)) return true;
+        if (search && search.trim()) return true; if ((venueInfo.lat && venueInfo.lng) || (p.lat && p.lng && p.lat !== 0 && p.lng !== 0)) return true;
         if (!venueInfo || !venueInfo.address || venueInfo.address.trim() === '') {
             return false;
         }
@@ -482,8 +482,8 @@ export function filterPerformances(performances: Performance[], options: FilterO
                 if (isChoseongMode ? isChoseongMatch(castNoSpace, targetSearch) : includesSearchTerm(castStr, targetSearch)) return true;
             }
 
-            // C. Venue Match
-            if (includesSearchTerm(p.venue, targetSearch)) return true;
+            // C. Venue Match (Max 20)
+            if (includesSearchTerm(p.venue, targetSearch)) return true; const resolvedVenue = getResolvedVenue(p); const placeFields = [p.address, p.district, resolvedVenue?.name, resolvedVenue?.address, resolvedVenue?.district]; if (placeFields.some((field) => field && (isChoseongMode ? isChoseongMatch(field.replace(/\s+/g, '').toLowerCase().normalize('NFC'), targetSearch) : includesSearchTerm(field, targetSearch)))) return true;
 
             return false;
         });
