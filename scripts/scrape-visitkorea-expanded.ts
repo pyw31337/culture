@@ -432,16 +432,8 @@ async function scrapeVisitKoreaPlaces(maxPages = 25) {
     for (let page = 1; page <= maxPages; page++) {
         console.log(`  Processing Page ${page}...`);
         try {
-            const response = await axios.get(endpoint, {
-                params: {
-                    page,
-                    offset: 15,
-                    device: 'PC',
-                    hotPlaceType: 'Place',
-                    regionCode: '',
-                    order: 'POPULAR',
-                    type: 'place'
-                },
+            const response = await axios.post(endpoint, { page, offset: 15, device: 'PC', hotPlaceType: 'Place', regionCode: '', order: 'POPULAR', type: 'place' }, {
+                
                 headers: {
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
                     'Referer': 'https://korean.visitkorea.or.kr/main/area_list.do?type=Place',
@@ -524,6 +516,7 @@ async function main() {
     const uniqueResults = Array.from(uniqueMap.values());
 
     console.log(`Total unique VisitKorea places: ${uniqueResults.length}`);
+    if (uniqueResults.length === 0) throw new Error('VisitKorea list returned 0 items; retaining existing tourism data.');
 
     let existingData: Performance[] = [];
     if (fs.existsSync(DATA_FILE)) {
