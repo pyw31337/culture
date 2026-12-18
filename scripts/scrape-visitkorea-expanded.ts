@@ -432,19 +432,21 @@ async function scrapeVisitKoreaPlaces(maxPages = 25) {
     for (let page = 1; page <= maxPages; page++) {
         console.log(`  Processing Page ${page}...`);
         try {
-            const response = await axios.get(endpoint, {
-                params: {
-                    page,
-                    offset: 15,
-                    device: 'PC',
-                    hotPlaceType: 'Place',
-                    regionCode: '',
-                    order: 'POPULAR',
-                    type: 'place'
-                },
+            // 2026-05 이후 이 API는 GET에 405("허용되지 않은 요청 방식")를 돌려준다. 같은 값을 JSON 본문으로 POST한다.
+            // (GET으로 남아 있던 탓에 05-18 이후 0건 수집 → 기존 데이터 유지로 반년 넘게 멈춰 있었다)
+            const response = await axios.post(endpoint, {
+                page,
+                offset: 15,
+                device: 'PC',
+                hotPlaceType: 'Place',
+                regionCode: '',
+                order: 'POPULAR',
+                type: 'place'
+            }, {
                 headers: {
                     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
                     'Referer': 'https://korean.visitkorea.or.kr/main/area_list.do?type=Place',
+                    'Content-Type': 'application/json',
                 },
                 timeout: 10000,
             });
@@ -528,6 +530,13 @@ async function main() {
     let existingData: Performance[] = [];
     if (fs.existsSync(DATA_FILE)) {
         existingData = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
+    }
+
+    // 0건이면(요청 실패·차단) 기존 VisitKorea 항목을 지우지 않고 그대로 둔다.
+    // 예전에는 0건이어도 기존 항목을 걸러 낸 뒤 저장해 데이터가 사라졌다. 신선도 감시는 수집 시각으로 멈춤을 잡는다.
+    if (uniqueResults.length === 0) {
+        console.warn('No items collected — keeping the existing tourism.json (skipping file save).');
+        return;
     }
 
     // Replace VK entries in existing tourism data
