@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T09:49:32.087Z",
+  "checkedAt": "2026-12-18T13:51:06.543Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8315,
-  "verified": 8183,
-  "unavailable": 132,
+  "total": 8374,
+  "verified": 8239,
+  "unavailable": 135,
   "pending": 0,
-  "recoveredFromAlternate": 322,
+  "recoveredFromAlternate": 96,
   "unavailableSamples": [
     {
       "id": "perf_유학IN세종_연기향교_20261218",
@@ -79,8 +79,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
+      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -88,6 +88,13 @@
     {
       "id": "perf_과객을_후하게_대접하라_경주최부자댁_20261219",
       "title": "과객을 후하게 대접하라.",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -254,6 +261,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_Google_Play",
+      "title": "Google Play",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "etc_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라_오산",
       "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산",
       "source": "remote",
@@ -263,8 +277,33 @@
       "failure": "http-404"
     },
     {
+      "id": "perf_사단법인_더뮤즈오페라단_창작오페라_초련소신가_2026년_창작산실_올해_8369b427",
+      "title": "사단법인 더뮤즈오페라단 ＜창작오페라 초련소신가＞ - 2026년 창작산실 올해의신작 창작오페라",
+      "source": "remote",
+      "candidates": [
+        "https://www.culture.go.kr/upload/ucms/myRlyPerfInfo/2026/202612/b9c14aa02acb46e8afa9118dc9ac1710.jpg"
+      ],
+      "failure": "Input buffer contains unsupported image format"
+    },
+    {
+      "id": "perf_일상의_클래식_MU_2026년_창작산실_올해의신작_음악_서울_아르코예술극장_c84c3ad4",
+      "title": "일상의 클래식 ＜MU 舞＞ - 2026년 창작산실 올해의신작 음악",
+      "source": "remote",
+      "candidates": [
+        "https://www.culture.go.kr/upload/ucms/myRlyPerfInfo/2026/202612/4586c3cdbe114e3aa3e0402954c9549f.png"
+      ],
+      "failure": "Input buffer contains unsupported image format"
+    },
+    {
       "id": "movie_감옥의맛",
       "title": "감옥의 맛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -695,43 +734,6 @@
     {
       "id": "ott_naver_유퀴즈온더블럭",
       "title": "유 퀴즈 온 더 블럭",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_은애하는도적님아",
-      "title": "은애하는 도적님아",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이사랑통역되나요?",
-      "title": "이 사랑 통역 되나요?",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이재,곧죽습니다",
-      "title": "이재, 곧 죽습니다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_잠입:클라라와도둑들",
-      "title": "잠입: 클라라와 도둑들",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_조각도시",
-      "title": "조각도시",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

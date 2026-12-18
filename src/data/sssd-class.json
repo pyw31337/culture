@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "class_Google_Play",
+    "title": "Google Play",
+    "date": "상시",
+    "venue": "솜씨당 클래스",
+    "address": "",
+    "price": "가격 정보 없음",
+    "originalPrice": "",
+    "discount": "",
+    "image": "",
+    "link": "https://play.google.com/store/apps/details?id=com.sssdc.app.sssd",
+    "genre": "class",
+    "source": "sssd",
+    "tags": [],
+    "status": "OPEN",
+    "description": "대한민국 대표 취미·여가 플랫폼, 솜씨당",
+    "priceDetail": "",
+    "feesAndPrograms": "",
+    "runningTime": "",
+    "targetAudience": "",
+    "parking": "",
+    "website": "https://play.google.com/store/apps/details?id=com.sssdc.app.sssd&hl=ko",
+    "sourceUpdatedAt": "2026-12-18T13:16:30.337Z",
+    "keywords": []
+  }
+]

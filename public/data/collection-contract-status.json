@@ -3,16 +3,16 @@
   "mode": "shadow",
   "blocked": false,
   "wouldBlock": false,
-  "verdict": "ok",
-  "checkedAt": "2026-12-18T09:52:15.566Z",
+  "verdict": "warning",
+  "checkedAt": "2026-12-18T13:52:40.156Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
     "sources": 31,
-    "ok": 31,
-    "warning": 0,
+    "ok": 30,
+    "warning": 1,
     "hold": 0,
-    "emptyAllowed": 1
+    "emptyAllowed": 0
   },
   "contractIssues": [],
   "sources": [
@@ -21,8 +21,8 @@
       "file": "interpark.json",
       "allowEmpty": false,
       "count": 1074,
-      "baseline": 1062,
-      "ratio": 1.0113,
+      "baseline": 1074,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -31,8 +31,8 @@
       "file": "yes24-exclusive.json",
       "allowEmpty": false,
       "count": 269,
-      "baseline": 265,
-      "ratio": 1.0151,
+      "baseline": 269,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -41,8 +41,8 @@
       "file": "timeticket.json",
       "allowEmpty": false,
       "count": 227,
-      "baseline": 229,
-      "ratio": 0.9913,
+      "baseline": 227,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -50,9 +50,9 @@
       "key": "festival",
       "file": "festivals.json",
       "allowEmpty": false,
-      "count": 31,
+      "count": 32,
       "baseline": 31,
-      "ratio": 1,
+      "ratio": 1.0323,
       "verdict": "ok",
       "reasons": []
     },
@@ -60,9 +60,9 @@
       "key": "volleyball",
       "file": "kovo.json",
       "allowEmpty": true,
-      "count": 172,
+      "count": 170,
       "baseline": 172,
-      "ratio": 1,
+      "ratio": 0.9884,
       "verdict": "ok",
       "reasons": []
     },
@@ -70,9 +70,9 @@
       "key": "basketball",
       "file": "kbl.json",
       "allowEmpty": true,
-      "count": 228,
+      "count": 227,
       "baseline": 228,
-      "ratio": 1,
+      "ratio": 0.9956,
       "verdict": "ok",
       "reasons": []
     },
@@ -80,9 +80,9 @@
       "key": "baseball",
       "file": "kbo.json",
       "allowEmpty": true,
-      "count": 1668,
+      "count": 2328,
       "baseline": 1668,
-      "ratio": 1,
+      "ratio": 1.3957,
       "verdict": "ok",
       "reasons": []
     },
@@ -110,9 +110,9 @@
       "key": "movie",
       "file": "movies.json",
       "allowEmpty": false,
-      "count": 70,
+      "count": 73,
       "baseline": 70,
-      "ratio": 1,
+      "ratio": 1.0429,
       "verdict": "ok",
       "reasons": []
     },
@@ -130,21 +130,19 @@
       "key": "sssd-class",
       "file": "sssd-class.json",
       "allowEmpty": true,
-      "count": 0,
+      "count": 1,
       "baseline": 0,
       "ratio": null,
       "verdict": "ok",
-      "reasons": [
-        "empty_allowed"
-      ]
+      "reasons": []
     },
     {
       "key": "mochaclass",
       "file": "mochaclass.json",
       "allowEmpty": false,
-      "count": 1378,
+      "count": 1370,
       "baseline": 1378,
-      "ratio": 1,
+      "ratio": 0.9942,
       "verdict": "ok",
       "reasons": []
     },
@@ -152,9 +150,9 @@
       "key": "seoul",
       "file": "seoul-culture.json",
       "allowEmpty": false,
-      "count": 286,
+      "count": 299,
       "baseline": 286,
-      "ratio": 1,
+      "ratio": 1.0455,
       "verdict": "ok",
       "reasons": []
     },
@@ -182,9 +180,9 @@
       "key": "mommom-activity",
       "file": "mommom-activities.json",
       "allowEmpty": false,
-      "count": 383,
+      "count": 388,
       "baseline": 383,
-      "ratio": 1,
+      "ratio": 1.0131,
       "verdict": "ok",
       "reasons": []
     },
@@ -192,9 +190,9 @@
       "key": "mommom-exhibition",
       "file": "mommom-exb.json",
       "allowEmpty": false,
-      "count": 433,
+      "count": 432,
       "baseline": 433,
-      "ratio": 1,
+      "ratio": 0.9977,
       "verdict": "ok",
       "reasons": []
     },
@@ -202,9 +200,9 @@
       "key": "mommom-product",
       "file": "mommom-products.json",
       "allowEmpty": false,
-      "count": 383,
+      "count": 388,
       "baseline": 383,
-      "ratio": 1,
+      "ratio": 1.0131,
       "verdict": "ok",
       "reasons": []
     },
@@ -222,9 +220,9 @@
       "key": "kopis",
       "file": "kopis-performances.json",
       "allowEmpty": false,
-      "count": 3987,
+      "count": 4046,
       "baseline": 3987,
-      "ratio": 1,
+      "ratio": 1.0148,
       "verdict": "ok",
       "reasons": []
     },
@@ -262,9 +260,9 @@
       "key": "bexco",
       "file": "bexco-exhibitions.json",
       "allowEmpty": true,
-      "count": 27,
+      "count": 28,
       "baseline": 27,
-      "ratio": 1,
+      "ratio": 1.037,
       "verdict": "ok",
       "reasons": []
     },
@@ -302,11 +300,13 @@
       "key": "popup-store",
       "file": "popup-stores.json",
       "allowEmpty": true,
-      "count": 12,
+      "count": 4,
       "baseline": 12,
-      "ratio": 1,
-      "verdict": "ok",
-      "reasons": []
+      "ratio": 0.3333,
+      "verdict": "warning",
+      "reasons": [
+        "sharp_drop_warning"
+      ]
     },
     {
       "key": "klook-deal",
