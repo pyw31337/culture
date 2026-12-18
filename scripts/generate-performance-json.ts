@@ -25,6 +25,7 @@ import { buildVenueCanonicalizationReport } from './utils/venue-canonicalization
 import { buildVenueMaster } from './utils/venue-master';
 import { applyVenuePlaceCache, buildVenuePlaceMatchingReport, type VenuePlaceCache, type VenuePlaceProvider } from './utils/venue-place-matching';
 import { isCompatibleVenueDisplayName } from './utils/venue-name-quality';
+import { latestCollectedAt } from './utils/collected-at.mjs';
 import { normalizeRegionId, regionIdFromAddress, REGION_CANONICAL } from '../src/lib/region-normalize';
 import { decodeItemText } from './lib/text-clean';
 import { buildSessionsPayload } from './utils/session-payload';
@@ -1562,13 +1563,28 @@ function getSourceFreshness(
     return 'stale';
 }
 
+// 신선도 기준 시각: 항목에 실제 수집 시각(dataCollectedAt 등)이 있으면 그중 가장 최근 값,
+// 없으면 예전처럼 파일 커밋 시각. 커밋 시각만 보면 옛 데이터 보존·링크 정리 커밋에도 '최신'으로 보인다.
+function getSourceUpdatedAt(relativePath: string): { at: Date | null; basis: 'collected' | 'commit' } {
+    const absolutePath = path.join(process.cwd(), relativePath);
+    if (fs.existsSync(absolutePath)) {
+        try {
+            const collected = latestCollectedAt(JSON.parse(fs.readFileSync(absolutePath, 'utf8')));
+            if (collected) return { at: new Date(collected), basis: 'collected' };
+        } catch {
+            // 읽기 실패면 커밋 시각으로 대체한다.
+        }
+    }
+    return { at: getTrackedFileUpdatedAt(relativePath), basis: 'commit' };
+}
+
 function buildSourceSummaries(sourceCounts: Record<string, number>): {
     sourceSummaries: DataSourceSummary[];
     sourceHealthSummary: DataSourceHealthSummary;
 } {
     const sourceSummaries = SOURCE_REGISTRY
         .map<DataSourceSummary>((entry) => {
-            const updatedAt = getTrackedFileUpdatedAt(path.join('src', 'data', entry.file));
+            const { at: updatedAt, basis: updatedAtBasis } = getSourceUpdatedAt(path.join('src', 'data', entry.file));
             const itemCount = sourceCounts[entry.key] || 0;
 
             return {
@@ -1577,6 +1593,7 @@ function buildSourceSummaries(sourceCounts: Record<string, number>): {
                 file: entry.file,
                 itemCount,
                 updatedAt: updatedAt ? updatedAt.toISOString() : null,
+                updatedAtBasis,
                 ageDays: updatedAt ? getSourceAgeDays(updatedAt) : null,
                 freshness: getSourceFreshness(
                     updatedAt,
