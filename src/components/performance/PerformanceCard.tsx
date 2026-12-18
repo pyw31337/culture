@@ -293,7 +293,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                             )}
 
                             {/* Logos live in the space above the text block (never behind the badges/title), whatever the text height. */}
-                            <div className="pointer-events-none absolute inset-0 z-30 flex flex-col">
+                            <div className="pointer-events-none absolute inset-0 z-30 flex flex-col justify-end">
                                 <SportsTeamLogoOverlay
                                     performance={perf}
                                     className="relative z-10 flex min-h-0 flex-1 items-center justify-between px-3 pb-2 pt-9 pointer-events-none"
