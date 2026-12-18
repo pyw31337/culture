@@ -1,16 +1,37 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T20:28:42.246Z",
+  "checkedAt": "2026-12-18T09:49:32.087Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7920,
-  "verified": 7806,
-  "unavailable": 114,
+  "total": 8315,
+  "verified": 8183,
+  "unavailable": 132,
   "pending": 0,
   "recoveredFromAlternate": 322,
   "unavailableSamples": [
     {
+      "id": "perf_유학IN세종_연기향교_20261218",
+      "title": "유학IN세종",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
       "title": "온천천 빛축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_종가의_정신_불천위제사_고정리_종가마을_20261218",
+      "title": "종가의 정신-불천위제사",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_불복장_유물_특별전",
+      "title": "“ 불복장 유물” 특별전",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -37,6 +58,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_종가의_정신_불천위제사_고정리_종가마을_20261219",
+      "title": "종가의 정신-불천위제사",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_범죄도시5",
       "title": "범죄도시5",
       "source": "remote",
@@ -58,6 +86,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_과객을_후하게_대접하라_경주최부자댁_20261219",
+      "title": "과객을 후하게 대접하라.",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_임영웅_아임_히어로_더_스타디움_2",
       "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
@@ -65,8 +100,85 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_독서당_홍범식_고가_청년창작소_오롯_20261222",
+      "title": "독서당",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
+      "title": "빛, 생명을 처방하다",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261215",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261215",
+      "title": "빛, 생명을 처방하다",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261215",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
+      "title": "빛, 생명을 처방하다",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -140,6 +252,15 @@
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
+    },
+    {
+      "id": "etc_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라_오산",
+      "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산",
+      "source": "remote",
+      "candidates": [
+        "https://ticketimage.interpark.com/Play/image/large/26/26017859_p.gif"
+      ],
+      "failure": "http-404"
     },
     {
       "id": "movie_감옥의맛",
@@ -611,129 +732,6 @@
     {
       "id": "ott_naver_조각도시",
       "title": "조각도시",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_주토피아2",
-      "title": "주토피아 2",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_찬란한너의계절에",
-      "title": "찬란한 너의 계절에",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_천하제빵:베이크유어드림",
-      "title": "천하제빵 : 베이크 유어 드림",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_첫번째남자",
-      "title": "첫 번째 남자",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_친애하는X",
-      "title": "친애하는 X",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_카지노시즌2",
-      "title": "카지노 시즌2",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_쿵푸팬더",
-      "title": "쿵푸 팬더",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_쿵푸팬더2",
-      "title": "쿵푸 팬더 2",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_쿵푸팬더3",
-      "title": "쿵푸팬더3",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_특별수사:사형수의편지",
-      "title": "특별수사: 사형수의 편지",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_파인:촌뜨기들",
-      "title": "파인: 촌뜨기들",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_퍼스트라이드",
-      "title": "퍼스트 라이드",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_페이스미",
-      "title": "페이스미",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241010_206%2F1728518279541JLReY_PNG%2F488e19a261fec5804f509a39633fee33.png"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_폭군",
-      "title": "폭군",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241015_49%2F1728974624167mPAK5_JPEG%2F882094a6066840fcedb15299f8f9b943.jpg"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_폭싹속았수다",
-      "title": "폭싹 속았수다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_프레데터:죽음의땅",
-      "title": "프레데터: 죽음의 땅",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_프로젝트Y",
-      "title": "프로젝트 Y",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
