@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T20:29:02.988Z",
+  "generatedAt": "2026-12-18T22:00:27.941Z",
   "generator": "scripts/report-source-freshness.mjs",
-  "logFile": "local-data-update-20261219-051706.log",
+  "logFile": null,
   "totals": {
     "sources": 31,
     "ok": 29,
@@ -21,9 +21,9 @@
       "prevCount": 1070,
       "countDelta": 0,
       "hash": "fd5b926a8014",
-      "lastSuccessAt": "2026-12-18T20:29:02.988Z",
+      "lastSuccessAt": "2026-12-18T20:30:21.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -50,7 +50,7 @@
       "hash": "5ee33c8abd24",
       "lastSuccessAt": "2026-12-18T20:26:04.489Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -75,9 +75,9 @@
       "prevCount": 227,
       "countDelta": 0,
       "hash": "49a18a0ab1d3",
-      "lastSuccessAt": "2026-12-18T20:29:02.988Z",
+      "lastSuccessAt": "2026-12-18T20:30:21.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -324,9 +324,9 @@
       "prevCount": 1,
       "countDelta": 0,
       "hash": "0ba2f02b0f4e",
-      "lastSuccessAt": "2026-12-18T20:29:02.988Z",
+      "lastSuccessAt": "2026-12-18T20:30:21.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -582,7 +582,7 @@
       "hash": "425093e718c9",
       "lastSuccessAt": "2026-12-18T13:01:44.788Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -852,7 +852,7 @@
       "hash": "07516d94bd24",
       "lastSuccessAt": "2026-12-18T20:26:58.922Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 14,
       "staleDays": 60,
       "lastRun": {
