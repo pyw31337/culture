@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-18T16:31:59.035Z",
+  "checkedAt": "2026-12-18T20:30:19.701Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -21,8 +21,8 @@
       "file": "interpark.json",
       "allowEmpty": false,
       "count": 1070,
-      "baseline": 1074,
-      "ratio": 0.9963,
+      "baseline": 1070,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -31,8 +31,8 @@
       "file": "yes24-exclusive.json",
       "allowEmpty": false,
       "count": 263,
-      "baseline": 269,
-      "ratio": 0.9777,
+      "baseline": 263,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -221,8 +221,8 @@
       "file": "kopis-performances.json",
       "allowEmpty": false,
       "count": 3976,
-      "baseline": 4046,
-      "ratio": 0.9827,
+      "baseline": 3976,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -321,8 +321,8 @@
       "file": "heritage-events.json",
       "allowEmpty": false,
       "count": 15,
-      "baseline": 17,
-      "ratio": 0.8824,
+      "baseline": 15,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     }

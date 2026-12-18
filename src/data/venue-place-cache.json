@@ -15038,7 +15038,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
+    "checkedAt": "2026-12-18T20:28:46.970Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15155,7 +15155,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
+    "checkedAt": "2026-12-18T20:28:46.970Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -20972,15 +20972,6 @@
     "query": "가평 쁘띠프랑스&이탈리아마을 경기 가평군",
     "reason": "name=0.42, address=1.00, distance=68m"
   },
-  "venue_강릉단오제전수교육관구단오문화관_15bwvik": {
-    "venueId": "venue_강릉단오제전수교육관구단오문화관_15bwvik",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "강릉단오제전수교육관 구. 단오문화관 강원 강릉시",
-    "reason": "no candidates returned"
-  },
   "venue_검단복지회관_qmloxq": {
     "venueId": "venue_검단복지회관_qmloxq",
     "status": "needs_review",
@@ -21352,25 +21343,6 @@
     "checkedAt": "2026-11-16T14:14:05.100Z",
     "query": "라원 경북 경주시",
     "reason": "name=1.00, address=0.88, distance=236m"
-  },
-  "venue_라이언슈퍼클럽lionsuperclub_1espocx": {
-    "venueId": "venue_라이언슈퍼클럽lionsuperclub_1espocx",
-    "status": "needs_review",
-    "provider": "kakao",
-    "providerPlaceId": "974815618",
-    "officialName": "라이언슈퍼클럽",
-    "roadAddressName": "서울 강남구 도산대로 535",
-    "addressName": "서울 강남구 청담동 125-16",
-    "lat": 37.5251803454684,
-    "lng": 127.052165406557,
-    "phone": "010-9504-9011",
-    "url": "http://place.map.kakao.com/974815618",
-    "categoryName": "가정,생활 > 유흥시설 > 나이트,클럽",
-    "confidence": 0.675,
-    "matchedAt": "",
-    "checkedAt": "2026-11-16T14:14:05.100Z",
-    "query": "라이언슈퍼클럽 LION SUPER CLUB 서울 강남구",
-    "reason": "name=0.35, address=1.00, distance=0m"
   },
   "venue_레드루즈씨어터_17imo6z": {
     "venueId": "venue_레드루즈씨어터_17imo6z",
@@ -34596,25 +34568,6 @@
     "checkedAt": "2026-11-19T16:29:33.864Z",
     "query": "삼척 어린이과학놀이체험관 강원 삼척시",
     "reason": "name=1.00, address=0.88, distance=0m"
-  },
-  "venue_삼척문화예술회관_1wwu6t": {
-    "venueId": "venue_삼척문화예술회관_1wwu6t",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "17808752",
-    "officialName": "삼척문화예술회관",
-    "roadAddressName": "강원특별자치도 삼척시 엑스포로 45",
-    "addressName": "강원특별자치도 삼척시 성남동 2",
-    "lat": 37.4381591444568,
-    "lng": 129.160313029409,
-    "phone": "033-572-1331",
-    "url": "http://place.map.kakao.com/17808752",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-11-19T16:29:33.864Z",
-    "checkedAt": "2026-11-19T16:29:33.864Z",
-    "query": "삼척문화예술회관 강원 삼척시",
-    "reason": "name=1.00, address=1.00, distance=20m"
   },
   "venue_삽교호해양테마체험관_1rcxuxq": {
     "venueId": "venue_삽교호해양테마체험관_1rcxuxq",
@@ -47976,24 +47929,6 @@
     "query": "후 진행됩니다) 서울 강남구",
     "reason": "no candidates returned"
   },
-  "venue_후로기오피스_1tcldrq": {
-    "venueId": "venue_후로기오피스_1tcldrq",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1240608457",
-    "officialName": "후로기오피스",
-    "roadAddressName": "전북특별자치도 전주시 완산구 전주객사3길 62",
-    "addressName": "전북특별자치도 전주시 완산구 고사동 389-1",
-    "lat": 35.8200933052239,
-    "lng": 127.142074533862,
-    "url": "http://place.map.kakao.com/1240608457",
-    "categoryName": "여행 > 기념품판매",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-20T20:28:58.587Z",
-    "checkedAt": "2026-11-20T20:28:58.587Z",
-    "query": "후로기오피스 전북 전주시",
-    "reason": "name=1.00, address=0.88, distance=0m"
-  },
   "venue_훈데르트바서파크_1nzq0g4": {
     "venueId": "venue_훈데르트바서파크_1nzq0g4",
     "status": "matched",
@@ -48676,25 +48611,6 @@
     "query": "어울아트센터 구. 대구북구문예회관) 대구 북구",
     "reason": "no candidates returned"
   },
-  "venue_전람회의그림_oxluck": {
-    "venueId": "venue_전람회의그림_oxluck",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "16432226",
-    "officialName": "전람회의그림",
-    "roadAddressName": "부산 금정구 금강로 280",
-    "addressName": "부산 금정구 장전동 418-1",
-    "lat": 35.2328720110821,
-    "lng": 129.08561124394,
-    "phone": "010-3873-2200",
-    "url": "http://place.map.kakao.com/16432226",
-    "categoryName": "음식점 > 카페",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-25T16:29:33.167Z",
-    "checkedAt": "2026-11-25T16:29:33.167Z",
-    "query": "전람회의그림 부산 금정구",
-    "reason": "name=1.00, address=0.88, distance=12m"
-  },
   "venue_점핑몬스터_jmovbt": {
     "venueId": "venue_점핑몬스터_jmovbt",
     "status": "matched",
@@ -49305,25 +49221,6 @@
     "checkedAt": "2026-11-27T16:26:59.993Z",
     "query": "전포와일드클럽 부산 부산진구",
     "reason": "name=1.00, address=0.88, distance=0m"
-  },
-  "venue_클럽프리버드_1ryqed6": {
-    "venueId": "venue_클럽프리버드_1ryqed6",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "25969713",
-    "officialName": "클럽프리버드",
-    "roadAddressName": "서울 마포구 와우산로17길 19-22",
-    "addressName": "서울 마포구 서교동 408-16",
-    "lat": 37.5493620151058,
-    "lng": 126.921314704422,
-    "phone": "010-3317-3390",
-    "url": "http://place.map.kakao.com/25969713",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-27T16:26:59.993Z",
-    "checkedAt": "2026-11-27T16:26:59.993Z",
-    "query": "클럽 프리버드 서울 마포구",
-    "reason": "name=1.00, address=0.88, distance=2m"
   },
   "venue_안산문화예술의전당별무리극장_z82xjv": {
     "venueId": "venue_안산문화예술의전당별무리극장_z82xjv",
@@ -50918,25 +50815,6 @@
     "query": "서울시립과학관 서울 노원구",
     "reason": "name=1.00, address=1.00, distance=19m"
   },
-  "venue_서울도서관_1780tpn": {
-    "venueId": "venue_서울도서관_1780tpn",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "18411998",
-    "officialName": "서울도서관",
-    "roadAddressName": "서울 중구 세종대로 110",
-    "addressName": "서울 중구 태평로1가 31",
-    "lat": 37.56625644205766,
-    "lng": 126.97792800671849,
-    "phone": "02-120",
-    "url": "http://place.map.kakao.com/18411998",
-    "categoryName": "교육,학문 > 학습시설 > 도서관 > 국공립도서관",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "서울도서관 서울 중구",
-    "reason": "name=1.00, address=1.00, distance=11m"
-  },
   "venue_서울시립미술아카이브_0yr854": {
     "venueId": "venue_서울시립미술아카이브_0yr854",
     "status": "matched",
@@ -52224,24 +52102,6 @@
     "query": "요트홀릭X뮤지엄원 부산 수영구",
     "reason": "no candidates returned"
   },
-  "venue_우리역사문화도서관_14zga8d": {
-    "venueId": "venue_우리역사문화도서관_14zga8d",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "947472492",
-    "officialName": "우리역사문화도서관",
-    "roadAddressName": "서울 강동구 진황도로 145",
-    "addressName": "서울 강동구 둔촌동 67",
-    "lat": 37.5331325455114,
-    "lng": 127.141309099094,
-    "url": "http://place.map.kakao.com/947472492",
-    "categoryName": "교육,학문 > 학습시설 > 도서관 > 작은도서관",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "우리역사문화도서관 서울 강동구",
-    "reason": "name=1.00, address=0.88, distance=0m"
-  },
   "venue_운율북클래식_1ij29vt": {
     "venueId": "venue_운율북클래식_1ij29vt",
     "status": "matched",
@@ -52706,25 +52566,6 @@
     "query": "한지체험박물관 충청북도 괴산군",
     "reason": "name=1.00, address=1.00, distance=4m"
   },
-  "venue_함양문화예술회관_1w0dt9s": {
-    "venueId": "venue_함양문화예술회관_1w0dt9s",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "17750593",
-    "officialName": "함양문화예술회관",
-    "roadAddressName": "경남 함양군 함양읍 필봉산길 55",
-    "addressName": "경남 함양군 함양읍 교산리 1044",
-    "lat": 35.524762668304,
-    "lng": 127.722243893125,
-    "phone": "055-960-6710",
-    "url": "http://place.map.kakao.com/17750593",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "함양문화예술회관 경남 함양군",
-    "reason": "name=1.00, address=1.00, distance=35m"
-  },
   "venue_합덕수리민속박물관_1qn2r4r": {
     "venueId": "venue_합덕수리민속박물관_1qn2r4r",
     "status": "matched",
@@ -53107,24 +52948,6 @@
     "checkedAt": "2026-12-05T20:26:28.988Z",
     "query": "화성시어린이문화센터 경기 화성시",
     "reason": "name=1.00, address=0.55, distance=2m"
-  },
-  "venue_건양대학교_zwgwxr": {
-    "venueId": "venue_건양대학교_zwgwxr",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://www.konyang.ac.kr/",
-    "officialName": "건양대학교 글로컬캠퍼스",
-    "roadAddressName": "충청남도 논산시 대학로 121",
-    "addressName": "충청남도 논산시 내동 26",
-    "lat": 36.1827999,
-    "lng": 127.1114387,
-    "url": "https://www.konyang.ac.kr/",
-    "categoryName": "교육,학문>대학교",
-    "confidence": 0.5368,
-    "matchedAt": "",
-    "checkedAt": "2026-12-06T08:28:23.070Z",
-    "query": "건양대학교 충청남도 논산시",
-    "reason": "name=0.45, address=0.55, distance=257m"
   },
   "venue_쇼킹케이팝센터showkingkpopcenter_lwszaz": {
     "venueId": "venue_쇼킹케이팝센터showkingkpopcenter_lwszaz",
@@ -53617,23 +53440,6 @@
     "query": "남양주 어린이비전센터 경기 남양주시",
     "reason": "name=0.83, address=0.88, distance=50m"
   },
-  "venue_남원국악전용공연장청아원_no8dqe": {
-    "venueId": "venue_남원국악전용공연장청아원_no8dqe",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "<b>청아원</b>:전북특별자치도 남원시 만인로 92",
-    "officialName": "청아원",
-    "roadAddressName": "전북특별자치도 남원시 만인로 92",
-    "addressName": "전북특별자치도 남원시 향교동 500",
-    "lat": 35.422185,
-    "lng": 127.3859129,
-    "categoryName": "문화,예술>공연장",
-    "confidence": 0.583,
-    "matchedAt": "",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "남원국악전용공연장 청아원 전북 남원시",
-    "reason": "name=0.25, address=0.88, distance=6m"
-  },
   "venue_대전청소년위캔센터_1ohu3qc": {
     "venueId": "venue_대전청소년위캔센터_1ohu3qc",
     "status": "matched",
@@ -53705,25 +53511,6 @@
     "checkedAt": "2026-12-14T10:39:17.404Z",
     "query": "더퍼포머 마술극장 충청북도 청주시",
     "reason": "name=1.00, address=0.55, distance=8m"
-  },
-  "venue_덕호아트홀_3lm6fb": {
-    "venueId": "venue_덕호아트홀_3lm6fb",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "27345300",
-    "officialName": "덕호아트홀",
-    "roadAddressName": "대구 수성구 명덕로 443-3",
-    "addressName": "대구 수성구 수성동3가 322-1",
-    "lat": 35.8547848176365,
-    "lng": 128.618478389244,
-    "phone": "053-744-2001",
-    "url": "http://place.map.kakao.com/27345300",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 1,
-    "matchedAt": "2026-12-14T10:39:17.404Z",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "덕호아트홀 대구 수성구",
-    "reason": "name=1.00, address=1.00, distance=6m"
   },
   "venue_도곡2문화센터_1afyv2k": {
     "venueId": "venue_도곡2문화센터_1afyv2k",
@@ -53818,24 +53605,6 @@
     "checkedAt": "2026-12-14T10:39:17.404Z",
     "query": "복합문화공간 몽향 서울 서대문구",
     "reason": "name=1.00, address=1.00, distance=0m"
-  },
-  "venue_부암아트홀_1j71qjs": {
-    "venueId": "venue_부암아트홀_1j71qjs",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1054661138",
-    "officialName": "부암아트홀",
-    "roadAddressName": "서울 종로구 자하문로 242",
-    "addressName": "서울 종로구 부암동 208-71",
-    "lat": 37.595736268107,
-    "lng": 126.964114903198,
-    "url": "http://place.map.kakao.com/1054661138",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-14T10:39:17.404Z",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "부암아트홀 서울 종로구",
-    "reason": "name=1.00, address=0.88, distance=5m"
   },
   "venue_빛고을아트스페이스_t64p8f": {
     "venueId": "venue_빛고을아트스페이스_t64p8f",
@@ -54562,24 +54331,6 @@
     "query": "태백문화예술회관 강원 태백시",
     "reason": "name=1.00, address=0.88, distance=6m"
   },
-  "venue_티엘아이아트센터_texdb5": {
-    "venueId": "venue_티엘아이아트센터_texdb5",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "http://www.tliart.co.kr/",
-    "officialName": "티엘아이 아트센터",
-    "roadAddressName": "경기도 성남시 중원구 양현로405번길 12 2층 티엘아이 아트센터",
-    "addressName": "경기도 성남시 중원구 여수동 195 2층 티엘아이 아트센터",
-    "lat": 37.417989,
-    "lng": 127.1275696,
-    "url": "http://www.tliart.co.kr/",
-    "categoryName": "문화,예술>공연장",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-14T10:39:17.404Z",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "티엘아이 아트센터 경기 성남시",
-    "reason": "name=1.00, address=0.88, distance=5m"
-  },
   "venue_프라움악기박물관_1nw58f8": {
     "venueId": "venue_프라움악기박물관_1nw58f8",
     "status": "matched",
@@ -54744,24 +54495,6 @@
     "checkedAt": "2026-12-14T13:41:01.484Z",
     "query": "웅진플레이도시 워터파크 경기 부천시",
     "reason": "name=0.65, address=1.00, distance=49m"
-  },
-  "venue_산림문학관1층중앙홀_a7ie4b": {
-    "venueId": "venue_산림문학관1층중앙홀_a7ie4b",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "26351052",
-    "officialName": "문학의집서울 산림문학관",
-    "roadAddressName": "서울 중구 퇴계로26길 65",
-    "addressName": "서울 중구 예장동 7-15",
-    "lat": 37.5581382367329,
-    "lng": 126.989275306879,
-    "url": "http://place.map.kakao.com/26351052",
-    "categoryName": "문화,예술 > 문화시설",
-    "confidence": 1,
-    "matchedAt": "2026-12-14T13:41:01.484Z",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "문학의집·서울 산림문학관 서울 중구",
-    "reason": "name=1.00, address=1.00, distance=3m"
   },
   "venue_내친구서울서울갤러리_xq5dqd": {
     "venueId": "venue_내친구서울서울갤러리_xq5dqd",
@@ -55579,15 +55312,6 @@
     "query": "서울시 종로구 율곡로 6, 트윈트리타워 A동 B1층, 6층 서울 종로구",
     "reason": "no candidates returned"
   },
-  "venue_서울책보고라운지_1iqklj6": {
-    "venueId": "venue_서울책보고라운지_1iqklj6",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "서울책보고 라운지 서울 송파구",
-    "reason": "no candidates returned"
-  },
   "venue_서울특별시종로구인사동길32통인화랑3f5f갤러리_112iczo": {
     "venueId": "venue_서울특별시종로구인사동길32통인화랑3f5f갤러리_112iczo",
     "status": "not_found",
@@ -55623,25 +55347,6 @@
     "query": "선릉문화공간 제이드409 서울 강남구",
     "reason": "no candidates returned"
   },
-  "venue_송도문화마루_rjh3dy": {
-    "venueId": "venue_송도문화마루_rjh3dy",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1532684582",
-    "officialName": "송도문화마루",
-    "roadAddressName": "인천 연수구 랜드마크로94번길 21",
-    "addressName": "인천 연수구 송도동 310-5",
-    "lat": 37.41618057324642,
-    "lng": 126.61748384181011,
-    "phone": "032-831-3300",
-    "url": "http://place.map.kakao.com/1532684582",
-    "categoryName": "문화,예술 > 문화시설",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-14T13:41:01.484Z",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "송도문화마루 인천 연수구",
-    "reason": "name=1.00, address=0.88, distance=0m"
-  },
   "venue_송파문화예술회관_v4wlw9": {
     "venueId": "venue_송파문화예술회관_v4wlw9",
     "status": "matched",
@@ -55659,25 +55364,6 @@
     "checkedAt": "2026-12-14T13:41:01.484Z",
     "query": "송파문화예술회관 서울 송파구",
     "reason": "name=1.00, address=1.00, distance=34m"
-  },
-  "venue_수상한창고_hcimex": {
-    "venueId": "venue_수상한창고_hcimex",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "121735136",
-    "officialName": "수상한창고",
-    "roadAddressName": "서울 금천구 금하로24길 7",
-    "addressName": "서울 금천구 시흥동 911-7",
-    "lat": 37.4506568455859,
-    "lng": 126.908814748809,
-    "phone": "010-2067-7428",
-    "url": "http://place.map.kakao.com/121735136",
-    "categoryName": "문화,예술 > 공연,연극",
-    "confidence": 0.958,
-    "matchedAt": "2026-12-14T13:41:01.484Z",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "수상한창고 서울 금천구",
-    "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_순천시립뿌리깊은나무박물관_6vytub": {
     "venueId": "venue_순천시립뿌리깊은나무박물관_6vytub",
@@ -56476,15 +56162,6 @@
     "checkedAt": "2026-12-15T13:38:49.375Z",
     "query": "나인 씨어터 서울 종로구",
     "reason": "name=1.00, address=0.88, distance=1m"
-  },
-  "venue_동네소셜라운지마포채그로9층라운지_feyw43": {
-    "venueId": "venue_동네소셜라운지마포채그로9층라운지_feyw43",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-15T13:38:49.375Z",
-    "query": "동네소셜라운지, 마포 채그로 9층 라운지 서울 마포구",
-    "reason": "no candidates returned"
   },
   "venue_든해소극장구모모씨어터_1gkwctf": {
     "venueId": "venue_든해소극장구모모씨어터_1gkwctf",
@@ -59260,15 +58937,6 @@
     "query": "서울특별시 중랑구 묵동 중랑역로 178 지하 서울 중랑구",
     "reason": "no candidates returned"
   },
-  "venue_서초구립한우리정보문화센터b1f한우리홀_1i0k16c": {
-    "venueId": "venue_서초구립한우리정보문화센터b1f한우리홀_1i0k16c",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-17T16:29:12.379Z",
-    "query": "서초구립 한우리정보문화센터 B1F 한우리홀 서울 서초구",
-    "reason": "no candidates returned"
-  },
   "venue_성동구민대학_1v9okbk": {
     "venueId": "venue_성동구민대학_1v9okbk",
     "status": "matched",
@@ -59768,15 +59436,6 @@
     "checkedAt": "2026-12-18T13:45:10.917Z",
     "query": "경주최부자댁 경북 경주시",
     "reason": "name=1.00, address=0.88, distance=unknown"
-  },
-  "venue_연기향교_ra4igo": {
-    "venueId": "venue_연기향교_ra4igo",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T13:45:10.917Z",
-    "query": "연기향교 세종특별자치시 0",
-    "reason": "no candidates returned"
   },
   "venue_월정사성보박물관기획전시실_12xv74j": {
     "venueId": "venue_월정사성보박물관기획전시실_12xv74j",
@@ -66561,5 +66220,32 @@
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "현대백화점 문화홀 서울 강남구",
     "reason": "name=0.64, address=1.00, distance=151m"
+  },
+  "venue_문학의집서울산림문학관_a7ie4b": {
+    "venueId": "venue_문학의집서울산림문학관_a7ie4b",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "26351052",
+    "officialName": "문학의집서울 산림문학관",
+    "roadAddressName": "서울 중구 퇴계로26길 65",
+    "addressName": "서울 중구 예장동 7-15",
+    "lat": 37.5581382367329,
+    "lng": 126.989275306879,
+    "url": "http://place.map.kakao.com/26351052",
+    "categoryName": "문화,예술 > 문화시설",
+    "confidence": 1,
+    "matchedAt": "2026-12-18T20:28:46.970Z",
+    "checkedAt": "2026-12-18T20:28:46.970Z",
+    "query": "문학의집·서울 산림문학관 서울 중구",
+    "reason": "name=1.00, address=1.00, distance=3m"
+  },
+  "venue_서울도서관3층사서교육실서울도서관3층사서교육실_1780tpn": {
+    "venueId": "venue_서울도서관3층사서교육실서울도서관3층사서교육실_1780tpn",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-18T20:28:46.970Z",
+    "query": "서울도서관 3층 사서교육실 서울도서관 3층 사서교육실 서울 중구",
+    "reason": "no candidates returned"
   }
 }
