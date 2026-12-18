@@ -70,6 +70,7 @@
     { "name": "interpark", "priority": "critical", "command": "npx tsx scripts/scrape-interpark.ts" },
     { "name": "yes24-exclusive", "priority": "optional", "command": "npx tsx scripts/scrape-yes24-exclusive.ts" },
     { "name": "timeticket", "priority": "optional", "command": "npx tsx scripts/scrape-timeticket.ts" },
+    { "name": "sssd", "priority": "optional", "command": "npx tsx scripts/scrape-sssd.ts" },
     { "name": "heritage-events", "priority": "optional", "command": "npx tsx scripts/scrape-heritage-events.ts" },
     { "name": "cinemas", "priority": "optional", "command": "npx tsx scripts/scrape-cinemas.ts" },
     { "name": "cinema-relay-ids", "priority": "optional", "command": "npx tsx scripts/map-cinema-relay-ids.ts" },
