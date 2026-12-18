@@ -10,7 +10,7 @@
  * Only API-provided values are stored: fee/audience/contact are copied verbatim when
  * present and never guessed; operating hours are not provided by the API and are omitted.
  */
-import path from 'path';
+import path from 'path'; import fs from 'fs';
 import crypto from 'crypto';
 import { XMLParser } from 'fast-xml-parser';
 import { atomicWriteJsonPreserve } from './utils/scraper-utils';
@@ -184,6 +184,7 @@ async function main() {
             return !/^20\d{2}\.\d{2}\.\d{2}$/.test(end) || end >= todayKey;
         })
         .sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title, 'ko'));
+    try { const prev = JSON.parse(fs.readFileSync(OUTPUT_PATH, 'utf8')); const seen = new Set(records.map((r: any) => String(r.id || r.link))); for (const r of prev) { const end = String(r.date || '').split('~').pop()?.trim() || ''; if (end >= todayKey && seen.has(String(r.id || r.link)) === false) records.push(r); } } catch {} records.sort((a: any, b: any) => a.date.localeCompare(b.date));
     const result = atomicWriteJsonPreserve(OUTPUT_PATH, records, { label: 'heritage-events.json' });
     console.log(`[heritage] saved ${records.length} events → ${OUTPUT_PATH}`, result);
 }
