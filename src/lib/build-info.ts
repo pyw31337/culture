@@ -37,6 +37,8 @@ export interface DataSourceSummary {
     file: string;
     itemCount: number;
     updatedAt: string | null;
+    /** 'collected' = 항목의 실제 수집 시각, 'commit' = 파일 커밋 시각(수집 시각이 없는 원천) */
+    updatedAtBasis?: 'collected' | 'commit';
     ageDays: number | null;
     freshness: DataSourceFreshness;
     seasonal: boolean;

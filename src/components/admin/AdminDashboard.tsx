@@ -1016,7 +1016,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
 
                                             <div className="mt-4 pt-3 border-t border-white/10 text-[12px] text-slate-400 light:border-slate-100 light:text-slate-500">
                                                 <div className="flex items-center justify-between">
-                                                    <span>마지막 수집</span>
+                                                    <span>{source.updatedAtBasis === 'commit' ? '마지막 갱신(파일 기준)' : '마지막 수집'}</span>
                                                     <strong className="text-slate-300 light:text-slate-700">
                                                         {formatKoreanDateTime(source.updatedAt, '기록 없음')}
                                                     </strong>
@@ -1082,6 +1082,9 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     </td>
                                                     <td className="px-4 py-3 text-slate-300 light:text-slate-600">
                                                         {formatKoreanDateTime(source.updatedAt, '-')}
+                                                        {source.updatedAtBasis === 'commit' && (
+                                                            <span className="ml-1 text-[11px] text-slate-500" title="항목에 수집 시각이 없어 파일 갱신 시각으로 표시">(파일 기준)</span>
+                                                        )}
                                                     </td>
                                                     <td className="px-4 py-3 text-right text-slate-400">
                                                         {source.seasonal ? '비시즌' : source.ageDays !== null ? `${source.ageDays}일` : '-'}
