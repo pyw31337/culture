@@ -802,13 +802,6 @@ export default function PerformanceList({
                         </h1>
                     </Link>
 
-                    {/* 데스크톱(≥768px) 상단 메뉴 — 모바일 하단 탭바를 대신한다 */}
-                    <nav aria-label="주요 메뉴" className="hidden md:flex items-center gap-1 text-sm font-bold text-gray-400 light:text-gray-600">
-                        <Link href="/map" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">지도보기</Link>
-                        <Link href="/calendar" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">달력보기</Link>
-                        <Link href="/mypage" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">마이페이지</Link>
-                    </nav>
-
                     <div className="flex items-center gap-1">
                         <button
                             onClick={toggleTheme}
