@@ -62,6 +62,33 @@ async function scrollToLoadAll(page: any, listSelector: string) {
 }
 
 async function extractListItems(page: any, listSelector: string) {
+  // 2026 개편 SPA: 카드 컨테이너의 data-class-idx가 상세 ID다.
+  const domCards = await page.evaluate(() => {
+    const cards = [...document.querySelectorAll('[data-class-idx]')];
+    const out: any[] = [];
+    for (const card of cards) {
+      const idx = card.getAttribute('data-class-idx');
+      const img = card.querySelector('img');
+      const title = (img?.getAttribute('alt') || '').trim();
+      if (!idx || !title) continue;
+      const text = (card as HTMLElement).innerText || '';
+      const lines = text.split(String.fromCharCode(10)).map((x: string) => x.trim()).filter(Boolean);
+      const meta = lines.find((x: string) => x.includes('·')) || '';
+      const priceLine = lines.find((x: string) => /[0-9,]+원/.test(x)) || '';
+      out.push({
+        title,
+        link: 'https://www.sssd.co.kr/m/class/detail/' + idx,
+        image: img?.getAttribute('src') || '',
+        category: meta.split('·')[0]?.trim() || '',
+        region: meta.split('·')[1]?.trim() || '',
+        price: priceLine,
+        source: 'sssd-class',
+      });
+    }
+    return out;
+  }).catch(() => []);
+  if (domCards.length >= 5) return domCards;
+
     return await page.evaluate((selector: string) => {
         const elements = Array.from(document.querySelectorAll(selector));
         return elements.map(el => {
