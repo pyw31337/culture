@@ -237,11 +237,11 @@ export default function UnifiedSearchResults({
                     <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5 mb-0.5">
                             {entry.genreLabel && (
-                                <span className={clsx('inline-flex shrink-0 items-center rounded px-1.5 py-[2px] text-[10px] font-extrabold leading-none text-white', style.twBg)}>
+                                <span className={clsx('inline-flex shrink-0 items-center rounded px-1.5 py-[2px] text-xs font-extrabold leading-none text-white', style.twBg)}>
                                     {entry.genreLabel}
                                 </span>
                             )}
-                            <span className="truncate text-[11px] text-gray-400 light:text-gray-500">{formatContentDate(entry)}</span>
+                            <span className="truncate text-xs text-gray-400 light:text-gray-500">{formatContentDate(entry)}</span>
                         </div>
                         <Highlight text={entry.title} query={hit.matchedOn === 'title' ? trimmed : ''}
                             className="block truncate text-[15px] font-extrabold text-white light:text-gray-900" />
@@ -254,7 +254,7 @@ export default function UnifiedSearchResults({
                         </div>
                     </div>
                     {distanceFrom && entry.lat ? (
-                        <span className="shrink-0 text-[11px] font-bold text-gray-400">{distanceLabel(distanceFrom, entry.lat, entry.lng)}</span>
+                        <span className="shrink-0 text-xs font-bold text-gray-400">{distanceLabel(distanceFrom, entry.lat, entry.lng)}</span>
                     ) : null}
                 </button>
             </li>
@@ -286,7 +286,7 @@ export default function UnifiedSearchResults({
                     <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5">
                             <Highlight text={entry.name} query={trimmed} className="truncate text-[15px] font-extrabold text-white light:text-gray-900" />
-                            <span className="shrink-0 rounded bg-white/10 light:bg-gray-100 px-1.5 py-[2px] text-[10px] font-bold text-gray-300 light:text-gray-600">
+                            <span className="shrink-0 rounded bg-white/10 light:bg-gray-100 px-1.5 py-[2px] text-xs font-bold text-gray-300 light:text-gray-600">
                                 {entry.category || LOCATION_KIND_LABEL[entry.locationKind]}
                             </span>
                         </div>
@@ -298,7 +298,7 @@ export default function UnifiedSearchResults({
                         </div>
                     </div>
                     {distanceFrom ? (
-                        <span className="shrink-0 text-[11px] font-bold text-gray-400">{distanceLabel(distanceFrom, entry.lat, entry.lng)}</span>
+                        <span className="shrink-0 text-xs font-bold text-gray-400">{distanceLabel(distanceFrom, entry.lat, entry.lng)}</span>
                     ) : null}
                 </button>
             </li>
@@ -414,7 +414,7 @@ export default function UnifiedSearchResults({
                             </div>
                         )}
                         {isPending && (
-                            <div className="flex items-center justify-center gap-1.5 py-2 text-[11px] text-gray-500">
+                            <div className="flex items-center justify-center gap-1.5 py-2 text-xs text-gray-500">
                                 <Loader2 className="w-3 h-3 animate-spin" /> 장소를 더 찾는 중…
                             </div>
                         )}

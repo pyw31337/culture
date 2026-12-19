@@ -371,7 +371,7 @@ export default function HeroSection({
                         <button
                             onClick={handleCurrentLocationClick}
                             className={clsx(
-                                "flex items-center gap-1 transition-colors group/label mr-2",
+                                "touch-44 flex items-center gap-1 transition-colors group/label mr-2",
                                 searchMode === 'location'
                                     ? "hover:text-white light:hover:text-emerald-600"
                                     : "hover:text-white light:hover:text-purple-600"
@@ -394,7 +394,7 @@ export default function HeroSection({
                         <span
                             onClick={() => setIsHeroFilterExpanded(prev => !prev)}
                             className={clsx(
-                                "text-white light:text-black cursor-pointer hover:border-white transition-colors",
+                                "touch-44 text-white light:text-black cursor-pointer hover:border-white transition-colors",
                                 searchMode === 'location'
                                     ? "border-b border-emerald-400"
                                     : "border-b border-[#a78bfa]"
@@ -596,7 +596,7 @@ export default function HeroSection({
                                         handleKeyDown(e);
                                     }
                                 }}
-                                className="bg-transparent border-none text-white light:text-black text-lg font-extrabold px-5 py-3 w-full lg:w-[480px] focus:outline-none placeholder-gray-600 caret-white light:caret-black"
+                                className="bg-transparent border-none text-white light:text-black text-base sm:text-lg font-extrabold px-3 sm:px-5 py-3 w-full lg:w-[480px] focus:outline-none placeholder-gray-600 caret-white light:caret-black"
                                 placeholder="공연·장소·동네 통합검색"
                             />
                             {/* Reset Button (Next to Input) */}

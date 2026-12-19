@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import TasteView from '@/components/TasteView';
+import TastePageClient from './TastePageClient';
 
 export const metadata: Metadata = {
   title: '내 취향 — Culture Flow',
@@ -7,5 +7,5 @@ export const metadata: Metadata = {
 };
 
 export default function TastePage() {
-  return <TasteView />;
+  return <TastePageClient />;
 }

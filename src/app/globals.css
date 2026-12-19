@@ -667,6 +667,34 @@ body {
   }
 }
 
+/* 데스크톱(≥768px): 하단 탭바 대신 머리말 상단 메뉴를 쓴다 */
+.myp-topnav { display: none; }
+@media (min-width: 768px) {
+  .myp-shell { padding-bottom: 32px; }
+  .myp-topnav { display: flex; align-items: center; gap: 4px; margin-left: 8px; }
+  .myp-topnav a {
+    display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px;
+    border-radius: var(--lds-r-full, 999px); font-size: 13px; font-weight: 700; color: #61616b;
+    transition: background-color .15s ease, color .15s ease;
+  }
+  .myp-topnav a:hover { background: rgba(16,16,20,.06); color: #101014; }
+  .dark .myp-topnav a { color: #a1a1aa; }
+  .dark .myp-topnav a:hover { background: rgba(255,255,255,.08); color: #fff; }
+}
+
+/* 내 취향 페이지(/taste) — 자체 머리말(로고·뒤로가기·마이페이지) */
+.taste-top .taste-logo { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
+.taste-top .taste-logo img { width: 28px; height: 28px; object-fit: contain; }
+.taste-top .taste-title { font-size: var(--lds-fs-lg, 17px); font-weight: 800; letter-spacing: -.03em; }
+.taste-top .taste-mypage {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px;
+  border-radius: var(--lds-r-full, 999px); background: rgba(109,40,217,.08);
+  color: #6d28d9; font-size: 13px; font-weight: 800;
+}
+.taste-top .taste-mypage:hover { background: rgba(109,40,217,.14); }
+.dark .taste-top .taste-mypage { background: rgba(167,139,250,.14); color: #c4b5fd; }
+.taste-shell .ctv { padding-top: var(--lds-sp-6, 24px); min-height: 0; }
+
 .ctv.is-emb { min-height: 0; padding: 0; background: transparent; }
 .ctv .emb-h { font-size: clamp(20px, 3.2vw, 32px); font-weight: 800; letter-spacing: -.04em; line-height: 1.2; margin: var(--lds-sp-2, 8px) 0 0; }
 

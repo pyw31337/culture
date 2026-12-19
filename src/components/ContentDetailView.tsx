@@ -788,7 +788,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                                 aria-label={item.linkTitle || `${item.label} 링크 열기`}
                                                                 className="text-base text-emerald-600 dark:text-emerald-400 font-extrabold text-left hover:underline flex items-center gap-2 w-fit"
                                                             >
-                                                                <span className="break-all">{item.text}</span>
+                                                                <span className="break-keep [overflow-wrap:anywhere]">{item.text}</span>
                                                                 <ExternalLink className="w-3 h-3 opacity-50 shrink-0" />
                                                             </a>
                                                         ) : (
@@ -798,12 +798,12 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                                 aria-label={item.linkTitle || `${item.label} 링크 열기`}
                                                                 className="text-base text-emerald-600 dark:text-emerald-400 font-extrabold text-left hover:underline flex items-center gap-2 w-fit"
                                                             >
-                                                                <span className="break-all">{item.text}</span>
+                                                                <span className="break-keep [overflow-wrap:anywhere]">{item.text}</span>
                                                                 <ExternalLink className="w-3 h-3 opacity-50 shrink-0" />
                                                             </button>
                                                         )
                                                     ) : (
-                                                        <p className="text-base text-gray-700 dark:text-gray-300 font-bold whitespace-pre-wrap leading-relaxed">
+                                                        <p className="text-base text-gray-700 dark:text-gray-300 font-bold whitespace-pre-wrap leading-relaxed break-keep [overflow-wrap:anywhere]">
                                                             {item.text}
                                                         </p>
                                                     )}
