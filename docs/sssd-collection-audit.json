@@ -1,0 +1,6 @@
+{
+  "schema": "sssd-collection-audit/v1",
+  "source": "npm run scrape:sssd",
+  "data": "src/data/sssd-class.json",
+  "records": 1
+}
