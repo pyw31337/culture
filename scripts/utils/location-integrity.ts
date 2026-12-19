@@ -1,4 +1,4 @@
-import { buildPerformanceLocationKey, getPerformanceLocationLabel, getPerformanceVenueKey, isSevereAddressMismatch, resolveVenueInfoForPerformance } from '../../src/lib/location-display';
+import { buildPerformanceLocationKey, getPerformanceLocationLabel, getPerformanceVenueKey, isGenericAddressEcho, isSevereAddressMismatch, resolveVenueInfoForPerformance } from '../../src/lib/location-display';
 import type { Performance } from '../../src/types';
 
 type VenueRecord = Record<string, {
@@ -35,6 +35,9 @@ export function hasAuthoritativeAddress(performance: Performance) {
     const address = normalizeWhitespace(performance.address).replace(/지도보기$/g, '');
     if (!address || address === '정보 없음') return false;
     if (address === normalizeWhitespace(performance.venue)) return false;
+    // A venue-name echo such as "전북 전북예술회관 공연장" (source fallback: region + venue) is not
+    // an address. Resolve uses the same rule so the venue dictionary address is shown instead.
+    if (isGenericAddressEcho(performance.address, performance.venue)) return false;
     return /(서울|부산|대구|인천|광주|대전|울산|세종|경기|강원|충북|충남|전북|전남|경북|경남|제주)/.test(address);
 }
 

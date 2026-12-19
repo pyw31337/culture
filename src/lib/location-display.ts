@@ -152,7 +152,7 @@ function looksLikeDetailedAddress(value?: string) {
     return false;
 }
 
-function isGenericAddressEcho(value?: string, venue?: string) {
+export function isGenericAddressEcho(value?: string, venue?: string) {
     const cleaned = sanitizeAddress(value);
     const venueName = normalizeWhitespace(venue);
     if (!cleaned || !venueName) return false;
