@@ -21,7 +21,6 @@ jobs:
       - name: 솜씨당 실제 수집
         run: |
           npm ci
-          npx puppeteer browsers install chrome
           npm run scrape:sssd
       - name: 공통 적용
         env:
