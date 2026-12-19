@@ -166,8 +166,8 @@ export default function BottomNav({
     };
 
     return (
-        <nav className="fixed bottom-0 left-0 right-0 z-[5000] pb-safe md:hidden">
-            <div className="relative max-w-7xl mx-auto px-2">
+        <nav className="fixed bottom-0 left-0 right-0 z-[5000] pb-safe md:bottom-4 md:left-1/2 md:right-auto md:w-[min(560px,calc(100vw-32px))] md:-translate-x-1/2">
+            <div className="relative max-w-7xl mx-auto px-2 md:px-0">
                 {/* 가운데 떠 있는 검색 버튼 — 위치·검색 시트를 연다 */}
                 <div className="absolute left-1/2 -translate-x-1/2 -top-6 z-10">
                     <button
@@ -193,7 +193,7 @@ export default function BottomNav({
 
                 {/* 하단 바 */}
                 <div className={clsx(
-                    "relative rounded-t-3xl overflow-hidden transition-colors duration-150",
+                    "relative rounded-t-3xl overflow-hidden transition-colors duration-150 md:rounded-3xl md:border md:shadow-[0_8px_28px_rgba(0,0,0,0.16)]",
                     searchMode === 'location'
                         ? "bg-[#061712]/96 light:bg-white border-t border-emerald-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
                         : "bg-[#12071f]/96 light:bg-white border-t border-purple-500/20 light:border-black/5 shadow-[0_-4px_16px_rgba(0,0,0,0.18)] light:shadow-[0_-4px_14px_rgba(0,0,0,0.05)]"
