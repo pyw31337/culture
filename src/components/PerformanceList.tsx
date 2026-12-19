@@ -802,6 +802,13 @@ export default function PerformanceList({
                         </h1>
                     </Link>
 
+                    {/* 데스크톱(≥768px) 상단 메뉴 — 모바일 하단 탭바를 대신한다 */}
+                    <nav aria-label="주요 메뉴" className="hidden md:flex items-center gap-1 text-sm font-bold text-gray-400 light:text-gray-600">
+                        <Link href="/map" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">지도보기</Link>
+                        <Link href="/calendar" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">달력보기</Link>
+                        <Link href="/mypage" className="px-3 py-2 rounded-full hover:text-white light:hover:text-black transition-colors">마이페이지</Link>
+                    </nav>
+
                     <div className="flex items-center gap-1">
                         <button
                             onClick={toggleTheme}
@@ -918,7 +925,7 @@ export default function PerformanceList({
             )}
 
             {/* 3. Main Content */}
-            <main id="culture-results" className="max-w-7xl mx-auto px-5 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] relative z-10">
+            <main id="culture-results" className="max-w-7xl mx-auto px-5 pt-8 pb-[calc(120px+env(safe-area-inset-bottom,0px))] md:pb-16 relative z-10">
                 <div className="px-[1.6%]">
                     <ResultsHeader
                         viewMode={viewMode} activeLocation={activeLocation} searchLocation={searchLocation} searchText={searchText}

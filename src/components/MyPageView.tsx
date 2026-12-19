@@ -176,6 +176,12 @@ export default function MyPageView() {
                 </button>
                 <h1>마이페이지</h1>
                 <span className="grow" />
+                {/* 데스크톱(≥768px) 상단 메뉴 — 이 폭에서는 하단 탭바를 숨긴다 */}
+                <nav className="myp-topnav" aria-label="주요 메뉴">
+                    <Link href="/">홈</Link>
+                    <Link href="/map">지도보기</Link>
+                    <Link href="/calendar">달력보기</Link>
+                </nav>
                 {/* 렛츠 통합 계정 슬롯 — SDK 자동 버튼(검색·로그인)은 이 화면에서 쓰지 않는다 */}
                 <div className="ct-lets-slot" data-lets-account="" aria-hidden="true" />
             </header>

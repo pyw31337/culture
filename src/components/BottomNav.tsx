@@ -166,7 +166,7 @@ export default function BottomNav({
     };
 
     return (
-        <nav className="fixed bottom-0 left-0 right-0 z-[5000] pb-safe">
+        <nav className="fixed bottom-0 left-0 right-0 z-[5000] pb-safe md:hidden">
             <div className="relative max-w-7xl mx-auto px-2">
                 {/* 가운데 떠 있는 검색 버튼 — 위치·검색 시트를 연다 */}
                 <div className="absolute left-1/2 -translate-x-1/2 -top-6 z-10">
