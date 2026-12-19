@@ -670,11 +670,17 @@ body {
 /* 내 취향 페이지(/taste) — 자체 머리말(로고·뒤로가기·마이페이지) */
 .taste-top .taste-logo { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-size: 15px; font-weight: 800; letter-spacing: -.03em; }
 .taste-top .taste-logo img { width: 28px; height: 28px; object-fit: contain; }
-.taste-top .taste-title { font-size: var(--lds-fs-lg, 17px); font-weight: 800; letter-spacing: -.03em; }
+.taste-top .taste-title { font-size: var(--lds-fs-lg, 17px); font-weight: 800; letter-spacing: -.03em; white-space: nowrap; }
 .taste-top .taste-mypage {
-  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px;
+  display: inline-flex; align-items: center; flex: none; white-space: nowrap; min-height: 40px; padding: 0 14px;
   border-radius: var(--lds-r-full, 999px); background: rgba(109,40,217,.08);
   color: #6d28d9; font-size: 13px; font-weight: 800;
+}
+@media (max-width: 420px) {
+  /* 320px: 로고 워드마크를 줄이고(아이콘만) 제목·마이페이지 버튼이 한 줄에 들어오게 한다 */
+  .taste-top .taste-logo span { display: none; }
+  .taste-top .taste-mypage { padding: 0 12px; }
+  .taste-top .taste-title { font-size: 15px; }
 }
 .taste-top .taste-mypage:hover { background: rgba(109,40,217,.14); }
 .dark .taste-top .taste-mypage { background: rgba(167,139,250,.14); color: #c4b5fd; }

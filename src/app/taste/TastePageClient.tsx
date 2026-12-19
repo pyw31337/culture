@@ -35,6 +35,8 @@ export default function TastePageClient() {
                     <User size={15} aria-hidden="true" style={{ marginRight: 6 }} />
                     마이페이지
                 </Link>
+                {/* 렛츠 통합 계정 슬롯 — SDK 자동 버튼(검색·로그인)은 이 화면에서 쓰지 않는다 */}
+                <div className="ct-lets-slot" data-lets-account="" aria-hidden="true" />
             </header>
             <TasteView />
         </div>
