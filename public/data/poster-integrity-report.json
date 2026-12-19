@@ -1,51 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T00:25:10.392Z",
+  "checkedAt": "2026-12-19T21:25:35.263Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8283,
-  "verified": 8150,
-  "unavailable": 133,
+  "total": 8273,
+  "verified": 8142,
+  "unavailable": 131,
   "pending": 0,
-  "recoveredFromAlternate": 96,
+  "recoveredFromAlternate": 51,
   "unavailableSamples": [
     {
-      "id": "perf_종가의_정신_불천위제사_고정리_종가마을_20261219",
-      "title": "종가의 정신-불천위제사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_과객을_후하게_대접하라_경주최부자댁_20261219",
-      "title": "과객을 후하게 대접하라.",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "museum_불복장_유물_특별전",
-      "title": "“ 불복장 유물” 특별전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
-      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
+      "title": "구급! 퀴즈 미션!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -53,13 +18,6 @@
     {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
       "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
-      "title": "구급! 퀴즈 미션!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -79,8 +37,36 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_범죄도시5",
-      "title": "범죄도시5",
+      "id": "museum_불복장_유물_특별전",
+      "title": "“ 불복장 유물” 특별전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
+      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
+      "title": "수성빛예술제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -100,29 +86,15 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_비스트헌터_배틀정글",
-      "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261215",
-      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -135,6 +107,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261215",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261215",
       "title": "빛, 생명을 처방하다",
       "source": "remote",
@@ -142,8 +121,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
+      "id": "movie_비스트헌터_배틀정글",
+      "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
+      "title": "강남아이즈 미디어 윈터페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -156,15 +142,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
-      "title": "빛, 생명을 처방하다",
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
-      "title": "수성빛예술제",
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -177,15 +163,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
+      "title": "서천 마량진항 해넘이 해돋이 행사",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
-      "title": "서천 마량진항 해넘이 해돋이 행사",
+      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,8 +205,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -267,8 +253,8 @@
       "failure": "Input buffer contains unsupported image format"
     },
     {
-      "id": "class_Google_Play",
-      "title": "Google Play",
+      "id": "class_빠른예약",
+      "title": "빠른예약",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -290,13 +276,6 @@
     {
       "id": "movie_바다탐험대옥토넛어보브앤비욘드_똘똘뭉쳐대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_임영웅_아임히어로더스타디움2",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -734,6 +713,29 @@
     {
       "id": "ott_naver_이재,곧죽습니다",
       "title": "이재, 곧 죽습니다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_잠입:클라라와도둑들",
+      "title": "잠입: 클라라와 도둑들",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_조각도시",
+      "title": "조각도시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_주토피아2",
+      "title": "주토피아 2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

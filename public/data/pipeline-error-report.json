@@ -1,48 +1,1934 @@
 {
-  "generatedAt": "2026-12-14T08:03:01.266Z",
-  "runId": "49237249490",
-  "commit": "eaea087d4042b15a4d453689aca2327c027c2229",
+  "generatedAt": "2026-12-19T21:25:20.069Z",
+  "runId": "50539139498",
+  "commit": "e60bc6d35b02d6bcda626e99e8799e4a81a61f2e",
   "failures": [
-    {
-      "source": "umclass",
-      "kind": "access-or-structure",
-      "action": "retained-last-good-data",
-      "blocking": false
-    },
     {
       "source": "museum",
       "kind": "timeout",
       "action": "retained-last-good-data",
       "blocking": false
-    },
-    {
-      "source": "mommom",
-      "kind": "scraper-failure",
-      "action": "retry-and-retain-on-failure",
-      "blocking": false
     }
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 0,
-    "changedFields": 0,
-    "details": []
+    "changedRecords": 119,
+    "changedFields": 271,
+    "details": [
+      {
+        "id": "kopis_PF286545",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF286545",
+        "source": "kopis",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF138268",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF296245",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF296245",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF293356",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF293356",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF285349",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF285349",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF291062",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF291062",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF299744",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF267104",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF296263",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF296263",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300312",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302736",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302736",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302727",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302727",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302374",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302374",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301964",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301964",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304427",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304427",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304411",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304411",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304403",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304403",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305676",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305676",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305668",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305668",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305666",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305551",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305551",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305851",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305851",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305823",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305823",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305935",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306161",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305510",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305510",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305499",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305499",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305142",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305019",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305019",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306608",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306608",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306452",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306452",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304882",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304882",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304760",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304711",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304289",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304289",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304251",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304157",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304068",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303578",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303502",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303241",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303241",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303067",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303033",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303033",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305084",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305084",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303036",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303036",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301826",
+        "source": "kopis",
+        "field": "price",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301826",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301826",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301593",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301593",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301117",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301113",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301113",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300941",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300941",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300598",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300598",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF299695",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF299695",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF247055",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306709",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306709",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306651",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307103",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307103",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307082",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302025",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF302025",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301550",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF301550",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307267",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307267",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307306",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307635",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307923",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307923",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308088",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308088",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308050",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308211",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308211",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308554",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308554",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308474",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308474",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308678",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308342",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308342",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308879",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308879",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308873",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308849",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308831",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308303",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308285",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309007",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308957",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308957",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF282103",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309078",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309078",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309039",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308114",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308114",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309123",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309281",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309281",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_성냥팔이_THE_LAST_MAN",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_성냥팔이_THE_LAST_MAN",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_성냥팔이_THE_LAST_MAN",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_성냥팔이_THE_LAST_MAN",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_성냥팔이_THE_LAST_MAN",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동망",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동망",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진진경_첫_서울_콘서트_첫눈에",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웨이브투어스_서울_단독_콘서트",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_뮤지컬배우_박경호X이세헌_콘서트_H_WINTER",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_뮤지컬배우_박경호X이세헌_콘서트_H_WINTER",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_뮤지컬배우_박경호X이세헌_콘서트_H_WINTER",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_뮤지컬배우_박경호X이세헌_콘서트_H_WINTER",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_뮤지컬배우_박경호X이세헌_콘서트_H_WINTER",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연정_YEONJEONG_단독공연_사랑에_춤추고",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연정_YEONJEONG_단독공연_사랑에_춤추고",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연정_YEONJEONG_단독공연_사랑에_춤추고",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연정_YEONJEONG_단독공연_사랑에_춤추고",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연정_YEONJEONG_단독공연_사랑에_춤추고",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_g0nny_MINTPAPER_20th_SPECIAL_LIVE",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_g0nny_MINTPAPER_20th_SPECIAL_LIVE",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_g0nny_MINTPAPER_20th_SPECIAL_LIVE",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_g0nny_MINTPAPER_20th_SPECIAL_LIVE",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_g0nny_MINTPAPER_20th_SPECIAL_LIVE",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_지하생활자의수기",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_지하생활자의수기",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_지하생활자의수기",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_지하생활자의수기",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_지하생활자의수기",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_T와_F의_로맨스",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_T와_F의_로맨스",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_빈방_있습니까",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_빈방_있습니까",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_빈방_있습니까",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_빈방_있습니까",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_빈방_있습니까",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_니콜라이_루간스키_피아노_리사이틀",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_Stray_Kids_World_Tour_RUN_IT_SEOUL_SPECIAL",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_Stray_Kids_World_Tour_RUN_IT_SEOUL_SPECIAL",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_Stray_Kids_World_Tour_RUN_IT_SEOUL_SPECIAL",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_Stray_Kids_World_Tour_RUN_IT_SEOUL_SPECIAL",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동물의_사육제에_초대받은_하피스트",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동물의_사육제에_초대받은_하피스트",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동물의_사육제에_초대받은_하피스트",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동물의_사육제에_초대받은_하피스트",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_동물의_사육제에_초대받은_하피스트",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_김주환_교수와_함께하는_텅_빈_고요한_밤",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_김주환_교수와_함께하는_텅_빈_고요한_밤",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_김주환_교수와_함께하는_텅_빈_고요한_밤",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_김주환_교수와_함께하는_텅_빈_고요한_밤",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_김주환_교수와_함께하는_텅_빈_고요한_밤",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_대니_구_크리스마스_콘서트_HOME",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_대니_구_크리스마스_콘서트_HOME",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_대니_구_크리스마스_콘서트_HOME",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_대니_구_크리스마스_콘서트_HOME",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_대니_구_크리스마스_콘서트_HOME",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_미래_극장_연습",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_미래_극장_연습",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_미래_극장_연습",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_미래_극장_연습",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_미래_극장_연습",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_행인두부의_마음",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_행인두부의_마음",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_행인두부의_마음",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_행인두부의_마음",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_행인두부의_마음",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_EVAN_FAN_LIVE_EVERLASTING_IN_KOREA",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_EVAN_FAN_LIVE_EVERLASTING_IN_KOREA",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_EVAN_FAN_LIVE_EVERLASTING_IN_KOREA",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_EVAN_FAN_LIVE_EVERLASTING_IN_KOREA",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나이틀리_NIGHTLY_내한공연",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나이틀리_NIGHTLY_내한공연",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나이틀리_NIGHTLY_내한공연",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나이틀리_NIGHTLY_내한공연",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나이틀리_NIGHTLY_내한공연",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웬디_완더_내한공연_THE_HOUSE_OF_Wendy_Wander_2026_2027_ASIA_TOUR_IN_SEOUL",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웬디_완더_내한공연_THE_HOUSE_OF_Wendy_Wander_2026_2027_ASIA_TOUR_IN_SEOUL",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웬디_완더_내한공연_THE_HOUSE_OF_Wendy_Wander_2026_2027_ASIA_TOUR_IN_SEOUL",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웬디_완더_내한공연_THE_HOUSE_OF_Wendy_Wander_2026_2027_ASIA_TOUR_IN_SEOUL",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_웬디_완더_내한공연_THE_HOUSE_OF_Wendy_Wander_2026_2027_ASIA_TOUR_IN_SEOUL",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_식스_더_뮤지컬_SIX_THE_MUSICAL",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_식스_더_뮤지컬_SIX_THE_MUSICAL",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_창작가무극_신과_함께_저승편",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인사이드_더_플레이_카지노X",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인사이드_더_플레이_카지노X",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인사이드_더_플레이_카지노X",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인사이드_더_플레이_카지노X",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인사이드_더_플레이_카지노X",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_데미안_라이스_내한공연_Damien_Rice_O_25th_Anniversary_Tour",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_데미안_라이스_내한공연_Damien_Rice_O_25th_Anniversary_Tour",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_데미안_라이스_내한공연_Damien_Rice_O_25th_Anniversary_Tour",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_데미안_라이스_내한공연_Damien_Rice_O_25th_Anniversary_Tour",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_데미안_라이스_내한공연_Damien_Rice_O_25th_Anniversary_Tour",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_수상한_PT샵_The_Hot_Edition",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_수상한_PT샵_The_Hot_Edition",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_수상한_PT샵_The_Hot_Edition",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_수상한_PT샵_The_Hot_Edition",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_수상한_PT샵_The_Hot_Edition",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인간",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_인간",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_봉주르_장자크_상페",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_봉주르_장자크_상페",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진격의_거인_오피셜_오케스트라_콘서트_Symphony_from_Paradis",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진격의_거인_오피셜_오케스트라_콘서트_Symphony_from_Paradis",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진격의_거인_오피셜_오케스트라_콘서트_Symphony_from_Paradis",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진격의_거인_오피셜_오케스트라_콘서트_Symphony_from_Paradis",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_진격의_거인_오피셜_오케스트라_콘서트_Symphony_from_Paradis",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_시간을_파는_상점",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_시간을_파는_상점",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_시간을_파는_상점",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_시간을_파는_상점",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_시간을_파는_상점",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_삐삐",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_삐삐",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나의_히어로_아카데미아_in_콘서트",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나의_히어로_아카데미아_in_콘서트",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나의_히어로_아카데미아_in_콘서트",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나의_히어로_아카데미아_in_콘서트",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_나의_히어로_아카데미아_in_콘서트",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_이반_피셔_부다페스트_페스티벌_오케스트라",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_이반_피셔_부다페스트_페스티벌_오케스트라",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_이반_피셔_부다페스트_페스티벌_오케스트라",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_이반_피셔_부다페스트_페스티벌_오케스트라",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_이반_피셔_부다페스트_페스티벌_오케스트라",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_오리지널_과학마술콘서트_시즌2_전주",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      }
+    ]
   },
   "detailCoverage": [
     {
       "source": "kopis",
       "sample": 120,
-      "missingPrice": 2,
-      "missingAge": 2,
-      "missingRuntime": 3,
+      "missingPrice": 0,
+      "missingAge": 1,
+      "missingRuntime": 2,
       "policy": "warn-and-report-in-github-fallback"
     },
     {
       "source": "interpark",
-      "sample": 120,
-      "missingPrice": 15,
-      "missingAge": 110,
-      "missingRuntime": 111,
+      "sample": 53,
+      "missingPrice": 14,
+      "missingAge": 1,
+      "missingRuntime": 6,
       "policy": "warn-and-report"
     }
   ],

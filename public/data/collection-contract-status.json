@@ -3,14 +3,14 @@
   "mode": "shadow",
   "blocked": false,
   "wouldBlock": false,
-  "verdict": "ok",
-  "checkedAt": "2026-12-19T00:26:26.292Z",
+  "verdict": "warning",
+  "checkedAt": "2026-12-19T21:26:43.858Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
     "sources": 31,
-    "ok": 31,
-    "warning": 0,
+    "ok": 30,
+    "warning": 1,
     "hold": 0,
     "emptyAllowed": 0
   },
@@ -20,9 +20,9 @@
       "key": "interpark",
       "file": "interpark.json",
       "allowEmpty": false,
-      "count": 1070,
+      "count": 1071,
       "baseline": 1070,
-      "ratio": 1,
+      "ratio": 1.0009,
       "verdict": "ok",
       "reasons": []
     },
@@ -60,9 +60,9 @@
       "key": "volleyball",
       "file": "kovo.json",
       "allowEmpty": true,
-      "count": 170,
+      "count": 166,
       "baseline": 170,
-      "ratio": 1,
+      "ratio": 0.9765,
       "verdict": "ok",
       "reasons": []
     },
@@ -70,9 +70,9 @@
       "key": "basketball",
       "file": "kbl.json",
       "allowEmpty": true,
-      "count": 227,
+      "count": 223,
       "baseline": 227,
-      "ratio": 1,
+      "ratio": 0.9824,
       "verdict": "ok",
       "reasons": []
     },
@@ -90,9 +90,9 @@
       "key": "handball",
       "file": "handball.json",
       "allowEmpty": true,
-      "count": 155,
+      "count": 152,
       "baseline": 155,
-      "ratio": 1,
+      "ratio": 0.9806,
       "verdict": "ok",
       "reasons": []
     },
@@ -110,9 +110,9 @@
       "key": "movie",
       "file": "movies.json",
       "allowEmpty": false,
-      "count": 73,
+      "count": 72,
       "baseline": 73,
-      "ratio": 1,
+      "ratio": 0.9863,
       "verdict": "ok",
       "reasons": []
     },
@@ -130,11 +130,13 @@
       "key": "sssd-class",
       "file": "sssd-class.json",
       "allowEmpty": true,
-      "count": 1,
-      "baseline": 1,
-      "ratio": 1,
-      "verdict": "ok",
-      "reasons": []
+      "count": 23,
+      "baseline": 34,
+      "ratio": 0.6765,
+      "verdict": "warning",
+      "reasons": [
+        "sharp_drop_warning"
+      ]
     },
     {
       "key": "mochaclass",
