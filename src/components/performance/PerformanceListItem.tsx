@@ -1,5 +1,5 @@
 
-import React, { useState, useMemo, useCallback, memo } from 'react';
+import React, { useState, useMemo, useCallback, memo, useRef } from 'react';
 import { clsx } from 'clsx';
 import { Heart, Star, MapPin, Calendar, Share2, Check, Plane, ChevronDown } from 'lucide-react';
 import { GENRES, GENRE_STYLES } from '@/lib/constants';
@@ -10,6 +10,7 @@ import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
+import { getLdsMotion, nextPaint } from '@/lib/lds-motion';
 
 interface PerformanceListItemProps {
     perf: any;
@@ -62,6 +63,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
         : sportsTicketBay?.label || '';
     const dDay = useDdayLabel(perf);
     const [isCopied, setIsCopied] = useState(false);
+    const listRef = useRef<HTMLDivElement>(null);
     // Variant styles
     const outerVariantStyle = useMemo(() => variant === 'emerald'
         ? "border-emerald-500/30 shadow-[0_3px_14px_-8px_rgba(16,185,129,0.22)]"
@@ -81,12 +83,21 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
 
     const handleShareClick = useCallback(async (e: React.MouseEvent) => {
         e.stopPropagation();
-        if (onShare) {
+        if (!onShare) return;
+        const btn = e.currentTarget as HTMLButtonElement;
+        const M = getLdsMotion();
+        M?.setButtonLoading?.(btn, true);
+        try {
             const usedClipboard = await onShare(perf.id);
             if (usedClipboard) {
                 setIsCopied(true);
                 setTimeout(() => setIsCopied(false), 2000);
+                M?.setButtonDone?.(btn, { resetAfter: 1600 });
+            } else {
+                M?.shake?.(btn);
             }
+        } finally {
+            M?.setButtonLoading?.(btn, false);
         }
     }, [onShare, perf.id]);
 
@@ -97,11 +108,18 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
 
     const handleDetailClick = useCallback((e: React.MouseEvent) => {
         e.stopPropagation();
-        if (onDetail) onDetail(perf);
+        if (!onDetail) return;
+        /* 02 그 자리에서 펼치기 — 목록 행에서 상세 모달까지 FLIP */
+        const M = getLdsMotion();
+        const root = listRef.current;
+        const run = () => { onDetail(perf); return nextPaint(); };
+        if (M?.expandInPlace && root) M.expandInPlace(root, run, { target: '[data-cf-detail-view="modal"]', duration: 300 });
+        else run();
     }, [onDetail, perf]);
 
     return (
         <div
+            ref={listRef}
             className="perspective-1000 group relative hover:z-[2000]"
         >
             <div
@@ -153,7 +171,18 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     )}
 
                     <button
-                        onClick={(e) => onToggleLike && onToggleLike(perf.id, e)}
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            if (!isLiked) {
+                                const M = getLdsMotion();
+                                const root = e.currentTarget.closest('.perspective-1000') as HTMLElement | null;
+                                const photo = root?.querySelector('img') as HTMLElement | null;
+                                M?.heartBurst?.(e.currentTarget, { target: photo || root || e.currentTarget, size: 112 });
+                            }
+                            if (onToggleLike) onToggleLike(perf.id, e);
+                        }}
+                        aria-label={isLiked ? "좋아요 취소" : "좋아요"}
+                        aria-pressed={isLiked}
                         className="absolute top-2 right-2 p-2 rounded-full bg-black/40 border border-white/10 hover:bg-black/60 transition-colors group/heart"
                     >
                         <Heart
@@ -167,6 +196,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     </button>
                     <button
                         onClick={handleShareClick}
+                        aria-label="공유하기"
                         className="absolute bottom-1 left-1 p-2 rounded-full bg-black/40 border border-white/10 hover:bg-black/60 transition-colors z-[60] flex items-center justify-center group/share"
                     >
                         {isCopied ? (

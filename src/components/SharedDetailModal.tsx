@@ -31,7 +31,8 @@ export default function SharedDetailModal({ performance: p, allPerformances = []
         <Portal>
             <div
                 data-cf-modal-backdrop
-                className="fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden p-4 bg-black/[0.9] text-white dark:bg-white/[0.9] dark:text-gray-950"
+                className="lds-bd is-in fixed inset-0 z-[9999] flex items-center justify-center overflow-hidden p-4 text-white dark:text-gray-950"
+                style={{ zIndex: 9999, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
                 onClick={onClose}
             >
                 <div

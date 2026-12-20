@@ -219,7 +219,10 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
 
     return (
         <Portal>
-            <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 backdrop-blur-sm">
+            <div
+                className="lds-bd is-in fixed inset-0 z-[9999] flex items-center justify-center"
+                style={{ zIndex: 9999, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
+            >
                 <div className="bg-white dark:bg-gray-900 w-full h-full shadow-2xl flex flex-col border-0">
                     {/* Header */}
                     <div className="flex items-center justify-between p-3 sm:p-6 border-b border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 z-10">

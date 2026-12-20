@@ -517,7 +517,10 @@ export default function CalendarView({
             : format(currentMonth, 'yyyy년 M월', { locale: ko });
 
     return (
-        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 backdrop-blur-sm">
+        <div
+            className="lds-bd is-in fixed inset-0 z-[9999] flex items-center justify-center"
+            style={{ zIndex: 9999, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
+        >
             {/* Isolated URL params bridge - see SearchParamsBridge for rationale. */}
             {!isEmbedded && (
                 <Suspense fallback={null}>

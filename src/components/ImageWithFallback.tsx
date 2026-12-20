@@ -134,6 +134,7 @@ function ImageWithFallbackInner({
                     setIsLoaded((current) => current ? current : true);
                 }}
                 unoptimized={isUnoptimized}
+                data-lds-blur=""
                 className={props.className}
                 quality={imageQuality}
                 referrerPolicy="no-referrer"

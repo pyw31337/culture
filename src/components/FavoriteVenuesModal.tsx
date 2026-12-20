@@ -20,7 +20,8 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                         {/* Backdrop */}
                         <div
                             onClick={onClose}
-                            className="fixed inset-0 bg-black/60 backdrop-blur-sm z-[9999]"
+                            className="lds-bd is-in fixed inset-0 z-[9999]"
+                            style={{ zIndex: 9999, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
                         />
 
                         {/* Modal Container */}
@@ -33,7 +34,7 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                                     <div>
                                         <h2 className="text-xl font-extrabold text-white flex items-center gap-2"><Heart className="w-5 h-5 text-pink-500 fill-pink-500" />좋아요한 공연장</h2>
                                         <p className="text-sm text-gray-400 mt-1">
-                                            총 <span className="text-pink-400 font-extrabold">{favoriteVenues.length}</span>개의 공연장이 있습니다
+                                            총 <span className="text-pink-400 font-extrabold" data-lds-roll>{favoriteVenues.length}</span>개의 공연장이 있습니다
                                         </p>
                                     </div>
                                     <button
