@@ -4,7 +4,7 @@
   "blocked": false,
   "wouldBlock": false,
   "verdict": "ok",
-  "checkedAt": "2026-12-20T16:29:06.264Z",
+  "checkedAt": "2026-12-20T20:30:46.471Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
@@ -21,8 +21,8 @@
       "file": "interpark.json",
       "allowEmpty": false,
       "count": 1030,
-      "baseline": 1055,
-      "ratio": 0.9763,
+      "baseline": 1030,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -31,8 +31,8 @@
       "file": "yes24-exclusive.json",
       "allowEmpty": false,
       "count": 231,
-      "baseline": 247,
-      "ratio": 0.9352,
+      "baseline": 231,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -41,8 +41,8 @@
       "file": "timeticket.json",
       "allowEmpty": false,
       "count": 216,
-      "baseline": 215,
-      "ratio": 1.0047,
+      "baseline": 216,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -221,8 +221,8 @@
       "file": "kopis-performances.json",
       "allowEmpty": false,
       "count": 3602,
-      "baseline": 3795,
-      "ratio": 0.9491,
+      "baseline": 3602,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -321,8 +321,8 @@
       "file": "heritage-events.json",
       "allowEmpty": false,
       "count": 10,
-      "baseline": 13,
-      "ratio": 0.7692,
+      "baseline": 10,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     }

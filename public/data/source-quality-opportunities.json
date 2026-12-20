@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-20T16:27:49.243Z",
+  "checkedAt": "2026-12-20T20:29:34.182Z",
   "status": "pass",
-  "itemCount": 7637,
+  "itemCount": 7638,
   "sourceCount": 28,
   "highOpportunitySourceCount": 0,
   "topSourceOpportunities": [
@@ -238,10 +238,10 @@
   ],
   "missingImageCount": 7,
   "weakImageCount": 27,
-  "missingDetailImageCount": 3417,
+  "missingDetailImageCount": 3418,
   "missingCoordinateCount": 803,
   "missingAddressCount": 390,
-  "unknownPriceCount": 1180,
+  "unknownPriceCount": 1181,
   "weakDescriptionCount": 2328,
   "duplicateSignatureCount": 4
 }

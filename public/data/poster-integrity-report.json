@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T16:27:51.698Z",
+  "checkedAt": "2026-12-20T20:29:36.619Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7773,
+  "total": 7774,
   "verified": 7635,
-  "unavailable": 138,
+  "unavailable": 139,
   "pending": 0,
   "recoveredFromAlternate": 67,
   "unavailableSamples": [
@@ -200,6 +200,13 @@
     {
       "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
       "title": "서울라이트 광화문",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_기념_휘낭시에_만들기",
+      "title": "크리스마스 기념 휘낭시에 만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -721,13 +728,6 @@
     {
       "id": "ott_naver_언더커버미쓰홍",
       "title": "언더커버 미쓰홍",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_얼굴",
-      "title": "얼굴",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

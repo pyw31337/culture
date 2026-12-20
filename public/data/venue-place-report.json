@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T16:27:47.973Z",
+  "checkedAt": "2026-12-20T20:29:32.787Z",
   "status": "warn",
-  "venueCount": 4145,
-  "matchedCount": 2427,
-  "highConfidenceMatchCount": 1856,
+  "venueCount": 4146,
+  "matchedCount": 2431,
+  "highConfidenceMatchCount": 1860,
   "needsReviewCount": 20,
   "notFoundCount": 674,
-  "pendingLookupCount": 6,
-  "insufficientIdentityCount": 301,
+  "pendingLookupCount": 2,
+  "insufficientIdentityCount": 302,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
@@ -42,73 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_벡스코오디토리움_lxnn06",
-      "officialName": "벡스코 오디토리움",
-      "address": "부산 해운대구 APEC로 55",
-      "query": "벡스코 오디토리움 부산 해운대구",
-      "priority": 200,
-      "performanceCount": 25,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "부산, 해양수도 원년 <2026 함께해 콘서트>",
-        "자우림 단독 콘서트 [MIDNIGHT EXPRESS 2026-2027] - 부산",
-        "2027 FLY TO THE SKY TOUR : Ⅱ - 부산"
-      ]
-    },
-    {
-      "venueId": "venue_서울서울시립사진미술관_1wqenro",
-      "officialName": "서울시립 사진미술관",
-      "address": "서울 도봉구 마들로13길 68 (창동)서울시립 사진미술관",
-      "query": "서울시립 사진미술관 서울 도봉구",
-      "priority": 32,
-      "performanceCount": 4,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "《눈을 감으면》",
-        "《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉",
-        "확산의 물결"
-      ]
-    },
-    {
-      "venueId": "venue_선돌극장_4z03ks",
-      "officialName": "선돌극장",
-      "address": "서울 종로구 혜화로5길 5",
-      "query": "선돌극장 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "긴 제목의 연극",
-        "성흔, 사라지기 [대학로]"
-      ]
-    },
-    {
-      "venueId": "venue_광산문화예술회관_g64afl",
-      "officialName": "광산문화예술회관",
-      "address": "전남광주통합특별시 광산구 광산로68번길 13",
-      "query": "광산문화예술회관 전남광주통합특별시 광산구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "마술고양이(광주)"
       ]
     }
   ],
@@ -2017,7 +1950,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-20T16:27:35.558Z",
+      "checkedAt": "2026-12-20T20:29:20.349Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2026,7 +1959,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-20T16:27:35.558Z",
+      "checkedAt": "2026-12-20T20:29:20.349Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2353,15 +2286,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-20T16:27:47.973Z",
+    "checkedAt": "2026-12-20T20:29:32.787Z",
     "status": "warn",
-    "venueCount": 4145,
-    "matchedCount": 2427,
-    "highConfidenceMatchCount": 1856,
+    "venueCount": 4146,
+    "matchedCount": 2431,
+    "highConfidenceMatchCount": 1860,
     "needsReviewCount": 20,
     "notFoundCount": 674,
-    "pendingLookupCount": 6,
-    "insufficientIdentityCount": 301,
+    "pendingLookupCount": 2,
+    "insufficientIdentityCount": 302,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -2397,73 +2330,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_벡스코오디토리움_lxnn06",
-        "officialName": "벡스코 오디토리움",
-        "address": "부산 해운대구 APEC로 55",
-        "query": "벡스코 오디토리움 부산 해운대구",
-        "priority": 200,
-        "performanceCount": 25,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "부산, 해양수도 원년 <2026 함께해 콘서트>",
-          "자우림 단독 콘서트 [MIDNIGHT EXPRESS 2026-2027] - 부산",
-          "2027 FLY TO THE SKY TOUR : Ⅱ - 부산"
-        ]
-      },
-      {
-        "venueId": "venue_서울서울시립사진미술관_1wqenro",
-        "officialName": "서울시립 사진미술관",
-        "address": "서울 도봉구 마들로13길 68 (창동)서울시립 사진미술관",
-        "query": "서울시립 사진미술관 서울 도봉구",
-        "priority": 32,
-        "performanceCount": 4,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "《눈을 감으면》",
-          "《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉",
-          "확산의 물결"
-        ]
-      },
-      {
-        "venueId": "venue_선돌극장_4z03ks",
-        "officialName": "선돌극장",
-        "address": "서울 종로구 혜화로5길 5",
-        "query": "선돌극장 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "긴 제목의 연극",
-          "성흔, 사라지기 [대학로]"
-        ]
-      },
-      {
-        "venueId": "venue_광산문화예술회관_g64afl",
-        "officialName": "광산문화예술회관",
-        "address": "전남광주통합특별시 광산구 광산로68번길 13",
-        "query": "광산문화예술회관 전남광주통합특별시 광산구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "마술고양이(광주)"
         ]
       }
     ],
