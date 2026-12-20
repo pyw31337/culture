@@ -53,3 +53,16 @@ export function nextPaint(): Promise<void> {
         window.requestAnimationFrame(() => window.requestAnimationFrame(() => resolve()));
     });
 }
+
+/**
+ * 09 체크로 끝내기 — 버튼이 스스로 체크 아이콘을 바꾸는 React 버튼용.
+ * SDK setButtonDone 이 체크 아이콘을 하나 더 넣으면 아이콘이 겹치므로, SDK 가 넣은 아이콘만 지우고
+ * 클래스(.lds-btn-done)·리셋 타이머는 그대로 SDK 에 맡긴다.
+ */
+export function setButtonDoneNoIcon(btn: Element | null, opts?: { resetAfter?: number }): void {
+    const M = getLdsMotion();
+    if (!btn || !M?.setButtonDone) return;
+    M.setButtonDone(btn, opts);
+    const extra = btn.querySelector(':scope > .lds-btn-done__ic');
+    if (extra) extra.remove();
+}
