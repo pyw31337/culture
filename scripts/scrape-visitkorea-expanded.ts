@@ -47,6 +47,34 @@ function clean(str: string | undefined): string {
     return str ? str.replace(/\s+/g, ' ').trim() : '';
 }
 
+/** API 값의 <br>·태그·엔티티를 걷어 낸 한 줄(줄바꿈은 ' / '로). */
+function htmlText(value: unknown): string {
+    if (value === undefined || value === null) return '';
+    return String(value)
+        .replace(/<br\s*\/?>/gi, '\u0001') // 줄바꿈 표시(주소의 // 와 섞이지 않게 임시 문자로)
+        .replace(/<[^>]+>/g, '')
+        .replace(/&nbsp;/gi, ' ').replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&quot;/gi, '"').replace(/&#39;/gi, "'").replace(/&amp;/gi, '&')
+        .replace(/\s+/g, ' ')
+        .replace(/\s*\u0001[\s\u0001]*/g, '\u0001')
+        .replace(/^\u0001|\u0001$/g, '')
+        .replace(/\u0001/g, ' / ')
+        .trim();
+}
+
+/** homepage 값은 <a href="…">…</a> 형태로 온다. href(없으면 본문)에서 주소만 뽑는다. */
+function homepageFromHtml(value: unknown): string {
+    const raw = String(value ?? '');
+    const href = raw.match(/href=["']([^"']+)["']/i)?.[1];
+    const text = href || htmlText(raw).match(/https?:\/\/\S+/)?.[0] || '';
+    return normalizeHomepageUrl(text);
+}
+
+const EMPTY_BODY_FIELDS = {
+    contact: '', operatingHours: '', closedDays: '', priceDetail: '', parking: '',
+    address: '', website: '', facilities: '', restrooms: '', ageDetail: '',
+};
+type BodyFields = typeof EMPTY_BODY_FIELDS;
+
 function normalizeExternalUrl(value?: string | null) {
     const raw = clean(value || '');
     if (!raw) return '';
@@ -136,13 +164,36 @@ async function fetchVisitKoreaBodyDetail(cotId: string, refererUrl: string) {
             .sort((a: any, b: any) => Number(a.orderby || 0) - Number(b.orderby || 0))
             .map((item: any) => `${baseImageURL}${item.imgPath}`);
 
+        // 상세 화면은 자바스크립트로 그려져 HTML에는 정보가 없다. 같은 호출의 detail·subArticle에 들어 있다.
+        // 연락처: infoCenter(문의 및 안내) → telNo. detail.tel 은 한국관광공사 담당 부서 번호라 쓰지 않는다.
+        const detail = response.data?.body?.detail || {};
+        const sub: Record<string, string> = {};
+        for (const article of Array.isArray(response.data?.body?.subArticle) ? response.data.body.subArticle : []) {
+            const title = htmlText(article?.displayTitle);
+            const body = htmlText(article?.contentBody);
+            if (title && body) sub[title] = body;
+        }
+        const fields: BodyFields = {
+            contact: htmlText(detail.infoCenter) || htmlText(detail.telNo),
+            operatingHours: htmlText(detail.useTime),
+            closedDays: htmlText(detail.restDate),
+            priceDetail: htmlText(detail.useCash),
+            parking: htmlText(detail.parking),
+            address: htmlText(detail.addr1),
+            website: homepageFromHtml(detail.homepage),
+            facilities: sub['주요 시설'] || sub['주요시설'] || '',
+            restrooms: sub['화장실'] || '',
+            ageDetail: sub['체험가능 연령'] || sub['관람소요시간'] || '',
+        };
+
         return {
             image: publicImages[0] || '',
             synopsisImages: dedupeImages(publicImages).slice(0, 12),
+            fields,
         };
     } catch (error: any) {
         console.warn(`[VisitKorea body WARN] ${cotId}: ${error.message}`);
-        return { image: '', synopsisImages: [] as string[] };
+        return { image: '', synopsisImages: [] as string[], fields: { ...EMPTY_BODY_FIELDS } };
     }
 }
 
@@ -249,18 +300,20 @@ async function fetchDetails(cotId: string) {
         });
 
         // 3. Robust field mapping
-        const contact = infoList['문의 및 안내'] || infoList['전화번호'] || infoList['문의'] || '';
-        const priceDetail = infoList['입장료'] || infoList['이용요금'] || infoList['관람료'] || '';
-        const operatingHours = infoList['이용시간'] || infoList['운영시간'] || '';
-        const address = infoList['주소'] || '';
-        const closedDays = infoList['휴일'] || infoList['쉬는날'] || '';
-        const website = normalizeHomepageUrl(infoList['홈페이지'] || '');
-        const parking = infoList['주차'] || '';
+        // HTML에 값이 없으면(자바스크립트 렌더링) 상세 호출(TOUR_CONTENT_BODY_DETAIL)의 값으로 채운다.
+        const api = bodyDetail.fields;
+        const contact = infoList['문의 및 안내'] || infoList['전화번호'] || infoList['문의'] || api.contact;
+        const priceDetail = infoList['입장료'] || infoList['이용요금'] || infoList['관람료'] || api.priceDetail;
+        const operatingHours = infoList['이용시간'] || infoList['운영시간'] || api.operatingHours;
+        const address = infoList['주소'] || api.address;
+        const closedDays = infoList['휴일'] || infoList['쉬는날'] || api.closedDays;
+        const website = normalizeHomepageUrl(infoList['홈페이지'] || '') || api.website;
+        const parking = infoList['주차'] || api.parking;
         const parkingFee = infoList['주차요금'] || infoList['주차 요금'] || infoList['주차비'] || '';
         const status = infoList['지정현황'] || '';
-        const ageDetail = infoList['체험가능 연령'] || infoList['관람소요시간'] || '';
-        const facilities = infoList['주요시설'] || '';
-        const restrooms = infoList['화장실'] || '';
+        const ageDetail = infoList['체험가능 연령'] || infoList['관람소요시간'] || api.ageDetail;
+        const facilities = infoList['주요시설'] || api.facilities;
+        const restrooms = infoList['화장실'] || api.restrooms;
         const visitKoreaImages = extractImageGallery($, url);
         const officialImages = await fetchOfficialWebsiteGallery(website);
         const representativeImage = image || bodyDetail.image;
@@ -467,7 +520,8 @@ async function scrapeVisitKoreaPlaces(maxPages = 25) {
                         link: `${baseApiUrl}/detail/ms_detail.do?cotid=${item.cotId}`,
                         genre: 'tourism',
                         category: '관광/여행',
-                        description: details?.description || '',
+                        // 상세 소개가 없으면 목록 응답의 개요(detailDatabase.overView)를 쓴다.
+                        description: details?.description || htmlText(item.detailDatabase?.overView),
                         synopsisImages: details?.synopsisImages || [],
                         price: parseTourismPrice(details?.priceDetail || ''),
                         priceDetail: details?.priceDetail || '',
@@ -523,9 +577,13 @@ async function main() {
         existingData = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
     }
 
-    // Replace VK entries in existing tourism data
-    const filteredData = existingData.filter(p => !p.id.startsWith('visitkorea_'));
-    const finalData = [...filteredData, ...uniqueResults];
+    // 같은 id는 새 값으로 바꾸고, 이번에 못 받은 기존 VisitKorea 항목은 남긴다.
+    // (예전에는 기존 항목을 모두 지운 뒤 새 결과만 넣어, 중간 쪽에서 실패하면 뒤쪽 장소가 통째로 사라졌다)
+    const freshIds = new Set(uniqueResults.map((r) => r.id));
+    const keptData = existingData.filter(p => !freshIds.has(p.id));
+    const keptVisitKorea = keptData.filter(p => p.id.startsWith('visitkorea_')).length;
+    if (keptVisitKorea > 0) console.log(`Kept ${keptVisitKorea} existing VisitKorea items not returned this run.`);
+    const finalData = [...keptData, ...uniqueResults];
 
     atomicWriteJson(DATA_FILE, finalData);
     console.log(`Saved ${uniqueResults.length} unique VisitKorea items to tourism.json`);
