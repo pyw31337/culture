@@ -68,12 +68,12 @@ async function extractListItems(page: any, listSelector: string) {
     const out: any[] = [];
     for (const card of cards) {
       const idx = card.getAttribute('data-class-idx');
-      const img = card.querySelector('img');
-      const title = (img?.getAttribute('alt') || '').trim();
-      if (!idx || !title) continue;
+      const imgs = Array.from(card.querySelectorAll('img')); const img = imgs.find((i: any) => (i.getAttribute('src') || '').includes('/image/')) || imgs[imgs.length - 1];
+      const altTitle = (img?.getAttribute('alt') || '').trim(); let title = altTitle && altTitle !== '빠른예약' ? altTitle : '';
+      if (!idx) continue;
       const text = (card as HTMLElement).innerText || '';
       const lines = text.split(String.fromCharCode(10)).map((x: string) => x.trim()).filter(Boolean);
-      const meta = lines.find((x: string) => x.includes('·')) || '';
+      if (!title) title = lines.find((x: string) => x.length >= 8 && !x.includes('·') && !/[0-9,]+원/.test(x) && x !== '빠른예약') || ''; if (!title) continue; const meta = lines.find((x: string) => x.includes('·')) || '';
       const priceLine = lines.find((x: string) => /[0-9,]+원/.test(x)) || '';
       out.push({
         title,
