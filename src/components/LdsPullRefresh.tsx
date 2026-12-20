@@ -24,7 +24,9 @@ export default function LdsPullRefresh() {
             if (el.__ldsPullBound) return;
             el.setAttribute('data-lds-pull', '72');
             M.bindPull(el, {
-                content: document.body,
+                // body 에 will-change: transform 이 붙으면(lds-pull__content) body 가 fixed 자식의 기준이 되어
+                // Portal 로 body 에 붙는 모달·시트가 화면 밖으로 밀린다. html 자체를 당겨 내용으로 쓴다.
+                content: el,
                 threshold: 72,
                 onRefresh: () => window.location.reload(),
             });
