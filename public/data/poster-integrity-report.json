@@ -1,30 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T12:59:58.176Z",
+  "checkedAt": "2026-12-20T16:27:51.698Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8049,
-  "verified": 7905,
-  "unavailable": 144,
+  "total": 7773,
+  "verified": 7635,
+  "unavailable": 138,
   "pending": 0,
   "recoveredFromAlternate": 67,
   "unavailableSamples": [
     {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
-      "title": "구급! 퀴즈 미션!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
       "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_독서당_홍범식_고가_청년창작소_오롯_20261222",
-      "title": "독서당",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -37,15 +23,29 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "museum_불복장_유물_특별전",
-      "title": "“ 불복장 유물” 특별전",
+      "id": "perf_독서당_홍범식_고가_청년창작소_오롯_20261222",
+      "title": "독서당",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
-      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_ONLY_솜씨당",
+      "title": "ONLY 솜씨당",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_불복장_유물_특별전",
+      "title": "“ 불복장 유물” 특별전",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -58,8 +58,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
+      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
+      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -93,8 +93,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
+      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
+      "title": "한강페스티벌",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -107,29 +107,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261215",
-      "title": "구급! 퀴즈 미션!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261215",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261215",
-      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -142,8 +121,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
-      "title": "구급! 퀴즈 미션!",
+      "id": "class_고소한_아몬드가루_듬뿍_쌀다쿠아즈_크리스마스_리스_케이크_미니_1호",
+      "title": "고소한 아몬드가루 듬뿍! 쌀다쿠아즈 크리스마스 리스 케이크(미니/1호)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -163,6 +142,20 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
       "title": "전주제야축제",
       "source": "remote",
@@ -177,22 +170,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_자유롭게_즐기는_미니물레_체험",
-      "title": "자유롭게 즐기는 미니물레 체험",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
       "title": "광진구 아차산 새해맞이 축제",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,8 +205,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
-      "title": "문산관에 왜 왔니 왜 왔니?",
+      "id": "class_도자기_핸드빌딩_클래스_오직_손으로_내_손이_최고의_도구",
+      "title": "도자기 핸드빌딩 클래스_오직 손으로, 내 손이 최고의 도구!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -240,15 +226,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_ONLY_솜씨당",
-      "title": "ONLY 솜씨당",
+      "id": "perf_대천겨울바다사랑축제_충청남도_보령시_20261224",
+      "title": "대천겨울바다사랑축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
-      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "id": "perf_포천백운계곡_동장군축제_경기도_포천시_20261224",
+      "title": "포천백운계곡 동장군축제",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -261,6 +247,13 @@
         "https://ticketimage.interpark.com/Play/image/large/26/26017859_p.gif"
       ],
       "failure": "http-404"
+    },
+    {
+      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
+      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
       "id": "class_TOP30",
@@ -284,27 +277,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_고소한_아몬드가루_듬뿍_쌀다쿠아즈_크리스마스_리스_케이크_미니_1호",
-      "title": "고소한 아몬드가루 듬뿍! 쌀다쿠아즈 크리스마스 리스 케이크(미니/1호)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_나만의_작은_정원_테라리움_원데이클래스",
-      "title": "나만의 작은 정원, 테라리움 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_도자기_핸드빌딩_클래스_오직_손으로_내_손이_최고의_도구",
-      "title": "도자기 핸드빌딩 클래스_오직 손으로, 내 손이 최고의 도구!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_마사지보다_시원한_10종_요가_힐링_원데이_클래스_70분",
       "title": "마사지보다 시원한 10종 요가 힐링 원데이 클래스 (70분)",
       "source": "remote",
@@ -312,8 +284,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레로_나만의_도자기_만들기",
-      "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레로 나만의 도자기 만들기!",
+      "id": "class_매일_받는_듯한_샵_메이크업_직접_배우기",
+      "title": "매일 받는 듯한 샵 메이크업, 직접 배우기!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -326,15 +298,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_나만의_쿠키_만들기",
-      "title": "크리스마스 나만의 쿠키 만들기🤍",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_눈_맞은_카피바라_버터쿠키_만들기",
-      "title": "크리스마스 눈 맞은 카피바라 버터쿠키 만들기!",
+      "id": "class_자유롭게_즐기는_미니물레_체험",
+      "title": "자유롭게 즐기는 미니물레 체험",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -342,6 +307,13 @@
     {
       "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
       "title": "크리스마스 버터쿠키 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
+      "title": "폭닥폭닥 딸기 머랭롤 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,6 +700,34 @@
     {
       "id": "ott_naver_약한영웅Class2",
       "title": "약한영웅 Class 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어느날",
+      "title": "어느 날",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어쩔수가없다",
+      "title": "어쩔수가없다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_언더커버미쓰홍",
+      "title": "언더커버 미쓰홍",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_얼굴",
+      "title": "얼굴",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
