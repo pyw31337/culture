@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T05:08:47.158Z",
+  "checkedAt": "2026-12-20T08:32:12.308Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8052,
+  "total": 8051,
   "verified": 7906,
-  "unavailable": 146,
+  "unavailable": 145,
   "pending": 0,
   "recoveredFromAlternate": 67,
   "unavailableSamples": [
@@ -184,6 +184,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_자유롭게_즐기는_미니물레_체험",
+      "title": "자유롭게 즐기는 미니물레 체험",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
       "title": "광진구 아차산 새해맞이 축제",
       "source": "remote",
@@ -263,13 +270,6 @@
       "failure": "http-404"
     },
     {
-      "id": "class_1인2작품_프라이빗_물레_페인팅_원데이클래스",
-      "title": "1인2작품 프라이빗 물레+페인팅 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_TOP30",
       "title": "TOP30",
       "source": "remote",
@@ -326,8 +326,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
-      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
+      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
+      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -349,13 +349,6 @@
     {
       "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
       "title": "크리스마스 버터쿠키 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_스폐셜_아이싱_쿠키_만들기_10개_15개",
-      "title": "크리스마스 스폐셜! 아이싱 쿠키 만들기 (10개~15개)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,6 +721,13 @@
     {
       "id": "ott_naver_야구여왕",
       "title": "야구여왕",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class1",
+      "title": "약한영웅 Class 1",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

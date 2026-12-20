@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-20T05:08:43.413Z",
+  "checkedAt": "2026-12-20T08:32:08.526Z",
   "status": "warn",
-  "venueCount": 4223,
-  "matchedCount": 2452,
-  "highConfidenceMatchCount": 1875,
+  "venueCount": 4222,
+  "matchedCount": 2469,
+  "highConfidenceMatchCount": 1887,
   "needsReviewCount": 20,
-  "notFoundCount": 678,
-  "pendingLookupCount": 29,
-  "insufficientIdentityCount": 321,
+  "notFoundCount": 687,
+  "pendingLookupCount": 2,
+  "insufficientIdentityCount": 320,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
@@ -30,36 +30,6 @@
       ]
     },
     {
-      "venueId": "venue_별도의카메라가필요한가요_09x51e",
-      "officialName": "별도의 카메라가 필요한가요?",
-      "address": "별도의 카메라가 필요한가요?",
-      "query": "별도의 카메라가 필요한가요? 별도의 카메라가",
-      "priority": 588,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "스마트폰 원데이 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_접시위에서전사지를이리저리옮겨보고마음에드는자리에붙여요_9tghah",
-      "officialName": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요.",
-      "address": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요.",
-      "query": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요. 접시 위에서",
-      "priority": 588,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "파티 플레이트 만들기"
-      ]
-    },
-    {
       "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
       "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
       "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -72,382 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_서울국립정동극장세실_91fsjg",
-      "officialName": "서울 | 국립정동극장 세실",
-      "address": "서울 중구 세종대로19길 16",
-      "query": "서울 | 국립정동극장 세실 서울 중구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "판소리 〈긴긴밤〉",
-        "창작ing, 멜로드라마 열차"
-      ]
-    },
-    {
-      "venueId": "venue_서울서울역사박물관_156iarg",
-      "officialName": "서울역사박물관",
-      "address": "서울특별시 종로구 새문안로 55",
-      "query": "서울역사박물관 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "사대부본색 정원용",
-        "2026년 [느낌있는 박물관] 중·고등학교 특수학급 기관 모집"
-      ]
-    },
-    {
-      "venueId": "venue_서울윤당아트홀_1ozfa5q",
-      "officialName": "윤당아트홀",
-      "address": "서울 강남구 언주로 844",
-      "query": "윤당아트홀 서울 강남구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026 뮤지컬 윈디시티",
-        "윈디시티"
-      ]
-    },
-    {
-      "venueId": "venue_청주시립도서관청주미술창작스튜디오_gloeoo",
-      "officialName": "청주시립도서관 청주미술창작스튜디오",
-      "address": "충북 청주시립도서관 청주미술창작스튜디오",
-      "query": "청주시립도서관 청주미술창작스튜디오 충북 청주시립도서관",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "《보내지 못한 페이지​​》",
-        "《가만하고도 요란한》"
-      ]
-    },
-    {
-      "venueId": "venue_층크래프트프랙티스_fw5z08",
-      "officialName": "층 크래프트 프랙티스",
-      "address": "서울특별시 성동구 뚝섬로7길 6 3층 크래프트 프랙티스",
-      "query": "층 크래프트 프랙티스 서울 성동구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "홀리데이 물레 성형",
-        "파티 접시 데코레이션"
-      ]
-    },
-    {
-      "venueId": "venue_강원애니메이션박물관_0vdfbi",
-      "officialName": "강원 | 애니메이션박물관",
-      "address": "강원특별자치도 춘천시 서면 박사로 854",
-      "query": "강원 | 애니메이션박물관 강원 춘천시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "진행 메콩강의 끝자락, 껀터-오치민여행 〈길·걷다 여행스케치〉"
-      ]
-    },
-    {
-      "venueId": "venue_경남315아트센터_1m2meuk",
-      "officialName": "경남 | 3.15아트센터",
-      "address": "경남 창원시 마산회원구 삼호로 135",
-      "query": "경남 | 3.15아트센터 경남 창원시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "해피 크리스마스 콘서트"
-      ]
-    },
-    {
-      "venueId": "venue_경주문무대왕릉_1fqpg0q",
-      "officialName": "경주 문무대왕릉",
-      "address": "경상북도 경주시 문무대왕면 봉길리",
-      "query": "경주 문무대왕릉 경북 경주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "경주 문무대왕릉"
-      ]
-    },
-    {
-      "venueId": "venue_군산근대역사박물관_uwlwky",
-      "officialName": "군산근대역사박물관",
-      "address": "전북특별자치도 군산시 해망로 240 (장미동)",
-      "query": "군산근대역사박물관 전북 군산시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "군산근대역사박물관"
-      ]
-    },
-    {
-      "venueId": "venue_군산수산물종합센터_0wfxmi",
-      "officialName": "군산수산물종합센터",
-      "address": "전북특별자치도 군산시 내항2길 216",
-      "query": "군산수산물종합센터 전북 군산시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "군산수산물종합센터"
-      ]
-    },
-    {
-      "venueId": "venue_대학로브이씨어터_ekh779",
-      "officialName": "대학로 브이씨어터",
-      "address": "서울특별시 종로구 혜화로 18 (혜화동)",
-      "query": "대학로 브이씨어터 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "나도 네가 되겠다 [대학로]"
-      ]
-    },
-    {
-      "venueId": "venue_부산복합문화예술공간merge_1qpolrv",
-      "officialName": "부산 | 복합문화예술공간MERGE",
-      "address": "부산 금정구 부산대학로50번길 49",
-      "query": "부산 | 복합문화예술공간MERGE 부산 금정구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "이윤진 개인전 〈흙으로 빚은 생태계 : 작은 냇가의 초상〉"
-      ]
-    },
-    {
-      "venueId": "venue_서울인사아트센터_bik26s",
-      "officialName": "서울 | 인사아트센터",
-      "address": "서울 종로구 인사동길 41-1",
-      "query": "서울 | 인사아트센터 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "조성호 개인전 “반풍경 - 들판을 위에 두다”"
-      ]
-    },
-    {
-      "venueId": "venue_서울특별시강남구청담동7120동신빌딩2층200호_16u7eqs",
-      "officialName": "서울특별시 강남구 청담동 71-20 동신빌딩2층 200호",
-      "address": "서울특별시 강남구 청담동 71-20 동신빌딩2층 200호",
-      "query": "서울특별시 강남구 청담동 71-20 동신빌딩2층 200호 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "청담 도자기 원데이클래스-마블 디쉬 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_서울특별시관악구봉천동162011지층_16yv1vp",
-      "officialName": "서울특별시 관악구 봉천동 1620-11 지층",
-      "address": "서울특별시 관악구 봉천동 1620-11 지층",
-      "query": "서울특별시 관악구 봉천동 1620-11 지층 서울 관악구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "기타가 처음이어도 OK! 함께 즐기는 통기타 원데이 클래스"
-      ]
-    },
-    {
-      "venueId": "venue_선유도해수욕장_183w8s1",
-      "officialName": "선유도해수욕장",
-      "address": "전북특별자치도 군산시 옥도면",
-      "query": "선유도해수욕장 전북 군산시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "선유도해수욕장"
-      ]
-    },
-    {
-      "venueId": "venue_신진항_124i4t7",
-      "officialName": "신진항",
-      "address": "충청남도 태안군 근흥면 신진도리 75-12",
-      "query": "신진항 충청남도 태안군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "신진항"
-      ]
-    },
-    {
-      "venueId": "venue_실미도자연발생유원지_1ptmc71",
-      "officialName": "실미도자연발생유원지",
-      "address": "인천광역시 영종구 무의동 768-5",
-      "query": "실미도자연발생유원지 인천 영종구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "실미도자연발생유원지"
-      ]
-    },
-    {
-      "venueId": "venue_연안부두_1q4oxce",
-      "officialName": "연안부두",
-      "address": "인천 제물포구 항동1가",
-      "query": "연안부두 인천 제물포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "연안부두"
-      ]
-    },
-    {
-      "venueId": "venue_은파호수공원_1kt9vjp",
-      "officialName": "은파호수공원",
-      "address": "전북특별자치도 군산시 은파순환길 9",
-      "query": "은파호수공원 전북 군산시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "은파호수공원"
-      ]
-    },
-    {
-      "venueId": "venue_인천인천아트플랫폼_kbgklz",
-      "officialName": "인천 | 인천아트플랫폼",
-      "address": "인천광역시 중구 제물량로218번길 3 - 0 인천아트플랫폼",
-      "query": "인천 | 인천아트플랫폼 인천 중구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026 인천아트플랫폼 지역연계 프로젝트 〈IAP 아트랩〉 그리다 스튜디오 《그리다 크리스마스 전시회》"
-      ]
-    },
-    {
-      "venueId": "venue_층건물2층선휴커피_43vjna",
-      "officialName": "층 건물 2층 선휴커피",
-      "address": "서울특별시 서대문구 거북골로 79 2층 건물 2층 선휴커피",
-      "query": "층 건물 2층 선휴커피 서울 서대문구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "바리스타처럼 에스프레소를 내려보자! 커피 원데이 클래스- 선휴커피"
-      ]
-    },
-    {
-      "venueId": "venue_층선휴커피_1xwi3sp",
-      "officialName": "층 선휴커피",
-      "address": "서울특별시 서대문구 거북골로 79 2층 선휴커피",
-      "query": "층 선휴커피 서울 서대문구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "핸드드립(브루잉) 원데이 클래스 - 선휴커피"
-      ]
-    },
-    {
-      "venueId": "venue_한화리조트설악워터피아_1ve1xik",
-      "officialName": "한화리조트 설악워터피아",
-      "address": "강원특별자치도 속초시 미시령로2983번길 88",
-      "query": "한화리조트 설악워터피아 강원 속초시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "한화리조트 설악 워터피아 SILVER시즌"
-      ]
-    },
-    {
-      "venueId": "venue_화성행궁_e04n5v",
-      "officialName": "화성행궁",
-      "address": "경기도 수원시 팔달구 정조로 825 (남창동)",
-      "query": "화성행궁 경기 수원시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "화성행궁"
       ]
     }
   ],
@@ -2367,7 +1961,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-20T05:06:10.738Z",
+      "checkedAt": "2026-12-20T08:31:40.740Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2376,7 +1970,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-20T05:06:10.738Z",
+      "checkedAt": "2026-12-20T08:31:40.740Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2703,15 +2297,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-20T05:08:43.413Z",
+    "checkedAt": "2026-12-20T08:32:08.526Z",
     "status": "warn",
-    "venueCount": 4223,
-    "matchedCount": 2452,
-    "highConfidenceMatchCount": 1875,
+    "venueCount": 4222,
+    "matchedCount": 2469,
+    "highConfidenceMatchCount": 1887,
     "needsReviewCount": 20,
-    "notFoundCount": 678,
-    "pendingLookupCount": 29,
-    "insufficientIdentityCount": 321,
+    "notFoundCount": 687,
+    "pendingLookupCount": 2,
+    "insufficientIdentityCount": 320,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -2735,36 +2329,6 @@
         ]
       },
       {
-        "venueId": "venue_별도의카메라가필요한가요_09x51e",
-        "officialName": "별도의 카메라가 필요한가요?",
-        "address": "별도의 카메라가 필요한가요?",
-        "query": "별도의 카메라가 필요한가요? 별도의 카메라가",
-        "priority": 588,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "스마트폰 원데이 클래스"
-        ]
-      },
-      {
-        "venueId": "venue_접시위에서전사지를이리저리옮겨보고마음에드는자리에붙여요_9tghah",
-        "officialName": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요.",
-        "address": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요.",
-        "query": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요. 접시 위에서",
-        "priority": 588,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "파티 플레이트 만들기"
-        ]
-      },
-      {
         "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
         "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
         "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -2777,103 +2341,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_서울국립정동극장세실_91fsjg",
-        "officialName": "서울 | 국립정동극장 세실",
-        "address": "서울 중구 세종대로19길 16",
-        "query": "서울 | 국립정동극장 세실 서울 중구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "판소리 〈긴긴밤〉",
-          "창작ing, 멜로드라마 열차"
-        ]
-      },
-      {
-        "venueId": "venue_서울서울역사박물관_156iarg",
-        "officialName": "서울역사박물관",
-        "address": "서울특별시 종로구 새문안로 55",
-        "query": "서울역사박물관 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "사대부본색 정원용",
-          "2026년 [느낌있는 박물관] 중·고등학교 특수학급 기관 모집"
-        ]
-      },
-      {
-        "venueId": "venue_서울윤당아트홀_1ozfa5q",
-        "officialName": "윤당아트홀",
-        "address": "서울 강남구 언주로 844",
-        "query": "윤당아트홀 서울 강남구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "2026 뮤지컬 윈디시티",
-          "윈디시티"
-        ]
-      },
-      {
-        "venueId": "venue_청주시립도서관청주미술창작스튜디오_gloeoo",
-        "officialName": "청주시립도서관 청주미술창작스튜디오",
-        "address": "충북 청주시립도서관 청주미술창작스튜디오",
-        "query": "청주시립도서관 청주미술창작스튜디오 충북 청주시립도서관",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "《보내지 못한 페이지​​》",
-          "《가만하고도 요란한》"
-        ]
-      },
-      {
-        "venueId": "venue_층크래프트프랙티스_fw5z08",
-        "officialName": "층 크래프트 프랙티스",
-        "address": "서울특별시 성동구 뚝섬로7길 6 3층 크래프트 프랙티스",
-        "query": "층 크래프트 프랙티스 서울 성동구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "홀리데이 물레 성형",
-          "파티 접시 데코레이션"
-        ]
-      },
-      {
-        "venueId": "venue_강원애니메이션박물관_0vdfbi",
-        "officialName": "강원 | 애니메이션박물관",
-        "address": "강원특별자치도 춘천시 서면 박사로 854",
-        "query": "강원 | 애니메이션박물관 강원 춘천시",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "진행 메콩강의 끝자락, 껀터-오치민여행 〈길·걷다 여행스케치〉"
         ]
       }
     ],
