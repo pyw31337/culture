@@ -10,7 +10,7 @@ import { getBookingAction, getOfficialBookingLinks } from '@/lib/booking-action'
 import { useRouter } from 'next/navigation';
 import { useDdayLabel } from '@/lib/use-dday';
 import { usePosterParallax } from '@/lib/use-poster-parallax';
-import { getLdsMotion } from '@/lib/lds-motion';
+import { getLdsMotion, setButtonDoneNoIcon } from '@/lib/lds-motion';
 import { formatCompactKoreanDateTime } from '@/lib/build-info';
 import { getSourceLabel, getSourceOfficialUrl } from '@/lib/source-registry';
 import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-context';
@@ -312,6 +312,19 @@ export default function ContentDetailView({ performance: p, allPerformances = []
 
     const [shareStatus, setShareStatus] = useState<'idle' | 'copied' | 'shared' | 'error'>('idle');
     const shareTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const shareBtnRef = useRef<HTMLButtonElement | null>(null);
+
+    /* 09 체크로 끝내기 / 04 흔들기 — React 가 className 을 다시 그린 뒤(커밋 뒤)에 SDK 상태를 입혀야 유지된다. */
+    useEffect(() => {
+        const btn = shareBtnRef.current;
+        const M = getLdsMotion();
+        if (!btn || !M) return;
+        if (shareStatus === 'copied' || shareStatus === 'shared') {
+            setButtonDoneNoIcon(btn, { resetAfter: 1600 });
+        } else if (shareStatus === 'error') {
+            M.shake?.(btn);
+        }
+    }, [shareStatus]);
 
     const handleShare = async (e?: React.MouseEvent) => {
         if (e) e.stopPropagation();
@@ -320,7 +333,6 @@ export default function ContentDetailView({ performance: p, allPerformances = []
         /* 08 버튼 안 로딩 → 09 체크로 끝내기(복사·공유 성공) / 04 흔들기(실패) */
         if (btn) M?.setButtonLoading?.(btn, true);
         const url = `${window.location.origin}${window.location.pathname}${mode === 'modal' ? `#p=${p.id}` : ''}`;
-        let ok = false;
 
         // Prefer native share sheet on mobile. Falls through to clipboard on
         // unsupported browsers or when the user cancels the share dialog (the
@@ -330,14 +342,12 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                 try {
                     await navigator.share({ title: p.title, url });
                     setShareStatus('shared');
-                    ok = true;
                 } catch (err) {
                     // User cancelled - silently fall through to clipboard copy
                     // so they still get a usable result.
                     if ((err as DOMException)?.name === 'AbortError') {
                         await navigator.clipboard.writeText(url);
                         setShareStatus('copied');
-                        ok = true;
                     } else {
                         throw err;
                     }
@@ -345,17 +355,12 @@ export default function ContentDetailView({ performance: p, allPerformances = []
             } else {
                 await navigator.clipboard.writeText(url);
                 setShareStatus('copied');
-                ok = true;
             }
         } catch (err) {
             console.warn('handleShare failed', err);
             setShareStatus('error');
         } finally {
-            if (btn) {
-                M?.setButtonLoading?.(btn, false);
-                if (ok) M?.setButtonDone?.(btn, { resetAfter: 1600 });
-                else M?.shake?.(btn);
-            }
+            if (btn) M?.setButtonLoading?.(btn, false);
         }
 
         if (shareTimerRef.current) clearTimeout(shareTimerRef.current);
@@ -1186,6 +1191,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                             <div className="flex items-center gap-2">
                                 <div className="relative shrink-0">
                                     <button
+                                        ref={shareBtnRef}
                                         onClick={handleShare}
                                         aria-label="링크 공유"
                                         className={`p-4 rounded-2xl border flex items-center justify-center transition-all shrink-0 ${

@@ -10,7 +10,7 @@ import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
-import { getLdsMotion, nextPaint } from '@/lib/lds-motion';
+import { getLdsMotion, nextPaint, setButtonDoneNoIcon } from '@/lib/lds-motion';
 
 interface PerformanceListItemProps {
     perf: any;
@@ -92,7 +92,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
             if (usedClipboard) {
                 setIsCopied(true);
                 setTimeout(() => setIsCopied(false), 2000);
-                M?.setButtonDone?.(btn, { resetAfter: 1600 });
+                setButtonDoneNoIcon(btn, { resetAfter: 1600 });
             } else {
                 M?.shake?.(btn);
             }

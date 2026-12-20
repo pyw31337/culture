@@ -10,7 +10,7 @@ import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
-import { getLdsMotion, nextPaint } from '@/lib/lds-motion';
+import { getLdsMotion, nextPaint, setButtonDoneNoIcon } from '@/lib/lds-motion';
 
 interface PerformanceCardProps {
     perf: any;
@@ -98,7 +98,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
             if (usedClipboard) {
                 setIsCopied(true);
                 setTimeout(() => setIsCopied(false), 2000);
-                M?.setButtonDone?.(btn, { resetAfter: 1600 });
+                setButtonDoneNoIcon(btn, { resetAfter: 1600 });
             } else {
                 M?.shake?.(btn);
             }
