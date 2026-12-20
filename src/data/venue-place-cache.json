@@ -15038,7 +15038,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-19T00:24:52.531Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -15155,7 +15155,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-19T00:24:52.531Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -58336,23 +58336,6 @@
     "query": "서울특별시 중구 을지로3가 286-2 301호 서울 중구",
     "reason": "no candidates returned"
   },
-  "venue_벡스코bexco_오디토리움_lxnn06": {
-    "venueId": "venue_벡스코bexco_오디토리움_lxnn06",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "<b>BEXCO</b>오디토리움:부산광역시 해운대구 APEC로 55",
-    "officialName": "BEXCO오디토리움",
-    "roadAddressName": "부산광역시 해운대구 APEC로 55",
-    "addressName": "부산광역시 해운대구 우동 1500",
-    "lat": 35.1690789,
-    "lng": 129.1334424,
-    "categoryName": "문화시설>부속시설",
-    "confidence": 0.8333,
-    "matchedAt": "2026-12-17T16:29:12.379Z",
-    "checkedAt": "2026-12-17T16:29:12.379Z",
-    "query": "벡스코 BEXCO) 부산 해운대구",
-    "reason": "name=0.67, address=1.00, distance=11m"
-  },
   "venue_서울특별시강남구역삼2동77621계유빌딩b1_a8v7ey": {
     "venueId": "venue_서울특별시강남구역삼2동77621계유빌딩b1_a8v7ey",
     "status": "not_found",
@@ -59248,15 +59231,6 @@
     "query": "청년공방 본점 경기 수원시",
     "reason": "name=1.00, address=0.55, distance=7m"
   },
-  "venue_층건물2층선휴커피_43vjna": {
-    "venueId": "venue_층건물2층선휴커피_43vjna",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-17T16:29:12.379Z",
-    "query": "층 건물 2층 선휴커피 서울 서대문구",
-    "reason": "no candidates returned"
-  },
   "venue_층다과한_12bhm73": {
     "venueId": "venue_층다과한_12bhm73",
     "status": "not_found",
@@ -59273,15 +59247,6 @@
     "matchedAt": "",
     "checkedAt": "2026-12-17T16:29:12.379Z",
     "query": "층 럽인유 서울 성북구",
-    "reason": "no candidates returned"
-  },
-  "venue_층선휴커피_1xwi3sp": {
-    "venueId": "venue_층선휴커피_1xwi3sp",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-17T16:29:12.379Z",
-    "query": "층 선휴커피 서울 서대문구",
     "reason": "no candidates returned"
   },
   "venue_층화실파고_작업실파고라_1v9klls": {
@@ -64661,15 +64626,6 @@
     "query": "대전광역시 유성구 온천1동 월드컵대로253번안길 대전 유성구",
     "reason": "name=0.13, address=0.55, distance=unknown"
   },
-  "venue_드림팩토리_4mq4k4": {
-    "venueId": "venue_드림팩토리_4mq4k4",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "드림팩토리 etc 드림팩토리",
-    "reason": "no candidates returned"
-  },
   "venue_링턴타워레이크파크3층319호_1w8dlpp": {
     "venueId": "venue_링턴타워레이크파크3층319호_1w8dlpp",
     "status": "not_found",
@@ -64677,15 +64633,6 @@
     "matchedAt": "",
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "링턴타워 레이크파크 3층 319호 경기 하남시",
-    "reason": "no candidates returned"
-  },
-  "venue_별도의카메라가필요한가요_09x51e": {
-    "venueId": "venue_별도의카메라가필요한가요_09x51e",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "별도의 카메라가 필요한가요? 별도의 카메라가",
     "reason": "no candidates returned"
   },
   "venue_부산광역시금정구장전동장전온천천로113번길2_1cshxha": {
@@ -64767,15 +64714,6 @@
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "우이락 마곡나루점 서울 강서구",
     "reason": "name=1.00, address=0.88, distance=unknown"
-  },
-  "venue_접시위에서전사지를이리저리옮겨보고마음에드는자리에붙여요_9tghah": {
-    "venueId": "venue_접시위에서전사지를이리저리옮겨보고마음에드는자리에붙여요_9tghah",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "접시 위에서 전사지를 이리저리 옮겨 보고, 마음에 드는 자리에 붙여요. 접시 위에서",
-    "reason": "no candidates returned"
   },
   "venue_초보자도아이패드를사용해보지않으신분들도괜찮아요_fh8u3i": {
     "venueId": "venue_초보자도아이패드를사용해보지않으신분들도괜찮아요_fh8u3i",
@@ -64903,15 +64841,6 @@
     "matchedAt": "",
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "층 단비스튜디오 서울 광진구",
-    "reason": "no candidates returned"
-  },
-  "venue_층크래프트프랙티스_fw5z08": {
-    "venueId": "venue_층크래프트프랙티스_fw5z08",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "층 크래프트 프랙티스 서울 성동구",
     "reason": "no candidates returned"
   },
   "venue_1967호서극장_16p9skg": {
@@ -65610,24 +65539,6 @@
     "query": "서울고속버스터미널 꽃도매상가 서울 서초구",
     "reason": "name=1.00, address=0.88, distance=127m"
   },
-  "venue_서울특별시강남구청담동7120동신빌딩2층200호_16u7eqs": {
-    "venueId": "venue_서울특별시강남구청담동7120동신빌딩2층200호_16u7eqs",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "서울특별시 강남구 청담동 71-20 동신빌딩2층 200호 서울 강남구",
-    "reason": "no candidates returned"
-  },
-  "venue_서울특별시관악구봉천동162011지층_16yv1vp": {
-    "venueId": "venue_서울특별시관악구봉천동162011지층_16yv1vp",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "서울특별시 관악구 봉천동 1620-11 지층 서울 관악구",
-    "reason": "no candidates returned"
-  },
   "venue_서학동사진미술관_hqeoi9": {
     "venueId": "venue_서학동사진미술관_hqeoi9",
     "status": "matched",
@@ -65701,24 +65612,6 @@
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "솜씨당 클래스 경기 고양시",
     "reason": "name=0.86, address=0.88, distance=0m"
-  },
-  "venue_송해아트홀공연장_q1kv09": {
-    "venueId": "venue_송해아트홀공연장_q1kv09",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1569264420",
-    "officialName": "송해아트홀",
-    "roadAddressName": "서울 구로구 경인로 611-17",
-    "addressName": "서울 구로구 신도림동 436-10",
-    "lat": 37.5069477275068,
-    "lng": 126.883570252589,
-    "url": "http://place.map.kakao.com/1569264420",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.7705,
-    "matchedAt": "2026-12-18T16:29:01.177Z",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "송해아트홀 공연장 서울 구로구",
-    "reason": "name=0.63, address=0.88, distance=1m"
   },
   "venue_수성못유원지_1l8axf": {
     "venueId": "venue_수성못유원지_1l8axf",
@@ -65935,25 +65828,6 @@
     "checkedAt": "2026-12-18T16:29:01.177Z",
     "query": "전남광주통합특별시 여수시 전남광주통합특별시 여수시",
     "reason": "name=0.69, address=0.55, distance=17380m"
-  },
-  "venue_제주한라아트홀_1y7zcr2": {
-    "venueId": "venue_제주한라아트홀_1y7zcr2",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "17449578",
-    "officialName": "제주한라대학교 한라아트홀",
-    "roadAddressName": "제주특별자치도 제주시 한라대학로 38",
-    "addressName": "제주특별자치도 제주시 노형동 1534",
-    "lat": 33.4761660122259,
-    "lng": 126.474784506988,
-    "phone": "064-741-7601",
-    "url": "http://place.map.kakao.com/17449578",
-    "categoryName": "교육,학문 > 학교부속시설",
-    "confidence": 0.808,
-    "matchedAt": "2026-12-18T16:29:01.177Z",
-    "checkedAt": "2026-12-18T16:29:01.177Z",
-    "query": "제주 한라아트홀 제주 제주시",
-    "reason": "name=0.70, address=0.88, distance=18m"
   },
   "venue_주산지청송국가지질공원_1si16my": {
     "venueId": "venue_주산지청송국가지질공원_1si16my",
@@ -66246,6 +66120,89 @@
     "matchedAt": "",
     "checkedAt": "2026-12-18T20:28:46.970Z",
     "query": "서울도서관 3층 사서교육실 서울도서관 3층 사서교육실 서울 중구",
+    "reason": "no candidates returned"
+  },
+  "venue_고양아람누리아람음악당_jyjbn5": {
+    "venueId": "venue_고양아람누리아람음악당_jyjbn5",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "8177859",
+    "officialName": "고양아람누리 아람음악당",
+    "roadAddressName": "경기 고양시 일산동구 중앙로 1286",
+    "addressName": "경기 고양시 일산동구 마두동 816",
+    "lat": 37.66078154180892,
+    "lng": 126.77429733628516,
+    "phone": "1577-7766",
+    "url": "http://place.map.kakao.com/8177859",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 1,
+    "matchedAt": "2026-12-20T05:06:10.738Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
+    "query": "고양아람누리 아람음악당 경기 고양시",
+    "reason": "name=1.00, address=1.00, distance=0m"
+  },
+  "venue_드림팩토리_819lsa": {
+    "venueId": "venue_드림팩토리_819lsa",
+    "status": "matched",
+    "provider": "naver",
+    "providerPlaceId": "https://booking.naver.com/booking/12/bizes/364114",
+    "officialName": "드림팩토리",
+    "roadAddressName": "전북특별자치도 전주시 덕진구 오공로 47 청강빌딩 403호",
+    "addressName": "전북특별자치도 전주시 덕진구 중동 778-2 청강빌딩 403호",
+    "lat": 35.8363701,
+    "lng": 127.0608624,
+    "url": "https://booking.naver.com/booking/12/bizes/364114",
+    "categoryName": "협회,단체>문화,예술",
+    "confidence": 0.8425,
+    "matchedAt": "2026-12-20T05:06:10.738Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
+    "query": "드림팩토리 전북 전주시",
+    "reason": "name=1.00, address=0.55, distance=11m"
+  },
+  "venue_성남성남아트센터_3zh347": {
+    "venueId": "venue_성남성남아트센터_3zh347",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "7940504",
+    "officialName": "성남아트센터",
+    "roadAddressName": "경기 성남시 분당구 성남대로 808",
+    "addressName": "경기 성남시 분당구 야탑동 757",
+    "lat": 37.40288359621435,
+    "lng": 127.13096361465827,
+    "phone": "031-783-8000",
+    "url": "http://place.map.kakao.com/7940504",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 1,
+    "matchedAt": "2026-12-20T05:06:10.738Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
+    "query": "성남 성남아트센터 경기 성남시",
+    "reason": "name=1.00, address=1.00, distance=0m"
+  },
+  "venue_송해아트홀_q1kv09": {
+    "venueId": "venue_송해아트홀_q1kv09",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1569264420",
+    "officialName": "송해아트홀",
+    "roadAddressName": "서울 구로구 경인로 611-17",
+    "addressName": "서울 구로구 신도림동 436-10",
+    "lat": 37.5069477275068,
+    "lng": 126.883570252589,
+    "url": "http://place.map.kakao.com/1569264420",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 0.958,
+    "matchedAt": "2026-12-20T05:06:10.738Z",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
+    "query": "송해아트홀 서울 구로구",
+    "reason": "name=1.00, address=0.88, distance=1m"
+  },
+  "venue_어울림정육식당서울대입구역점_17gsdg1": {
+    "venueId": "venue_어울림정육식당서울대입구역점_17gsdg1",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-20T05:06:10.738Z",
+    "query": "어울림정육식당 서울대입구역점 서울 관악구",
     "reason": "no candidates returned"
   }
 }

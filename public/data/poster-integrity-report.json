@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T21:25:35.263Z",
+  "checkedAt": "2026-12-20T05:08:47.158Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8273,
-  "verified": 8142,
-  "unavailable": 131,
+  "total": 8052,
+  "verified": 7906,
+  "unavailable": 146,
   "pending": 0,
-  "recoveredFromAlternate": 51,
+  "recoveredFromAlternate": 67,
   "unavailableSamples": [
     {
       "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
@@ -65,13 +65,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
-      "title": "영주로와 시간여행 페스타",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
       "source": "remote",
@@ -100,8 +93,29 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_영주로와_시간여행_페스타_경상북도_영주시_20261219",
+      "title": "영주로와 시간여행 페스타",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261215",
       "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_비스트헌터_배틀정글",
+      "title": "비스트헌터: 배틀정글",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -116,13 +130,6 @@
     {
       "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261215",
       "title": "빛, 생명을 처방하다",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_비스트헌터_배틀정글",
-      "title": "비스트헌터: 배틀정글",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -226,6 +233,27 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_ONLY_솜씨당",
+      "title": "ONLY 솜씨당",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_닷노트_나만의_향수_만들기_50ml",
+      "title": "닷노트 나만의 향수 만들기 50ml",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
+      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "etc_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라_오산",
       "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산",
       "source": "remote",
@@ -235,26 +263,106 @@
       "failure": "http-404"
     },
     {
-      "id": "perf_사단법인_더뮤즈오페라단_창작오페라_초련소신가_2026년_창작산실_올해_8369b427",
-      "title": "사단법인 더뮤즈오페라단 ＜창작오페라 초련소신가＞ - 2026년 창작산실 올해의신작 창작오페라",
+      "id": "class_1인2작품_프라이빗_물레_페인팅_원데이클래스",
+      "title": "1인2작품 프라이빗 물레+페인팅 원데이클래스",
       "source": "remote",
-      "candidates": [
-        "https://www.culture.go.kr/upload/ucms/myRlyPerfInfo/2026/202612/b9c14aa02acb46e8afa9118dc9ac1710.jpg"
-      ],
-      "failure": "Input buffer contains unsupported image format"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_일상의_클래식_MU_2026년_창작산실_올해의신작_음악_서울_아르코예술극장_c84c3ad4",
-      "title": "일상의 클래식 ＜MU 舞＞ - 2026년 창작산실 올해의신작 음악",
+      "id": "class_TOP30",
+      "title": "TOP30",
       "source": "remote",
-      "candidates": [
-        "https://www.culture.go.kr/upload/ucms/myRlyPerfInfo/2026/202612/4586c3cdbe114e3aa3e0402954c9549f.png"
-      ],
-      "failure": "Input buffer contains unsupported image format"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
-      "id": "class_빠른예약",
-      "title": "빠른예약",
+      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
+      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_고디바_요거트_과일모찌_클래스",
+      "title": "고디바&요거트 과일모찌 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_고소한_아몬드가루_듬뿍_쌀다쿠아즈_크리스마스_리스_케이크_미니_1호",
+      "title": "고소한 아몬드가루 듬뿍! 쌀다쿠아즈 크리스마스 리스 케이크(미니/1호)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나만의_작은_정원_테라리움_원데이클래스",
+      "title": "나만의 작은 정원, 테라리움 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_도자기_핸드빌딩_클래스_오직_손으로_내_손이_최고의_도구",
+      "title": "도자기 핸드빌딩 클래스_오직 손으로, 내 손이 최고의 도구!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_마사지보다_시원한_10종_요가_힐링_원데이_클래스_70분",
+      "title": "마사지보다 시원한 10종 요가 힐링 원데이 클래스 (70분)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레로_나만의_도자기_만들기",
+      "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레로 나만의 도자기 만들기!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
+      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_나만의_쿠키_만들기",
+      "title": "크리스마스 나만의 쿠키 만들기🤍",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_눈_맞은_카피바라_버터쿠키_만들기",
+      "title": "크리스마스 눈 맞은 카피바라 버터쿠키 만들기!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
+      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_스폐셜_아이싱_쿠키_만들기_10개_15개",
+      "title": "크리스마스 스폐셜! 아이싱 쿠키 만들기 (10개~15개)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_홍대반지카페_99_9_실버_커플링_우정링_만들기_원데이클래스_1인",
+      "title": "홍대반지카페 99.9% 실버 커플링 우정링 만들기 원데이클래스 1인",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -276,6 +384,13 @@
     {
       "id": "movie_바다탐험대옥토넛어보브앤비욘드_똘똘뭉쳐대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_임영웅_아임히어로더스타디움2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -613,129 +728,6 @@
     {
       "id": "ott_naver_야구여왕",
       "title": "야구여왕",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_약한영웅Class1",
-      "title": "약한영웅 Class 1",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_약한영웅Class2",
-      "title": "약한영웅 Class 2",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_어느날",
-      "title": "어느 날",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_어쩔수가없다",
-      "title": "어쩔수가없다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_언더커버미쓰홍",
-      "title": "언더커버 미쓰홍",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_얼굴",
-      "title": "얼굴",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_오은영리포트-결혼지옥",
-      "title": "오은영 리포트 - 결혼 지옥",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_우주를줄게",
-      "title": "우주를 줄게",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_운명전쟁49",
-      "title": "운명전쟁49",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_원경",
-      "title": "원경",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_유퀴즈온더블럭",
-      "title": "유 퀴즈 온 더 블럭",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_은애하는도적님아",
-      "title": "은애하는 도적님아",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이사랑통역되나요?",
-      "title": "이 사랑 통역 되나요?",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이재,곧죽습니다",
-      "title": "이재, 곧 죽습니다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_잠입:클라라와도둑들",
-      "title": "잠입: 클라라와 도둑들",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_조각도시",
-      "title": "조각도시",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_주토피아2",
-      "title": "주토피아 2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
