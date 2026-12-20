@@ -10,6 +10,7 @@ import { getBookingAction, getOfficialBookingLinks } from '@/lib/booking-action'
 import { useRouter } from 'next/navigation';
 import { useDdayLabel } from '@/lib/use-dday';
 import { usePosterParallax } from '@/lib/use-poster-parallax';
+import { getLdsMotion } from '@/lib/lds-motion';
 import { formatCompactKoreanDateTime } from '@/lib/build-info';
 import { getSourceLabel, getSourceOfficialUrl } from '@/lib/source-registry';
 import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-context';
@@ -314,7 +315,12 @@ export default function ContentDetailView({ performance: p, allPerformances = []
 
     const handleShare = async (e?: React.MouseEvent) => {
         if (e) e.stopPropagation();
+        const btn = e?.currentTarget as HTMLButtonElement | undefined;
+        const M = getLdsMotion();
+        /* 08 버튼 안 로딩 → 09 체크로 끝내기(복사·공유 성공) / 04 흔들기(실패) */
+        if (btn) M?.setButtonLoading?.(btn, true);
         const url = `${window.location.origin}${window.location.pathname}${mode === 'modal' ? `#p=${p.id}` : ''}`;
+        let ok = false;
 
         // Prefer native share sheet on mobile. Falls through to clipboard on
         // unsupported browsers or when the user cancels the share dialog (the
@@ -324,12 +330,14 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                 try {
                     await navigator.share({ title: p.title, url });
                     setShareStatus('shared');
+                    ok = true;
                 } catch (err) {
                     // User cancelled - silently fall through to clipboard copy
                     // so they still get a usable result.
                     if ((err as DOMException)?.name === 'AbortError') {
                         await navigator.clipboard.writeText(url);
                         setShareStatus('copied');
+                        ok = true;
                     } else {
                         throw err;
                     }
@@ -337,10 +345,17 @@ export default function ContentDetailView({ performance: p, allPerformances = []
             } else {
                 await navigator.clipboard.writeText(url);
                 setShareStatus('copied');
+                ok = true;
             }
         } catch (err) {
             console.warn('handleShare failed', err);
             setShareStatus('error');
+        } finally {
+            if (btn) {
+                M?.setButtonLoading?.(btn, false);
+                if (ok) M?.setButtonDone?.(btn, { resetAfter: 1600 });
+                else M?.shake?.(btn);
+            }
         }
 
         if (shareTimerRef.current) clearTimeout(shareTimerRef.current);
@@ -422,6 +437,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                 src={imgSrc}
                                 alt={p.title}
                                 className="w-full h-full object-cover object-top transition-transform duration-700"
+                                data-lds-blur=""
                                 data-cf-poster-parallax=""
                                 referrerPolicy="no-referrer"
                                 onError={() => {

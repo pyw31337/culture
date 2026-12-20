@@ -8,6 +8,7 @@ import Image from 'next/image';
 import Portal from './ui/Portal';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
 import SectionInfoPopover from './performance/SectionInfoPopover';
+import { getLdsMotion } from '@/lib/lds-motion';
 
 interface PerformanceDetailModalProps {
     performance: Performance;
@@ -68,7 +69,8 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                             animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
                             onClick={onClose}
-                            className="fixed inset-0 bg-black/80 backdrop-blur-md z-[100000] flex items-center justify-center p-4 sm:p-6"
+                            className="lds-bd fixed inset-0 z-[100000] flex items-center justify-center p-4 sm:p-6"
+                            style={{ zIndex: 100000, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
                         />
 
                         {/* Modal Content */}
@@ -316,14 +318,27 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                 {/* Actions */}
                                 <div className="mt-auto grid grid-cols-2 gap-3">
                                     <button
-                                        onClick={onShare}
+                                        onClick={async (e) => {
+                                            const btn = e.currentTarget as HTMLButtonElement;
+                                            const M = getLdsMotion();
+                                            M?.setButtonLoading?.(btn, true);
+                                            try {
+                                                await Promise.resolve(onShare());
+                                                M?.setButtonDone?.(btn, { resetAfter: 1600 });
+                                            } finally {
+                                                M?.setButtonLoading?.(btn, false);
+                                            }
+                                        }}
                                         className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/5 text-white font-bold hover:bg-white/10 transition-colors border border-white/10"
                                     >
                                         <Share2 size={18} />
                                         공유하기
                                     </button>
                                     <button
-                                        onClick={generateICS}
+                                        onClick={(e) => {
+                                            generateICS();
+                                            getLdsMotion()?.setButtonDone?.(e.currentTarget, { resetAfter: 1600 });
+                                        }}
                                         className="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-white/5 text-white font-bold hover:bg-white/10 transition-colors border border-white/10"
                                     >
                                         <Download size={18} />

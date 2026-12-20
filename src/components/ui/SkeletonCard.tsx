@@ -1,44 +1,24 @@
 'use client';
 
-
 interface SkeletonCardProps {
     variant?: 'card' | 'list';
 }
 
-const ShimmerOverlay = () => (
-    <div className="absolute inset-0 bg-white/20 dark:bg-white/5" />
-);
-
 /**
  * Skeleton Loading component for performance cards/list items.
- * Provides visual feedback during data loading with smooth animations.
+ * LDS §32-6 뼈대 먼저 보이기 — 공용 SDK 의 `.lds-skeleton` 계열 클래스를 쓴다.
  */
 export default function SkeletonCard({ variant = 'card' }: SkeletonCardProps) {
     if (variant === 'list') {
         return (
-            <div className="flex items-center gap-4 p-4 bg-white dark:bg-gray-800 rounded-2xl shadow-sm overflow-hidden">
-                {/* Thumbnail */}
-                <div className="relative w-20 h-20 bg-gray-200 dark:bg-gray-700 rounded-xl overflow-hidden flex-shrink-0">
-                    <ShimmerOverlay />
-                </div>
-                {/* Content */}
+            <div className="flex items-center gap-4 p-4 bg-white dark:bg-gray-800 rounded-2xl shadow-sm overflow-hidden" aria-busy="true" aria-label="불러오는 중">
+                <span className="lds-skeleton" style={{ display: 'block', width: '80px', height: '80px', borderRadius: '12px', flex: '0 0 auto' }} aria-hidden="true" />
                 <div className="flex-1 space-y-3">
-                    {/* Title */}
-                    <div className="relative h-5 bg-gray-200 dark:bg-gray-700 rounded-md w-3/4 overflow-hidden">
-                        <ShimmerOverlay />
-                    </div>
-                    {/* Subtitle */}
-                    <div className="relative h-4 bg-gray-200 dark:bg-gray-700 rounded-md w-1/2 overflow-hidden">
-                        <ShimmerOverlay />
-                    </div>
-                    {/* Meta */}
+                    <span className="lds-skeleton lds-skeleton--title" style={{ display: 'block', width: '75%', height: '20px' }} aria-hidden="true" />
+                    <span className="lds-skeleton lds-skeleton--text" style={{ display: 'block', width: '50%', height: '16px' }} aria-hidden="true" />
                     <div className="flex gap-3">
-                        <div className="relative h-3 bg-gray-200 dark:bg-gray-700 rounded w-16 overflow-hidden">
-                            <ShimmerOverlay />
-                        </div>
-                        <div className="relative h-3 bg-gray-200 dark:bg-gray-700 rounded w-20 overflow-hidden">
-                            <ShimmerOverlay />
-                        </div>
+                        <span className="lds-skeleton lds-skeleton--text" style={{ display: 'block', width: '64px', height: '12px' }} aria-hidden="true" />
+                        <span className="lds-skeleton lds-skeleton--text" style={{ display: 'block', width: '80px', height: '12px' }} aria-hidden="true" />
                     </div>
                 </div>
             </div>
@@ -47,29 +27,14 @@ export default function SkeletonCard({ variant = 'card' }: SkeletonCardProps) {
 
     // Card variant (Thumbnail grid)
     return (
-        <div className="relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden">
-            {/* Image Placeholder */}
-            <div className="relative aspect-[3/4] bg-gray-200 dark:bg-gray-700 overflow-hidden">
-                <ShimmerOverlay />
-            </div>
-            {/* Content */}
+        <div className="relative bg-white dark:bg-gray-800 rounded-2xl shadow-lg overflow-hidden" aria-busy="true" aria-label="불러오는 중">
+            <span className="lds-skeleton lds-skeleton--img relative block aspect-[3/4]" style={{ height: 'auto', borderRadius: '0' }} aria-hidden="true" />
             <div className="p-4 space-y-3">
-                {/* Title */}
-                <div className="relative h-5 bg-gray-200 dark:bg-gray-700 rounded-md w-4/5 overflow-hidden">
-                    <ShimmerOverlay />
-                </div>
-                {/* Subtitle */}
-                <div className="relative h-4 bg-gray-200 dark:bg-gray-700 rounded-md w-3/5 overflow-hidden">
-                    <ShimmerOverlay />
-                </div>
-                {/* Meta Row */}
+                <span className="lds-skeleton lds-skeleton--title" style={{ display: 'block', width: '80%', height: '20px' }} aria-hidden="true" />
+                <span className="lds-skeleton lds-skeleton--text" style={{ display: 'block', width: '60%', height: '16px' }} aria-hidden="true" />
                 <div className="flex justify-between items-center pt-2">
-                    <div className="relative h-4 bg-gray-200 dark:bg-gray-700 rounded w-16 overflow-hidden">
-                        <ShimmerOverlay />
-                    </div>
-                    <div className="relative h-6 bg-gray-200 dark:bg-gray-700 rounded-full w-20 overflow-hidden">
-                        <ShimmerOverlay />
-                    </div>
+                    <span className="lds-skeleton lds-skeleton--text" style={{ display: 'block', width: '64px', height: '16px' }} aria-hidden="true" />
+                    <span className="lds-skeleton" style={{ display: 'block', width: '80px', height: '24px', borderRadius: '999px' }} aria-hidden="true" />
                 </div>
             </div>
         </div>

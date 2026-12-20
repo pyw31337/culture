@@ -197,10 +197,12 @@ export default function BottomNavSheet({
             {
                 hasBackdrop && (
                     <div
+                        data-lds-scrim="true"
                         className={clsx(
-                            "fixed inset-0 bg-black/60 backdrop-blur-sm z-[4980] transition-opacity duration-300",
+                            "lds-bd is-in fixed inset-0 backdrop-blur-sm z-[4980] transition-opacity duration-300",
                             activeMenu ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
                         )}
+                        style={{ zIndex: 4980, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
                         onClick={onClose}
                     />
                 )

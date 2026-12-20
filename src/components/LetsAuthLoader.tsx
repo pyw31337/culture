@@ -17,7 +17,7 @@
  */
 import { useEffect } from 'react';
 
-const SDK_SRC = 'https://pyw31337.github.io/lets/sdk/lets-auth.js?v=search3';
+const SDK_SRC = 'https://pyw31337.github.io/lets/sdk/lets-auth.js?v=20261220a';
 const FIRST_DELAY_MS = 600;
 
 export default function LetsAuthLoader() {

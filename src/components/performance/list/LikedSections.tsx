@@ -51,7 +51,7 @@ export const LikedSections = ({
             {/* 좋아요한 콘텐츠 Section */}
             <h3 className="text-xl sm:text-2xl font-extrabold text-white light:text-black flex items-center gap-3 mb-6">
                 <Heart className="text-pink-400 light:text-pink-500 w-6 h-6 fill-pink-500 light:fill-pink-500" />
-                좋아요한 콘텐츠 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({likedPerformances.length})</span>
+                좋아요한 콘텐츠 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">(<span data-lds-roll>{likedPerformances.length}</span>)</span>
             </h3>
             {likedPerformances.length > 0 ? (
                 <PerformanceGrid
@@ -87,7 +87,7 @@ export const LikedSections = ({
                 <div className="flex items-center justify-between mb-4">
                     <h3 className="text-xl sm:text-2xl font-extrabold text-white light:text-black flex items-center gap-3">
                         <MapPin className="text-pink-400 light:text-pink-500 w-6 h-6" />
-                        좋아요한 공연장 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">({favoriteVenues.length})</span>
+                        좋아요한 공연장 <span className="text-pink-400 light:text-pink-600 text-lg sm:text-xl">(<span data-lds-roll>{favoriteVenues.length}</span>)</span>
                     </h3>
                     <button
                         onClick={() => setShowFavoriteListModal(true)}

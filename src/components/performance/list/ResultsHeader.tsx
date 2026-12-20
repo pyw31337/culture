@@ -173,7 +173,7 @@ export const ResultsHeader = ({
                                             <span className="truncate max-w-[150px] sm:max-w-xs">
                                                 {searchLocation?.name ? <>&apos;{searchLocation.name}&apos;</> : '내 위치'}
                                             </span>
-                                            <span className="text-base sm:text-xl shrink-0">위치 주변 ({filteredCount})</span>
+                                            <span className="text-base sm:text-xl shrink-0">위치 주변 (<span data-lds-roll>{filteredCount}</span>)</span>
                                         </>
                                     ) : searchText ? (
                                         <>
@@ -184,7 +184,7 @@ export const ResultsHeader = ({
                                             )}
                                             <span className="truncate max-w-[120px] sm:max-w-xs">&apos;{searchText}&apos;</span>
                                             <span className="text-base sm:text-xl shrink-0">
-                                                {searchMode === 'location' ? '위치 선택 대기' : '키워드 검색'} ({filteredCount})
+                                                {searchMode === 'location' ? '위치 선택 대기' : '키워드 검색'} (<span data-lds-roll>{filteredCount}</span>)
                                             </span>
                                         </>
                                     ) : (
@@ -193,7 +193,7 @@ export const ResultsHeader = ({
                                                 {getGenreIcon(selectedGenre, 28)}
                                                 {listTitle}
                                             </span>
-                                            <span className="text-base sm:text-xl text-gray-400 font-medium ml-2">({filteredCount})</span>
+                                            <span className="text-base sm:text-xl text-gray-400 font-medium ml-2">(<span data-lds-roll>{filteredCount}</span>)</span>
                                         </>
                                     )}
                                 </h2>

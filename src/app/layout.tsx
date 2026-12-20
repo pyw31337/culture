@@ -8,6 +8,7 @@ import InstallApp from "@/components/InstallApp";
 import ScrollToTop from "@/components/ScrollToTop";
 import ScrollLockReset from "@/components/ScrollLockReset";
 import LetsAuthLoader from "@/components/LetsAuthLoader";
+import LdsPullRefresh from "@/components/LdsPullRefresh";
 import VersionUpdateBanner from "@/components/VersionUpdateBanner";
 import { getDataBuildInfo } from "@/lib/performance-data";
 
@@ -89,8 +90,10 @@ export default function RootLayout({
   return (
     <html lang="ko" suppressHydrationWarning data-lets-app="culture">
       <head>
-        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=1.0.0" />
-        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=1.0.0" />
+        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=5.9.0" />
+        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=5.9.0" />
+        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-common.css?v=20261220a" />
+        <Script id="lds-motion-sdk" src="https://pyw31337.github.io/lets/sdk/lds-motion.js?v=5.9.0" strategy="beforeInteractive" />
         <link rel="preconnect" href="https://wsrv.nl" crossOrigin="" />
         <link rel="dns-prefetch" href="//wsrv.nl" />
       </head>
@@ -102,6 +105,7 @@ export default function RootLayout({
             전에 실행되면 React #418(하이드레이션 실패)을 낸다. 컴포넌트의 effect에서
             붙여 하이드레이션이 끝난 뒤에 실행되게 한다. */}
         <LetsAuthLoader />
+        <LdsPullRefresh />
         <script
           dangerouslySetInnerHTML={{
             __html: `

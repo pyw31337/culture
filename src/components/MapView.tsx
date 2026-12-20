@@ -1492,7 +1492,10 @@ export default function MapView({
     };
 
     return (
-        <div className="fixed inset-0 z-[999999] flex items-center justify-center bg-black/85">
+        <div
+            className="lds-bd is-in fixed inset-0 z-[999999] flex items-center justify-center"
+            style={{ zIndex: 999999, backgroundColor: 'var(--lds-scrim, rgba(0, 0, 0, .5))' }}
+        >
             {/* Isolated URL params bridge - see SearchParamsBridge for rationale. */}
             {!isEmbedded && (
                 <Suspense fallback={null}>

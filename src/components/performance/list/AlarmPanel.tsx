@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Bell, X } from 'lucide-react';
 import { clsx } from 'clsx';
 import SectionInfoPopover from '../SectionInfoPopover';
+import { getLdsMotion } from '@/lib/lds-motion';
 
 interface AlarmPanelProps {
     isOpen: boolean;
@@ -47,11 +48,19 @@ export const AlarmPanel = ({
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
+        const form = e.currentTarget as HTMLFormElement;
+        const input = form.querySelector('input');
         const keyword = keywordInput.trim();
-        if (!keyword) return;
+        /* 04 흔들어 알리기 — 빈 입력·중복 키워드는 입력칸을 흔든다 */
+        if (!keyword) {
+            if (input) { input.setAttribute('aria-invalid', 'true'); getLdsMotion()?.shake?.(input); }
+            return;
+        }
         if (savedKeywords.includes(keyword)) {
+            if (input) { input.setAttribute('aria-invalid', 'true'); getLdsMotion()?.shake?.(input); }
             setNotice(`‘${keyword}’ 키워드는 이미 등록되어 있어요.`);
         } else {
+            if (input) input.removeAttribute('aria-invalid');
             onAddKeyword(keyword);
             setNotice(`‘${keyword}’ 키워드를 등록했어요. 홈의 키워드 콘텐츠에서 모아 볼 수 있어요.`);
         }

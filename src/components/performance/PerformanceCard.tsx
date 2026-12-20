@@ -1,5 +1,5 @@
 
-import React, { useState, useMemo, memo } from 'react';
+import React, { useState, useMemo, memo, useRef } from 'react';
 import { clsx } from 'clsx';
 import { Heart, Star, MapPin, Share2 } from 'lucide-react';
 import BuildingStadium from '../BuildingStadium';
@@ -10,6 +10,7 @@ import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
+import { getLdsMotion, nextPaint } from '@/lib/lds-motion';
 
 interface PerformanceCardProps {
     perf: any;
@@ -60,11 +61,22 @@ HighlightText.displayName = 'HighlightText';
 
 function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant = 'default', isLiked = false, onToggleLike, showRibbon = false, ribbonText = '추천 콘텐츠', enableActions = false, isGradient = false, onShare, onDetail, onDetailPrepare, searchMode = 'keyword', searchText, priority = false, enableEffects = false }: PerformanceCardProps) {
     const [isCopied, setIsCopied] = useState(false);
+    const cardRef = useRef<HTMLDivElement>(null);
+
+    /* 02 그 자리에서 펼치기 — 카드에서 상세 모달까지 FLIP 으로 이어 준다(공용 SDK). */
+    const openDetail = () => {
+        if (!onDetail) return;
+        const M = getLdsMotion();
+        const root = cardRef.current;
+        const run = () => { onDetail(perf); return nextPaint(); };
+        if (M?.expandInPlace && root) M.expandInPlace(root, run, { target: '[data-cf-detail-view="modal"]', duration: 300 });
+        else run();
+    };
 
     const handleCardClick = (e: React.MouseEvent<HTMLDivElement>) => {
         const target = e.target as HTMLElement | null;
         if (target?.closest('button, a, [data-card-control=\"true\"]')) return;
-        onDetail?.(perf);
+        openDetail();
     };
 
     const handleCardKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
@@ -72,16 +84,26 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
         const target = e.target as HTMLElement | null;
         if (target?.closest('button, a, [data-card-control=\"true\"]')) return;
         e.preventDefault();
-        onDetail?.(perf);
+        openDetail();
     };
 
     const handleShareClick = async (e: React.MouseEvent) => {
         e.stopPropagation();
         if (!onShare) return;
-        const usedClipboard = await onShare(perf.id);
-        if (usedClipboard) {
-            setIsCopied(true);
-            setTimeout(() => setIsCopied(false), 2000);
+        const btn = e.currentTarget as HTMLButtonElement;
+        const M = getLdsMotion();
+        M?.setButtonLoading?.(btn, true);
+        try {
+            const usedClipboard = await onShare(perf.id);
+            if (usedClipboard) {
+                setIsCopied(true);
+                setTimeout(() => setIsCopied(false), 2000);
+                M?.setButtonDone?.(btn, { resetAfter: 1600 });
+            } else {
+                M?.shake?.(btn);
+            }
+        } finally {
+            M?.setButtonLoading?.(btn, false);
         }
     };
 
@@ -101,6 +123,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
     return (
         <div
+            ref={cardRef}
             className="performance-card-root group h-full relative overflow-visible hover:z-[2000]"
         >
             <div
@@ -148,6 +171,13 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                         data-card-control="true"
                         onClick={(e) => {
                             e.stopPropagation();
+                            if (!isLiked) {
+                                /* 01 하트 터뜨리기 — 켜는 클릭에서 카드 사진 위로 (React 가 aria-pressed 를 먼저 바꾸므로 직접 호출) */
+                                const M = getLdsMotion();
+                                const root = e.currentTarget.closest('.performance-card-root') as HTMLElement | null;
+                                const photo = root?.querySelector('img') as HTMLElement | null;
+                                M?.heartBurst?.(e.currentTarget, { target: photo || root || e.currentTarget, size: 112 });
+                            }
                             if (onToggleLike) onToggleLike(perf.id, e);
                         }}
                         aria-label={isLiked ? "좋아요 취소" : "좋아요"}
