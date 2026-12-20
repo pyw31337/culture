@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T08:32:12.308Z",
+  "checkedAt": "2026-12-20T12:59:58.176Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8051,
-  "verified": 7906,
-  "unavailable": 145,
+  "total": 8049,
+  "verified": 7905,
+  "unavailable": 144,
   "pending": 0,
   "recoveredFromAlternate": 67,
   "unavailableSamples": [
@@ -242,13 +242,6 @@
     {
       "id": "class_ONLY_솜씨당",
       "title": "ONLY 솜씨당",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_닷노트_나만의_향수_만들기_50ml",
-      "title": "닷노트 나만의 향수 만들기 50ml",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,6 +721,13 @@
     {
       "id": "ott_naver_약한영웅Class1",
       "title": "약한영웅 Class 1",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class2",
+      "title": "약한영웅 Class 2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
