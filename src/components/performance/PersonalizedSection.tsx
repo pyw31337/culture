@@ -178,7 +178,7 @@ export default function PersonalizedSection({
                                 <SportsTeamLogoOverlay
                                     performance={performance}
                                     className="pointer-events-none absolute inset-x-0 bottom-24 top-11 z-[15] flex items-center justify-between px-3"
-                                    logoClassName="h-full max-h-[104px] w-auto max-w-[42%] aspect-square object-contain drop-shadow-lg"
+                                    logoFrameClassName="flex h-16 w-16 shrink-0 items-center justify-center sm:h-20 sm:w-20 [&_img]:drop-shadow-lg"
                                     vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 
