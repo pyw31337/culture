@@ -10539,7 +10539,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-21T16:27:32.630Z",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -10656,7 +10656,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-21T16:27:32.630Z",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -31439,25 +31439,6 @@
     "query": "세계자동차&피아노박물관 제주 서귀포시",
     "reason": "name=1.00, address=0.88, distance=35m"
   },
-  "venue_세라믹팔레스홀_vahmf5": {
-    "venueId": "venue_세라믹팔레스홀_vahmf5",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "7947233",
-    "officialName": "세라믹팔레스홀",
-    "roadAddressName": "서울 강남구 일원로 90",
-    "addressName": "서울 강남구 일원동 713",
-    "lat": 37.485563344029785,
-    "lng": 127.08197418875136,
-    "phone": "02-3411-4668",
-    "url": "http://place.map.kakao.com/7947233",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-19T20:29:53.626Z",
-    "checkedAt": "2026-11-19T20:29:53.626Z",
-    "query": "세라믹팔레스홀 서울 강남구",
-    "reason": "name=1.00, address=0.88, distance=44m"
-  },
   "venue_세라젬웰파크부산기장점_1xpndul": {
     "venueId": "venue_세라젬웰파크부산기장점_1xpndul",
     "status": "matched",
@@ -46602,24 +46583,6 @@
     "query": "포항 요트데이 경북 포항시",
     "reason": "name=0.67, address=0.55, distance=29m"
   },
-  "venue_한국미술관_lp4nly": {
-    "venueId": "venue_한국미술관_lp4nly",
-    "status": "matched",
-    "provider": "naver",
-    "providerPlaceId": "http://www.koreagallery.co.kr/",
-    "officialName": "한국미술관",
-    "roadAddressName": "서울특별시 종로구 인사동길 12 대일빌딩 2층",
-    "addressName": "서울특별시 종로구 인사동 43 대일빌딩 2층",
-    "lat": 37.5718833,
-    "lng": 126.9871598,
-    "url": "http://www.koreagallery.co.kr/",
-    "categoryName": "문화,예술>갤러리,화랑",
-    "confidence": 1,
-    "matchedAt": "2026-12-03T13:41:46.374Z",
-    "checkedAt": "2026-12-03T13:41:46.374Z",
-    "query": "한국미술관 서울 종로구",
-    "reason": "name=1.00, address=1.00, distance=6m"
-  },
   "venue_한반도공룡발자국화석관_1k9qgtm": {
     "venueId": "venue_한반도공룡발자국화석관_1k9qgtm",
     "status": "matched",
@@ -47347,25 +47310,6 @@
     "query": "광양시문화예술회관 전남 광양시",
     "reason": "name=1.00, address=0.00, distance=6m"
   },
-  "venue_김정문화회관_w59flj": {
-    "venueId": "venue_김정문화회관_w59flj",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "9872214",
-    "officialName": "김정문화회관",
-    "roadAddressName": "제주특별자치도 서귀포시 김정문화로 36",
-    "addressName": "제주특별자치도 서귀포시 강정동 176",
-    "lat": 33.2510860697033,
-    "lng": 126.508653864634,
-    "phone": "064-760-3579",
-    "url": "http://place.map.kakao.com/9872214",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.8425,
-    "matchedAt": "2026-12-14T10:39:17.404Z",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "김정문화회관 제주 서귀포시",
-    "reason": "name=1.00, address=0.55, distance=45m"
-  },
   "venue_나다소극장_1158hew": {
     "venueId": "venue_나다소극장_1158hew",
     "status": "matched",
@@ -47995,24 +47939,6 @@
     "checkedAt": "2026-12-14T10:39:17.404Z",
     "query": "천안시청소년복합커뮤니티센터 충청남도 천안시",
     "reason": "name=1.00, address=0.88, distance=24m"
-  },
-  "venue_카세트스튜디오_1szzn2a": {
-    "venueId": "venue_카세트스튜디오_1szzn2a",
-    "status": "needs_review",
-    "provider": "naver",
-    "providerPlaceId": "https://blog.naver.com/cassette_studio",
-    "officialName": "Cassette studio",
-    "roadAddressName": "서울특별시 마포구 성미산로 52 지하1층",
-    "addressName": "서울특별시 마포구 성산동 242-5 지하1층",
-    "lat": 37.559073,
-    "lng": 126.9138106,
-    "url": "https://blog.naver.com/cassette_studio",
-    "categoryName": "문화,예술>공연장",
-    "confidence": 0.3425,
-    "matchedAt": "",
-    "checkedAt": "2026-12-14T10:39:17.404Z",
-    "query": "카세트 스튜디오 서울 마포구",
-    "reason": "name=0.00, address=0.55, distance=4m"
   },
   "venue_컬쳐씨어터구휴먼시어터_o5xyfz": {
     "venueId": "venue_컬쳐씨어터구휴먼시어터_o5xyfz",
@@ -48943,15 +48869,6 @@
     "matchedAt": "",
     "checkedAt": "2026-12-14T13:41:01.484Z",
     "query": "서울시 어울림플라자 B동 문화예술관 서울 어울림플라자",
-    "reason": "no candidates returned"
-  },
-  "venue_서울시종로구율곡로6트윈트리타워a동b1층6층_efvi7l": {
-    "venueId": "venue_서울시종로구율곡로6트윈트리타워a동b1층6층_efvi7l",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-14T13:41:01.484Z",
-    "query": "서울시 종로구 율곡로 6, 트윈트리타워 A동 B1층, 6층 서울 종로구",
     "reason": "no candidates returned"
   },
   "venue_서울특별시종로구인사동길32통인화랑3f5f갤러리_112iczo": {
@@ -52401,25 +52318,6 @@
     "checkedAt": "2026-12-17T16:29:12.379Z",
     "query": "홀리데이 코티지 Holiday Cottage) 충청북도 청주시",
     "reason": "name=0.32, address=1.00, distance=22m"
-  },
-  "venue_크레디아클래식클럽_roh91n": {
-    "venueId": "venue_크레디아클래식클럽_roh91n",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "12942130",
-    "officialName": "크레디아클래식클럽",
-    "roadAddressName": "서울 종로구 자하문로9길 8",
-    "addressName": "서울 종로구 통인동 137-3",
-    "lat": 37.57958057655951,
-    "lng": 126.970667321111,
-    "phone": "02-741-1524",
-    "url": "http://place.map.kakao.com/12942130",
-    "categoryName": "문화,예술 > 공연,연극 > 공연기획",
-    "confidence": 1,
-    "matchedAt": "2026-12-17T20:28:25.096Z",
-    "checkedAt": "2026-12-17T20:28:25.096Z",
-    "query": "크레디아 클래식 클럽 서울 종로구",
-    "reason": "name=1.00, address=1.00, distance=0m"
   },
   "venue_뚝섬한강공원한강플플_nh078k": {
     "venueId": "venue_뚝섬한강공원한강플플_nh078k",
@@ -58233,24 +58131,6 @@
     "query": "군산수산물종합센터 전북 군산시",
     "reason": "name=1.00, address=1.00, distance=0m"
   },
-  "venue_대학로브이씨어터_ekh779": {
-    "venueId": "venue_대학로브이씨어터_ekh779",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "814159992",
-    "officialName": "브이씨어터",
-    "roadAddressName": "서울 종로구 혜화로 18",
-    "addressName": "서울 종로구 혜화동 74-6",
-    "lat": 37.5871705849656,
-    "lng": 127.000181154195,
-    "url": "http://place.map.kakao.com/814159992",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.7705,
-    "matchedAt": "2026-12-20T08:31:40.740Z",
-    "checkedAt": "2026-12-20T08:31:40.740Z",
-    "query": "대학로 브이씨어터 서울 종로구",
-    "reason": "name=0.63, address=0.88, distance=2m"
-  },
   "venue_서울특별시강남구청담동7120동신빌딩2층200호_16u7eqs": {
     "venueId": "venue_서울특별시강남구청담동7120동신빌딩2층200호_16u7eqs",
     "status": "not_found",
@@ -63875,25 +63755,6 @@
     "query": "서초아트센터 서울 서초구",
     "reason": "name=1.00, address=0.88, distance=2m"
   },
-  "venue_성남아트센터앙상블씨어터_3zh347": {
-    "venueId": "venue_성남아트센터앙상블씨어터_3zh347",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "7987128",
-    "officialName": "성남아트센터 앙상블시어터",
-    "roadAddressName": "경기 성남시 분당구 성남대로 808",
-    "addressName": "경기 성남시 분당구 야탑동 757",
-    "lat": 37.4024839025188,
-    "lng": 127.130638773128,
-    "phone": "031-783-8000",
-    "url": "http://place.map.kakao.com/7987128",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.9167,
-    "matchedAt": "2026-12-21T16:27:32.630Z",
-    "checkedAt": "2026-12-21T16:27:32.630Z",
-    "query": "성남아트센터 앙상블씨어터 경기 성남시",
-    "reason": "name=0.83, address=1.00, distance=0m"
-  },
   "venue_성동구성수이로_xh44h9": {
     "venueId": "venue_성동구성수이로_xh44h9",
     "status": "needs_review",
@@ -64861,5 +64722,70 @@
     "checkedAt": "2026-12-21T16:27:32.630Z",
     "query": "후케즈 공연장 서울 영등포구",
     "reason": "name=0.50, address=0.55, distance=12m"
+  },
+  "venue_경복궁_1uhexyx": {
+    "venueId": "venue_경복궁_1uhexyx",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "18619553",
+    "officialName": "경복궁",
+    "roadAddressName": "서울 종로구 사직로 161",
+    "addressName": "서울 종로구 세종로 1-1",
+    "lat": 37.577613288258206,
+    "lng": 126.97689786832184,
+    "phone": "02-3700-3900",
+    "url": "http://place.map.kakao.com/18619553",
+    "categoryName": "여행 > 관광,명소 > 문화유적 > 고궁,궁",
+    "confidence": 0.925,
+    "matchedAt": "2026-12-21T20:27:56.397Z",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
+    "query": "경복궁 서울 종로구",
+    "reason": "name=1.00, address=0.88, distance=177m"
+  },
+  "venue_구립증산도서관2층종합자료실_11tnniw": {
+    "venueId": "venue_구립증산도서관2층종합자료실_11tnniw",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
+    "query": "구립증산도서관 2층 종합자료실 서울 은평구",
+    "reason": "no candidates returned"
+  },
+  "venue_성남성남아트센터앙상블시어터_3zh347": {
+    "venueId": "venue_성남성남아트센터앙상블시어터_3zh347",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "7987128",
+    "officialName": "성남아트센터 앙상블시어터",
+    "roadAddressName": "경기 성남시 분당구 성남대로 808",
+    "addressName": "경기 성남시 분당구 야탑동 757",
+    "lat": 37.4024839025188,
+    "lng": 127.130638773128,
+    "phone": "031-783-8000",
+    "url": "http://place.map.kakao.com/7987128",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 0.967,
+    "matchedAt": "2026-12-21T20:27:56.397Z",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
+    "query": "성남 성남아트센터 앙상블시어터 경기 성남시",
+    "reason": "name=1.00, address=1.00, distance=154m"
+  },
+  "venue_크레디아클래식클럽studio_roh91n": {
+    "venueId": "venue_크레디아클래식클럽studio_roh91n",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1865380049",
+    "officialName": "크레디아 클래식 클럽 스튜디오",
+    "roadAddressName": "서울 종로구 자하문로9길 8",
+    "addressName": "서울 종로구 통인동 137-3",
+    "lat": 37.5795850820913,
+    "lng": 126.970669583541,
+    "url": "http://place.map.kakao.com/1865380049",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 0.7353,
+    "matchedAt": "2026-12-21T20:27:56.397Z",
+    "checkedAt": "2026-12-21T20:27:56.397Z",
+    "query": "크레디아클래식클럽 STUDIO 서울 종로구",
+    "reason": "name=0.47, address=1.00, distance=0m"
   }
 }

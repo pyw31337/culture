@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-21T16:29:02.261Z",
+  "checkedAt": "2026-12-21T20:28:10.343Z",
   "status": "warn",
-  "venueCount": 4180,
-  "matchedCount": 2617,
-  "highConfidenceMatchCount": 1969,
+  "venueCount": 4181,
+  "matchedCount": 2620,
+  "highConfidenceMatchCount": 1971,
   "needsReviewCount": 20,
-  "notFoundCount": 665,
-  "pendingLookupCount": 6,
-  "insufficientIdentityCount": 299,
+  "notFoundCount": 666,
+  "pendingLookupCount": 2,
+  "insufficientIdentityCount": 300,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
@@ -42,64 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_경복궁_1uhexyx",
-      "officialName": "경복궁",
-      "address": "서울특별시 종로구 사직로 161 (세종로)",
-      "query": "경복궁 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "경복궁"
-      ]
-    },
-    {
-      "venueId": "venue_구립증산도서관2층종합자료실_11tnniw",
-      "officialName": "구립증산도서관 2층 종합자료실",
-      "address": "서울특별시 은평구 증산로5길 6",
-      "query": "구립증산도서관 2층 종합자료실 서울 은평구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026년 12월 북인사이트 : 겨울"
-      ]
-    },
-    {
-      "venueId": "venue_성남성남아트센터앙상블시어터_3zh347",
-      "officialName": "성남 성남아트센터 앙상블시어터",
-      "address": "경기도 성남시 분당구 성남대로 808",
-      "query": "성남 성남아트센터 앙상블시어터 경기 성남시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "성남아트센터"
-      ]
-    },
-    {
-      "venueId": "venue_크레디아클래식클럽studio_roh91n",
-      "officialName": "크레디아클래식클럽 STUDIO",
-      "address": "서울 종로구 자하문로9길 8",
-      "query": "크레디아클래식클럽 STUDIO 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "［서촌풍류］2026 을유문화사 ‘현대 예술의 거장’_시즌 2"
       ]
     }
   ],
@@ -2005,7 +1947,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-21T16:27:32.630Z",
+      "checkedAt": "2026-12-21T20:27:56.397Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2014,7 +1956,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-21T16:27:32.630Z",
+      "checkedAt": "2026-12-21T20:27:56.397Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2347,15 +2289,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-21T16:29:02.261Z",
+    "checkedAt": "2026-12-21T20:28:10.343Z",
     "status": "warn",
-    "venueCount": 4180,
-    "matchedCount": 2617,
-    "highConfidenceMatchCount": 1969,
+    "venueCount": 4181,
+    "matchedCount": 2620,
+    "highConfidenceMatchCount": 1971,
     "needsReviewCount": 20,
-    "notFoundCount": 665,
-    "pendingLookupCount": 6,
-    "insufficientIdentityCount": 299,
+    "notFoundCount": 666,
+    "pendingLookupCount": 2,
+    "insufficientIdentityCount": 300,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -2391,64 +2333,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_경복궁_1uhexyx",
-        "officialName": "경복궁",
-        "address": "서울특별시 종로구 사직로 161 (세종로)",
-        "query": "경복궁 서울 종로구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "경복궁"
-        ]
-      },
-      {
-        "venueId": "venue_구립증산도서관2층종합자료실_11tnniw",
-        "officialName": "구립증산도서관 2층 종합자료실",
-        "address": "서울특별시 은평구 증산로5길 6",
-        "query": "구립증산도서관 2층 종합자료실 서울 은평구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "2026년 12월 북인사이트 : 겨울"
-        ]
-      },
-      {
-        "venueId": "venue_성남성남아트센터앙상블시어터_3zh347",
-        "officialName": "성남 성남아트센터 앙상블시어터",
-        "address": "경기도 성남시 분당구 성남대로 808",
-        "query": "성남 성남아트센터 앙상블시어터 경기 성남시",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "성남아트센터"
-        ]
-      },
-      {
-        "venueId": "venue_크레디아클래식클럽studio_roh91n",
-        "officialName": "크레디아클래식클럽 STUDIO",
-        "address": "서울 종로구 자하문로9길 8",
-        "query": "크레디아클래식클럽 STUDIO 서울 종로구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "［서촌풍류］2026 을유문화사 ‘현대 예술의 거장’_시즌 2"
         ]
       }
     ],
