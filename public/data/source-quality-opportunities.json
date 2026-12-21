@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-21T13:44:46.561Z",
+  "checkedAt": "2026-12-21T16:29:03.568Z",
   "status": "pass",
-  "itemCount": 7834,
+  "itemCount": 7805,
   "sourceCount": 28,
   "highOpportunitySourceCount": 0,
   "topSourceOpportunities": [
@@ -75,8 +75,8 @@
       "recommendedAction": "상세본문, 유의사항, 프로그램 소개, 관람 포인트처럼 상단 요약과 중복되지 않는 본문을 더 수집하세요."
     },
     {
-      "key": "setec",
-      "label": "세텍 전시",
+      "key": "coex",
+      "label": "코엑스 전시",
       "itemCount": 12,
       "opportunityScore": 37,
       "missingImageCount": 0,
@@ -98,8 +98,8 @@
       "recommendedAction": "상세본문, 유의사항, 프로그램 소개, 관람 포인트처럼 상단 요약과 중복되지 않는 본문을 더 수집하세요."
     },
     {
-      "key": "coex",
-      "label": "코엑스 전시",
+      "key": "setec",
+      "label": "세텍 전시",
       "itemCount": 12,
       "opportunityScore": 37,
       "missingImageCount": 0,
@@ -215,16 +215,16 @@
     {
       "key": "basketball",
       "label": "KBL",
-      "itemCount": 216,
+      "itemCount": 215,
       "opportunityScore": 25,
       "missingImageCount": 0,
       "weakImageCount": 0,
-      "missingDetailImageCount": 216,
+      "missingDetailImageCount": 215,
       "missingCoordinateCount": 0,
       "missingAddressCount": 0,
       "missingVenueCount": 0,
       "missingLinkCount": 0,
-      "unknownPriceCount": 216,
+      "unknownPriceCount": 215,
       "weakDescriptionCount": 0,
       "duplicateSignatureCount": 0,
       "imageCoverageRate": 1,
@@ -238,10 +238,10 @@
   ],
   "missingImageCount": 8,
   "weakImageCount": 11,
-  "missingDetailImageCount": 3473,
+  "missingDetailImageCount": 3470,
   "missingCoordinateCount": 818,
   "missingAddressCount": 396,
-  "unknownPriceCount": 1200,
-  "weakDescriptionCount": 2452,
+  "unknownPriceCount": 1199,
+  "weakDescriptionCount": 2438,
   "duplicateSignatureCount": 4
 }

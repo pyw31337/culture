@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T13:44:48.801Z",
+  "checkedAt": "2026-12-21T16:29:06.010Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7968,
-  "verified": 7844,
-  "unavailable": 124,
+  "total": 7939,
+  "verified": 7817,
+  "unavailable": 122,
   "pending": 0,
   "recoveredFromAlternate": 120,
   "unavailableSamples": [
@@ -37,13 +37,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_ONLY_솜씨당",
-      "title": "ONLY 솜씨당",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
       "source": "remote",
@@ -58,15 +51,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
+      "id": "movie_감옥의_맛",
+      "title": "감옥의 맛",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_감옥의_맛",
-      "title": "감옥의 맛",
+      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -86,8 +86,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
-      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
+      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
+      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -114,48 +128,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
-      "title": "빛, 생명을 처방하다",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
-      "title": "구급! 퀴즈 미션!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
-      "title": "문산관에 왜 왔니 왜 왔니?",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_기념_휘낭시에_만들기",
-      "title": "크리스마스 기념 휘낭시에 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_도자기_핸드빌딩_클래스_오직_손으로_내_손이_최고의_도구",
-      "title": "도자기 핸드빌딩 클래스_오직 손으로, 내 손이 최고의 도구!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "perf_2027_김장훈_전국투어_콘서트_원맨쇼_김장훈_다시_날다_군포_군포문화예_3a13842f",
       "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 군포",
       "source": "remote",
@@ -165,15 +137,15 @@
       "failure": "http-404"
     },
     {
-      "id": "class_TOP30",
-      "title": "TOP30",
+      "id": "class_ONLY_솜씨당",
+      "title": "ONLY 솜씨당",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
-      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "id": "class_TOP30",
+      "title": "TOP30",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -209,13 +181,6 @@
     {
       "id": "class_크리스마스_2인1결제_케이크만들기",
       "title": "크리스마스 2인1결제 케이크만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
-      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -732,6 +697,41 @@
     {
       "id": "ott_naver_찬란한너의계절에",
       "title": "찬란한 너의 계절에",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_천하제빵:베이크유어드림",
+      "title": "천하제빵 : 베이크 유어 드림",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_첫번째남자",
+      "title": "첫 번째 남자",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_친애하는X",
+      "title": "친애하는 X",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_카지노시즌2",
+      "title": "카지노 시즌2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_쿵푸팬더",
+      "title": "쿵푸 팬더",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
