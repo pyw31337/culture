@@ -10,9 +10,11 @@ interface SharedDetailModalProps {
     performance: Performance;
     allPerformances?: Performance[];
     onClose: () => void;
+    isLiked?: boolean;
+    onToggleLike?: (id: string) => void;
 }
 
-export default function SharedDetailModal({ performance: p, allPerformances = [], onClose }: SharedDetailModalProps) {
+export default function SharedDetailModal({ performance: p, allPerformances = [], onClose, isLiked, onToggleLike }: SharedDetailModalProps) {
     // Close on Escape
     useEffect(() => {
         const handler = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
@@ -47,7 +49,7 @@ export default function SharedDetailModal({ performance: p, allPerformances = []
                     className="relative w-full max-w-[1000px] z-[100]"
                     onClick={(e) => e.stopPropagation()}
                 >
-                    <ContentDetailView performance={p} allPerformances={allPerformances} mode="modal" onClose={onClose} />
+                    <ContentDetailView performance={p} allPerformances={allPerformances} mode="modal" onClose={onClose} isLiked={isLiked} onToggleLike={onToggleLike} />
                 </div>
             </div>
         </Portal>

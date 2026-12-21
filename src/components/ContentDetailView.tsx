@@ -2,7 +2,7 @@
 
 import { Performance } from '@/types';
 import { GENRES, GENRE_STYLES } from '@/lib/constants';
-import { ExternalLink, MapPin, Calendar, Clock, Users, Star, Tag, Ticket, Share2, Check, Sparkles, Film, X, Play, BarChart3, Presentation, Phone, AlertCircle, Info, Coins, Globe, ParkingCircle, Wallet, Layers, Bath, Building2, AtSign, Search, type LucideIcon } from 'lucide-react';
+import { Heart, ExternalLink, MapPin, Calendar, Clock, Users, Star, Tag, Ticket, Share2, Check, Sparkles, Film, X, Play, BarChart3, Presentation, Phone, AlertCircle, Info, Coins, Globe, ParkingCircle, Wallet, Layers, Bath, Building2, AtSign, Search, type LucideIcon } from 'lucide-react';
 import { Fragment, useState, useEffect, useMemo, useRef } from 'react';
 import Portal from './ui/Portal';
 import { getOptimizedUrl, formatUnifiedDate, toMobileUrl, decodePunycodeUrl } from '@/lib/utils';
@@ -16,6 +16,7 @@ import { getSourceLabel, getSourceOfficialUrl } from '@/lib/source-registry';
 import { buildSportsContext, isRedundantSportsDescription } from '@/lib/sports-context';
 import { getSportsTicketingInfo } from '@/lib/sports-ticketing';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
+import { useUserPreferences } from '@/hooks/useUserPreferences';
 import SessionCalendar from './performance/SessionCalendar';
 import SectionInfoPopover from './performance/SectionInfoPopover';
 
@@ -24,6 +25,9 @@ interface ContentDetailViewProps {
     allPerformances?: Performance[];
     mode?: 'modal' | 'standalone';
     onClose?: () => void;
+    /** 목록과 같은 좋아요 상태를 쓰려면 함께 넘긴다. 없으면 이 기기(localStorage)의 좋아요를 직접 읽는다. */
+    isLiked?: boolean;
+    onToggleLike?: (id: string) => void;
 }
 
 type DetailPerformance = Performance & {
@@ -224,8 +228,11 @@ const dedupeDetailInfoItems = <T extends { label: string; text?: unknown }>(item
     });
 };
 
-export default function ContentDetailView({ performance: p, allPerformances = [], mode = 'modal', onClose }: ContentDetailViewProps) {
+export default function ContentDetailView({ performance: p, allPerformances = [], mode = 'modal', onClose, isLiked: isLikedProp, onToggleLike: onToggleLikeProp }: ContentDetailViewProps) {
     const router = useRouter();
+    const { likedIds: localLikedIds, toggleLike: localToggleLike } = useUserPreferences();
+    const liked = isLikedProp ?? localLikedIds.includes(p.id);
+    const toggleLikeAction = onToggleLikeProp ?? localToggleLike;
     const detail = p as DetailPerformance;
     const isMobile = useMemo(() => {
         if (typeof navigator === 'undefined') return false;
@@ -500,7 +507,36 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                 {dDayLabel}
                                             </span>
                                         )}
-                                    </div>
+                                    
+                                        <div className="ml-auto mr-12 flex items-center gap-2 sm:mr-14">
+                                            <button
+                                                type="button"
+                                                onClick={handleShare}
+                                                aria-label="링크 공유"
+                                                title="공유하기"
+                                                className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-black/5 text-gray-700 transition-colors hover:bg-black/10 dark:border-white/10 dark:bg-white/5 dark:text-white"
+                                            >
+                                                {shareStatus === 'copied' || shareStatus === 'shared' ? <Check className="h-4 w-4 text-emerald-500" /> : <Share2 className="h-4 w-4" />}
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    if (!liked) {
+                                                        const M = getLdsMotion();
+                                                        M?.heartBurst?.(e.currentTarget, { target: e.currentTarget, size: 112 });
+                                                    }
+                                                    toggleLikeAction(p.id);
+                                                }}
+                                                aria-label={liked ? '좋아요 취소' : '좋아요'}
+                                                aria-pressed={liked}
+                                                title={liked ? '좋아요 취소' : '좋아요'}
+                                                className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 bg-black/5 transition-colors hover:bg-black/10 dark:border-white/10 dark:bg-white/5"
+                                            >
+                                                <Heart className={`h-4 w-4 transition-colors ${liked ? 'fill-pink-500 text-pink-500' : 'text-gray-500 dark:text-gray-300'}`} />
+                                            </button>
+                                        </div>
+</div>
                                     <h2 className="text-2xl md:text-2xl font-extrabold leading-[1.2] tracking-tighter drop-shadow-sm">
                                         {p.title}
                                     </h2>
