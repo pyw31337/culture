@@ -135,7 +135,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                         }}
                         aria-label={isLiked ? "좋아요 취소" : "좋아요"}
                         aria-pressed={isLiked}
-                        className="pointer-events-auto relative z-40 -ml-2 h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 flex items-center justify-center transition-colors duration-100 hover:bg-black group/heart"
+                        className="pointer-events-auto relative z-40 -ml-3 h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 flex items-center justify-center transition-colors duration-100 hover:bg-black group/heart"
                     >
                         <Heart
                             className={clsx(
@@ -368,7 +368,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
                                     {(
                                         <div className="flex items-end justify-between gap-2 mt-2 pt-2 border-t border-white/10">
-                                            <div className="flex items-end gap-2 min-w-0">
+                                            <div className="flex shrink-0 items-end gap-1">
                                                 {enableActions && onShare && (
                                                     <button
                                                         data-card-control="true"
@@ -381,11 +381,11 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                     </button>
                                                 )}
                                                 {heartButton}
-                                                {perf.discount && <span className="text-red-500 font-extrabold text-lg sm:text-xl leading-none pb-1">{perf.discount}</span>}
+                                                {perf.discount && <span className="whitespace-nowrap text-red-500 font-extrabold text-base sm:text-lg leading-none pb-1">{perf.discount}</span>}
                                             </div>
-                                            {!isMovie && <div className="flex max-w-[70%] flex-col items-end overflow-hidden min-w-0">
+                                            {!isMovie && <div className="flex min-w-0 flex-1 flex-col items-end">
                                                 {perf.originalPrice && perf.originalPrice !== perf.price && <span className="mb-0.5 max-w-full break-words text-right text-xs text-gray-500 line-through [overflow-wrap:anywhere]">{perf.originalPrice}</span>}
-                                                <div className="flex max-w-full min-w-0 items-baseline gap-1 text-white">
+                                                <div className="flex max-w-full min-w-0 items-baseline gap-1 whitespace-nowrap text-white">
                                                     {(() => {
                                                         const extracted = extractFirstPrice(priceText);
                                                         if (!extracted) return <span className="block max-w-full min-w-0 break-words text-right text-sm font-extrabold leading-snug text-white/85 [overflow-wrap:anywhere] line-clamp-3">{priceText || priceFallbackText}</span>;
