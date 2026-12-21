@@ -119,6 +119,15 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
         ? '예매처 확인'
         : '가격 확인');
 
+    // 기본은 할인율·가격만. 공유·좋아요는 롤오버(마우스)·포커스·터치(누르는 동안)에서만 펼친다.
+    const revealActionsClass = clsx(
+        'flex shrink-0 items-end gap-0 max-w-0 overflow-hidden opacity-0 transition-[max-width,opacity] duration-150',
+        '[&>button:not(:first-child)]:-ml-3',
+        'group-hover:max-w-[84px] group-hover:overflow-visible group-hover:opacity-100',
+        'group-focus-within:max-w-[84px] group-focus-within:overflow-visible group-focus-within:opacity-100',
+        'group-active:max-w-[84px] group-active:overflow-visible group-active:opacity-100'
+    );
+
     const heartButton = (
 <button
                         data-card-control="true"
@@ -135,7 +144,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                         }}
                         aria-label={isLiked ? "좋아요 취소" : "좋아요"}
                         aria-pressed={isLiked}
-                        className="pointer-events-auto relative z-40 -ml-3 h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 flex items-center justify-center transition-colors duration-100 hover:bg-black group/heart"
+                        className="pointer-events-auto relative z-40 h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 flex items-center justify-center transition-colors duration-100 hover:bg-black group/heart"
                     >
                         <Heart
                             className={clsx(
@@ -246,6 +255,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
                                 {(
                                     <div className="performance-card-actions absolute inset-x-0 bottom-0 z-50 p-4 pb-4 flex items-center gap-2 pointer-events-none">
+                                        <div className={revealActionsClass}>
                                         {enableActions && <button
                                             data-card-control="true"
                                             onClick={handleShareClick}
@@ -258,6 +268,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                             )}
                                         </button>}
                                         {heartButton}
+                                        </div>
                                     </div>
                                 )}
                             </div>
@@ -369,6 +380,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     {(
                                         <div className="flex items-end justify-between gap-2 mt-2 pt-2 border-t border-white/10">
                                             <div className="flex shrink-0 items-end gap-1">
+                                                <div className={revealActionsClass}>
                                                 {enableActions && onShare && (
                                                     <button
                                                         data-card-control="true"
@@ -381,6 +393,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                     </button>
                                                 )}
                                                 {heartButton}
+                                                </div>
                                                 {perf.discount && <span className="whitespace-nowrap text-red-500 font-extrabold text-base sm:text-lg leading-none pb-1">{perf.discount}</span>}
                                             </div>
                                             {!isMovie && <div className="flex min-w-0 flex-1 flex-col items-end">
