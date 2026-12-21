@@ -1070,7 +1070,7 @@ export default function PerformanceList({
                 setOverlaySearchParams(params.toString());
                 setActiveOverlay('map');
             }} />}
-            {sharedPerf && <SharedDetailModal performance={sharedPerf} allPerformances={scopedPerformances} onClose={handleSharedDetailClose} />}
+            {sharedPerf && <SharedDetailModal performance={sharedPerf} allPerformances={scopedPerformances} onClose={handleSharedDetailClose} isLiked={likedIds.includes(sharedPerf.id)} onToggleLike={toggleLike} />}
             {activeOverlay === 'map' && (
                 <MapViewOverlay
                     key={overlaySearchParams || 'map'}
