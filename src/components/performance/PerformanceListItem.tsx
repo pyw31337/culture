@@ -183,7 +183,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                         }}
                         aria-label={isLiked ? "좋아요 취소" : "좋아요"}
                         aria-pressed={isLiked}
-                        className="absolute top-2 right-2 p-2 rounded-full bg-black/40 border border-white/10 hover:bg-black/60 transition-colors group/heart"
+                        className="absolute bottom-1 left-12 p-2 rounded-full bg-black/40 border border-white/10 hover:bg-black/60 transition-colors z-[60] flex items-center justify-center group/heart"
                     >
                         <Heart
                             className={clsx(
