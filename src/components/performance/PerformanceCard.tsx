@@ -119,6 +119,35 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
         ? '예매처 확인'
         : '가격 확인');
 
+    const heartButton = (
+<button
+                        data-card-control="true"
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            if (!isLiked) {
+                                /* 01 하트 터뜨리기 — 켜는 클릭에서 카드 사진 위로 (React 가 aria-pressed 를 먼저 바꾸므로 직접 호출) */
+                                const M = getLdsMotion();
+                                const root = e.currentTarget.closest('.performance-card-root') as HTMLElement | null;
+                                const photo = root?.querySelector('img') as HTMLElement | null;
+                                M?.heartBurst?.(e.currentTarget, { target: photo || root || e.currentTarget, size: 112 });
+                            }
+                            if (onToggleLike) onToggleLike(perf.id, e);
+                        }}
+                        aria-label={isLiked ? "좋아요 취소" : "좋아요"}
+                        aria-pressed={isLiked}
+                        className="pointer-events-auto relative z-40 -ml-2 h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 flex items-center justify-center transition-colors duration-100 hover:bg-black group/heart"
+                    >
+                        <Heart
+                            className={clsx(
+                                "w-5 h-5 transition-colors duration-100",
+                                isLiked
+                                    ? "text-pink-500 fill-pink-500"
+                                    : "text-gray-300 hover:text-pink-400"
+                            )}
+                        />
+                    </button>
+    );
+
     const isInterestVariant = ['yellow', 'pink', 'emerald'].includes(variant);
 
     return (
@@ -166,33 +195,6 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                     onKeyDown={handleCardKeyDown}
                 >
 
-
-                    <button
-                        data-card-control="true"
-                        onClick={(e) => {
-                            e.stopPropagation();
-                            if (!isLiked) {
-                                /* 01 하트 터뜨리기 — 켜는 클릭에서 카드 사진 위로 (React 가 aria-pressed 를 먼저 바꾸므로 직접 호출) */
-                                const M = getLdsMotion();
-                                const root = e.currentTarget.closest('.performance-card-root') as HTMLElement | null;
-                                const photo = root?.querySelector('img') as HTMLElement | null;
-                                M?.heartBurst?.(e.currentTarget, { target: photo || root || e.currentTarget, size: 112 });
-                            }
-                            if (onToggleLike) onToggleLike(perf.id, e);
-                        }}
-                        aria-label={isLiked ? "좋아요 취소" : "좋아요"}
-                        aria-pressed={isLiked}
-                        className="absolute top-3 right-3 z-[100] p-2 rounded-full hover:bg-black/20 transition-colors duration-100 group/heart"
-                    >
-                        <Heart
-                            className={clsx(
-                                "w-6 h-6 transition-colors duration-100",
-                                isLiked
-                                    ? "text-pink-500 fill-pink-500"
-                                    : "text-gray-400 fill-black/20 hover:text-pink-400"
-                            )}
-                        />
-                    </button>
 
                     {isInterestVariant ? (
                         <>
@@ -242,9 +244,9 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     {variant === 'yellow' ? '알림' : variant === 'pink' ? '좋아요' : '찜한공연장'}
                                 </div>
 
-                                {enableActions && (
+                                {(
                                     <div className="performance-card-actions absolute inset-x-0 bottom-0 z-50 p-4 pb-4 flex items-center gap-2 pointer-events-none">
-                                        <button
+                                        {enableActions && <button
                                             data-card-control="true"
                                             onClick={handleShareClick}
                                             className="pointer-events-auto h-11 w-11 shrink-0 scale-[0.8] origin-left rounded-[14px] border border-white/15 bg-black/65 text-white flex items-center justify-center transition-colors duration-100 hover:bg-black"
@@ -254,7 +256,8 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                             {isCopied && (
                                                 <div className="absolute -top-10 left-4 bg-black text-xs px-2 py-1 rounded">복사됨</div>
                                             )}
-                                        </button>
+                                        </button>}
+                                        {heartButton}
                                     </div>
                                 )}
                             </div>
@@ -363,7 +366,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                         </div>
                                     )}
 
-                                    {!isMovie && (
+                                    {(
                                         <div className="flex items-end justify-between gap-2 mt-2 pt-2 border-t border-white/10">
                                             <div className="flex items-end gap-2 min-w-0">
                                                 {enableActions && onShare && (
@@ -377,9 +380,10 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                         {isCopied && <div className="absolute -top-10 left-0 bg-black text-xs px-2 py-1 rounded whitespace-nowrap">복사됨</div>}
                                                     </button>
                                                 )}
+                                                {heartButton}
                                                 {perf.discount && <span className="text-red-500 font-extrabold text-lg sm:text-xl leading-none pb-1">{perf.discount}</span>}
                                             </div>
-                                            <div className="flex max-w-[70%] flex-col items-end overflow-hidden min-w-0">
+                                            {!isMovie && <div className="flex max-w-[70%] flex-col items-end overflow-hidden min-w-0">
                                                 {perf.originalPrice && perf.originalPrice !== perf.price && <span className="mb-0.5 max-w-full break-words text-right text-xs text-gray-500 line-through [overflow-wrap:anywhere]">{perf.originalPrice}</span>}
                                                 <div className="flex max-w-full min-w-0 items-baseline gap-1 text-white">
                                                     {(() => {
@@ -400,7 +404,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                         );
                                                     })()}
                                                 </div>
-                                            </div>
+                                            </div>}
                                         </div>
                                     )}
                                 </div>
