@@ -1,97 +1,5 @@
 [
   {
-    "id": "bexco_16931",
-    "title": "[부산] 2026 AKMU CONCERT [소문의 낙원 (Paradise of Rumors)]",
-    "venue": "벡스코 제1전시장 1,2A홀",
-    "venueKey": "벡스코 제1전시장 1,2A홀",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.12.19 ~ 2026.12.20",
-    "image": "/images/posters/bexco/bexco_16931.webp",
-    "poster": "/images/posters/bexco/bexco_16931.webp",
-    "backupPoster": "/images/posters/bexco/bexco_16931.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16931",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:29.632Z"
-  },
-  {
-    "id": "bexco_16480",
-    "title": "포켓몬 카드 게임 2027코리안리그 시즌2",
-    "venue": "벡스코 제2전시장 4(A-B)홀",
-    "venueKey": "벡스코 제2전시장 4(A-B)홀",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.12.19 ~ 2026.12.20",
-    "image": "/images/posters/bexco/bexco_16480.webp",
-    "poster": "/images/posters/bexco/bexco_16480.webp",
-    "backupPoster": "/images/posters/bexco/bexco_16480.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16480",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:30.343Z"
-  },
-  {
-    "id": "bexco_16481",
-    "title": "대연 디아이엘 입주박람회(일반)_1차",
-    "venue": "벡스코 제2전시장 4(C~E)홀",
-    "venueKey": "벡스코 제2전시장 4(C~E)홀",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.12.18 ~ 2026.12.20",
-    "image": "/images/posters/bexco/bexco_16481.webp",
-    "poster": "/images/posters/bexco/bexco_16481.webp",
-    "backupPoster": "/images/posters/bexco/bexco_16481.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16481",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:30.935Z"
-  },
-  {
-    "id": "bexco_16805",
-    "title": "해링턴 마레 입주박람회",
-    "venue": "벡스코 제2전시장 5A홀",
-    "venueKey": "벡스코 제2전시장 5A홀",
-    "address": "부산 해운대구 APEC로 55",
-    "lat": 35.1695,
-    "lng": 129.1357,
-    "region": "busan",
-    "date": "2026.12.18 ~ 2026.12.20",
-    "image": "/images/posters/bexco/bexco_16805.webp",
-    "poster": "/images/posters/bexco/bexco_16805.webp",
-    "backupPoster": "/images/posters/bexco/bexco_16805.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16805",
-    "genre": "exhibition",
-    "category": "전시",
-    "price": "상세페이지 참고",
-    "priceDetail": "상세페이지 참고",
-    "contact": "051-740-7300",
-    "website": "https://www.bexco.co.kr/",
-    "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:31.953Z"
-  },
-  {
     "id": "bexco_16933",
     "title": "벡스코 상상체험 키즈월드",
     "venue": "벡스코 제2전시장 5(B-E)홀",
@@ -112,7 +20,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:32.619Z"
+    "dataCollectedAt": "2026-12-21T13:42:33.552Z"
   },
   {
     "id": "bexco_16993",
@@ -135,7 +43,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:33.198Z"
+    "dataCollectedAt": "2026-12-21T13:42:34.164Z"
   },
   {
     "id": "bexco_16388",
@@ -158,7 +66,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:33.923Z"
+    "dataCollectedAt": "2026-12-21T13:42:34.797Z"
   },
   {
     "id": "bexco_16929",
@@ -181,7 +89,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:34.584Z"
+    "dataCollectedAt": "2026-12-21T13:42:35.423Z"
   },
   {
     "id": "bexco_15799",
@@ -204,7 +112,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:35.199Z"
+    "dataCollectedAt": "2026-12-21T13:42:36.056Z"
   },
   {
     "id": "bexco_16838",
@@ -227,7 +135,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:35.790Z"
+    "dataCollectedAt": "2026-12-21T13:42:36.644Z"
   },
   {
     "id": "bexco_16540",
@@ -250,11 +158,11 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:36.471Z"
+    "dataCollectedAt": "2026-12-21T13:42:37.284Z"
   },
   {
     "id": "bexco_17006",
-    "title": "JX 2027 TOUR ENCORE CONCERT〈CORE〉in BUSAN 이벤트 JX 2027 TOUR ENCORE CONCERT〈CORE〉in BUSAN",
+    "title": "JX 2027 TOUR ENCORE CONCERT <CORE> in BUSAN",
     "venue": "벡스코 제1전시장 1,2홀",
     "venueKey": "벡스코 제1전시장 1,2홀",
     "address": "부산 해운대구 APEC로 55",
@@ -273,7 +181,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:37.082Z"
+    "dataCollectedAt": "2026-12-21T13:42:37.887Z"
   },
   {
     "id": "bexco_16992",
@@ -296,7 +204,30 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:37.675Z"
+    "dataCollectedAt": "2026-12-21T13:42:38.526Z"
+  },
+  {
+    "id": "bexco_17036",
+    "title": "가구박람회 퍼넥스 전시 가구박람회 퍼넥스",
+    "venue": "벡스코 제1전시장 3홀",
+    "venueKey": "벡스코 제1전시장 3홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2027.01.07 ~ 2027.01.10",
+    "image": "/images/posters/bexco/bexco_17036.webp",
+    "poster": "/images/posters/bexco/bexco_17036.webp",
+    "backupPoster": "/images/posters/bexco/bexco_17036.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=17036",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-21T13:42:39.221Z"
   },
   {
     "id": "bexco_16997",
@@ -319,7 +250,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:38.276Z"
+    "dataCollectedAt": "2026-12-21T13:42:39.800Z"
   },
   {
     "id": "bexco_17031",
@@ -334,7 +265,7 @@
     "image": "/images/posters/bexco/bexco_17031.webp",
     "poster": "/images/posters/bexco/bexco_17031.webp",
     "backupPoster": "/images/posters/bexco/bexco_17031.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17031",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=17031",
     "genre": "exhibition",
     "category": "전시",
     "price": "상세페이지 참고",
@@ -342,7 +273,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:40.070Z"
+    "dataCollectedAt": "2026-12-21T13:42:40.376Z"
   },
   {
     "id": "bexco_16848",
@@ -357,7 +288,7 @@
     "image": "/images/posters/bexco/bexco_16848.webp",
     "poster": "/images/posters/bexco/bexco_16848.webp",
     "backupPoster": "/images/posters/bexco/bexco_16848.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16848",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16848",
     "genre": "exhibition",
     "category": "전시",
     "price": "상세페이지 참고",
@@ -365,7 +296,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:40.664Z"
+    "dataCollectedAt": "2026-12-21T13:42:41.021Z"
   },
   {
     "id": "bexco_16911",
@@ -380,7 +311,7 @@
     "image": "/images/posters/bexco/bexco_16911.webp",
     "poster": "/images/posters/bexco/bexco_16911.webp",
     "backupPoster": "/images/posters/bexco/bexco_16911.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16911",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16911",
     "genre": "exhibition",
     "category": "전시",
     "price": "상세페이지 참고",
@@ -388,7 +319,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:41.669Z"
+    "dataCollectedAt": "2026-12-21T13:42:41.675Z"
   },
   {
     "id": "bexco_16832",
@@ -403,7 +334,7 @@
     "image": "/images/posters/bexco/bexco_16832.webp",
     "poster": "/images/posters/bexco/bexco_16832.webp",
     "backupPoster": "/images/posters/bexco/bexco_16832.webp",
-    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16832",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=1&&event_seq=16832",
     "genre": "exhibition",
     "category": "전시",
     "price": "상세페이지 참고",
@@ -411,7 +342,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:42.467Z"
+    "dataCollectedAt": "2026-12-21T13:42:42.248Z"
   },
   {
     "id": "bexco_16996",
@@ -434,7 +365,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:43.090Z"
+    "dataCollectedAt": "2026-12-21T13:42:44.013Z"
   },
   {
     "id": "bexco_16870",
@@ -457,7 +388,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:43.705Z"
+    "dataCollectedAt": "2026-12-21T13:42:44.649Z"
   },
   {
     "id": "bexco_17007",
@@ -480,11 +411,11 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:44.419Z"
+    "dataCollectedAt": "2026-12-21T13:42:45.864Z"
   },
   {
     "id": "bexco_16954",
-    "title": "DSK 2027 전시 DSK 2027",
+    "title": "DSK 2027",
     "venue": "벡스코 제1전시장 1, 2, 3홀",
     "venueKey": "벡스코 제1전시장 1, 2, 3홀",
     "address": "부산 해운대구 APEC로 55",
@@ -503,7 +434,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:45.025Z"
+    "dataCollectedAt": "2026-12-21T13:42:46.615Z"
   },
   {
     "id": "bexco_17008",
@@ -526,7 +457,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:45.719Z"
+    "dataCollectedAt": "2026-12-21T13:42:47.235Z"
   },
   {
     "id": "bexco_17009",
@@ -549,7 +480,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:46.303Z"
+    "dataCollectedAt": "2026-12-21T13:42:47.973Z"
   },
   {
     "id": "bexco_16956",
@@ -572,7 +503,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:46.907Z"
+    "dataCollectedAt": "2026-12-21T13:42:48.568Z"
   },
   {
     "id": "bexco_17010",
@@ -595,7 +526,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:47.578Z"
+    "dataCollectedAt": "2026-12-21T13:42:49.387Z"
   },
   {
     "id": "bexco_17011",
@@ -618,7 +549,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:48.165Z"
+    "dataCollectedAt": "2026-12-21T13:42:50.013Z"
   },
   {
     "id": "bexco_17012",
@@ -641,7 +572,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:48.900Z"
+    "dataCollectedAt": "2026-12-21T13:42:51.181Z"
   },
   {
     "id": "bexco_16957",
@@ -664,7 +595,7 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:49.625Z"
+    "dataCollectedAt": "2026-12-21T13:42:51.857Z"
   },
   {
     "id": "bexco_16958",
@@ -687,6 +618,98 @@
     "contact": "051-740-7300",
     "website": "https://www.bexco.co.kr/",
     "source": "bexco",
-    "dataCollectedAt": "2026-12-20T05:06:50.294Z"
+    "dataCollectedAt": "2026-12-21T13:42:52.555Z"
+  },
+  {
+    "id": "bexco_16959",
+    "title": "2027 코리아캠핑카쇼 전시 2027 코리아캠핑카쇼",
+    "venue": "벡스코 제2전시장 4(A-E)홀",
+    "venueKey": "벡스코 제2전시장 4(A-E)홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2027.06.18 ~ 2027.06.20",
+    "image": "/images/posters/bexco/bexco_16959.webp",
+    "poster": "/images/posters/bexco/bexco_16959.webp",
+    "backupPoster": "/images/posters/bexco/bexco_16959.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16959",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-21T13:42:53.288Z"
+  },
+  {
+    "id": "bexco_16955",
+    "title": "2027 공동주택빌딩관리산업전",
+    "venue": "벡스코 제1전시장 1홀",
+    "venueKey": "벡스코 제1전시장 1홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2027.07.15 ~ 2027.07.17",
+    "image": "/images/posters/bexco/bexco_16955.webp",
+    "poster": "/images/posters/bexco/bexco_16955.webp",
+    "backupPoster": "/images/posters/bexco/bexco_16955.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=16955",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-21T13:42:54.131Z"
+  },
+  {
+    "id": "bexco_17019",
+    "title": "2027부산국제불교박람회 전시 2027부산국제불교박람회",
+    "venue": "벡스코 제1전시장 2B,3홀",
+    "venueKey": "벡스코 제1전시장 2B,3홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2027.08.05 ~ 2027.08.08",
+    "image": "/images/posters/bexco/bexco_17019.webp",
+    "poster": "/images/posters/bexco/bexco_17019.webp",
+    "backupPoster": "/images/posters/bexco/bexco_17019.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17019",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-21T13:42:54.813Z"
+  },
+  {
+    "id": "bexco_17020",
+    "title": "부산인디커넥트페스티벌 2027 전시 부산인디커넥트페스티벌 2027",
+    "venue": "벡스코 제1전시장 2,3A홀",
+    "venueKey": "벡스코 제1전시장 2,3A홀",
+    "address": "부산 해운대구 APEC로 55",
+    "lat": 35.1695,
+    "lng": 129.1357,
+    "region": "busan",
+    "date": "2027.08.13 ~ 2027.08.15",
+    "image": "/images/posters/bexco/bexco_17020.webp",
+    "poster": "/images/posters/bexco/bexco_17020.webp",
+    "backupPoster": "/images/posters/bexco/bexco_17020.webp",
+    "link": "https://www.bexco.co.kr/kor/CMS/EventScheduleMgr/view.do?mCode=MN214&page=2&&event_seq=17020",
+    "genre": "exhibition",
+    "category": "전시",
+    "price": "상세페이지 참고",
+    "priceDetail": "상세페이지 참고",
+    "contact": "051-740-7300",
+    "website": "https://www.bexco.co.kr/",
+    "source": "bexco",
+    "dataCollectedAt": "2026-12-21T13:42:55.501Z"
   }
 ]

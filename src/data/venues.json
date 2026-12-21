@@ -69952,7 +69952,7 @@
     "district": "",
     "homepage": "https://centumarthall.com/",
     "facilityType": "민간(대학로 외)",
-    "seatScale": "100",
+    "seatScale": "50",
     "theaterCount": "1",
     "openedAt": "",
     "amenities": [],
@@ -78723,7 +78723,12 @@
     "address": "서울 종로구 동숭길 145",
     "district": "종로구",
     "lat": 37.5831701538227,
-    "lng": 127.002275627788
+    "lng": 127.002275627788,
+    "facilityType": "민간(대학로)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 민간(대학로)"
   },
   "오산시립미술관": {
     "name": "오산시립미술관",
@@ -126612,8 +126617,18 @@
   },
   "소극장 선물": {
     "name": "소극장 선물",
-    "address": "정보 없음",
-    "district": ""
+    "address": "서울특별시 종로구 대학로12길 61 (동숭동)",
+    "lat": 37.581413,
+    "lng": 127.004003,
+    "district": "종로구",
+    "facilityType": "민간(대학로)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로)"
   },
   "대구 MH컨벤션": {
     "name": "대구 MH컨벤션",
@@ -126779,7 +126794,18 @@
     "address": "서울특별시 종로구 동숭길 123",
     "district": "종로구",
     "lat": 37.5832861777566,
-    "lng": 127.003293438561
+    "lng": 127.003293438561,
+    "phone": "02-3481-8843",
+    "homepage": "http://blog.naver.com/dreamartcenter",
+    "facilityType": "민간(대학로)",
+    "seatScale": "979",
+    "theaterCount": "4",
+    "openedAt": "2016",
+    "amenities": [
+      "카페"
+    ],
+    "parking": "주차장: N",
+    "facilities": "시설 특성: 민간(대학로) · 편의시설: 카페"
   },
   "아루또 소극장": {
     "name": "아루또 소극장",
@@ -127971,5 +127997,210 @@
     "district": "수원시",
     "lat": 37.2636,
     "lng": 127.0286
+  },
+  "상상플레이스 여순광": {
+    "name": "상상플레이스 여순광",
+    "address": "전남광주통합특별시 여수시 여문문화1길 36 (여서동)",
+    "lat": 34.752993,
+    "lng": 127.703683,
+    "district": "",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "80",
+    "theaterCount": "1",
+    "openedAt": "2023",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "진영문화센터 (진영한빛도서관)": {
+    "name": "진영문화센터 (진영한빛도서관)",
+    "address": "경상남도 김해시 진영읍 김해대로 440",
+    "lat": 35.3043076,
+    "lng": 128.73625679999998,
+    "district": "",
+    "phone": "055-330-4831",
+    "homepage": "https://lib.gimhae.go.kr/hanvit.web",
+    "facilityType": "공공(기타)",
+    "seatScale": "367",
+    "theaterCount": "1",
+    "openedAt": "2009",
+    "amenities": [
+      "수유실",
+      "장애인 주차",
+      "장애인 화장실"
+    ],
+    "parking": "주차장: Y / 장애인 주차구역 제공",
+    "restrooms": "장애인 화장실 완비, 수유실 보유",
+    "facilities": "시설 특성: 공공(기타)"
+  },
+  "글루호텔 블루레인라운지": {
+    "name": "글루호텔 블루레인라운지",
+    "address": "서울특별시 종로구 율곡로 228(이화동)",
+    "lat": 37.5757965,
+    "lng": 127.003949,
+    "district": "종로구",
+    "facilityType": "민간(대학로)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로)"
+  },
+  "에스페란자 로스터즈 홍은본점": {
+    "name": "에스페란자 로스터즈 홍은본점",
+    "address": "서울특별시 서대문구 증가로4길 58-15 (홍은동)",
+    "lat": 37.577499,
+    "lng": 126.928715,
+    "district": "서대문구",
+    "homepage": "https://www.instagram.com/ESPERANZA.ROASTERS",
+    "facilityType": "기타(비공연장)",
+    "seatScale": "0",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 기타(비공연장)"
+  },
+  "서초아트센터": {
+    "name": "서초아트센터",
+    "address": "서울특별시 서초구 효령로 349-5(서초동)",
+    "lat": 37.4870269,
+    "lng": 127.0219999,
+    "district": "서초구",
+    "phone": "010-9602-3457",
+    "facilityType": "민간(대학로 외)",
+    "seatScale": "100",
+    "theaterCount": "1",
+    "openedAt": "",
+    "amenities": [],
+    "parking": "주차장: N",
+    "restrooms": "",
+    "facilities": "시설 특성: 민간(대학로 외)"
+  },
+  "부소산성 매표소앞": {
+    "name": "부소산성 매표소앞",
+    "address": "부소산성 매표소앞",
+    "district": ""
+  },
+  "무령왕릉 매표소앞": {
+    "name": "무령왕릉 매표소앞",
+    "address": "무령왕릉 매표소앞",
+    "district": ""
+  },
+  "서울 성동구 금호동1가 1823 / 주차불가 / 수업시간 : 총90분 / 인원 : 1~3명)": {
+    "name": "서울 성동구 금호동1가 1823 / 주차불가 / 수업시간 : 총90분 / 인원 : 1~3명)",
+    "address": "정보 없음",
+    "district": "성동구",
+    "lat": 37.5633,
+    "lng": 127.0371
+  },
+  "잼팍": {
+    "name": "잼팍",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "동성로 스파크랜드": {
+    "name": "동성로 스파크랜드",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "국립나주박물관(어린이박물관)": {
+    "name": "국립나주박물관(어린이박물관)",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "Cayton Children's Museum": {
+    "name": "Cayton Children's Museum",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "대전솔로몬로파크": {
+    "name": "대전솔로몬로파크",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "프레텐드 시티 칠드런스 뮤지엄": {
+    "name": "프레텐드 시티 칠드런스 뮤지엄",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "Discovery Cube Orange County": {
+    "name": "Discovery Cube Orange County",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "The Broad": {
+    "name": "The Broad",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "Discovery Children's Museum": {
+    "name": "Discovery Children's Museum",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "삿포로 맥주 홋카이도 공장": {
+    "name": "삿포로 맥주 홋카이도 공장",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "로스앤젤레스 자연사 박물관": {
+    "name": "로스앤젤레스 자연사 박물관",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "창녕우포곤충나라": {
+    "name": "창녕우포곤충나라",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "컵라면 박물관 오사카": {
+    "name": "컵라면 박물관 오사카",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "팜스프링스 아트 뮤지엄": {
+    "name": "팜스프링스 아트 뮤지엄",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "와~상상나라(어린이 상상 스페이스/스포츠존)": {
+    "name": "와~상상나라(어린이 상상 스페이스/스포츠존)",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "St. George Children’s Museum": {
+    "name": "St. George Children’s Museum",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "California Science Center": {
+    "name": "California Science Center",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "더 게티": {
+    "name": "더 게티",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "Arizona Route 66 Museum": {
+    "name": "Arizona Route 66 Museum",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "로이즈 초콜릿 월드": {
+    "name": "로이즈 초콜릿 월드",
+    "address": "정보 없음",
+    "district": ""
+  },
+  "Agua Caliente Cultural Museum": {
+    "name": "Agua Caliente Cultural Museum",
+    "address": "정보 없음",
+    "district": ""
   }
 }

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T09:50:45.372Z",
+  "checkedAt": "2026-12-21T13:44:48.801Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7779,
-  "verified": 7643,
-  "unavailable": 136,
+  "total": 7968,
+  "verified": 7844,
+  "unavailable": 124,
   "pending": 0,
-  "recoveredFromAlternate": 67,
+  "recoveredFromAlternate": 120,
   "unavailableSamples": [
     {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
@@ -51,13 +51,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_수성빛예술제_대구광역시_수성구_20261224",
-      "title": "수성빛예술제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
       "source": "remote",
@@ -86,15 +79,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
-      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "id": "movie_다시_시작",
+      "title": "다시 시작",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_한강페스티벌_서울특별시_영등포구_20261219",
-      "title": "한강페스티벌",
+      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -109,13 +102,6 @@
     {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_강남아이즈_미디어_윈터페스타_서울특별시_강남구_20261203",
-      "title": "강남아이즈 미디어 윈터페스타",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -149,57 +135,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_정미년_해맞이_행사_with_주문진_도깨비_불꽃_축제_강원특별자치도_강릉_d61504e5",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_전주제야축제_전북특별자치도_전주시_20261231",
-      "title": "전주제야축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서천_마량진항_해넘이_해돋이_행사_충청남도_서천군_20261231",
-      "title": "서천 마량진항 해넘이 해돋이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_광진구_아차산_새해맞이_축제_서울특별시_광진구_20270101",
-      "title": "광진구 아차산 새해맞이 축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
       "title": "문산관에 왜 왔니 왜 왔니?",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서울라이트_DDP_겨울_서울특별시_중구_20261217",
-      "title": "서울라이트 DDP 겨울",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_청계천의_빛_서울특별시_중구_20261211",
-      "title": "청계천의 빛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_서울라이트_광화문_서울특별시_종로구_20261211",
-      "title": "서울라이트 광화문",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,32 +156,13 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_온천천_빛축제_부산광역시_동래구_20261218",
-      "title": "온천천 빛축제",
+      "id": "perf_2027_김장훈_전국투어_콘서트_원맨쇼_김장훈_다시_날다_군포_군포문화예_3a13842f",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 군포",
       "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_양평빙송어축제_경기도_양평군_20261205",
-      "title": "양평빙송어축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_대천겨울바다사랑축제_충청남도_보령시_20261224",
-      "title": "대천겨울바다사랑축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_포천백운계곡_동장군축제_경기도_포천시_20261224",
-      "title": "포천백운계곡 동장군축제",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
+      "candidates": [
+        "https://ticketimage.interpark.com/Play/image/large/26/26017884_p.gif"
+      ],
+      "failure": "http-404"
     },
     {
       "id": "class_TOP30",
@@ -261,6 +179,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_계절과일_홀케이크_만들기_원데이클래스",
+      "title": "계절과일 홀케이크 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
       "source": "remote",
@@ -270,13 +195,6 @@
     {
       "id": "class_매일_받는_듯한_샵_메이크업_직접_배우기",
       "title": "매일 받는 듯한 샵 메이크업, 직접 배우기!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
-      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -310,6 +228,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_홍대반지카페_99_9_실버_커플링_우정링_만들기_원데이클래스_1인",
+      "title": "홍대반지카페 99.9% 실버 커플링 우정링 만들기 원데이클래스 1인",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_감옥의맛",
       "title": "감옥의 맛",
       "source": "remote",
@@ -319,6 +244,13 @@
     {
       "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_다시시작",
+      "title": "다시 시작",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -726,6 +658,80 @@
     {
       "id": "ott_naver_우주를줄게",
       "title": "우주를 줄게",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_운명전쟁49",
+      "title": "운명전쟁49",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_원경",
+      "title": "원경",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_은애하는도적님아",
+      "title": "은애하는 도적님아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이사랑통역되나요?",
+      "title": "이 사랑 통역 되나요?",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이재,곧죽습니다",
+      "title": "이재, 곧 죽습니다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_잠입:클라라와도둑들",
+      "title": "잠입: 클라라와 도둑들",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_조각도시",
+      "title": "조각도시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_주토피아2",
+      "title": "주토피아 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_찬란한너의계절에",
+      "title": "찬란한 너의 계절에",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
