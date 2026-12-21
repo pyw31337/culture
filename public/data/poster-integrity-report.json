@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-20T20:29:36.619Z",
+  "checkedAt": "2026-12-21T09:50:45.372Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7774,
-  "verified": 7635,
-  "unavailable": 139,
+  "total": 7779,
+  "verified": 7643,
+  "unavailable": 136,
   "pending": 0,
   "recoveredFromAlternate": 67,
   "unavailableSamples": [
@@ -247,22 +247,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "etc_바다탐험대_옥토넛_시즌4_숨겨진_보물을_찾아라_오산",
-      "title": "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 오산",
-      "source": "remote",
-      "candidates": [
-        "https://ticketimage.interpark.com/Play/image/large/26/26017859_p.gif"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
-      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_TOP30",
       "title": "TOP30",
       "source": "remote",
@@ -279,13 +263,6 @@
     {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_마사지보다_시원한_10종_요가_힐링_원데이_클래스_70분",
-      "title": "마사지보다 시원한 10종 요가 힐링 원데이 클래스 (70분)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -312,6 +289,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_크리스마스_2인1결제_케이크만들기",
+      "title": "크리스마스 2인1결제 케이크만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
       "title": "크리스마스 버터쿠키 만들기 원데이클래스",
       "source": "remote",
@@ -321,13 +305,6 @@
     {
       "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
       "title": "폭닥폭닥 딸기 머랭롤 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_홍대반지카페_99_9_실버_커플링_우정링_만들기_원데이클래스_1인",
-      "title": "홍대반지카페 99.9% 실버 커플링 우정링 만들기 원데이클래스 1인",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,6 +705,27 @@
     {
       "id": "ott_naver_언더커버미쓰홍",
       "title": "언더커버 미쓰홍",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_얼굴",
+      "title": "얼굴",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_오은영리포트-결혼지옥",
+      "title": "오은영 리포트 - 결혼 지옥",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_우주를줄게",
+      "title": "우주를 줄게",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
