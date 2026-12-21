@@ -3,6 +3,7 @@ import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import fs from 'fs';
 import path from 'path';
 import { atomicWriteJson } from './utils/scraper-utils';
+import { parseSssdPrice } from './utils/sssd-price.mjs';
 
 puppeteer.use(StealthPlugin());
 
@@ -154,6 +155,8 @@ async function scrapeDetailPage(detailPage: any, item: any) {
         await detailPage.goto(item.link, { waitUntil: 'domcontentloaded', timeout: 90000 });
         // wait for a bit to be sure dynamic content is there
         await new Promise(r => setTimeout(r, 1000));
+        // 2026 개편 페이지는 가격이 늦게 그려진다. 가격 줄이 보일 때까지 최대 10초 기다린다.
+        await detailPage.waitForFunction(() => /[0-9][0-9,]*\s*원/.test(document.body?.innerText || ''), { timeout: 10000 }).catch(() => undefined);
 
         const detailInfo = await detailPage.evaluate(() => {
             // User Provided Selectors:
@@ -238,11 +241,21 @@ async function scrapeDetailPage(detailPage: any, item: any) {
                 parking,
                 metaDescription,
                 canonical,
-                keywords
+                keywords,
+                bodyText: (document.body?.innerText || '').slice(0, 3000),
             };
         });
 
-        return detailInfo;
+        // #price-bar가 사라진 개편 페이지: 본문 맨 위 가격 줄에서 읽는다.
+        const { bodyText, ...info } = detailInfo;
+        if (!info.finalPrice || !/[0-9]/.test(info.finalPrice)) {
+            const parsed = parseSssdPrice(bodyText);
+            info.finalPrice = parsed.finalPrice;
+            info.originalPrice = info.originalPrice || parsed.originalPrice;
+            info.discountRate = info.discountRate || parsed.discountRate;
+        }
+
+        return info;
     } catch (err) {
         throw err;
     }
@@ -404,7 +417,7 @@ async function scrape() {
                     date: '상시',
                     venue: detailInfo.location && detailInfo.location !== '상세페이지 참조' ? detailInfo.location : '솜씨당 클래스',
                     address: detailInfo.location && detailInfo.location !== '상세페이지 참조' ? detailInfo.location : '',
-                    price: detailInfo.finalPrice || '가격 정보 없음',
+                    price: detailInfo.finalPrice || item.price || '가격 정보 없음',
                     originalPrice: detailInfo.originalPrice,
                     discount: detailInfo.discountRate,
                     image: finalImage,

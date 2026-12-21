@@ -282,7 +282,7 @@ async function scrapeMuseum() {
                     window.scrollTo(0, height);
                     return {
                         height,
-                        count: document.querySelectorAll('div.contents > a').length,
+                        count: document.querySelectorAll('a[href*="/travel/places/"]').length,
                     };
                 });
                 currentHeight = snapshot.height;
@@ -324,7 +324,9 @@ async function scrapeMuseum() {
             // We use a more generic query to be safe against 'sc-' hash changes if possible, but let's stick to the structure.
             // .contents > a seems reliable.
 
-            const anchors = document.querySelectorAll('div.contents > a');
+            // 2026-12: 'div.contents > a'가 인기 검색어 링크까지 잡아 장소 카드가 0건이 되는 일이 생겼다.
+            // 장소 상세 링크를 가진 카드만 고른다.
+            const anchors = document.querySelectorAll('a[href*="/travel/places/"]');
 
             anchors.forEach((a) => {
                 const link = (a as HTMLAnchorElement).href;
@@ -334,7 +336,7 @@ async function scrapeMuseum() {
                 const title = titleEl?.textContent?.trim() || '';
 
                 // Image: .image-container > div:nth-child(1) > div (bg image)
-                const imgContainer = a.querySelector('.image-container');
+                const imgContainer = a.querySelector('.image-container, .mmds-thumbnail');
                 let image = '';
                 if (imgContainer) {
                     const bgDiv = imgContainer.querySelector('div > div[style*="background-image"]');
@@ -346,7 +348,7 @@ async function scrapeMuseum() {
                     if (!image) {
                         // Fallback to img tag
                         const imgTag = imgContainer.querySelector('img');
-                        if (imgTag) image = imgTag.src;
+                        if (imgTag) image = imgTag.currentSrc || imgTag.src;
                     }
                 }
 
@@ -358,7 +360,7 @@ async function scrapeMuseum() {
                 const usageEl = a.querySelector('div.usage-stat');
                 const usageStat = usageEl?.textContent?.trim() || '';
 
-                if (title && link) {
+                if (title && link && !results.some((r) => r.link === link)) {
                     results.push({ title, image, link, description, usageStat });
                 }
             });
