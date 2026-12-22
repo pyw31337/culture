@@ -103,6 +103,11 @@ jobs:
           # status, observability) show up as "only in committed"; that list is the work to do
           # before the switch, so it is reported rather than failed on.
 
+      - name: Normalized comparison (ignores run timestamps)
+        # diff -rq above flags every file because posterCheckedAt changes on each run.
+        # This pass ignores timestamp-only keys and lists the keys that really differ.
+        run: node scripts/compare-generated-data.mjs /tmp/committed-data public/data >> "$GITHUB_STEP_SUMMARY"
+
       - name: Validate regenerated data
         run: |
           npm run validate:content
