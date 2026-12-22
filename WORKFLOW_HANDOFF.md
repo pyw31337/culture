@@ -19,6 +19,7 @@ The authoritative workflow files remain in this repository under `.github/workfl
 ## 생성 데이터 CI 전환 검증 (수동, 읽기 전용)
 
 - `.github/workflows/verify-generated-data.yml`: `workflow_dispatch` 전용. 스케줄·push 트리거, 배포, 커밋/푸시, 시크릿 사용 없음(권한 `contents: read`).
-- `public/data`를 지우고 `npm run generate-data`로 다시 만든 뒤 커밋본과 비교(요약은 Step Summary), `validate:content`·`validate:locations`와 `build:site:ci`가 재생성본으로 통과하는지 확인합니다.
+- `public/data`를 지우고 `npm run generate-data`로 다시 만든 뒤(2026-12-22부터 `media-ledger` 릴리스 다운로드 + `cache:posters`를 새 다운로드 0건으로 적용) 커밋본과 비교(요약은 Step Summary), `validate:content`·`validate:locations`와 `build:site:ci`가 재생성본으로 통과하는지 확인합니다.
 - 목적은 `docs/DATA_SIZE.md`의 "생성물을 저장소에서 빼기" 전환 전 검증입니다. `deploy.yml`·`daily-update.yml`은 바꾸지 않았습니다. 되돌리기: 이 파일 삭제.
+- 2026-12-22 변경: 첫 실행(#2)에서 재생성본이 포스터 필드(`poster`·`posterUrl`·`posterStatus`·`image`)를 잃어 107개 파일이 달랐던 것을 확인해, 포스터 단계를 추가하고 폴더별 차이 요약을 넣었습니다. 읽기 전용(릴리스 다운로드만, `contents: read`)이며 시크릿·푸시 없음은 그대로입니다.
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
