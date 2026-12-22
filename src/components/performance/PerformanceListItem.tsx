@@ -157,7 +157,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                     <SportsTeamLogoOverlay
                         performance={perf}
                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
-                        logoClassName="w-[35%] max-w-[64px] aspect-square object-contain drop-shadow-md"
+                        logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-16 w-20 sm:h-[60px] sm:w-[76px]"
                         vsClassName="inline-flex min-h-[18px] items-center justify-center rounded border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-sm"
                         showBackgroundIcon
                         backgroundIconSize={90}

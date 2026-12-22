@@ -480,7 +480,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                             <SportsTeamLogoOverlay
                                 performance={p}
                                 className="absolute inset-x-0 bottom-6 flex justify-between items-center gap-4 pointer-events-none px-6"
-                                logoClassName="w-1/4 aspect-square object-contain drop-shadow-[0_12px_32px_rgba(255,255,255,0.3)]"
+                                logoFrameClassName="flex shrink-0 items-center justify-center h-24 w-32 sm:h-32 sm:w-44 [&_img]:drop-shadow-[0_12px_32px_rgba(255,255,255,0.3)]"
                                 vsClassName="text-white text-xl font-extrabold italic bg-black/40 px-4 py-1 rounded-full backdrop-blur-md border border-white/10 shadow-lg"
                             />
                         </div>
