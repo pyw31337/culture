@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-21T20:28:14.355Z",
+  "checkedAt": "2026-12-22T09:49:12.140Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7940,
-  "verified": 7817,
-  "unavailable": 123,
+  "total": 7955,
+  "verified": 7829,
+  "unavailable": 126,
   "pending": 0,
   "recoveredFromAlternate": 120,
   "unavailableSamples": [
@@ -46,6 +46,13 @@
     {
       "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
+      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -121,17 +128,29 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_2027_김장훈_전국투어_콘서트_원맨쇼_김장훈_다시_날다_군포_군포문화예_3a13842f",
-      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 군포",
+      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
+      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
       "source": "remote",
-      "candidates": [
-        "https://ticketimage.interpark.com/Play/image/large/26/26017884_p.gif"
-      ],
-      "failure": "http-404"
+      "candidates": [],
+      "failure": "no-poster-candidate"
     },
     {
-      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
-      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
+      "id": "class_키티의_크리스마스_상점_마들렌_원데이",
+      "title": "키티의 크리스마스 상점 마들렌 원데이",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
+      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
+      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -151,13 +170,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_계절과일_홀케이크_만들기_원데이클래스",
-      "title": "계절과일 홀케이크 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
       "source": "remote",
@@ -172,8 +184,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_자유롭게_즐기는_미니물레_체험",
-      "title": "자유롭게 즐기는 미니물레 체험",
+      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
+      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -186,8 +198,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_기념_휘낭시에_만들기",
-      "title": "크리스마스 기념 휘낭시에 만들기",
+      "id": "class_크리스마스_멜팅쿠키_3종_만들기_18개완성",
+      "title": "크리스마스 멜팅쿠키 3종 만들기(18개완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_퍼스널컬러_기반_1_1_맞춤형_디테일_메이크업_클래스",
+      "title": "퍼스널컬러 기반! 💖1:1 맞춤형 디테일 메이크업 클래스💖",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -711,27 +730,6 @@
     {
       "id": "ott_naver_천하제빵:베이크유어드림",
       "title": "천하제빵 : 베이크 유어 드림",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_첫번째남자",
-      "title": "첫 번째 남자",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_친애하는X",
-      "title": "친애하는 X",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_카지노시즌2",
-      "title": "카지노 시즌2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
