@@ -235,7 +235,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 <SportsTeamLogoOverlay
                                     performance={perf}
                                     className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
-                                    logoFrameClassName="flex h-14 w-14 shrink-0 items-center justify-center [&_img]:drop-shadow-lg"
+                                    logoFrameClassName="flex h-14 w-[72px] shrink-0 items-center justify-center [&_img]:drop-shadow-lg"
                                     vsClassName="inline-flex min-h-[18px] items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 
@@ -341,7 +341,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 <SportsTeamLogoOverlay
                                     performance={perf}
                                     className="relative z-10 flex min-h-0 flex-1 items-center justify-between px-3 pb-2 pt-9 pointer-events-none"
-                                    logoFrameClassName="flex h-16 w-16 shrink-0 items-center justify-center sm:h-20 sm:w-20 [&_img]:drop-shadow-lg"
+                                    logoFrameClassName="flex h-16 w-20 shrink-0 items-center justify-center sm:h-[60px] sm:w-[76px] [&_img]:drop-shadow-lg"
                                     vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
                                 />
                                 <div className="pointer-events-auto relative z-30 flex shrink-0 flex-col justify-end">
