@@ -1,0 +1,741 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-21T20:28:14.355Z",
+  "policy": "verified-local-poster-or-exclude",
+  "total": 7940,
+  "verified": 7817,
+  "unavailable": 123,
+  "pending": 0,
+  "recoveredFromAlternate": 120,
+  "unavailableSamples": [
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
+      "title": "빛, 생명을 처방하다",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_독서당_홍범식_고가_청년창작소_오롯_20261222",
+      "title": "독서당",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_불복장_유물_특별전",
+      "title": "“ 불복장 유물” 특별전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
+      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_감옥의_맛",
+      "title": "감옥의 맛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_다시_시작",
+      "title": "다시 시작",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
+      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
+      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_비스트헌터_배틀정글",
+      "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_2027_김장훈_전국투어_콘서트_원맨쇼_김장훈_다시_날다_군포_군포문화예_3a13842f",
+      "title": "2027 김장훈 전국투어 콘서트 : 원맨쇼 ＇김장훈, 다시 날다＇ - 군포",
+      "source": "remote",
+      "candidates": [
+        "https://ticketimage.interpark.com/Play/image/large/26/26017884_p.gif"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
+      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_ONLY_솜씨당",
+      "title": "ONLY 솜씨당",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_TOP30",
+      "title": "TOP30",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_계절과일_홀케이크_만들기_원데이클래스",
+      "title": "계절과일 홀케이크 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_고디바_요거트_과일모찌_클래스",
+      "title": "고디바&요거트 과일모찌 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_매일_받는_듯한_샵_메이크업_직접_배우기",
+      "title": "매일 받는 듯한 샵 메이크업, 직접 배우기!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_자유롭게_즐기는_미니물레_체험",
+      "title": "자유롭게 즐기는 미니물레 체험",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_2인1결제_케이크만들기",
+      "title": "크리스마스 2인1결제 케이크만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_기념_휘낭시에_만들기",
+      "title": "크리스마스 기념 휘낭시에 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
+      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_홍대반지카페_99_9_실버_커플링_우정링_만들기_원데이클래스_1인",
+      "title": "홍대반지카페 99.9% 실버 커플링 우정링 만들기 원데이클래스 1인",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_감옥의맛",
+      "title": "감옥의 맛",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
+      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_다시시작",
+      "title": "다시 시작",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_바다탐험대옥토넛어보브앤비욘드_똘똘뭉쳐대작전",
+      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_임영웅_아임히어로더스타디움2",
+      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_1등들",
+      "title": "1등들",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_8번출구",
+      "title": "8번 출구",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_ShowMeTheMoney12",
+      "title": "Show Me The Money 12",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_골때리는그녀들",
+      "title": "골 때리는 그녀들",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_귀시",
+      "title": "귀시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_나는SOLO<나는솔로>",
+      "title": "나는 SOLO <나는 솔로>",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20250507_55%2F1746626455383LlD44_JPEG%2F3f92dd269906cd477588dcf236a43c9e.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_낭만닥터김사부3",
+      "title": "낭만닥터 김사부 3",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_놀면뭐하니?",
+      "title": "놀면 뭐하니?",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_대학전쟁",
+      "title": "대학전쟁",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_더뷰티",
+      "title": "더 뷰티",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260122_113%2F17690626039926VhCQ_JPEG%2F74cda6be7bd27dd79d0111571eed0651.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_도망쳐",
+      "title": "도망쳐",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_레이디두아",
+      "title": "레이디 두아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_리밀러:카메라를든여자",
+      "title": "리 밀러: 카메라를 든 여자",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20250829_53%2F1756436930335U06FG_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_마녀(魔女)Part2.TheOtherOne",
+      "title": "마녀(魔女) Part2. The Other One",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_만약에우리",
+      "title": "만약에 우리",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_망내인:얼굴없는살인자들",
+      "title": "망내인: 얼굴 없는 살인자들",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_메이드인코리아",
+      "title": "메이드 인 코리아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_모범택시",
+      "title": "모범택시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_무명전설",
+      "title": "무명전설",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_무빙",
+      "title": "무빙",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_미혼남녀의효율적만남",
+      "title": "미혼남녀의 효율적 만남",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_방과후전쟁활동",
+      "title": "방과 후 전쟁활동",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_배틀어스",
+      "title": "배틀 어스",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20130506_116%2F1367820457707ijHWq_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_백만팔로워는추리중",
+      "title": "백만 팔로워는 추리 중",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_보스",
+      "title": "보스",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_붉은진주",
+      "title": "붉은 진주",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_브리저튼시즌4",
+      "title": "브리저튼 시즌4",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260206_93%2F1770345639437S6xTf_JPEG%2F882cb633f3d58a3da4e049c82a63df85.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_블러디플라워",
+      "title": "블러디 플라워",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_비질란테(Vigilante)",
+      "title": "비질란테 (Vigilante)",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20231026_73%2F1698278933675pl8FD_JPEG%2F3a6918e522644db985e368f283e7bd8d.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_사내연애",
+      "title": "사내연애",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_사랑하기때문에",
+      "title": "사랑하기 때문에",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_사랑후에오는것들",
+      "title": "사랑 후에 오는 것들",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20240910_253%2F17259328922127TXX2_JPEG%2F9154f03a07566f9f6c9fec21fed49ca4.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_새벽2시의신데렐라",
+      "title": "새벽 2시의 신데렐라",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_서브스턴스",
+      "title": "서브스턴스",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_세이렌",
+      "title": "세이렌",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_소년시대",
+      "title": "소년시대",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_손해보기싫어서",
+      "title": "손해 보기 싫어서",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_솔로지옥시즌5",
+      "title": "솔로지옥 시즌5",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260131_283%2F1769829379195e0y3i_JPEG%2Fac93ebf4371e0fcc34330ad20ab8a2f5.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_순수박물관",
+      "title": "순수 박물관",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fdnm.nflximg.net%2Fapi%2Fv6%2FOXOysnqzq1gUn-x48CWxvRjH7rk%2FAAAABdHX3kQRYm9v7mfF_FXgGrsTGiGRF8urrQ-_qdJyCZHdiIJOm2nnvbz0qgIkF6mdyUvRvKLORsj--pUUdt7A5KBQVl07X5hyIQQGaBBkgHLIYrK63cZ56g_TNQ5JqDog4mV0Hw.jpg%3Fr%3Deb7"
+      ],
+      "failure": "http-403"
+    },
+    {
+      "id": "ott_naver_스윙키즈",
+      "title": "스윙키즈",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_스터디그룹",
+      "title": "스터디그룹",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20250106_197%2F1736126451286jjCRY_JPEG%2Fa166068b2b594a5dd10fae2d89751cff.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_시스터",
+      "title": "시스터",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_아너:그녀들의법정",
+      "title": "아너 : 그녀들의 법정",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_안나(ANNA)",
+      "title": "안나 (ANNA)",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20220614_243%2F16551650723299uM2q_JPEG%2F9870a3bf0f5a62824ff42d679a2636b0.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_야구여왕",
+      "title": "야구여왕",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class1",
+      "title": "약한영웅 Class 1",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_약한영웅Class2",
+      "title": "약한영웅 Class 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어느날",
+      "title": "어느 날",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_어쩔수가없다",
+      "title": "어쩔수가없다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_언더커버미쓰홍",
+      "title": "언더커버 미쓰홍",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_얼굴",
+      "title": "얼굴",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_오은영리포트-결혼지옥",
+      "title": "오은영 리포트 - 결혼 지옥",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_우주를줄게",
+      "title": "우주를 줄게",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_운명전쟁49",
+      "title": "운명전쟁49",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_원경",
+      "title": "원경",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_은애하는도적님아",
+      "title": "은애하는 도적님아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이사랑통역되나요?",
+      "title": "이 사랑 통역 되나요?",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이재,곧죽습니다",
+      "title": "이재, 곧 죽습니다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_잠입:클라라와도둑들",
+      "title": "잠입: 클라라와 도둑들",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_조각도시",
+      "title": "조각도시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_주토피아2",
+      "title": "주토피아 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_찬란한너의계절에",
+      "title": "찬란한 너의 계절에",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_천하제빵:베이크유어드림",
+      "title": "천하제빵 : 베이크 유어 드림",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_첫번째남자",
+      "title": "첫 번째 남자",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_친애하는X",
+      "title": "친애하는 X",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_카지노시즌2",
+      "title": "카지노 시즌2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    }
+  ],
+  "pendingSamples": []
+}

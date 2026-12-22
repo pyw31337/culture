@@ -1,0 +1,304 @@
+{
+  "schema": "cultureflow.integrated_living_outing.v1",
+  "generated_at": "2026-12-14T18:39:42.144209+09:00",
+  "totals": {
+    "culture_catalog_performances": 8086,
+    "tier2_validated_candidates": 60,
+    "metro_stations_covered": 241,
+    "metro_facilities_total": 2808,
+    "kma_regions_active": 4
+  },
+  "catalog_top_regions": {
+    "seoul": 3300,
+    "gyeonggi": 1661,
+    "busan": 545,
+    "jeju": 291,
+    "daegu": 248,
+    "incheon": 243,
+    "gyeongnam": 236,
+    "gyeongbuk": 203,
+    "gangwon": 195,
+    "chungnam": 182
+  },
+  "catalog_top_genres": {
+    "class": 1758,
+    "museum": 1288,
+    "classic_tradition": 951,
+    "activity": 846,
+    "musical": 742,
+    "concert": 704,
+    "exhibition": 528,
+    "play": 428,
+    "tourism": 392,
+    "basketball": 232
+  },
+  "living_hub_recommendations": {
+    "구로/서울": {
+      "rain_alert": false,
+      "rain_prob_max_pct": 30,
+      "weather_mode": "야외·실내 후보 확인",
+      "validated_candidates_count": 48,
+      "indoor_count": 22,
+      "free_count": 5,
+      "top_recommendations": [
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-20-94293",
+          "title": "[서울생활문화센터 체부] 크리스마스 모닝 레이브 [AM SERVICE]",
+          "category": "콘서트",
+          "venue": "서울생활문화센터 체부 체부홀",
+          "is_indoor": false,
+          "is_free": true,
+          "nearest_metro": "경복궁",
+          "elevator_count": 12,
+          "recommendation_score": 95,
+          "url": "https://ccasc.campaignus.me/program/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176794638&t=board"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-21-27441",
+          "title": "윈터페스타 IN 문래 - 크리스마스의 선물",
+          "category": "축제-문화/예술",
+          "venue": "문래공원사거리 인근",
+          "is_indoor": false,
+          "is_free": true,
+          "nearest_metro": "문래",
+          "elevator_count": 8,
+          "recommendation_score": 93,
+          "url": "https://blog.naver.com/nonifuni/224501153268"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-10-59099",
+          "title": "2026 제야의 종 타종행사",
+          "category": "축제-시민화합",
+          "venue": "서울 보신각 일대",
+          "is_indoor": false,
+          "is_free": true,
+          "nearest_metro": "종각",
+          "elevator_count": 6,
+          "recommendation_score": 91,
+          "url": "https://www.winta.co.kr/program-festivals#festival-3"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-35-49374",
+          "title": "기미르 개인전 [변온 비늘 근처] 한반도 토종&해양 파충류 세밀화",
+          "category": "전시/미술",
+          "venue": "갤러리 딜라이트 1층",
+          "is_indoor": true,
+          "is_free": true,
+          "nearest_metro": "무악재",
+          "elevator_count": 3,
+          "recommendation_score": 88,
+          "url": "https://m.blog.naver.com/mir_gallery/224448254555"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-32-95596",
+          "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
+          "category": "콘서트",
+          "venue": "영등포아트홀",
+          "is_indoor": true,
+          "is_free": false,
+          "nearest_metro": "영등포구청",
+          "elevator_count": 26,
+          "recommendation_score": 85,
+          "url": "https://tickets.interpark.com/goods/26010060"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-28-89355",
+          "title": "[크리스마스 재즈콘서트] Christmas Jazz in Groove",
+          "category": "콘서트",
+          "venue": "재즈클럽 그루브",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "논현",
+          "elevator_count": 22,
+          "recommendation_score": 85,
+          "url": "https://www.groove.kr/groovejazz"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-26-77922",
+          "title": "한국의 겨울을 담은 화관 만들기",
+          "category": "교육/체험",
+          "venue": "인사이터홈 R2(서울 마포구 동교로 196, 4층)",
+          "is_indoor": true,
+          "is_free": false,
+          "nearest_metro": "홍대입구",
+          "elevator_count": 10,
+          "recommendation_score": 85,
+          "url": "https://smartstore.naver.com/hwadabi/products/13923769101"
+        },
+        {
+          "source_key": "data.seoul.go.kr/OA-15486:seoul-ev-1-4404",
+          "title": "[마포문화재단] 2027 마포문화재단 신년음악회",
+          "category": "콘서트",
+          "venue": "마포아트센터 아트홀맥",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "대흥",
+          "elevator_count": 9,
+          "recommendation_score": 84,
+          "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2736&page=1"
+        }
+      ]
+    },
+    "파주": {
+      "rain_alert": false,
+      "rain_prob_max_pct": 30,
+      "weather_mode": "야외·실내 후보 확인",
+      "validated_candidates_count": 9,
+      "indoor_count": 0,
+      "free_count": 0,
+      "top_recommendations": [
+        {
+          "source_key": "camp/GoCamping:306",
+          "title": "공릉관광지 캠핑장",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 조리읍 장곡로 218",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "금촌",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=306"
+        },
+        {
+          "source_key": "camp/GoCamping:102315",
+          "title": "마장호수 휴 캠핑장",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 광탄면 기산로 311",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "의정부시청",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102315"
+        },
+        {
+          "source_key": "camp/GoCamping:1066",
+          "title": "명학산 캠핑장",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 파주읍 향양리 4-1",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "문산",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=1066"
+        },
+        {
+          "source_key": "camp/GoCamping:8065",
+          "title": "무지개캠핑장",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 광탄면 부흥로 206-9",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "월롱",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=8065"
+        },
+        {
+          "source_key": "camp/GoCamping:7961",
+          "title": "베르테라 캠핑",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 광탄면 기산로 367",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "녹양",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=7961"
+        },
+        {
+          "source_key": "camp/GoCamping:101669",
+          "title": "캠핑엔조이",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 적성면 윗배우니길 68",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "소요산",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=101669"
+        },
+        {
+          "source_key": "camp/GoCamping:102333",
+          "title": "파주 더피스 글램핑앤오토캠핑",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 파평면 청송로402번길 118-41",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "문산",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://www.gocamping.or.kr/bsite/camp/info/read.do?c_no=102333"
+        },
+        {
+          "source_key": "camp/GoCamping:102373",
+          "title": "펀앤펀 캠프",
+          "category": "캠핑·나들이",
+          "venue": "경기도 파주시 문산읍 방촌로 1213-20",
+          "is_indoor": false,
+          "is_free": false,
+          "nearest_metro": "임진강",
+          "elevator_count": 0,
+          "recommendation_score": 65,
+          "url": "https://booking.naver.com/booking/12/bizes/1085778"
+        }
+      ]
+    },
+    "김포": {
+      "rain_alert": false,
+      "rain_prob_max_pct": 30,
+      "weather_mode": "야외·실내 후보 확인",
+      "validated_candidates_count": 0,
+      "indoor_count": 0,
+      "free_count": 0,
+      "top_recommendations": []
+    },
+    "수원": {
+      "rain_alert": false,
+      "rain_prob_max_pct": 30,
+      "weather_mode": "야외·실내 후보 확인",
+      "validated_candidates_count": 3,
+      "indoor_count": 3,
+      "free_count": 0,
+      "top_recommendations": [
+        {
+          "source_key": "kopis.or.kr:PF308407",
+          "title": "The Kandle [수원]",
+          "category": "서양음악(클래식)",
+          "venue": "AK플라자 [수원]",
+          "is_indoor": true,
+          "is_free": false,
+          "nearest_metro": null,
+          "elevator_count": 0,
+          "recommendation_score": 50,
+          "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308407"
+        },
+        {
+          "source_key": "kopis.or.kr:PF308902",
+          "title": "제3회 경기 대학생 뮤지컬 페스티벌, 내 마음의 풍금 (대진대학교 (수원③ ) )",
+          "category": "뮤지컬",
+          "venue": "수원문화원 (빛누리아트홀)",
+          "is_indoor": true,
+          "is_free": false,
+          "nearest_metro": null,
+          "elevator_count": 0,
+          "recommendation_score": 50,
+          "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308902"
+        },
+        {
+          "source_key": "kopis.or.kr:PF308791",
+          "title": "제3회 경기 대학생 뮤지컬 페스티벌, 록키호러쇼 (경복대학교 (수원②) )",
+          "category": "뮤지컬",
+          "venue": "수원문화원 (빛누리아트홀)",
+          "is_indoor": true,
+          "is_free": false,
+          "nearest_metro": null,
+          "elevator_count": 0,
+          "recommendation_score": 50,
+          "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF308791"
+        }
+      ]
+    }
+  }
+}
