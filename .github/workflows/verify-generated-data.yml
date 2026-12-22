@@ -4,6 +4,8 @@ name: Verify Generated Data (manual)
 # (docs/DATA_SIZE.md). It never deploys, never pushes and has no schedule or push trigger.
 # It answers: starting from the committed src/data, does CI reproduce the committed public/data,
 # and does the static build still pass on the regenerated copy?
+# generate-data is followed by the same poster-cache step daily-update runs (offline against the
+# media-ledger release, no new downloads), so poster fields are part of the comparison.
 on:
   workflow_dispatch:
 
@@ -17,6 +19,9 @@ jobs:
     timeout-minutes: 40
     permissions:
       contents: read
+
+    env:
+      GH_TOKEN: ${{ github.token }}
 
     steps:
       - name: Checkout code
@@ -45,6 +50,25 @@ jobs:
           rm -rf public/data
           npm run generate-data
 
+      - name: Restore poster media ledger (read-only release download)
+        run: |
+          mkdir -p public/images
+          if gh release download media-ledger --repo "${{ github.repository }}" --pattern "culture_media_bundle.tar.gz" --dir /tmp; then
+            tar -xzf /tmp/culture_media_bundle.tar.gz -C public/images
+            rm -f /tmp/culture_media_bundle.tar.gz
+          else
+            echo "::warning::media-ledger release not found; poster fields cannot be reproduced."
+          fi
+
+      - name: Apply poster cache fields (offline, no new downloads)
+        # daily-update runs "cache:posters" after generate-data; that step is what adds
+        # poster/posterUrl/posterStatus/image to the generated files. Reproduce it against the
+        # restored ledger only, so the comparison shows what is still missing.
+        env:
+          POSTER_CACHE_INCLUDE_ALL_REMOTE: '1'
+          POSTER_CACHE_MAX_NEW_DOWNLOADS: '0'
+        run: npm run cache:posters
+
       - name: Compare regenerated vs committed
         run: |
           {
@@ -64,6 +88,9 @@ jobs:
             echo "- only in committed (not reproduced by generate-data): $only_committed"
             echo "- only in regenerated: $only_generated"
             echo "- content differs: $differ"
+            echo
+            echo '### differing files by folder'
+            grep ' differ$' /tmp/data-diff.txt | awk '{print $2}' | sed 's#/tmp/committed-data/##' | awk -F/ '{print (NF>1?$1"/":"(root)")}' | sort | uniq -c | sort -rn | sed 's/^/- /'
             echo
             echo '<details><summary>first 80 differences</summary>'
             echo
