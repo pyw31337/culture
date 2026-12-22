@@ -848,7 +848,7 @@ html.lauth-lock nav { z-index: 120 !important; }
 .ctv .state h2 { font-size: clamp(20px,3vw,24px); font-weight:800; letter-spacing:-.03em; }
 .ctv .state p { color:var(--ct-sub); font-size:var(--lds-fs-body, 15px); line-height:1.75; margin-top:var(--lds-sp-3, 12px); max-width:64ch; }
 .ctv .btns { display:flex; gap:var(--lds-sp-3, 12px); flex-wrap:wrap; margin-top:var(--lds-sp-5, 20px); }
-.ctv .btn { display:inline-flex; align-items:center; justify-content:center; min-height:var(--lds-hit, 44px); padding:0 var(--lds-sp-5, 20px); border-radius:var(--lds-r-full, 999px); background:var(--ct-accent); color:#fff; font-size:var(--lds-fs-body, 15px); font-weight:800; line-height:1; }
+.ctv .btn { display:inline-flex; align-items:center; justify-content:center; min-height:var(--lds-btn-h, 40px); padding:0 var(--lds-sp-5, 20px); border-radius:var(--lds-r-full, 999px); background:var(--ct-accent); color:#fff; font-size:var(--lds-fs-body, 15px); font-weight:800; line-height:1; }
 .ctv .btn.ghost { background:transparent; color:var(--ct-ink); border:1px solid var(--ct-line); }
 .ctv .prof { padding:var(--lds-sp-8, 32px) 0 var(--lds-sp-6, 24px); border-bottom:1px solid var(--ct-line); }
 .ctv .prof h2 { font-size: clamp(20px,3.4vw,32px); font-weight:800; letter-spacing:-.04em; line-height:1.28; }
