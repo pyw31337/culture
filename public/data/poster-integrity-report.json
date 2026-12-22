@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T09:49:12.140Z",
+  "checkedAt": "2026-12-22T13:39:54.316Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7955,
-  "verified": 7829,
-  "unavailable": 126,
+  "total": 8029,
+  "verified": 7906,
+  "unavailable": 123,
   "pending": 0,
-  "recoveredFromAlternate": 120,
+  "recoveredFromAlternate": 96,
   "unavailableSamples": [
     {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
@@ -51,20 +51,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
-      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_감옥의_맛",
-      "title": "감옥의 맛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
       "source": "remote",
@@ -86,20 +72,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_다시_시작",
-      "title": "다시 시작",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
-      "title": "문산관에 왜 왔니 왜 왔니?",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
       "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
       "source": "remote",
@@ -116,6 +88,13 @@
     {
       "id": "movie_임영웅_아임_히어로_더_스타디움_2",
       "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -149,8 +128,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
-      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
+      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
+      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_2인_가능_생크림_딸기_케이크_만들기",
+      "title": "2인 가능 생크림 딸기 케이크 만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -184,13 +170,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
-      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_크리스마스_2인1결제_케이크만들기",
       "title": "크리스마스 2인1결제 케이크만들기",
       "source": "remote",
@@ -198,8 +177,22 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_크리스마스_머랭롤_딸기케이크_만들기",
+      "title": "크리스마스 머랭롤 딸기케이크 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_크리스마스_멜팅쿠키_3종_만들기_18개완성",
       "title": "크리스마스 멜팅쿠키 3종 만들기(18개완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스케이크_초코트리_티라미수_클래스",
+      "title": "크리스마스케이크 초코트리 티라미수 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -226,22 +219,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_감옥의맛",
-      "title": "감옥의 맛",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_다시시작",
-      "title": "다시 시작",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -730,6 +709,27 @@
     {
       "id": "ott_naver_천하제빵:베이크유어드림",
       "title": "천하제빵 : 베이크 유어 드림",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_첫번째남자",
+      "title": "첫 번째 남자",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_친애하는X",
+      "title": "친애하는 X",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_카지노시즌2",
+      "title": "카지노 시즌2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

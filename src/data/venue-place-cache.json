@@ -10539,7 +10539,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-22T09:48:54.978Z",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
     "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -10656,7 +10656,7 @@
     "status": "needs_review",
     "confidence": 0,
     "matchedAt": "",
-    "checkedAt": "2026-12-22T09:48:54.978Z",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
     "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
     "reason": "Kakao local search failed: 400 Bad Request"
   },
@@ -13741,24 +13741,6 @@
     "checkedAt": "2026-11-16T11:16:50.796Z",
     "query": "드림씨어터 부산 남구",
     "reason": "name=1.00, address=0.88, distance=37m"
-  },
-  "venue_미래아트홀_16aocrj": {
-    "venueId": "venue_미래아트홀_16aocrj",
-    "status": "matched",
-    "provider": "kakao",
-    "providerPlaceId": "1646898082",
-    "officialName": "미래아트홀",
-    "roadAddressName": "서울 종로구 창경궁로35길 26",
-    "addressName": "서울 종로구 혜화동 62-1",
-    "lat": 37.5869453179142,
-    "lng": 127.002117233268,
-    "url": "http://place.map.kakao.com/1646898082",
-    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
-    "confidence": 0.958,
-    "matchedAt": "2026-11-16T11:16:50.796Z",
-    "checkedAt": "2026-11-16T11:16:50.796Z",
-    "query": "미래아트홀 서울 종로구",
-    "reason": "name=1.00, address=0.88, distance=0m"
   },
   "venue_별별마당우금치_1a3bbnj": {
     "venueId": "venue_별별마당우금치_1a3bbnj",
@@ -52356,15 +52338,6 @@
     "query": "홍범식 고가, 청년창작소 오롯 충청북도 괴산군",
     "reason": "no candidates returned"
   },
-  "venue_21도쿄지바현_qb05nh": {
-    "venueId": "venue_21도쿄지바현_qb05nh",
-    "status": "not_found",
-    "confidence": 0,
-    "matchedAt": "",
-    "checkedAt": "2026-12-18T13:45:10.917Z",
-    "query": "森のホール21 - 도쿄 지바현 etc 森のホール21(모리노홀21)",
-    "reason": "no candidates returned"
-  },
   "venue_충청북도음성군_1x57tb1": {
     "venueId": "venue_충청북도음성군_1x57tb1",
     "status": "needs_review",
@@ -64787,5 +64760,68 @@
     "checkedAt": "2026-12-21T20:27:56.397Z",
     "query": "크레디아클래식클럽 STUDIO 서울 종로구",
     "reason": "name=0.47, address=1.00, distance=0m"
+  },
+  "venue_안성맞춤홀_161uxkm": {
+    "venueId": "venue_안성맞춤홀_161uxkm",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
+    "query": "안성맞춤홀 etc 안성맞춤홀",
+    "reason": "no candidates returned"
+  },
+  "venue_영도문화예술회관봉래홀_nakh3l": {
+    "venueId": "venue_영도문화예술회관봉래홀_nakh3l",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
+    "query": "영도문화예술회관 봉래홀 seoul 영도문화예술회관",
+    "reason": "no candidates returned"
+  },
+  "venue_21모리노홀21_obp2o6": {
+    "venueId": "venue_21모리노홀21_obp2o6",
+    "status": "not_found",
+    "confidence": 0,
+    "matchedAt": "",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
+    "query": "森のホ-ル21 모리노홀21 etc 森のホ-ル21",
+    "reason": "no candidates returned"
+  },
+  "venue_대학로미래아트홀_16aocrj": {
+    "venueId": "venue_대학로미래아트홀_16aocrj",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1646898082",
+    "officialName": "미래아트홀",
+    "roadAddressName": "서울 종로구 창경궁로35길 26",
+    "addressName": "서울 종로구 혜화동 62-1",
+    "lat": 37.5869453179142,
+    "lng": 127.002117233268,
+    "url": "http://place.map.kakao.com/1646898082",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 0.7705,
+    "matchedAt": "2026-12-22T13:37:06.967Z",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
+    "query": "대학로 미래아트홀 서울 종로구",
+    "reason": "name=0.63, address=0.88, distance=0m"
+  },
+  "venue_슈피겐홀_iacww4": {
+    "venueId": "venue_슈피겐홀_iacww4",
+    "status": "matched",
+    "provider": "kakao",
+    "providerPlaceId": "1488142904",
+    "officialName": "슈피겐홀",
+    "roadAddressName": "서울 강남구 봉은사로 446",
+    "addressName": "서울 강남구 삼성동 114-9",
+    "lat": 37.511341591004054,
+    "lng": 127.04851373752,
+    "url": "http://place.map.kakao.com/1488142904",
+    "categoryName": "문화,예술 > 문화시설 > 공연장,연극극장",
+    "confidence": 0.958,
+    "matchedAt": "2026-12-22T13:37:06.967Z",
+    "checkedAt": "2026-12-22T13:37:06.967Z",
+    "query": "슈피겐홀 서울 강남구",
+    "reason": "name=1.00, address=0.88, distance=7m"
   }
 }
