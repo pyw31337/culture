@@ -189,7 +189,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                     <SportsTeamLogoOverlay
                                         performance={perf}
                                         className="absolute top-[42%] left-0 w-full -translate-y-1/2 flex justify-between px-2 items-center z-10 pointer-events-none"
-                                        logoClassName="h-20 w-20 object-contain drop-shadow-lg sm:h-24 sm:w-24"
+                                        logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-20 w-28 sm:h-24 sm:w-32"
                                         vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}

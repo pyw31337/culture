@@ -291,7 +291,7 @@ export default function RecommendedSection({
                                     <SportsTeamLogoOverlay
                                         performance={perf}
                                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-20 pointer-events-none"
-                                        logoClassName="w-12 h-12 object-contain"
+                                        logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-12 w-16"
                                         vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}
