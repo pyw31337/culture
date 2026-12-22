@@ -14,6 +14,7 @@ if (!committedDir || !regeneratedDir) {
 
 // Keys whose value is a run timestamp / run id; they differ on every generation.
 const VOLATILE = new Set(['posterCheckedAt', 'generatedAt', 'checkedAt', 'updatedAt', 'lastUpdated', 'buildTime', 'builtAt']);
+const NOTED = new Set(['dataCollectedAt']); // collection time: counted but not treated as a real difference
 const SKIP_FILES = /(^|\/)(build-info|operations-summary)\.json$/;
 
 function list(dir) {
@@ -30,9 +31,17 @@ function list(dir) {
 }
 
 const keyCounts = new Map();
-function diff(a, b, key) {
+const samples = new Map(); // key -> up to 3 { file, id, a, b }
+let currentFile = '';
+function sample(key, id, a, b) {
+  const list = samples.get(key) || [];
+  if (list.length < 3) { list.push({ file: currentFile, id, a, b }); samples.set(key, list); }
+}
+const short = (v) => { const t = typeof v === 'string' ? v : JSON.stringify(v); return t === undefined ? 'undefined' : (t.length > 110 ? t.slice(0, 107) + '...' : t); };
+function diff(a, b, key, id) {
   if (typeof a !== typeof b || Array.isArray(a) !== Array.isArray(b) || (a === null) !== (b === null)) {
     keyCounts.set(key, (keyCounts.get(key) || 0) + 1);
+    sample(key, id, a, b);
     return 1;
   }
   if (a && typeof a === 'object') {
@@ -42,18 +51,19 @@ function diff(a, b, key) {
         keyCounts.set(`${key}[] length`, (keyCounts.get(`${key}[] length`) || 0) + 1);
         n++;
       }
-      for (let i = 0; i < Math.min(a.length, b.length); i++) n += diff(a[i], b[i], key);
+      for (let i = 0; i < Math.min(a.length, b.length); i++) n += diff(a[i], b[i], key, id);
       return n;
     }
+    const rid = typeof a.id === 'string' ? a.id : id;
     for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) {
       if (VOLATILE.has(k)) continue;
       if (!(k in a)) { keyCounts.set(`${k} (only regenerated)`, (keyCounts.get(`${k} (only regenerated)`) || 0) + 1); n++; continue; }
       if (!(k in b)) { keyCounts.set(`${k} (only committed)`, (keyCounts.get(`${k} (only committed)`) || 0) + 1); n++; continue; }
-      n += diff(a[k], b[k], k);
+      n += diff(a[k], b[k], k, rid);
     }
     return n;
   }
-  if (a !== b) { keyCounts.set(key, (keyCounts.get(key) || 0) + 1); return 1; }
+  if (a !== b) { keyCounts.set(key, (keyCounts.get(key) || 0) + 1); sample(key, id, a, b); return 1; }
   return 0;
 }
 
@@ -69,7 +79,8 @@ for (const f of committed) {
     a = JSON.parse(fs.readFileSync(path.join(committedDir, f), 'utf8'));
     b = JSON.parse(fs.readFileSync(path.join(regeneratedDir, f), 'utf8'));
   } catch { differing.push([f, -1]); continue; }
-  const n = diff(a, b, '');
+  currentFile = f;
+  const n = diff(a, b, '', '');
   if (n) differing.push([f, n]);
 }
 
@@ -85,6 +96,11 @@ if (keyCounts.size) {
   for (const [k, v] of [...keyCounts.entries()].sort((x, y) => y[1] - x[1]).slice(0, 25)) lines.push(`- \`${k || '(root)'}\`: ${v}`);
   lines.push('');
 }
+lines.push('### examples (committed -> regenerated)', '');
+for (const k of ['poster', 'image', 'posterStatus', 'poster_remote', 'id', 'source', 'title', 'dataCollectedAt']) {
+  for (const e of samples.get(k) || []) lines.push(`- \`${k}\` ${e.file} id=${e.id || '-'}: ${short(e.a)} -> ${short(e.b)}`);
+}
+lines.push('');
 if (differing.length) {
   lines.push('### files with most differences', '');
   for (const [f, n] of differing.sort((x, y) => y[1] - x[1]).slice(0, 15)) lines.push(`- ${f}: ${n}`);
