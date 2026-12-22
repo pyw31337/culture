@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T20:28:28.703Z",
+  "generatedAt": "2026-12-22T23:08:48.897Z",
   "generator": "scripts/report-source-freshness.mjs",
-  "logFile": "local-data-update-20261223-051706.log",
+  "logFile": null,
   "totals": {
     "sources": 31,
     "ok": 30,
@@ -21,9 +21,9 @@
       "prevCount": 1055,
       "countDelta": 0,
       "hash": "875e9ec81d00",
-      "lastSuccessAt": "2026-12-22T20:28:28.703Z",
+      "lastSuccessAt": "2026-12-22T20:30:00.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -50,7 +50,7 @@
       "hash": "fd9abdf25ea5",
       "lastSuccessAt": "2026-12-22T20:25:01.439Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -75,9 +75,9 @@
       "prevCount": 220,
       "countDelta": 0,
       "hash": "a2ed5343623a",
-      "lastSuccessAt": "2026-12-22T20:28:28.703Z",
+      "lastSuccessAt": "2026-12-22T20:30:00.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -104,7 +104,7 @@
       "hash": "e1189413088c",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -131,7 +131,7 @@
       "hash": "51164cb0ddb3",
       "lastSuccessAt": "2026-12-22T13:39:52.480Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -158,7 +158,7 @@
       "hash": "0866cbac39d5",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -185,7 +185,7 @@
       "hash": "6557e558ab6d",
       "lastSuccessAt": "2026-12-22T13:39:52.480Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 120,
       "staleDays": 150,
       "lastRun": {
@@ -212,7 +212,7 @@
       "hash": "297c67dda57b",
       "lastSuccessAt": "2026-12-22T13:39:52.480Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 30,
       "lastRun": {
@@ -239,7 +239,7 @@
       "hash": "7dd6ada9fe1f",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 120,
       "staleDays": 150,
       "lastRun": {
@@ -265,7 +265,7 @@
       "hash": "3721b17728ad",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -292,7 +292,7 @@
       "hash": "3e5a8a80c86c",
       "lastSuccessAt": "2026-12-22T06:49:06.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.6,
+      "ageDays": 0.7,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -324,9 +324,9 @@
       "prevCount": 39,
       "countDelta": 0,
       "hash": "4556908a411d",
-      "lastSuccessAt": "2026-12-22T20:28:28.703Z",
+      "lastSuccessAt": "2026-12-22T20:30:00.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -353,7 +353,7 @@
       "hash": "41bd758ef32f",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -380,7 +380,7 @@
       "hash": "f5ebbf761d85",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -407,7 +407,7 @@
       "hash": "05d857ee75be",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -434,7 +434,7 @@
       "hash": "dda5643277a5",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -461,7 +461,7 @@
       "hash": "caf023ce6d80",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -488,7 +488,7 @@
       "hash": "dfa2ee52afe2",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -515,7 +515,7 @@
       "hash": "249aa0ff385a",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -542,7 +542,7 @@
       "hash": "c353c7c870d2",
       "lastSuccessAt": "2026-12-22T13:41:57.000Z",
       "lastSuccessBasis": "commit",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -569,7 +569,7 @@
       "hash": "e2dbd8a895a9",
       "lastSuccessAt": "2026-12-22T13:00:28.301Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 3,
       "staleDays": 30,
       "lastRun": {
@@ -596,7 +596,7 @@
       "hash": "963be82a7e4f",
       "lastSuccessAt": "2026-12-22T13:36:38.267Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -623,7 +623,7 @@
       "hash": "612965cc6dfb",
       "lastSuccessAt": "2026-12-22T13:37:15.643Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -650,7 +650,7 @@
       "hash": "2ce75d651007",
       "lastSuccessAt": "2026-12-22T13:37:18.750Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -677,7 +677,7 @@
       "hash": "d8743b5a46fa",
       "lastSuccessAt": "2026-12-22T13:37:43.268Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -704,7 +704,7 @@
       "hash": "825870c29852",
       "lastSuccessAt": "2026-12-22T13:37:43.632Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -731,7 +731,7 @@
       "hash": "840787d87e25",
       "lastSuccessAt": "2026-12-22T13:38:03.399Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 14,
       "staleDays": 90,
       "lastRun": {
@@ -758,7 +758,7 @@
       "hash": "9411d72d4df7",
       "lastSuccessAt": "2026-12-22T13:38:09.775Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 60,
       "lastRun": {
@@ -785,7 +785,7 @@
       "hash": "30e9ced09057",
       "lastSuccessAt": "2026-12-22T13:38:15.408Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0.3,
+      "ageDays": 0.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -812,7 +812,7 @@
       "hash": "06b7b663b09d",
       "lastSuccessAt": "2026-12-18T13:49:39.185Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 4.3,
+      "ageDays": 4.4,
       "freshDays": 7,
       "staleDays": 45,
       "lastRun": {
@@ -839,7 +839,7 @@
       "hash": "15f2de724119",
       "lastSuccessAt": "2026-12-22T20:26:02.170Z",
       "lastSuccessBasis": "collected",
-      "ageDays": 0,
+      "ageDays": 0.1,
       "freshDays": 14,
       "staleDays": 60,
       "lastRun": {
