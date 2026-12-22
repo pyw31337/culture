@@ -1,41 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T13:39:54.316Z",
+  "checkedAt": "2026-12-22T16:29:30.700Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8029,
-  "verified": 7906,
-  "unavailable": 123,
+  "total": 7967,
+  "verified": 7845,
+  "unavailable": 122,
   "pending": 0,
   "recoveredFromAlternate": 96,
   "unavailableSamples": [
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
-      "title": "빛, 생명을 처방하다",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_독서당_홍범식_고가_청년창작소_오롯_20261222",
-      "title": "독서당",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
-      "title": "구급! 퀴즈 미션!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
     {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
@@ -58,6 +30,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
       "source": "remote",
@@ -72,15 +51,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
-      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
+      "title": "구급! 퀴즈 미션!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
-      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -93,8 +72,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
-      "title": "문산관에 왜 왔니 왜 왔니?",
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -107,29 +86,50 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
-      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
+      "id": "class_계절과일_홀케이크_만들기_원데이클래스",
+      "title": "계절과일 홀케이크 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_키티의_크리스마스_상점_마들렌_원데이",
-      "title": "키티의 크리스마스 상점 마들렌 원데이",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
+      "title": "구급! 퀴즈 미션!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
-      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_1_1맞춤_메이크업클래스_영상촬영가능",
-      "title": "1:1맞춤 메이크업클래스/영상촬영가능",
+      "id": "class_크리스마스_2인1결제_케이크만들기",
+      "title": "크리스마스 2인1결제 케이크만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_고디바_요거트_과일모찌_클래스",
+      "title": "고디바&요거트 과일모찌 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_퍼스널컬러_기반_1_1_맞춤형_디테일_메이크업_클래스",
+      "title": "퍼스널컬러 기반! 💖1:1 맞춤형 디테일 메이크업 클래스💖",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -137,6 +137,13 @@
     {
       "id": "class_2인_가능_생크림_딸기_케이크_만들기",
       "title": "2인 가능 생크림 딸기 케이크 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
+      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -156,8 +163,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_고디바_요거트_과일모찌_클래스",
-      "title": "고디바&요거트 과일모찌 클래스",
+      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
+      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
+      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -170,8 +184,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_2인1결제_케이크만들기",
-      "title": "크리스마스 2인1결제 케이크만들기",
+      "id": "class_숲속에서_화덕피자_만들기",
+      "title": "숲속에서 화덕피자 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
+      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -191,22 +212,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스케이크_초코트리_티라미수_클래스",
-      "title": "크리스마스케이크 초코트리 티라미수 클래스",
+      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
+      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_퍼스널컬러_기반_1_1_맞춤형_디테일_메이크업_클래스",
-      "title": "퍼스널컬러 기반! 💖1:1 맞춤형 디테일 메이크업 클래스💖",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
-      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "id": "class_키티의_크리스마스_상점_마들렌_원데이",
+      "title": "키티의 크리스마스 상점 마들렌 원데이",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -716,20 +730,6 @@
     {
       "id": "ott_naver_첫번째남자",
       "title": "첫 번째 남자",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_친애하는X",
-      "title": "친애하는 X",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_카지노시즌2",
-      "title": "카지노 시즌2",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
