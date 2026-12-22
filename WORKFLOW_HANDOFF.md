@@ -26,3 +26,17 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - 2026-12-22 추가: `media-ledger` 복원을 `generate-data` 앞으로 옮겼습니다(맥미니에서는 포스터 캐시가 디스크에 있는 상태로 generate-data가 돕니다). 권한·트리거는 그대로입니다.
 - 2026-12-22 추가: 원장을 먼저 복원하니 포스터 차이가 대부분 사라지고 `works.json`만 남아, 포스터 캐시 뒤에 `build-works-registry`를 한 번 더 돌리는 단계를 넣고 `dataCollectedAt`을 비교에서 제외했습니다. 권한·트리거는 그대로입니다.
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
+
+## 2026-12-22 저장소 이력 정리 (최신 데이터만 유지)
+
+- `main`의 이력을 다시 썼습니다. `public/data`·`src/data`·`public/images`의 과거 버전을 모든 커밋에서 제거하고, 최신 파일은 마지막 커밋 하나(`data: 최신 데이터만 유지하도록 이력 정리`)로 남겼습니다. 코드 이력은 그대로입니다(커밋 SHA만 바뀜). 작업 트리는 이전 `main` 끝과 바이트 단위로 같습니다(트리 해시 동일).
+- 효과: 새로 받는 저장소 크기 약 495MB → 약 38MB.
+- **맥미니·아이맥의 기존 체크아웃은 이전 이력을 가리킵니다.** 다음 수집 전에 한 번만 아래를 실행하세요(`.env.local`·`node_modules` 등 추적되지 않는 파일은 그대로 남습니다). 로컬에 커밋되지 않은 변경이 있으면 먼저 백업하세요.
+  ```
+  cd ~/Developer/CultureFlow
+  git fetch origin
+  git checkout main
+  git reset --hard origin/main
+  ```
+- 오래된 브랜치는 예전 이력을 그대로 갖고 있어 저장소를 계속 무겁게 합니다. 쓰지 않는 브랜치는 GitHub에서 삭제하세요.
+- 앞으로도 매일 데이터를 커밋하면 용량이 다시 늘어납니다. 필요할 때 같은 방식(데이터 경로만 이력에서 제거)으로 정리할 수 있습니다.
