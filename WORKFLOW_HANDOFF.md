@@ -24,4 +24,5 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - 2026-12-22 변경: 첫 실행(#2)에서 재생성본이 포스터 필드(`poster`·`posterUrl`·`posterStatus`·`image`)를 잃어 107개 파일이 달랐던 것을 확인해, 포스터 단계를 추가하고 폴더별 차이 요약을 넣었습니다. 읽기 전용(릴리스 다운로드만, `contents: read`)이며 시크릿·푸시 없음은 그대로입니다.
 - 2026-12-22 추가: 두 번째 실행(#3)에서도 109개가 달랐으나 `posterCheckedAt`(실행 시각)이 5,600여 곳에서 매번 달라지는 것이 큰 원인이라, `scripts/compare-generated-data.mjs`로 타임스탬프를 무시한 비교를 Step Summary에 추가했습니다. 권한·트리거는 그대로입니다.
 - 2026-12-22 추가: `media-ledger` 복원을 `generate-data` 앞으로 옮겼습니다(맥미니에서는 포스터 캐시가 디스크에 있는 상태로 generate-data가 돕니다). 권한·트리거는 그대로입니다.
+- 2026-12-22 추가: 원장을 먼저 복원하니 포스터 차이가 대부분 사라지고 `works.json`만 남아, 포스터 캐시 뒤에 `build-works-registry`를 한 번 더 돌리는 단계를 넣고 `dataCollectedAt`을 비교에서 제외했습니다. 권한·트리거는 그대로입니다.
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
