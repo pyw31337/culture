@@ -6,6 +6,8 @@ name: Verify Generated Data (manual)
 # and does the static build still pass on the regenerated copy?
 # generate-data is followed by the same poster-cache step daily-update runs (offline against the
 # media-ledger release, no new downloads), so poster fields are part of the comparison.
+# The ledger is restored BEFORE generate-data (as on the Mac mini, where the poster cache is on disk
+# when generate-data runs).
 on:
   workflow_dispatch:
 
@@ -45,11 +47,6 @@ jobs:
           find public/data -type f | wc -l | sed 's/^/committed files: /'
           du -sm public/data | sed 's/^/committed size MB: /'
 
-      - name: Regenerate public/data from src/data
-        run: |
-          rm -rf public/data
-          npm run generate-data
-
       - name: Restore poster media ledger (read-only release download)
         run: |
           mkdir -p public/images
@@ -59,6 +56,11 @@ jobs:
           else
             echo "::warning::media-ledger release not found; poster fields cannot be reproduced."
           fi
+
+      - name: Regenerate public/data from src/data
+        run: |
+          rm -rf public/data
+          npm run generate-data
 
       - name: Apply poster cache fields (offline, no new downloads)
         # daily-update runs "cache:posters" after generate-data; that step is what adds
