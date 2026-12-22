@@ -71,6 +71,15 @@ const payload = {
   poster_coverage: out.length ? Number((withPoster / out.length).toFixed(4)) : 0,
   works: out,
 };
+// 작품 상세(줄거리·예고편·출연진): src/data/film-archive → public/data/film-archive (렛츠피플 작품 페이지가 읽음)
+const archSrc = path.join(ROOT, 'src/data/film-archive');
+if (fs.existsSync(archSrc)) {
+  const dest = path.join(ROOT, 'public/data/film-archive');
+  fs.mkdirSync(dest, { recursive: true });
+  let n = 0;
+  for (const f of fs.readdirSync(archSrc).filter((x) => x.endsWith('.json'))) { fs.copyFileSync(path.join(archSrc, f), path.join(dest, f)); n++; }
+  console.log(`film-archive: ${n}개 파일 발행`);
+}
 fs.mkdirSync(path.join(ROOT, 'public/data'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'public/data/works.json'), JSON.stringify(payload));
 console.log(`works.json: ${out.length}건 (포스터 ${withPoster}건, ${(payload.poster_coverage * 100).toFixed(1)}%)`);

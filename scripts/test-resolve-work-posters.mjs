@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import { archiveRecord, pickResult, shardOf } from './resolve-work-posters.mjs';
+const r = [{ id: 1, title: '기생충', original_title: 'Parasite', release_date: '2019-05-30', poster_path: '/a.jpg' }, { id: 2, title: '기생충', release_date: '1999-01-01', poster_path: '/b.jpg' }];
+assert.equal(pickResult(r, '기생충', 2018).id, 1, '연도 ±1 허용');
+assert.equal(pickResult(r, '기생충', 2005), undefined, '연도가 너무 다르면 연결하지 않음');
+assert.equal(pickResult([{ id: 3, title: 'x', poster_path: null }], 'x', 2000), undefined);
+const rec = archiveRecord('kobis-1', { id: 1, title: '기생충', overview: '줄거리', poster_path: '/a.jpg', videos: { results: [{ site: 'YouTube', type: 'Trailer', key: 'k1', name: '예고편', iso_639_1: 'ko', official: true }, { site: 'Vimeo', type: 'Trailer', key: 'v' }] }, credits: { cast: [{ name: '송강호', character: '기택', profile_path: '/p.jpg' }], crew: [{ job: 'Director', name: '봉준호' }] }, images: { backdrops: [{ file_path: '/s.jpg' }] } });
+assert.equal(rec.trailers.length, 1); assert.equal(rec.directors[0], '봉준호'); assert.ok(rec.poster_large.includes('original') && !('vote_average' in rec));
+assert.ok(shardOf('kobis-1') >= 0 && shardOf('kobis-1') < 64 && shardOf('kobis-1') === shardOf('kobis-1'));
+console.log('film archive ok');
