@@ -22,4 +22,5 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - `public/data`를 지우고 `npm run generate-data`로 다시 만든 뒤(2026-12-22부터 `media-ledger` 릴리스 다운로드 + `cache:posters`를 새 다운로드 0건으로 적용) 커밋본과 비교(요약은 Step Summary), `validate:content`·`validate:locations`와 `build:site:ci`가 재생성본으로 통과하는지 확인합니다.
 - 목적은 `docs/DATA_SIZE.md`의 "생성물을 저장소에서 빼기" 전환 전 검증입니다. `deploy.yml`·`daily-update.yml`은 바꾸지 않았습니다. 되돌리기: 이 파일 삭제.
 - 2026-12-22 변경: 첫 실행(#2)에서 재생성본이 포스터 필드(`poster`·`posterUrl`·`posterStatus`·`image`)를 잃어 107개 파일이 달랐던 것을 확인해, 포스터 단계를 추가하고 폴더별 차이 요약을 넣었습니다. 읽기 전용(릴리스 다운로드만, `contents: read`)이며 시크릿·푸시 없음은 그대로입니다.
+- 2026-12-22 추가: 두 번째 실행(#3)에서도 109개가 달랐으나 `posterCheckedAt`(실행 시각)이 5,600여 곳에서 매번 달라지는 것이 큰 원인이라, `scripts/compare-generated-data.mjs`로 타임스탬프를 무시한 비교를 Step Summary에 추가했습니다. 권한·트리거는 그대로입니다.
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
