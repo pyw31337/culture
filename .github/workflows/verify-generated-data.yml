@@ -108,7 +108,7 @@ jobs:
       - name: Normalized comparison (ignores run timestamps)
         # diff -rq above flags every file because posterCheckedAt changes on each run.
         # This pass ignores timestamp-only keys and lists the keys that really differ.
-        run: node scripts/compare-generated-data.mjs /tmp/committed-data public/data >> "$GITHUB_STEP_SUMMARY"
+        run: node scripts/compare-generated-data.mjs /tmp/committed-data public/data | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Validate regenerated data
         run: |
