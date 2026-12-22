@@ -13,8 +13,7 @@ if (!committedDir || !regeneratedDir) {
 }
 
 // Keys whose value is a run timestamp / run id; they differ on every generation.
-const VOLATILE = new Set(['posterCheckedAt', 'generatedAt', 'checkedAt', 'updatedAt', 'lastUpdated', 'buildTime', 'builtAt']);
-const NOTED = new Set(['dataCollectedAt']); // collection time: counted but not treated as a real difference
+const VOLATILE = new Set(['posterCheckedAt', 'dataCollectedAt', 'generatedAt', 'checkedAt', 'updatedAt', 'lastUpdated', 'buildTime', 'builtAt']);
 const SKIP_FILES = /(^|\/)(build-info|operations-summary)\.json$/;
 
 function list(dir) {

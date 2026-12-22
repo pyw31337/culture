@@ -71,6 +71,11 @@ jobs:
           POSTER_CACHE_MAX_NEW_DOWNLOADS: '0'
         run: npm run cache:posters
 
+      - name: Rebuild works registry after poster cache
+        # daily-update runs "Rebuild Works Registry" around the poster step; works.json takes its
+        # poster from the already-cached local image, which the first pass (before cache:posters) lacks.
+        run: node scripts/build-works-registry.mjs
+
       - name: Compare regenerated vs committed
         run: |
           {
