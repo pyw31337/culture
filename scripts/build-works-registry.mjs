@@ -71,6 +71,23 @@ const payload = {
   poster_coverage: out.length ? Number((withPoster / out.length).toFixed(4)) : 0,
   works: out,
 };
+// 작품 상세(줄거리·예고편·출연진): src/data/film-archive → public/data/film-archive (렛츠피플 작품 페이지가 읽음)
+const archSrc = path.join(ROOT, 'src/data/film-archive');
+if (fs.existsSync(archSrc)) {
+  const dest = path.join(ROOT, 'public/data/film-archive');
+  fs.mkdirSync(dest, { recursive: true });
+  let n = 0;
+  for (const f of fs.readdirSync(archSrc).filter((x) => x.endsWith('.json'))) { fs.copyFileSync(path.join(archSrc, f), path.join(dest, f)); n++; }
+  // 포스터 색인(id → TMDB 경로): 인물 페이지 등이 상세 샤드를 모두 받지 않고 포스터만 붙이도록
+  const posters = {};
+  for (const f of fs.readdirSync(archSrc).filter((x) => x.endsWith('.json'))) {
+    for (const [id, r] of Object.entries(JSON.parse(fs.readFileSync(path.join(archSrc, f), 'utf8')))) {
+      if (r.poster) posters[id] = r.poster.replace('https://image.tmdb.org/t/p/w780', '');
+    }
+  }
+  fs.writeFileSync(path.join(dest, 'posters.json'), JSON.stringify({ schema: 'film-posters/1', base: 'https://image.tmdb.org/t/p/', sizes: { thumb: 'w342', large: 'w780', original: 'original' }, count: Object.keys(posters).length, p: posters }));
+  console.log(`film-archive: ${n}개 파일 · 포스터 색인 ${Object.keys(posters).length}건 발행`);
+}
 fs.mkdirSync(path.join(ROOT, 'public/data'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'public/data/works.json'), JSON.stringify(payload));
 console.log(`works.json: ${out.length}건 (포스터 ${withPoster}건, ${(payload.poster_coverage * 100).toFixed(1)}%)`);
