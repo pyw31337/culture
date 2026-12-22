@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T16:29:30.700Z",
+  "checkedAt": "2026-12-22T20:28:30.414Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7967,
+  "total": 7968,
   "verified": 7845,
-  "unavailable": 122,
+  "unavailable": 123,
   "pending": 0,
   "recoveredFromAlternate": 96,
   "unavailableSamples": [
@@ -93,6 +93,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
+      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
       "title": "구급! 퀴즈 미션!",
       "source": "remote",
@@ -107,8 +114,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_2인1결제_케이크만들기",
-      "title": "크리스마스 2인1결제 케이크만들기",
+      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
+      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -116,6 +123,13 @@
     {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
       "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_2인1결제_케이크만들기",
+      "title": "크리스마스 2인1결제 케이크만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -186,13 +200,6 @@
     {
       "id": "class_숲속에서_화덕피자_만들기",
       "title": "숲속에서 화덕피자 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
-      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -723,13 +730,6 @@
     {
       "id": "ott_naver_천하제빵:베이크유어드림",
       "title": "천하제빵 : 베이크 유어 드림",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_첫번째남자",
-      "title": "첫 번째 남자",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

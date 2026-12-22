@@ -97,15 +97,6 @@
     "relayTheaterName": "고양행신"
   },
   {
-    "name": "CGV 광교",
-    "address": "경기 수원시 영통구 광교중앙로 124",
-    "lat": 37.2854244483569,
-    "lng": 127.05746079228076,
-    "brand": "CGV",
-    "relayTheaterId": "0257",
-    "relayTheaterName": "광교"
-  },
-  {
     "name": "CGV 광명역",
     "address": "경기 광명시 일직로 43",
     "lat": 37.4227713467612,
@@ -518,6 +509,13 @@
     "relayTheaterName": "동탄"
   },
   {
+    "name": "CGV 동탄그랑파사쥬",
+    "address": "경기 화성시 동탄구 동탄대로5길 9",
+    "lat": 37.16762870542441,
+    "lng": 127.10580875268037,
+    "brand": "CGV"
+  },
+  {
     "name": "CGV 동탄역",
     "address": "경기 화성시 동탄구 동탄대로 537",
     "lat": 37.2020815853181,
@@ -885,15 +883,6 @@
     "brand": "CGV",
     "relayTheaterId": "P001",
     "relayTheaterName": "씨네드쉐프 압구정"
-  },
-  {
-    "name": "CGV 야탑",
-    "address": "경기 성남시 분당구 성남대로925번길 16",
-    "lat": 37.4134867375652,
-    "lng": 127.127720936437,
-    "brand": "CGV",
-    "relayTheaterId": "0003",
-    "relayTheaterName": "야탑"
   },
   {
     "name": "CGV 양산삼호",
@@ -1383,6 +1372,13 @@
     "brand": "CGV",
     "relayTheaterId": "0328",
     "relayTheaterName": "충주교현"
+  },
+  {
+    "name": "CGV 파주문산",
+    "address": "경기 파주시 문산읍 방촌로 1719-10",
+    "lat": 37.86674231893083,
+    "lng": 126.78412616399874,
+    "brand": "CGV"
   },
   {
     "name": "CGV 파주운정",
