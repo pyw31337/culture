@@ -3,14 +3,14 @@
   "mode": "shadow",
   "blocked": false,
   "wouldBlock": false,
-  "verdict": "warning",
-  "checkedAt": "2026-12-23T13:50:13.799Z",
+  "verdict": "ok",
+  "checkedAt": "2026-12-23T16:31:24.244Z",
   "dateRequired": false,
   "contract": "scripts/collection-contract.json",
   "summary": {
     "sources": 31,
-    "ok": 30,
-    "warning": 1,
+    "ok": 31,
+    "warning": 0,
     "hold": 0,
     "emptyAllowed": 0
   },
@@ -21,8 +21,8 @@
       "file": "interpark.json",
       "allowEmpty": false,
       "count": 1080,
-      "baseline": 1079,
-      "ratio": 1.0009,
+      "baseline": 1080,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -51,8 +51,8 @@
       "file": "festivals.json",
       "allowEmpty": false,
       "count": 41,
-      "baseline": 37,
-      "ratio": 1.1081,
+      "baseline": 41,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -121,8 +121,8 @@
       "file": "myrealtrip-kids.json",
       "allowEmpty": false,
       "count": 244,
-      "baseline": 100,
-      "ratio": 2.44,
+      "baseline": 244,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -151,8 +151,8 @@
       "file": "seoul-culture.json",
       "allowEmpty": false,
       "count": 268,
-      "baseline": 267,
-      "ratio": 1.0037,
+      "baseline": 268,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -181,8 +181,8 @@
       "file": "mommom-activities.json",
       "allowEmpty": false,
       "count": 392,
-      "baseline": 386,
-      "ratio": 1.0155,
+      "baseline": 392,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -191,8 +191,8 @@
       "file": "mommom-exb.json",
       "allowEmpty": false,
       "count": 457,
-      "baseline": 402,
-      "ratio": 1.1368,
+      "baseline": 457,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -201,8 +201,8 @@
       "file": "mommom-products.json",
       "allowEmpty": false,
       "count": 392,
-      "baseline": 386,
-      "ratio": 1.0155,
+      "baseline": 392,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -211,8 +211,8 @@
       "file": "museum.json",
       "allowEmpty": true,
       "count": 892,
-      "baseline": 891,
-      "ratio": 1.0011,
+      "baseline": 892,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -220,9 +220,9 @@
       "key": "kopis",
       "file": "kopis-performances.json",
       "allowEmpty": false,
-      "count": 3759,
-      "baseline": 3696,
-      "ratio": 1.017,
+      "count": 3707,
+      "baseline": 3759,
+      "ratio": 0.9862,
       "verdict": "ok",
       "reasons": []
     },
@@ -231,8 +231,8 @@
       "file": "tourism.json",
       "allowEmpty": false,
       "count": 775,
-      "baseline": 751,
-      "ratio": 1.032,
+      "baseline": 775,
+      "ratio": 1,
       "verdict": "ok",
       "reasons": []
     },
@@ -301,12 +301,10 @@
       "file": "popup-stores.json",
       "allowEmpty": true,
       "count": 8,
-      "baseline": 12,
-      "ratio": 0.6667,
-      "verdict": "warning",
-      "reasons": [
-        "sharp_drop_warning"
-      ]
+      "baseline": 8,
+      "ratio": 1,
+      "verdict": "ok",
+      "reasons": []
     },
     {
       "key": "klook-deal",
