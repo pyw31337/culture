@@ -25,7 +25,7 @@ interface Performance {
     homeTeam?: string;
     awayTeam?: string;
     homeTeamLogo?: string;
-    awayTeamLogo?: string;
+    awayTeamLogo?: string; dataCollectedAt?: string; // 실제로 새로 받아온 항목에만 찍는 수집 시각(기존 유지 항목은 옛 값 보존)
 }
 
 const OUTPUT_PATH = path.resolve(process.cwd(), 'src/data/kbo.json');
@@ -441,12 +441,12 @@ async function scrapeKBO() {
         const itemMap = new Map<string, any>();
         existingItems.forEach(item => itemMap.set(item.id, item));
 
-        // Merge new items: Existing items take precedence to preserve manual edits
+        // Merge new items: Existing items take precedence to preserve manual edits. 단, 이번에 실제로 받아온 항목의 수집 스탬프는 새로 찍고, 이번에 못 받아 유지되는 기존 항목은 옛 스탬프를 보존한다.
         allPerformances.forEach(newItem => {
             if (itemMap.has(newItem.id)) {
-                itemMap.set(newItem.id, { ...newItem, ...itemMap.get(newItem.id) });
+                itemMap.set(newItem.id, { ...newItem, ...itemMap.get(newItem.id), dataCollectedAt: new Date().toISOString() });
             } else {
-                itemMap.set(newItem.id, newItem);
+                itemMap.set(newItem.id, { ...newItem, dataCollectedAt: new Date().toISOString() });
             }
         });
 

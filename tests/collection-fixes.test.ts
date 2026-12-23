@@ -21,14 +21,14 @@ test('freshness: log sections find fallback but ignore end-of-pagination', () =>
 
 test('freshness: stale / zero / drop / fallback verdicts', () => {
     const now = new Date('2026-12-17T00:00:00Z');
-    let v = evaluateSource({ entry: { key: 'x', freshDays: 7 }, itemCount: 0, prev: { itemCount: 1238 }, allowEmpty: false, lastSuccessAt: '2026-12-03T00:00:00Z', fallbackNow: [], now });
+    let v = evaluateSource({ entry: { key: 'x', freshDays: 7 }, itemCount: 0, prev: { itemCount: 1238 }, allowEmpty: false, lastCollectedAt: '2026-12-03T00:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.deepEqual(v.flags.map((f) => f.code).sort(), ['drop', 'stale', 'zero']);
     assert.equal(v.status, 'failing');
-    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: { itemCount: 100 }, allowEmpty: false, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: [], now });
+    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: { itemCount: 100 }, allowEmpty: false, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.equal(v.status, 'ok');
-    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: null, allowEmpty: false, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: ['retaining'], now });
+    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: null, allowEmpty: false, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: ['retaining'], now });
     assert.equal(v.status, 'warning');
-    v = evaluateSource({ entry: { key: 'x', seasonal: true }, itemCount: 0, prev: null, allowEmpty: true, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: [], now });
+    v = evaluateSource({ entry: { key: 'x', seasonal: true }, itemCount: 0, prev: null, allowEmpty: true, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.equal(v.status, 'ok');
 });
 
@@ -60,5 +60,5 @@ test('mochaclass: sitemap defines live classes', () => {
     assert.deepEqual([...links], ['https://mochaclass.com/class/6b212d3295ab64c8f1d45860']);
     assert.equal(normalizeMochaLink('https://mochaclass.com/class/abc123?x=1'), 'https://mochaclass.com/class/abc123');
     assert.deepEqual(parseMochaOg('<meta property="og:title" content="뜨개 클래스 | 모카클래스"><meta property="og:image" content="https://i/x.jpg">'), { title: '뜨개 클래스', image: 'https://i/x.jpg' });
-    assert.equal(parseMochaOg('<meta property="og:title" content="모카클래스">'), null); }); test('freshness: offseason seasonal source is not stale, in-season is', () => { const entry = { key: 'baseball', seasonal: true, offseasonMonths: [12, 1, 2] }; const dec = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastSuccessAt: '2026-12-03T04:44:15.000Z', fallbackNow: [], now: new Date('2026-12-17T00:06:26.000Z') }); assert.equal(dec.status, 'ok'); const jun = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastSuccessAt: '2026-06-03T04:44:15.000Z', fallbackNow: [], now: new Date('2026-06-17T00:06:26.000Z') }); assert.equal(jun.status, 'stale');
+    assert.equal(parseMochaOg('<meta property="og:title" content="모카클래스">'), null); }); test('freshness: offseason seasonal source is not stale, in-season is', () => { const entry = { key: 'baseball', seasonal: true, offseasonMonths: [12, 1, 2] }; const dec = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastCollectedAt: '2026-12-03T04:44:15.000Z', lastCollectedBasis: 'run-log', fallbackNow: [], now: new Date('2026-12-17T00:06:26.000Z') }); assert.equal(dec.status, 'ok'); const jun = evaluateSource({ entry, itemCount: 1668, prev: null, allowEmpty: false, lastCollectedAt: '2026-06-03T04:44:15.000Z', lastCollectedBasis: 'run-log', fallbackNow: [], now: new Date('2026-06-17T00:06:26.000Z') }); assert.equal(jun.status, 'stale');
 });

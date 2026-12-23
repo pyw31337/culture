@@ -32,7 +32,7 @@ interface MochaClassItem {
     targetAudience?: string;
     website?: string;
     sourceUpdatedAt?: string;
-    lastEnriched?: string;
+    lastEnriched?: string; dataCollectedAt?: string; // 실제로 새로 받아온 항목에만 찍는 수집 시각(fallback은 옛 값 보존)
     keywords?: string[];
 }
 
@@ -171,7 +171,7 @@ function buildFallbackItem(item: { link: string, title: string, image: string, p
         runningTime: existing?.runningTime || '예약페이지 참조',
         ageLimit: existing?.ageLimit || '전체',
         casting: existing?.casting || '',
-        address: existing?.address || '',
+        address: existing?.address || '', dataCollectedAt: existing?.dataCollectedAt, // fallback: 옛 수집 스탬프 보존, 갱신 금지
     };
 }
 
@@ -458,7 +458,7 @@ async function scrapeMochaClass() {
                 title: item.title,
                 image: item.image,
                 price: item.price || existing.price,
-                originalPrice: item.originalPrice || existing.originalPrice
+                originalPrice: item.originalPrice || existing.originalPrice, dataCollectedAt: new Date().toISOString() // 목록에서 이번 실행에 확인한 항목
             });
         } else {
             todo.push(item);
@@ -755,7 +755,7 @@ async function scrapeMochaClass() {
                         website: detailData.canonical,
                         sourceUpdatedAt: new Date().toISOString(),
                         keywords: detailData.keywords,
-                        lastEnriched: new Date().toISOString()
+                        lastEnriched: new Date().toISOString(), dataCollectedAt: new Date().toISOString() // 상세까지 새로 받아온 항목
                     };
                 } catch (e: any) {
                     console.error(`Error processing ${item.link}:`, e.message);
