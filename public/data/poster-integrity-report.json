@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T09:49:08.108Z",
+  "checkedAt": "2026-12-23T13:46:50.438Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8003,
-  "verified": 7867,
-  "unavailable": 136,
+  "total": 8262,
+  "verified": 8128,
+  "unavailable": 134,
   "pending": 0,
-  "recoveredFromAlternate": 96,
+  "recoveredFromAlternate": 91,
   "unavailableSamples": [
     {
       "id": "museum_불복장_유물_특별전",
@@ -25,13 +25,6 @@
     {
       "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
-      "title": "문산관에 왜 왔니 왜 왔니?",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -58,8 +51,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_마침내_성리",
-      "title": "마침내 성리",
+      "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
+      "title": "문산관에 왜 왔니 왜 왔니?",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -72,13 +65,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
-      "title": "빛, 생명을 처방하다",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_임영웅_아임_히어로_더_스타디움_2",
       "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
@@ -86,8 +72,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
-      "title": "구급 처방 컬러링",
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -95,6 +81,13 @@
     {
       "id": "class_크리스마스_미니구겔호프_클래스",
       "title": "크리스마스 미니구겔호프 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -205,8 +198,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_2인_가능_생크림_딸기_케이크_만들기",
-      "title": "2인 가능 생크림 딸기 케이크 만들기",
+      "id": "class_2인_1케이크_만들기_가능_크리스마스_산타케이크_만들기_사람용O",
+      "title": "2인 1케이크 만들기 가능! 크리스마스 산타케이크 만들기(사람용O)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,22 +212,15 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_겉쫀속촉_휘낭시에_크리스마스_원데이",
+      "title": "겉쫀속촉 휘낭시에 크리스마스 원데이",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_겨울_한정_크리스마스_귀여운_눈사람_스모어쿠키_만들기",
       "title": "겨울 한정! 크리스마스 귀여운 눈사람 스모어쿠키 만들기!!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
-      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_대표원장_pure_daily_makeup",
-      "title": "대표원장 pure daily makeup",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -310,6 +296,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_크리스마스_쿠키_만들기_원데이_클래스",
+      "title": "크리스마스 쿠키 만들기 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_키티의_크리스마스_상점_마들렌_원데이",
       "title": "키티의 크리스마스 상점 마들렌 원데이",
       "source": "remote",
@@ -326,13 +319,6 @@
     {
       "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_마침내성리",
-      "title": "마침내 성리",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -726,6 +712,20 @@
     {
       "id": "ott_naver_얼굴",
       "title": "얼굴",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_오은영리포트-결혼지옥",
+      "title": "오은영 리포트 - 결혼 지옥",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_우주를줄게",
+      "title": "우주를 줄게",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
