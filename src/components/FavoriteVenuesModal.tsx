@@ -48,10 +48,10 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                                 {/* Content - Scrollable List */}
                                 <div className="overflow-y-auto overflow-x-hidden p-4 flex-1">
                                     {favoriteVenues.length > 0 ? (
-                                        <div className="space-y-3">
+                                        <div className="space-y-2">
                                             {favoriteVenues.map((favoriteVenue) => (
                                                 <div key={favoriteVenue.id}
-                                                    className={`flex items-center justify-between p-4 bg-white/5 rounded-2xl group hover:bg-white/10 transition-colors border border-white/5 hover:border-pink-500/30`}
+                                                    className={`flex items-center justify-between px-3.5 py-3 bg-white/5 rounded-2xl group hover:bg-white/10 transition-colors border border-white/5 hover:border-pink-500/30`}
                                                 >
                                                     <div className="flex items-center gap-3 overflow-hidden">
                                                         <div className="p-2 rounded-xl bg-pink-500/20 text-pink-400 shrink-0">

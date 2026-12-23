@@ -1834,7 +1834,7 @@ export default function MapView({
                                 transform: 'translateX(-50%)' /* Center horizontally exactly over marker */
                             }}>
                                 <div className="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-700 w-[min(360px,calc(100vw-24px))] overflow-hidden flex flex-col shadow-2xl">
-                                    <div className="bg-gray-50 dark:bg-gray-800 p-3 flex justify-between items-start border-b border-gray-100 dark:border-gray-800">
+                                    <div className="bg-gray-50 dark:bg-gray-800 px-3 py-2.5 flex justify-between items-start border-b border-gray-100 dark:border-gray-800">
                                         <div className="min-w-0 flex-1">
                                             <h3 className="text-gray-900 dark:text-white font-bold text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">{selectedVenueData.venueName}</h3>
                                             <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">{selectedVenueData.address || '주소 정보 없음'}</p>
@@ -1874,7 +1874,7 @@ export default function MapView({
                                             />
                                         </div>
                                     ) : selectedVenueData.lat && selectedVenueData.lng ? (
-                                        <div className="bg-indigo-50 dark:bg-indigo-900/30 p-2 border-b border-indigo-100 dark:border-indigo-800">
+                                        <div className="bg-indigo-50 dark:bg-indigo-900/30 px-2.5 py-2 border-b border-indigo-100 dark:border-indigo-800">
                                             <button
                                                 onClick={() => {
                                                     const params = new URLSearchParams();
@@ -1895,7 +1895,7 @@ export default function MapView({
                                     ) : null}
 
                                     {selectedVenueData.performances.length > 0 && (
-                                    <div className="max-h-[260px] overflow-y-auto overflow-x-hidden custom-scrollbar bg-white dark:bg-gray-900 p-2.5 space-y-2" onScroll={handlePerfScroll}>
+                                    <div className="max-h-[260px] overflow-y-auto overflow-x-hidden custom-scrollbar bg-white dark:bg-gray-900 p-2 space-y-1.5" onScroll={handlePerfScroll}>
                                         {(highlightPerfId && selectedVenueData.performances.some((perf) => perf.id === highlightPerfId)
                                             ? [
                                                 ...selectedVenueData.performances.filter((perf) => perf.id === highlightPerfId),
@@ -1926,7 +1926,7 @@ export default function MapView({
                                                     </div>
                                                 )}
                                                 <div className="flex-1 min-w-0">
-                                                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1 min-w-0">
+                                                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mb-0.5 min-w-0">
                                                         <span className={clsx("inline-flex shrink-0 items-center justify-center rounded-[3px] px-1.5 py-[2px] text-xs font-extrabold leading-none text-white whitespace-nowrap", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === p.genre)?.label}
                                                         </span>
@@ -1947,7 +1947,7 @@ export default function MapView({
                     )}
 
                 <div className={clsx(isSearchPanelOpen && "hidden lg:block")}>
-                <div className="absolute bottom-0 left-0 right-0 z-[90] bg-gradient-to-t from-white/95 dark:from-gray-900 via-white/80 dark:via-gray-900/80 to-transparent pt-16 pb-4 px-4 sm:px-6 pointer-events-none">
+                <div className="absolute bottom-0 left-0 right-0 z-[90] bg-gradient-to-t from-white/95 dark:from-gray-900 via-white/80 dark:via-gray-900/80 to-transparent pt-10 pb-3 px-4 sm:px-6 pointer-events-none">
                     {showSearchHereBtn && isMapReady && (
                         <div className="absolute top-3 left-1/2 transform -translate-x-1/2 z-[100] w-full flex justify-center pointer-events-none">
                             <button onClick={handleSearchHere}
@@ -2026,7 +2026,7 @@ export default function MapView({
                                             selectVenue();
                                         }}
                                         className={clsx(
-                                            "shrink-0 w-72 sm:w-80 p-3.5 rounded-xl shadow-xl text-left flex flex-col items-stretch justify-start gap-1.5 overflow-hidden transition-all duration-300 cursor-pointer",
+                                            "shrink-0 w-72 sm:w-80 px-3.5 py-3 rounded-xl shadow-xl text-left flex flex-col !items-stretch !justify-start gap-1 overflow-hidden transition-all duration-300 cursor-pointer",
                                             isSelected
                                                 ? `${bgClass} text-white scale-[1.03] shadow-2xl`
                                             : "bg-white/95 dark:bg-gray-800/95 border border-gray-200 dark:border-gray-700 hover:bg-white dark:hover:bg-gray-800 hover:scale-[1.01]"
@@ -2050,17 +2050,17 @@ export default function MapView({
                                                 <Heart className={clsx("w-4 h-4", isFavorite ? (isSelected ? 'text-white fill-white' : 'text-pink-500 fill-pink-500') : (isSelected ? 'text-white/60' : 'text-gray-400'))} />
                                             </button>
                                         </div>
-                                        {distanceLabel && (
-                                            <div className={clsx("mb-1 inline-flex min-h-[18px] w-fit items-center justify-center gap-0.5 rounded-full px-2 py-0.5 text-xs font-bold leading-none tabular-nums",
-                                                isSelected ? "bg-white/20 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400")}>
-                                                {distanceLabel}
-                                            </div>
-                                        )}
                                         <span className={clsx("block w-full text-xs leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]", isSelected ? "text-white/85" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
-                                        <div className="mt-auto flex items-center justify-between text-xs">
-                                            <span className={clsx("font-bold shrink-0", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
+                                        <div className="mt-auto flex w-full flex-wrap items-center justify-between gap-x-2 gap-y-1 pt-1.5 text-xs">
+                                            <span className={clsx("font-bold", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
                                                 {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 콘텐츠`}
                                             </span>
+                                            {distanceLabel && (
+                                                <span className={clsx("ml-auto inline-flex min-h-[18px] items-center justify-center rounded-full px-2 py-0.5 text-xs font-bold leading-none tabular-nums",
+                                                    isSelected ? "bg-white/20 text-white" : "bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400")}>
+                                                    {distanceLabel}
+                                                </span>
+                                            )}
                                         </div>
                                     </div>
                                 );
