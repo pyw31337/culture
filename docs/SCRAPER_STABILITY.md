@@ -73,3 +73,11 @@ status 페이지 또는 운영 알림에서 이 파일을 소비하세요.
   3. NOL genre/upcoming HTML product-id harvest + `api-ticketfront` goods summary hydration,
   4. carry-forward of previously collected goods codes so regional long-tail shows (e.g. 구로 오류아트홀) are not dropped when absent from ranking HTML.
 - Search for genre-prefixed titles like `가족뮤지컬 콧구멍…` also requires Hangul token boundaries to treat whitespace/punctuation as separators (`src/lib/search-match.ts`).
+
+## 마이리얼트립 키즈 (2026-12-23)
+
+- 원인: 검색 페이지가 `per=200`·`selected=category:kids^kids_history`를 무시하고 12개씩 무한 스크롤로 바뀌어, 첫 화면 12개만 수집됐습니다(100 → 12, retain-guard가 기존 100건을 지킴).
+- 수정(`scripts/scrape-myrealtrip.js`): '전체 상품' 제목 아래 카드를 끝까지 스크롤해 모으고, 분류가 `○○ ∙ 키즈`이면서 지역이 국내(`src/data/korean_address_hierarchy.json`)인 상품만 고릅니다. 2026-12-23 확인 244개(기존 100개 중 95개 포함).
+- 목록이 보안 확인 화면이거나 지난번의 절반도 안 되면 지난 상품 링크도 함께 새로 고치고, 이번에 못 읽은 상품은 지난 데이터 그대로 둡니다. 404/410이면서 목록에도 없는 상품만 뺍니다.
+- 새로 읽은 상품에는 `dataCollectedAt`을 넣어 신선도 리포트가 실제 수집 시각을 봅니다.
+- 클라우드(해외 IP)에서는 검색 목록이 보안 확인 화면으로 막힐 때가 있습니다. 우회하지 않고 로컬 스케줄러(한국 IP)에서 수집합니다.

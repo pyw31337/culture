@@ -130,7 +130,7 @@ export function resolveCollectedEvidence({ itemCollectedAt, prev, run, logRanAt,
   return { lastCollectedAt: best.at, lastCollectedBasis: best.basis };
 }
 
-export function evaluateSource({ entry, itemCount, prev, allowEmpty, lastCollectedAt, lastCollectedBasis, displayedItemCount = null, activeRawItemCount = null, unchangedDays = null, fallbackNow, now }) {
+export function evaluateSource({ entry, itemCount, prev, allowEmpty, lastCollectedAt, lastCollectedBasis, displayedItemCount = null, activeRawItemCount = null, mergedItemCount = 0, unchangedDays = null, fallbackNow, now }) {
   const inOffseason = Array.isArray(entry.offseasonMonths) && entry.offseasonMonths.includes(now.getUTCMonth() + 1);
   const freshDays = inOffseason ? 120 : (entry.freshDays ?? (entry.seasonal ? DEFAULT_SEASONAL_FRESH_DAYS : DEFAULT_FRESH_DAYS));
   const staleDays = inOffseason ? 150 : (entry.staleDays ?? DEFAULT_STALE_DAYS);
@@ -146,6 +146,7 @@ export function evaluateSource({ entry, itemCount, prev, allowEmpty, lastCollect
   let displayState = 'zero-unknown';
   if (typeof displayedItemCount === 'number' && displayedItemCount > 0) displayState = 'displayed';
   else if (displayedItemCount === 0 && inOffseason) displayState = 'zero-offseason';
+  else if (displayedItemCount === 0 && mergedItemCount > 0) displayState = 'merged';
   else if (displayedItemCount === 0 && itemCount > 0) {
     displayState = 'zero-unexpected';
     flags.push({ code: 'zero-displayed', message: '원본 ' + itemCount + '건(활성 ' + (activeRawItemCount ?? '?') + '건)인데 노출 0건' });
@@ -216,9 +217,10 @@ async function main() {
     const funnelRow = funnelByKey.get(entry.key);
     const displayedItemCount = typeof funnelRow?.finalItemCount === 'number' ? funnelRow.finalItemCount : null;
     const activeRawItemCount = typeof funnelRow?.activeRawItemCount === 'number' ? funnelRow.activeRawItemCount : null;
+    const mergedItemCount = typeof funnelRow?.mergedIntoOtherSourceCount === 'number' ? funnelRow.mergedIntoOtherSourceCount : 0;
     const verdict = evaluateSource({
       entry, itemCount, prev, allowEmpty: allowEmptyByFile.get(entry.file) ?? false,
-      lastCollectedAt, lastCollectedBasis, displayedItemCount, activeRawItemCount, unchangedDays,
+      lastCollectedAt, lastCollectedBasis, displayedItemCount, activeRawItemCount, mergedItemCount, unchangedDays,
       fallbackNow: fallbackNow.length > 0 ? fallbackNow : (fallbackStreak > 0 && lastFallbackReason ? [lastFallbackReason] : []),
       now: NOW,
     });
