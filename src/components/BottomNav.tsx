@@ -46,8 +46,8 @@ export const ListDetailsIcon = ({ className, size = 24 }: { className?: string; 
 );
 
 /**
- * 하단 메뉴 5탭 — 지도보기 · 달력보기 · 검색 · 카테고리 · 마이페이지
- * 검색은 가운데 떠 있는 버튼(위치·검색 시트), 마이페이지는 로그인 전 '로그인'으로 표시된다.
+ * 하단 메뉴 5탭 — 지도 · 달력 · 검색 · 카테고리 · 마이(로그인 후)/로그인(로그인 전)
+ * 검색은 가운데 떠 있는 버튼(위치·검색 시트), 마이 탭은 로그인 전 '로그인', 로그인 후 '마이'로 표시된다.
  */
 export default function BottomNav({
     activeMenu,
@@ -80,7 +80,7 @@ export default function BottomNav({
     const leftItems = [
         {
             id: 'map',
-            label: '지도보기',
+            label: '지도',
             icon: MapIcon,
             action: () => {
                 onMenuClick(null);
@@ -89,7 +89,7 @@ export default function BottomNav({
         },
         {
             id: 'calendar',
-            label: '달력보기',
+            label: '달력',
             icon: CalendarDays,
             action: () => {
                 onMenuClick(null);
@@ -108,7 +108,7 @@ export default function BottomNav({
         },
         {
             id: 'mypage',
-            label: loggedIn ? '마이페이지' : '로그인',
+            label: loggedIn ? '마이' : '로그인',
             icon: User,
             action: () => router.push('/mypage'),
             isActive: isMyPage,
