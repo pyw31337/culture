@@ -91,8 +91,9 @@ export default function RootLayout({
     <html lang="ko" suppressHydrationWarning data-lets-app="culture">
       <head>
         <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-tokens.css?v=5.9.0" />
-        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=5.9.0" />
-        <link rel="stylesheet" href="https://pyw31337.github.io/lets/sdk/lds-common.css?v=20261220a" />
+        {/* Preload LDS base/common (imported inside @layer lds in globals.css). Keeping the common link element here also prevents lets-auth.js from re-injecting an unlayered stylesheet. */}
+        <link rel="preload" as="style" href="https://pyw31337.github.io/lets/sdk/lds-base.css?v=5.9.0" />
+        <link rel="preload" as="style" href="https://pyw31337.github.io/lets/sdk/lds-common.css?v=20261220a" />
         <Script id="lds-motion-sdk" src="https://pyw31337.github.io/lets/sdk/lds-motion.js?v=5.9.0" strategy="beforeInteractive" />
         <link rel="preconnect" href="https://wsrv.nl" crossOrigin="" />
         <link rel="dns-prefetch" href="//wsrv.nl" />
