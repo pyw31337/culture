@@ -21,14 +21,14 @@ test('freshness: log sections find fallback but ignore end-of-pagination', () =>
 
 test('freshness: stale / zero / drop / fallback verdicts', () => {
     const now = new Date('2026-12-17T00:00:00Z');
-    let v = evaluateSource({ entry: { key: 'x', freshDays: 7 }, itemCount: 0, prev: { itemCount: 1238 }, allowEmpty: false, lastSuccessAt: '2026-12-03T00:00:00Z', fallbackNow: [], now });
+    let v = evaluateSource({ entry: { key: 'x', freshDays: 7 }, itemCount: 0, prev: { itemCount: 1238 }, allowEmpty: false, lastCollectedAt: '2026-12-03T00:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.deepEqual(v.flags.map((f) => f.code).sort(), ['drop', 'stale', 'zero']);
     assert.equal(v.status, 'failing');
-    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: { itemCount: 100 }, allowEmpty: false, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: [], now });
+    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: { itemCount: 100 }, allowEmpty: false, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.equal(v.status, 'ok');
-    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: null, allowEmpty: false, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: ['retaining'], now });
+    v = evaluateSource({ entry: { key: 'x' }, itemCount: 100, prev: null, allowEmpty: false, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: ['retaining'], now });
     assert.equal(v.status, 'warning');
-    v = evaluateSource({ entry: { key: 'x', seasonal: true }, itemCount: 0, prev: null, allowEmpty: true, lastSuccessAt: '2026-12-16T12:00:00Z', fallbackNow: [], now });
+    v = evaluateSource({ entry: { key: 'x', seasonal: true }, itemCount: 0, prev: null, allowEmpty: true, lastCollectedAt: '2026-12-16T12:00:00Z', lastCollectedBasis: 'item', fallbackNow: [], now });
     assert.equal(v.status, 'ok');
 });
 
