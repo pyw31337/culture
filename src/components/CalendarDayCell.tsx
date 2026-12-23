@@ -57,7 +57,7 @@ const CalendarDayCell = memo(({ day, currentMonth, dayEvents, onSelectDay }: Cal
                         title={perf.title}
                     >
                         <span className={clsx("w-1.5 h-1.5 rounded-full shrink-0", (GENRE_STYLES as any)[perf.genre]?.twBg || 'bg-gray-400')} />
-                        <span className="text-xs font-bold text-gray-900 dark:text-white truncate">
+                        <span className="text-xs font-bold text-gray-900 dark:text-white whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                             {perf.title}
                         </span>
                     </a>

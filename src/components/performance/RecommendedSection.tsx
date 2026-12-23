@@ -315,10 +315,10 @@ export default function RecommendedSection({
 
                                         <div className="relative z-10 flex min-w-0 flex-col justify-center overflow-visible">
                                             <PosterScheduleLine date={perf.date} />
-                                            <span className="text-white font-extrabold text-sm sm:text-base leading-tight truncate">
+                                            <span className="text-white font-extrabold text-sm sm:text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                 {cleanTitle(perf.title)}
                                             </span>
-                                            <span className="text-white/60 font-bold text-xs sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/70 font-bold text-xs leading-snug whitespace-normal break-keep [overflow-wrap:anywhere] uppercase tracking-tight">
                                                 {getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue}
                                             </span>
                                         </div>

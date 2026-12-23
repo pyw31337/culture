@@ -1,4 +1,14 @@
-import { useCallback, useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react';
+'use client';
+
+import {
+    useCallback,
+    useEffect,
+    useRef,
+    useState,
+    type CSSProperties,
+    type MouseEvent as ReactMouseEvent,
+    type PointerEvent as ReactPointerEvent,
+} from 'react';
 
 type DragState = {
     pointerId: number | null;
@@ -18,7 +28,9 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
         hasCapture: false,
     });
     const isDraggingRef = useRef(false);
+    const suppressClickRef = useRef(false);
     const settleTimerRef = useRef<number | null>(null);
+    const suppressTimerRef = useRef<number | null>(null);
     const [isDragging, setIsDragging] = useState(false);
     const [elasticOffset, setElasticOffset] = useState(0);
     const [isSettling, setIsSettling] = useState(false);
@@ -27,6 +39,9 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
         return () => {
             if (settleTimerRef.current !== null) {
                 window.clearTimeout(settleTimerRef.current);
+            }
+            if (suppressTimerRef.current !== null) {
+                window.clearTimeout(suppressTimerRef.current);
             }
         };
     }, []);
@@ -39,6 +54,17 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
             } catch {
                 // Pointer capture may already be released by the browser.
             }
+        }
+        const draggedFar = isDraggingRef.current || dragState.current.distance > 6;
+        if (draggedFar) {
+            suppressClickRef.current = true;
+            if (suppressTimerRef.current !== null) {
+                window.clearTimeout(suppressTimerRef.current);
+            }
+            suppressTimerRef.current = window.setTimeout(() => {
+                suppressClickRef.current = false;
+                suppressTimerRef.current = null;
+            }, 80);
         }
         dragState.current.pointerId = null;
         dragState.current.hasCapture = false;
@@ -58,8 +84,10 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
     const onPointerDown = useCallback((event: ReactPointerEvent<T>) => {
         const element = ref.current;
         if (!element) return;
-        if (event.pointerType === 'mouse' && event.button !== 0) return;
-        if ((event.target as HTMLElement).closest('button, a, input, textarea, select')) return;
+        // Let touch & pen use native momentum swipe scrolling.
+        if (event.pointerType !== 'mouse') return;
+        if (event.button !== 0) return;
+        if ((event.target as HTMLElement).closest('input, textarea, select')) return;
 
         dragState.current = {
             pointerId: event.pointerId,
@@ -77,7 +105,7 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
 
         const deltaX = event.clientX - state.startX;
         state.distance = Math.max(state.distance, Math.abs(deltaX));
-        if (state.distance > 3) {
+        if (state.distance > 5) {
             isDraggingRef.current = true;
             setIsDragging(true);
             if (!state.hasCapture) {
@@ -105,8 +133,16 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
         }
     }, []);
 
+    const onClickCapture = useCallback((event: ReactMouseEvent<T>) => {
+        if (suppressClickRef.current) {
+            event.preventDefault();
+            event.stopPropagation();
+            suppressClickRef.current = false;
+        }
+    }, []);
+
     const hasDragged = useCallback(() => {
-        return isDraggingRef.current || dragState.current.distance > 10;
+        return isDraggingRef.current || suppressClickRef.current || dragState.current.distance > 6;
     }, []);
 
     const elasticStyle: CSSProperties = {
@@ -126,6 +162,7 @@ export function useHorizontalDragScroll<T extends HTMLElement>() {
             onPointerUp: endDrag,
             onPointerCancel: endDrag,
             onLostPointerCapture: endDrag,
+            onClickCapture,
         },
     };
 }

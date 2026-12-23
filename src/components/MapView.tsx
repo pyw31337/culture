@@ -1581,11 +1581,11 @@ export default function MapView({
                         >
                         <Filter className="w-4 h-4" />
                             <span className="hidden sm:inline">카테고리 ({genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'})</span>
-                            <span className="sm:hidden max-w-[4.5rem] truncate">{genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'}</span>
+                            <span className="sm:hidden whitespace-nowrap">{genreNavigationItems.find(g => g.id === selectedMapGenre)?.label || '전체'}</span>
                         </button>
 
                         {isCategoryMenuOpen && (
-                            <div className="absolute top-full left-0 mt-2 w-56 max-h-[70vh] overflow-y-auto bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-100 dark:border-gray-800 p-2 animate-fade-in-down pointer-events-auto custom-scrollbar">
+                            <div className="absolute top-full left-0 mt-2 w-60 max-h-[70vh] overflow-y-auto overflow-x-hidden bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-100 dark:border-gray-800 p-2 animate-fade-in-down pointer-events-auto custom-scrollbar">
                                 <div className="space-y-1">
                                     {/* Categoriy Order matching GENRES list in constants.ts */}
                                     {genreNavigationItems.map(genre => {
@@ -1760,7 +1760,7 @@ export default function MapView({
                                 <>
                                     <div className={clsx(
                                         "space-y-2 custom-scrollbar pr-1 transition-all duration-500 ease-in-out",
-                                        showExtendedForecast ? "max-h-[520px] overflow-y-auto" : "max-h-none overflow-visible"
+                                        showExtendedForecast ? "max-h-[520px] overflow-y-auto overflow-x-hidden" : "max-h-none overflow-visible"
                                     )}>
                                         {weatherData.slice(0, showExtendedForecast ? 14 : 7).map((day, idx) => {
                                         const d = new Date(day.date);
@@ -1833,11 +1833,11 @@ export default function MapView({
                                 bottom: '26px', /* 26px clears the marker top edge */
                                 transform: 'translateX(-50%)' /* Center horizontally exactly over marker */
                             }}>
-                                <div className="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-700 w-[280px] overflow-hidden flex flex-col shadow-2xl">
+                                <div className="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-700 w-[min(360px,calc(100vw-24px))] overflow-hidden flex flex-col shadow-2xl">
                                     <div className="bg-gray-50 dark:bg-gray-800 p-3 flex justify-between items-start border-b border-gray-100 dark:border-gray-800">
                                         <div className="min-w-0 flex-1">
-                                            <h3 className="text-gray-900 dark:text-white font-bold text-base leading-tight truncate">{selectedVenueData.venueName}</h3>
-                                            <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5 truncate">{selectedVenueData.address || '주소 정보 없음'}</p>
+                                            <h3 className="text-gray-900 dark:text-white font-bold text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">{selectedVenueData.venueName}</h3>
+                                            <p className="text-xs text-gray-500 dark:text-gray-400 mt-1 leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">{selectedVenueData.address || '주소 정보 없음'}</p>
                                         </div>
                                         <button onClick={(e) => {
                                             e.stopPropagation();
@@ -1862,7 +1862,7 @@ export default function MapView({
                                     </div>
 
                                     {selectedVenueData.type === 'cinema' ? (
-                                        <div className="max-h-[300px] overflow-y-auto custom-scrollbar bg-white dark:bg-gray-900 border-b border-indigo-100 dark:border-indigo-800">
+                                        <div className="max-h-[300px] overflow-y-auto overflow-x-hidden custom-scrollbar bg-white dark:bg-gray-900 border-b border-indigo-100 dark:border-indigo-800">
                                             <CinemaTimetablePanel
                                                 target={{
                                                     name: selectedVenueData.venueName,
@@ -1895,7 +1895,7 @@ export default function MapView({
                                     ) : null}
 
                                     {selectedVenueData.performances.length > 0 && (
-                                    <div className="max-h-[240px] overflow-y-auto custom-scrollbar bg-white dark:bg-gray-900 p-2 space-y-2" onScroll={handlePerfScroll}>
+                                    <div className="max-h-[260px] overflow-y-auto overflow-x-hidden custom-scrollbar bg-white dark:bg-gray-900 p-2.5 space-y-2" onScroll={handlePerfScroll}>
                                         {(highlightPerfId && selectedVenueData.performances.some((perf) => perf.id === highlightPerfId)
                                             ? [
                                                 ...selectedVenueData.performances.filter((perf) => perf.id === highlightPerfId),
@@ -1905,7 +1905,7 @@ export default function MapView({
                                         ).slice(0, perfVisibleCount).map((p) => (
                                             <a key={p.id} href={getExternalContentLink(p)} target="_blank" rel="noopener noreferrer"
                                                 className={clsx(
-                                                    "flex gap-2 bg-gray-50 dark:bg-gray-800/50 p-2 rounded hover:bg-gray-100 dark:hover:bg-gray-800 transition border border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-600 group",
+                                                    "flex min-w-0 w-full gap-2.5 overflow-hidden bg-gray-50 dark:bg-gray-800/50 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition border border-gray-100 dark:border-gray-800 hover:border-gray-300 dark:hover:border-gray-600 group",
                                                     p.id === highlightPerfId && "ring-2 ring-[#7c3aed] border-transparent"
                                                 )}>
                                                 {p.image ? (
@@ -1926,13 +1926,13 @@ export default function MapView({
                                                     </div>
                                                 )}
                                                 <div className="flex-1 min-w-0">
-                                                    <div className="flex items-center gap-2 mb-0.5">
-                                                        <span className={clsx("inline-flex items-center justify-center rounded-[3px] px-1 py-[1px] text-xs font-extrabold leading-none text-white", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
+                                                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1 min-w-0">
+                                                        <span className={clsx("inline-flex shrink-0 items-center justify-center rounded-[3px] px-1.5 py-[2px] text-xs font-extrabold leading-none text-white whitespace-nowrap", getGenreStyle(p.genre).twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === p.genre)?.label}
                                                         </span>
-                                                        <span className="text-xs text-gray-500">{p.date}</span>
+                                                        <span className="text-xs text-gray-500 dark:text-gray-400 leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">{p.date}</span>
                                                     </div>
-                                                    <h4 className="text-xs font-bold text-gray-900 dark:text-gray-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 line-clamp-2 leading-tight">
+                                                    <h4 className="text-xs font-bold text-gray-900 dark:text-gray-200 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                                                         {p.title}
                                                     </h4>
                                                 </div>
@@ -1959,8 +1959,8 @@ export default function MapView({
                     )}
                     {visibleVenues.length > 0 && (
                         <div id="venue-scroll-container" ref={scrollRef}
-                            className={`flex gap-3 overflow-x-auto pb-2 scrollbar-hide pointer-events-auto cursor-grab ${isDragging ? 'cursor-grabbing' : ''}`}
-                            style={{ WebkitOverflowScrolling: 'touch', overscrollBehaviorX: 'contain' }}
+                            className={`flex items-stretch gap-3 overflow-x-auto overscroll-x-contain pb-2 scrollbar-hide select-none pointer-events-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden ${isDragging ? 'cursor-grabbing' : 'cursor-grab'}`}
+                            style={{ WebkitOverflowScrolling: 'touch', overscrollBehaviorX: 'contain', touchAction: 'pan-x pan-y' }}
                             onMouseDown={onMouseDown} onMouseLeave={onMouseLeave} onMouseUp={onMouseUp} onMouseMove={onMouseMove}>
                             {visibleVenues.map((v) => {
                                 const isFavorite = favoriteVenues.some((favoriteVenue) =>
@@ -2026,13 +2026,13 @@ export default function MapView({
                                             selectVenue();
                                         }}
                                         className={clsx(
-                                            "shrink-0 w-64 p-3 rounded-xl shadow-xl text-left flex flex-col gap-1 transition-all duration-300 cursor-pointer",
+                                            "shrink-0 w-72 sm:w-80 p-3.5 rounded-xl shadow-xl text-left flex flex-col items-stretch justify-start gap-1.5 overflow-hidden transition-all duration-300 cursor-pointer",
                                             isSelected
                                                 ? `${bgClass} text-white scale-[1.03] shadow-2xl`
                                             : "bg-white/95 dark:bg-gray-800/95 border border-gray-200 dark:border-gray-700 hover:bg-white dark:hover:bg-gray-800 hover:scale-[1.01]"
                                         )}>
-                                        <div className="flex justify-between items-start w-full">
-                                            <h4 className={clsx("font-extrabold text-sm truncate flex-1", isSelected ? "text-white" : "text-gray-900 dark:text-white")}>{v.venueName}</h4>
+                                        <div className="flex justify-between items-start gap-2 w-full min-w-0">
+                                            <h4 className={clsx("min-w-0 flex-1 font-extrabold text-sm leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]", isSelected ? "text-white" : "text-gray-900 dark:text-white")}>{v.venueName}</h4>
                                             <button onClick={(e) => {
                                                 e.stopPropagation();
                                                 toggleFavoriteVenue(createFavoriteVenuePreference({
@@ -2056,7 +2056,7 @@ export default function MapView({
                                                 {distanceLabel}
                                             </div>
                                         )}
-                                        <span className={clsx("text-xs truncate", isSelected ? "text-white/80" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
+                                        <span className={clsx("block w-full text-xs leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]", isSelected ? "text-white/85" : "text-gray-500 dark:text-gray-400")}>{v.address}</span>
                                         <div className="mt-auto flex items-center justify-between text-xs">
                                             <span className={clsx("font-bold shrink-0", isSelected ? "text-white" : "text-emerald-600 dark:text-emerald-400")}>
                                                 {isCinemaObj ? '상영시간표 보기' : `${v.performances.length}개 콘텐츠`}

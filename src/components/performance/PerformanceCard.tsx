@@ -277,7 +277,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                 "relative flex-1 overflow-hidden p-4 flex flex-col min-h-0",
                                 variant === 'yellow' ? "bg-yellow-400" : variant === 'emerald' ? "bg-emerald-500" : "bg-pink-500"
                             )}>
-                                <h3 className="font-extrabold text-lg text-black mb-1 line-clamp-2">
+                                <h3 className="font-extrabold text-lg text-black mb-1 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                                     <HighlightText text={cleanTitle(perf.title)} keyword={searchText} />
                                 </h3>
 
@@ -289,7 +289,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                 e.stopPropagation();
                                                 onLocationClick({ lat: venueInfo?.lat, lng: venueInfo?.lng, name: perf.venue });
                                             }}
-                                            className="truncate hover:underline"
+                                            className="whitespace-normal break-keep [overflow-wrap:anywhere] text-left hover:underline"
                                         >
                                             <HighlightText text={perf.venue} keyword={searchText} />
                                         </button>
@@ -357,7 +357,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                         {shouldShowDateChip && <span className="relative z-20 inline-flex shrink-0 items-center self-center whitespace-nowrap rounded-full bg-black/55 px-2 py-0.5 align-middle text-xs font-semibold leading-none text-gray-100">{formattedDate}</span>}
                                     </div>
 
-                                    <h2 className="text-lg md:text-xl font-[800] tracking-tighter text-white mb-0.5 leading-tight line-clamp-2">
+                                    <h2 className="text-lg md:text-xl font-[800] tracking-tighter text-white mb-0.5 leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">
                                         <HighlightText text={cleanTitle(perf.title) || '제목 없음'} keyword={searchText} />
                                     </h2>
 
@@ -371,7 +371,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                     {!isMovie && (
                                         <div className="flex items-center gap-1 text-gray-300 text-xs font-semibold mt-1">
                                             <MapPin className={clsx("w-3.5 h-3.5 flex-shrink-0", searchMode === 'location' ? "text-emerald-400" : "text-[#a78bfa]")} />
-                                            <button onClick={(e) => { e.stopPropagation(); onLocationClick?.({ lat: venueInfo?.lat, lng: venueInfo?.lng, name: perf.venue }); }} className="truncate hover:underline">
+                                            <button onClick={(e) => { e.stopPropagation(); onLocationClick?.({ lat: venueInfo?.lat, lng: venueInfo?.lng, name: perf.venue }); }} className="whitespace-normal break-keep [overflow-wrap:anywhere] text-left hover:underline">
                                                 <HighlightText text={perf.venue || 'Online'} keyword={searchText} />
                                             </button>
                                         </div>
@@ -401,7 +401,7 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                 <div className="flex max-w-full min-w-0 items-baseline gap-1 whitespace-nowrap text-white">
                                                     {(() => {
                                                         const extracted = extractFirstPrice(priceText);
-                                                        if (!extracted) return <span className="block max-w-full min-w-0 break-words text-right text-sm font-extrabold leading-snug text-white/85 [overflow-wrap:anywhere] line-clamp-3">{priceText || priceFallbackText}</span>;
+                                                        if (!extracted) return <span className="block max-w-full min-w-0 break-words text-right text-sm font-extrabold leading-snug text-white/85 [overflow-wrap:anywhere] whitespace-normal break-keep">{priceText || priceFallbackText}</span>;
                                                         return (
                                                             <div className="leading-none text-right">
                                                                 {extracted.price === '무료' ? (

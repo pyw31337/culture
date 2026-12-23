@@ -3,6 +3,7 @@
 import { clsx } from 'clsx';
 import type { DiscoveryContextId } from '@/types';
 import type { DateFilterId, PriceFilterId } from '@/lib/constants';
+import { useHorizontalDragScroll } from '@/hooks/useHorizontalDragScroll';
 
 interface FilterChipBarProps {
     activeDiscoveryContext: DiscoveryContextId;
@@ -38,6 +39,8 @@ export default function FilterChipBar({
     onPriceChange,
     className,
 }: FilterChipBarProps) {
+    const { ref, isDragging, dragHandlers } = useHorizontalDragScroll<HTMLDivElement>();
+
     const handleChipClick = (chip: UnifiedFilterChip) => {
         if (chip.kind === 'date') {
             onDiscoveryContextChange('all');
@@ -66,8 +69,12 @@ export default function FilterChipBar({
 
     return (
         <div
+            ref={ref}
+            {...dragHandlers}
+            style={{ touchAction: 'pan-x pan-y' }}
             className={clsx(
-                'flex max-w-full flex-nowrap items-center gap-2 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden',
+                'flex max-w-full flex-nowrap items-center gap-2 overflow-x-auto overscroll-x-contain whitespace-nowrap scrollbar-hide select-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden',
+                isDragging ? 'cursor-grabbing' : 'cursor-grab',
                 className
             )}
         >

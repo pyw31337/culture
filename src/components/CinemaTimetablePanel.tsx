@@ -129,7 +129,7 @@ export default function CinemaTimetablePanel({ target }: { target: CinemaRelayTa
                     <div className="space-y-2">
                         {movies.map(([movieName, showtimes]) => (
                             <div key={movieName} className="rounded-lg border border-gray-100 bg-gray-50 p-2 dark:border-gray-800 dark:bg-gray-800/50">
-                                <h4 className="mb-1 line-clamp-1 text-xs font-bold text-gray-900 dark:text-gray-100">{movieName}</h4>
+                                <h4 className="mb-1 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-xs font-bold text-gray-900 dark:text-gray-100">{movieName}</h4>
                                 <div className="flex flex-wrap gap-1">
                                     {showtimes.map((showtime, index) => {
                                         const soldOut = showtime.remainingSeats === 0;

@@ -192,12 +192,12 @@ export default function PersonalizedSection({
                                     <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/90 via-black/60 to-transparent z-0" />
                                     <div className="relative z-10">
                                         <PosterScheduleLine date={performance.date} />
-                                        <h3 className="text-white font-extrabold text-sm sm:text-base leading-tight line-clamp-2">
+                                        <h3 className="text-white font-extrabold text-sm sm:text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">
                                             {cleanTitle(performance.title)}
                                         </h3>
                                         <div className="mt-1 flex items-center gap-1 text-white/65 text-xs font-semibold min-w-0">
                                             <MapPin className="h-3 w-3 shrink-0" />
-                                            <span className="truncate">{performance.venue}</span>
+                                            <span className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{performance.venue}</span>
                                         </div>
                                     </div>
                                 </div>

@@ -465,7 +465,7 @@ export default function HeroSection({
 
                         {/* Search Dropdown - Main Hero */}
                         {isDropdownOpen && searchResults.length > 0 && (
-                            <div className="absolute top-full left-0 right-0 mt-4 bg-[#1a0b2e] light:bg-white backdrop-blur-xl rounded-2xl border border-white/10 light:border-gray-200 shadow-[0_10px_40px_rgba(0,0,0,0.5)] overflow-hidden z-[100] max-h-[320px] overflow-y-auto custom-scrollbar">
+                            <div className="absolute top-full left-0 right-0 mt-4 bg-[#1a0b2e] light:bg-white backdrop-blur-xl rounded-2xl border border-white/10 light:border-gray-200 shadow-[0_10px_40px_rgba(0,0,0,0.5)] overflow-x-hidden z-[100] max-h-[320px] overflow-y-auto custom-scrollbar">
                                 <div className="p-2">
                                     <div className="px-3 py-2 text-xs font-bold text-gray-400 light:text-gray-500 uppercase tracking-wider flex justify-between items-center">
                                         <span>검색 결과</span>
@@ -481,11 +481,11 @@ export default function HeroSection({
                                                 {result.type === 'location' ? <MapPin size={16} /> : <Search size={16} />}
                                             </div>
                                             <div className="flex-1 min-w-0">
-                                                <div className="font-bold text-gray-200 light:text-gray-900 truncate group-hover:text-purple-400 light:group-hover:text-purple-600 transition-colors">
+                                                <div className="font-bold text-gray-200 light:text-gray-900 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug group-hover:text-purple-400 light:group-hover:text-purple-600 transition-colors">
                                                     {result.name}
                                                 </div>
                                                 {result.address && (
-                                                    <div className="text-xs text-gray-500 light:text-gray-500 truncate mt-0.5">
+                                                    <div className="text-xs text-gray-500 light:text-gray-500 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug mt-0.5">
                                                         {result.category ? <span className="text-purple-400 mr-2">{result.category}</span> : null}
                                                         {result.address}
                                                     </div>

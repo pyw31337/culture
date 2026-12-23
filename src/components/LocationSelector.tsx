@@ -462,7 +462,7 @@ export function LocationSelector({
                                     : clsx("border-white/10 light:border-gray-300 text-white light:text-black", isLoc ? "hover:border-emerald-500/30" : "hover:border-purple-500/30")
                             )}
                         >
-                            <span className="truncate">
+                            <span className="whitespace-normal break-keep [overflow-wrap:anywhere]">
                                 {selectedVenue === 'all'
                                     ? '전체 공연장 보기'
                                     : selectedVenue}
@@ -510,7 +510,7 @@ export function LocationSelector({
                                 </div>
 
                                 {/* Venue List with Scrollbar */}
-                                <div className="max-h-[300px] overflow-y-auto custom-scrollbar p-1"> {/* Increased from 200px */}
+                                <div className="max-h-[300px] overflow-y-auto overflow-x-hidden custom-scrollbar p-1"> {/* Increased from 200px */}
                                     <button
                                         onClick={() => handleVenueClick('all')}
                                         className={clsx(
@@ -541,7 +541,7 @@ export function LocationSelector({
                                                 )}
                                             >
                                                 {/* Left: Name */}
-                                                <span className="truncate mr-2">
+                                                <span className="whitespace-normal break-keep [overflow-wrap:anywhere] text-left mr-2">
                                                     {venueLookup[v]?.refined_name || venueLookup[v]?.name || v}
                                                 </span>
 

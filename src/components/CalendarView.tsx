@@ -555,7 +555,7 @@ export default function CalendarView({
                             data-cf-cal-date=""
                             onClick={() => setCurrentMonth(new Date())}
                             title="오늘로 이동"
-                            className="min-w-0 flex-1 truncate rounded-lg px-1 py-1 text-center text-base font-extrabold leading-tight tracking-tight text-gray-900 transition-colors hover:text-blue-500 sm:flex-none sm:px-3 sm:text-2xl dark:text-white dark:hover:text-blue-400"
+                            className="min-w-0 flex-1 whitespace-nowrap rounded-lg px-1 py-1 text-center text-base font-extrabold leading-tight tracking-tight text-gray-900 transition-colors hover:text-blue-500 sm:flex-none sm:px-3 sm:text-2xl dark:text-white dark:hover:text-blue-400"
                         >
                             <span className="sm:hidden">{shortDateLabel}</span>
                             <span className="hidden sm:inline">{longDateLabel}</span>
@@ -600,12 +600,12 @@ export default function CalendarView({
                                 <MapPin className="h-3.5 w-3.5 shrink-0 text-emerald-500" />
                                 <span className="shrink-0">지역설정</span>
                                 <span className="shrink-0 text-gray-300 dark:text-gray-600"> / </span>
-                                <span className="truncate text-emerald-600 dark:text-emerald-300">
+                                <span className="whitespace-normal break-keep [overflow-wrap:anywhere] text-emerald-600 dark:text-emerald-300">
                                     {getRegionSelectionLabel(localRegion, localDistrict)}
                                 </span>
                             </button>
                             {isRegionPanelOpen && (
-                                <div className="absolute left-0 top-full z-[200] mt-2 max-h-[min(76vh,720px)] w-[min(720px,calc(100vw-2rem))] overflow-y-auto rounded-2xl border border-gray-200 bg-white p-4 shadow-2xl dark:border-gray-700 dark:bg-gray-900">
+                                <div className="absolute left-0 top-full z-[200] mt-2 max-h-[min(76vh,720px)] w-[min(720px,calc(100vw-2rem))] overflow-y-auto overflow-x-hidden rounded-2xl border border-gray-200 bg-white p-4 shadow-2xl dark:border-gray-700 dark:bg-gray-900">
                                     <LocationSelector
                                         selectedRegion={localRegion}
                                         onRegionSelect={setLocalRegion}
@@ -644,7 +644,7 @@ export default function CalendarView({
                 </div>
 
                 {/* Category Nav Header */}
-                <div className="w-full px-4 py-3 bg-gray-100/30 dark:bg-black/20 border-b border-gray-200 dark:border-gray-800 overflow-x-auto scrollbar-hide shrink-0 cursor-grab z-10"
+                <div style={{ touchAction: 'pan-x pan-y' }} className="w-full px-4 py-3 bg-gray-100/30 dark:bg-black/20 border-b border-gray-200 dark:border-gray-800 overflow-x-auto overscroll-x-contain scrollbar-hide select-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden shrink-0 cursor-grab active:cursor-grabbing z-10"
                     onMouseDown={onMouseDown} onMouseLeave={onMouseLeave} onMouseUp={onMouseUp} onMouseMove={onMouseMove} ref={scrollRef}>
                     <div className="flex gap-2 w-max">
                         {genreNavigationItems.map((genre) => {
@@ -692,7 +692,7 @@ export default function CalendarView({
                     <div
                         ref={listRef}
                         onScroll={onListScroll}
-                        className="flex-grow overflow-y-auto p-4 space-y-3 bg-white dark:bg-gray-900 custom-scrollbar"
+                        className="flex-grow overflow-y-auto overflow-x-hidden p-4 space-y-3 bg-white dark:bg-gray-900 custom-scrollbar"
                     >
                         {(() => {
                             const filteredEvents = effectiveGenre === 'all'
@@ -740,9 +740,9 @@ export default function CalendarView({
                                                     <span className={clsx("px-2 py-0.5 rounded text-xs font-extrabold tracking-wider text-white uppercase", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-600')}>
                                                         {GENRES.find(g => g.id === perf.genre)?.label}
                                                     </span>
-                                                    <span className="text-xs text-gray-500 font-bold truncate">{perf.venue}</span>
+                                                    <span className="text-xs text-gray-500 font-bold whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{perf.venue}</span>
                                                 </div>
-                                                <h4 className="text-sm sm:text-base font-extrabold text-gray-900 dark:text-white leading-tight line-clamp-2 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
+                                                <h4 className="text-sm sm:text-base font-extrabold text-gray-900 dark:text-white leading-snug whitespace-normal break-keep [overflow-wrap:anywhere] group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
                                                 {(() => {
                                                     const loc = getPerformanceLocationLabel(perf, venues, 2);
                                                     return loc ? (
@@ -802,7 +802,7 @@ export default function CalendarView({
 
                 {/* Weekly View */}
                 {calendarView === 'weekly' && (
-                    <div className="flex-grow overflow-y-auto flex flex-col bg-gray-50 dark:bg-gray-950">
+                    <div className="flex-grow overflow-y-auto overflow-x-hidden flex flex-col bg-gray-50 dark:bg-gray-950">
                         {eachDayOfInterval({
                             start: startOfWeek(currentMonth, { weekStartsOn: 0 }),
                             end: endOfWeek(currentMonth, { weekStartsOn: 0 })
@@ -856,7 +856,7 @@ export default function CalendarView({
                                                     className="flex items-center gap-2 text-xs font-bold text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                                                 >
                                                     <span className={clsx("w-2 h-2 rounded-full shrink-0", GENRE_STYLES[perf.genre as keyof typeof GENRE_STYLES]?.twBg || 'bg-gray-400')} />
-                                                    <span className="truncate">{perf.title}</span>
+                                                    <span className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{perf.title}</span>
                                                 </a>
                                             ))}
                                             {dayEvents.length > 10 && (
@@ -889,7 +889,7 @@ export default function CalendarView({
                             ))}
                         </div>
 
-                        <div className="grid grid-cols-7 flex-grow overflow-y-auto auto-rows-fr bg-gray-100 dark:bg-gray-900/50 gap-[1px]">
+                        <div className="grid grid-cols-7 flex-grow overflow-y-auto overflow-x-hidden auto-rows-fr bg-gray-100 dark:bg-gray-900/50 gap-[1px]">
                             {dayList.map((day) => {
                                 const dayEvents = getPerformancesForDay(day);
                                 return (

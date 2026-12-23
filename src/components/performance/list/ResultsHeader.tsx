@@ -170,7 +170,7 @@ export const ResultsHeader = ({
                                     {(searchMode === 'location' && activeLocation) ? (
                                         <>
                                             <MapPin className="text-emerald-500 w-5 h-5" />
-                                            <span className="truncate max-w-[150px] sm:max-w-xs">
+                                            <span className="whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                 {searchLocation?.name ? <>&apos;{searchLocation.name}&apos;</> : '내 위치'}
                                             </span>
                                             <span className="text-base sm:text-xl shrink-0">위치 주변 (<span data-lds-roll>{filteredCount}</span>)</span>
@@ -182,7 +182,7 @@ export const ResultsHeader = ({
                                             ) : (
                                                 <Search className="text-purple-500 w-5 h-5" />
                                             )}
-                                            <span className="truncate max-w-[120px] sm:max-w-xs">&apos;{searchText}&apos;</span>
+                                            <span className="whitespace-normal break-keep [overflow-wrap:anywhere]">&apos;{searchText}&apos;</span>
                                             <span className="text-base sm:text-xl shrink-0">
                                                 {searchMode === 'location' ? '위치 선택 대기' : '키워드 검색'} (<span data-lds-roll>{filteredCount}</span>)
                                             </span>
@@ -198,7 +198,7 @@ export const ResultsHeader = ({
                                     )}
                                 </h2>
                                 {filterTitleLabel && (
-                                    <span className="inline-flex max-w-full min-h-[22px] items-center justify-center truncate rounded-full bg-emerald-50 px-3 py-1 text-xs font-extrabold leading-none text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-200">
+                                    <span className="inline-flex max-w-full min-h-[22px] items-center justify-center whitespace-normal break-keep [overflow-wrap:anywhere] rounded-full bg-emerald-50 px-3 py-1 text-xs font-extrabold leading-none text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-200">
                                         {filterTitleLabel}
                                     </span>
                                 )}
