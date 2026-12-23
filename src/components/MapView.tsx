@@ -1539,7 +1539,7 @@ export default function MapView({
 
                 {/* Search Here Button relocated to bottom for better mobile UX */}
 
-                {geoFailed && (<div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4"><div className="pointer-events-auto w-full max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200"><div className="flex items-start justify-between gap-2"><p className="leading-relaxed">내 위치를 가져올 수 없어 서울역 중심으로 보여주고 있습니다. 위치 권한을 확인한 뒤 다시 시도해 주세요.</p><button onClick={() => setGeoFailed(false)} className="shrink-0 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="안내 닫기"><X size={14} /></button></div><button onClick={retryGeolocation} disabled={isRetryingLocation} className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-2 text-xs font-bold text-white transition hover:bg-slate-700 disabled:opacity-50 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">{isRetryingLocation ? '위치를 확인하는 중…' : '다시 시도'}</button></div></div>)}                {!isDataFullyLoaded && allPerformances.length === 0 && (
+                {geoFailed && !(mapLoadError && !isMapReady) && (<div className="absolute inset-x-0 top-20 z-[125] flex justify-center px-4 pointer-events-none"><div className="pointer-events-auto w-full max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200"><div className="flex items-start justify-between gap-2"><p className="leading-relaxed">내 위치를 가져올 수 없어 서울역 중심으로 보여주고 있습니다. 위치 권한을 확인한 뒤 다시 시도해 주세요.</p><button onClick={() => setGeoFailed(false)} className="shrink-0 rounded-full p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="안내 닫기"><X size={14} /></button></div><button onClick={retryGeolocation} disabled={isRetryingLocation} className="mt-3 inline-flex items-center rounded-full bg-slate-900 px-3 py-2 text-xs font-bold text-white transition hover:bg-slate-700 disabled:opacity-50 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">{isRetryingLocation ? '위치를 확인하는 중…' : '다시 시도'}</button></div></div>)}                {!isDataFullyLoaded && allPerformances.length === 0 && (
                     <div className="absolute inset-x-0 top-20 z-[120] flex justify-center px-4 pointer-events-none">
                         <div className="pointer-events-auto rounded-full bg-black/70 px-4 py-2 text-sm font-bold text-white shadow-lg backdrop-blur-md">
                             지도 데이터를 불러오는 중...
@@ -1548,7 +1548,7 @@ export default function MapView({
                 )}
 
                 {mapLoadError && !isMapReady && (
-                    <div className="absolute inset-x-0 top-20 z-[130] flex justify-center px-4">
+                    <div className="absolute inset-x-0 top-20 z-[125] flex justify-center px-4 pointer-events-none">
                         <div className="pointer-events-auto max-w-md rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 text-sm text-slate-700 shadow-xl backdrop-blur-md dark:border-amber-900/60 dark:bg-slate-900/95 dark:text-slate-200">
                             <div className="font-extrabold text-amber-600 dark:text-amber-400">지도를 표시하지 못하고 있어요</div>
                             <p className="mt-1 leading-relaxed">{mapLoadError}</p>
@@ -1568,7 +1568,7 @@ export default function MapView({
                 />
 
                 {/* Left Controls: Category Filter + Unified Search */}
-                <div className="absolute top-4 left-4 right-[72px] sm:right-auto sm:w-[min(560px,calc(100%-96px))] z-[110] flex items-start gap-2">
+                <div className="absolute top-4 left-4 right-[72px] sm:right-auto sm:w-[min(560px,calc(100%-96px))] z-[150] flex items-start gap-2">
                     <div className="relative shrink-0">
                         <button
                             onClick={() => { setIsCategoryMenuOpen(!isCategoryMenuOpen); if (isSearchPanelOpen) closeSearchPanel(); }}
@@ -1585,15 +1585,22 @@ export default function MapView({
                         </button>
 
                         {isCategoryMenuOpen && (
-                            <div className="absolute top-full left-0 mt-2 w-60 max-h-[70vh] overflow-y-auto overflow-x-hidden bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-100 dark:border-gray-800 p-2 animate-fade-in-down pointer-events-auto custom-scrollbar">
-                                <div className="space-y-1">
-                                    {/* Categoriy Order matching GENRES list in constants.ts */}
+                            <div
+                                role="listbox"
+                                aria-label="카테고리 선택"
+                                className="absolute top-full left-0 mt-2 w-56 sm:w-60 max-h-[70vh] overflow-y-auto overflow-x-hidden bg-white dark:bg-gray-900 rounded-2xl shadow-2xl border border-gray-200/80 dark:border-gray-800 p-1.5 animate-fade-in-down pointer-events-auto custom-scrollbar"
+                            >
+                                <div className="flex flex-col gap-0.5">
+                                    {/* Category Order matching GENRES list in constants.ts */}
                                     {genreNavigationItems.map(genre => {
                                         const isSel = selectedMapGenre === genre.id;
                                         const style = getGenreStyle(genre.id);
                                         return (
                                             <button
                                                 key={genre.id}
+                                                type="button"
+                                                role="option"
+                                                aria-selected={isSel}
                                                 disabled={genre.disabled}
                                                 aria-disabled={genre.disabled}
                                                 title={genre.hint}
@@ -1603,26 +1610,28 @@ export default function MapView({
                                                     setIsCategoryMenuOpen(false);
                                                 }}
                                                 className={clsx(
-                                                    "flex items-center justify-between w-full px-3 py-3 rounded-xl transition-all text-sm group",
+                                                    "flex items-center justify-between gap-2 w-full px-3 py-2 min-h-[38px] rounded-xl border transition-colors text-[13px] leading-snug text-left group",
                                                     genre.disabled
-                                                        ? "cursor-not-allowed border border-dashed border-gray-200 text-gray-400 opacity-60 grayscale dark:border-gray-800 dark:text-gray-600"
-                                                        : isSel ? "bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold" : "text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800"
+                                                        ? "cursor-not-allowed border-dashed border-gray-200/90 text-gray-400 opacity-65 grayscale dark:border-gray-800 dark:text-gray-500"
+                                                        : isSel
+                                                            ? "border-transparent bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 font-bold"
+                                                            : "border-transparent text-gray-700 dark:text-gray-300 font-medium hover:bg-gray-50 dark:hover:bg-gray-800/80"
                                                 )}
                                             >
-                                                <div className="flex items-center gap-3">
-                                                <div className={clsx("transition-transform group-active:scale-90", isSel ? "text-blue-600" : "text-gray-300 dark:text-gray-600")}>
+                                                <span className="flex items-center gap-2.5 min-w-0">
+                                                    <span className={clsx("shrink-0 flex items-center justify-center w-[18px] h-[18px] transition-transform group-active:scale-90", isSel ? "text-blue-600 dark:text-blue-400" : "text-gray-300 dark:text-gray-600")}>
                                                         {isSel ? (
-                                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                                                                 <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="2" />
-                                                                <circle cx="12" cy="12" r="6.3" fill="currentColor" />
+                                                                <circle cx="12" cy="12" r="5.5" fill="currentColor" />
                                                             </svg>
                                                         ) : (
-                                                            <div className="w-5 h-5 rounded-full border-2 border-current opacity-30" />
+                                                            <span className="w-[18px] h-[18px] rounded-full border-2 border-current opacity-60 block" aria-hidden="true" />
                                                         )}
-                                                    </div>
-                                                    <span>{genre.label}</span>
-                                                </div>
-                                                <div className="w-2 h-2 rounded-full" style={{ backgroundColor: style.hex }} />
+                                                    </span>
+                                                    <span className="text-left leading-snug">{genre.label}</span>
+                                                </span>
+                                                <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: style.hex }} aria-hidden="true" />
                                             </button>
                                         );
                                     })}
@@ -2026,7 +2035,7 @@ export default function MapView({
                                             selectVenue();
                                         }}
                                         className={clsx(
-                                            "shrink-0 w-72 sm:w-80 px-3.5 py-3 rounded-xl shadow-xl text-left flex flex-col !items-stretch !justify-start gap-1 overflow-hidden transition-all duration-300 cursor-pointer",
+                                            "shrink-0 w-72 sm:w-80 px-3.5 py-3 rounded-xl shadow-xl text-left flex flex-col items-stretch justify-start gap-1 overflow-hidden transition-all duration-300 cursor-pointer",
                                             isSelected
                                                 ? `${bgClass} text-white scale-[1.03] shadow-2xl`
                                             : "bg-white/95 dark:bg-gray-800/95 border border-gray-200 dark:border-gray-700 hover:bg-white dark:hover:bg-gray-800 hover:scale-[1.01]"

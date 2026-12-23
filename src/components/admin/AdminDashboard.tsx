@@ -1083,7 +1083,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <td className="px-4 py-3 text-slate-300 light:text-slate-600">
                                                         {formatKoreanDateTime(source.updatedAt, '-')}
                                                         {source.updatedAtBasis === 'commit' && (
-                                                            <span className="ml-1 text-[11px] text-slate-500" title="항목에 수집 시각이 없어 파일 갱신 시각으로 표시">(파일 기준)</span>
+                                                            <span className="ml-1 text-xs text-slate-500" title="항목에 수집 시각이 없어 파일 갱신 시각으로 표시">(파일 기준)</span>
                                                         )}
                                                     </td>
                                                     <td className="px-4 py-3 text-right text-slate-400">
