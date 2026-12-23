@@ -59,6 +59,17 @@ test('시즌 중 원본 386건인데 노출 0이면 zero-displayed warning이다
   assert.ok(codes(verdict).includes('zero-displayed'));
 });
 
+test('다른 출처로 합쳐져 노출되면 zero-displayed가 아니다', () => {
+  const verdict = evaluateSource({
+    entry: { freshDays: 3 }, itemCount: 386, prev: { itemCount: 386 }, allowEmpty: false,
+    lastCollectedAt: '2026-12-23T01:00:00.000Z', lastCollectedBasis: 'item',
+    displayedItemCount: 0, activeRawItemCount: 383, mergedItemCount: 373, unchangedDays: 0,
+    fallbackNow: [], now: NOW,
+  });
+  assert.equal(verdict.displayState, 'merged');
+  assert.ok(!codes(verdict).includes('zero-displayed'));
+});
+
 test('prevCount는 해시와 무관하게 직전 기록값이다', () => {
   const verdict = evaluateSource({
     entry: { seasonal: true, offseasonMonths: [12] },

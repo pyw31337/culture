@@ -25,6 +25,8 @@ export type SourceFunnelRow = {
     conversionRate: number;
     activeConversionRate: number;
     estimatedFilteredOrMergedCount: number;
+    /** 다른 출처 항목으로 합쳐져(같은 링크) 그쪽 이름으로 노출되는 원본 건수 */
+    mergedIntoOtherSourceCount: number;
     rawCompleteness: SourceFieldCompleteness;
     finalCompleteness: SourceFieldCompleteness;
 };
@@ -229,6 +231,11 @@ function readWorkflowScrapers() {
         .filter(Boolean);
 }
 
+function normalizeLink(value: unknown): string {
+    if (typeof value !== 'string') return '';
+    return value.trim().split('#')[0].replace(/\/+$/, '');
+}
+
 export function buildSourceFunnelReport(finalPerformances: Performance[], checkedAt = new Date().toISOString()): SourceFunnelReport {
     const referenceDate = new Date(checkedAt);
     referenceDate.setHours(0, 0, 0, 0);
@@ -239,6 +246,16 @@ export function buildSourceFunnelReport(finalPerformances: Performance[], checke
         return acc;
     }, {});
 
+    // 링크 -> 최종 노출 항목의 출처들. 같은 상품이 다른 출처 이름으로 노출되는지 본다.
+    const finalSourcesByLink = new Map<string, Set<string>>();
+    for (const performance of finalPerformances) {
+        const link = normalizeLink((performance as { link?: unknown }).link);
+        if (!link) continue;
+        const sources = finalSourcesByLink.get(link) || new Set<string>();
+        sources.add(performance.source || 'unknown');
+        finalSourcesByLink.set(link, sources);
+    }
+
     const rows = SOURCE_REGISTRY.map<SourceFunnelRow>((entry) => {
         const rawPath = path.join(SOURCE_DATA_DIR, entry.file);
         const rawItems = toArray(readJsonIfExists(rawPath));
@@ -246,6 +263,10 @@ export function buildSourceFunnelReport(finalPerformances: Performance[], checke
         const finalItems = finalBySource[entry.key] || [];
         const conversionRate = rawItems.length > 0 ? finalItems.length / rawItems.length : (finalItems.length > 0 ? 1 : 0);
         const activeConversionRate = activeRawItems.length > 0 ? finalItems.length / activeRawItems.length : conversionRate;
+        const mergedIntoOtherSourceCount = rawItems.filter((item) => {
+            const sources = finalSourcesByLink.get(normalizeLink((item as { link?: unknown })?.link));
+            return Boolean(sources && !sources.has(entry.key));
+        }).length;
 
         return {
             key: entry.key,
@@ -257,6 +278,7 @@ export function buildSourceFunnelReport(finalPerformances: Performance[], checke
             conversionRate,
             activeConversionRate,
             estimatedFilteredOrMergedCount: Math.max(0, rawItems.length - finalItems.length),
+            mergedIntoOtherSourceCount,
             rawCompleteness: buildCompleteness(rawItems),
             finalCompleteness: buildCompleteness(finalItems),
         };
@@ -309,7 +331,7 @@ export function buildSourceFunnelReport(finalPerformances: Performance[], checke
     const noFinalOutputSources = rows
         .filter((row) => {
             const registryEntry = SOURCE_REGISTRY.find((entry) => entry.key === row.key);
-            return row.rawItemCount > 0 && row.finalItemCount === 0 && registryEntry?.seasonal !== true;
+            return row.rawItemCount > 0 && row.finalItemCount === 0 && row.mergedIntoOtherSourceCount === 0 && registryEntry?.seasonal !== true;
         })
         .sort((left, right) => right.rawItemCount - left.rawItemCount);
     const activeSourceCount = rows.filter((row) => row.finalItemCount > 0).length;
