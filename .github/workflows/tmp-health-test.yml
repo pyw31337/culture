@@ -1,0 +1,24 @@
+name: tmp-health-test
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: 'npm'
+      - run: npm ci --prefer-offline --no-audit --fund=false
+        env:
+          PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: 'true'
+      - run: npm test
+      - name: freshness preview
+        run: |
+          node scripts/report-source-freshness.mjs
+          node -e "const h=require('./public/data/scraper-health.json'); console.log(JSON.stringify(h.totals)); for (const s of h.sources.filter(s=>['mochaclass','baseball'].includes(s.key))) console.log(JSON.stringify(s,null,2));"
