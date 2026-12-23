@@ -1,23 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T03:18:31.884Z",
+  "checkedAt": "2026-12-23T09:49:08.108Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7979,
-  "verified": 7846,
-  "unavailable": 133,
+  "total": 8003,
+  "verified": 7867,
+  "unavailable": 136,
   "pending": 0,
   "recoveredFromAlternate": 96,
   "unavailableSamples": [
     {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
-      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -46,6 +39,13 @@
     {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
+      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -93,6 +93,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_크리스마스_미니구겔호프_클래스",
+      "title": "크리스마스 미니구겔호프 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
       "source": "remote",
@@ -102,6 +109,13 @@
     {
       "id": "class_빠작_휘낭시에_겉바속촉_베이킹_원데이_클래스",
       "title": "빠작! 휘낭시에 겉바속촉 베이킹 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_글로벌_연말_파티_게임_주류_제공",
+      "title": "글로벌 연말 파티(게임,주류 제공)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -177,6 +191,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_test_inventory_오픈런_테스트장소_OPEN",
+      "title": "test inventory(오픈런)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_퍼스널컬러_기반_1_1_맞춤형_디테일_메이크업_클래스",
       "title": "퍼스널컬러 기반! 💖1:1 맞춤형 디테일 메이크업 클래스💖",
       "source": "remote",
@@ -198,13 +219,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_감각적인_시그니처_향수_제작_뤼미에르퍼퓸_A_Class",
-      "title": "감각적인 시그니처 향수 제작, 뤼미에르퍼퓸 A Class",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_겨울_한정_크리스마스_귀여운_눈사람_스모어쿠키_만들기",
       "title": "겨울 한정! 크리스마스 귀여운 눈사람 스모어쿠키 만들기!!",
       "source": "remote",
@@ -219,8 +233,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_달콤상큼_생과일모찌_3구_요거트모찌_3구",
-      "title": "달콤상큼 생과일모찌 3구 & 요거트모찌 3구",
+      "id": "class_대표원장_pure_daily_makeup",
+      "title": "대표원장 pure daily makeup",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -233,15 +247,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_숲속에서_화덕피자_만들기",
-      "title": "숲속에서 화덕피자 만들기",
+      "id": "class_메리_크리스마스_쫀득_바삭_달달한_티그레_6개",
+      "title": "메리 크리스마스 쫀득 바삭 달달한 티그레!!! (6개)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
-      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
+      "id": "class_숲속에서_화덕피자_만들기",
+      "title": "숲속에서 화덕피자 만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -256,6 +270,13 @@
     {
       "id": "class_크리스마스_눈사람_마시멜로_케이크_원데이클래스_2인1개_완성",
       "title": "크리스마스 눈사람 마시멜로 케이크 원데이클래스 (2인1개 완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_눈사람_케이크_클래스_2인1개",
+      "title": "크리스마스 눈사람 케이크 클래스 (2인1개)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -705,27 +726,6 @@
     {
       "id": "ott_naver_얼굴",
       "title": "얼굴",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_오은영리포트-결혼지옥",
-      "title": "오은영 리포트 - 결혼 지옥",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_우주를줄게",
-      "title": "우주를 줄게",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_운명전쟁49",
-      "title": "운명전쟁49",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

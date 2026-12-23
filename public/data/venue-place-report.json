@@ -1,16 +1,35 @@
 {
-  "checkedAt": "2026-12-23T03:18:27.631Z",
+  "checkedAt": "2026-12-23T09:49:04.423Z",
   "status": "warn",
-  "venueCount": 4212,
-  "matchedCount": 2620,
-  "highConfidenceMatchCount": 1970,
+  "venueCount": 4221,
+  "matchedCount": 2621,
+  "highConfidenceMatchCount": 1969,
   "needsReviewCount": 20,
-  "notFoundCount": 669,
-  "pendingLookupCount": 6,
-  "insufficientIdentityCount": 323,
-  "lookupReady": false,
-  "providersConfigured": [],
+  "notFoundCount": 668,
+  "pendingLookupCount": 13,
+  "insufficientIdentityCount": 325,
+  "lookupReady": true,
+  "providersConfigured": [
+    "kakao",
+    "naver"
+  ],
   "queue": [
+    {
+      "venueId": "venue_대전예술의전당앙상블홀_1nbvizi",
+      "officialName": "대전 예술의전당 앙상블홀",
+      "address": "daejeon 대전 예술의전당 앙상블홀",
+      "query": "대전 예술의전당 앙상블홀 daejeon 대전",
+      "priority": 596,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "피아노의 숲 피아노 콘서트 - 대전",
+        "류이치 사카모토 트리뷰트 콘서트 - 대전"
+      ]
+    },
     {
       "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
       "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
@@ -24,6 +43,22 @@
       ],
       "sampleTitles": [
         "나만의 아트토이 만들기 원데이 클래스"
+      ]
+    },
+    {
+      "venueId": "venue_성수undercity_d5agad",
+      "officialName": "성수 Undercity",
+      "address": "seoul 성수 Undercity",
+      "query": "성수 Undercity seoul 성수",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "baby selects “Westwood” Live in Seoul pt.2"
       ]
     },
     {
@@ -42,60 +77,141 @@
       ]
     },
     {
-      "venueId": "venue_에스팩토리_10i2ru9",
-      "officialName": "에스팩토리",
-      "address": "서울특별시 성동구 연무장 15길 11 (성수동2가)",
-      "query": "에스팩토리 서울 성동구",
-      "priority": 8,
-      "performanceCount": 1,
+      "venueId": "venue_연희예술극장_ial0gq",
+      "officialName": "연희예술극장",
+      "address": "서울특별시 서대문구 연희맛로 2-3 (연희동)",
+      "query": "연희예술극장 서울 서대문구",
+      "priority": 40,
+      "performanceCount": 5,
       "reviewFlags": [
+        "high_confidence_similarity_merge",
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "WITHBILL LIVE: THE NIGHT WE MET"
+        "THE BLACK SHEEP - 튜토리얼 프로젝트 〈서상기〉",
+        "THE BLACK SHEEP - 튜토리얼 프로젝트 〈엔리코 4세〉",
+        "THE BLACK SHEEP - 튜토리얼 프로젝트 〈파랑새〉"
       ]
     },
     {
-      "venueId": "venue_올림픽공원올림픽홀_0jycvd",
-      "officialName": "올림픽공원 올림픽홀",
-      "address": "서울 송파구 올림픽로 424",
-      "query": "올림픽공원 올림픽홀 서울 송파구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2027 LEE YOUNGJI WORLD TOUR 〈2.0〉 IN SEOUL ENCORE"
-      ]
-    },
-    {
-      "venueId": "venue_제이케이홀jkhall_7gpk9b",
-      "officialName": "제이케이홀 JK HALL",
-      "address": "부산광역시 사상구 낙동대로1530번길 7 (삼락동)",
-      "query": "제이케이홀 JK HALL 부산 사상구",
-      "priority": 8,
-      "performanceCount": 1,
+      "venueId": "venue_제천예술의전당_10khije",
+      "officialName": "제천예술의전당",
+      "address": "충청북도 제천시 동명로 77 (명동)",
+      "query": "제천예술의전당 충청북도 제천시",
+      "priority": 32,
+      "performanceCount": 4,
       "reviewFlags": [
         "alias_merge_candidate",
+        "high_confidence_similarity_merge",
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "재즈, 사상을 노래하다"
+        "〈 주현미, 가요 백년을 노래하다 〉 - 제천",
+        "〈 넉살 X 딥플로우 X DJ바비앙 〉 - 제천",
+        "웅산 송년 콘서트: All That Jazz [제천]"
       ]
     },
     {
-      "venueId": "venue_춘천인형극박물관_1bvevea",
-      "officialName": "춘천인형극박물관",
-      "address": "강원특별자치도 춘천시 영서로 3017",
-      "query": "춘천인형극박물관 강원 춘천시",
+      "venueId": "venue_kpopstage_rwm0xv",
+      "officialName": "K-POP STAGE",
+      "address": "서울 마포구 와우산로21길 29 , 지하1층",
+      "query": "K-POP STAGE 서울 마포구",
+      "priority": 24,
+      "performanceCount": 3,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "코쿤쇼 : KOKOON SHOW",
+        "코미디게임",
+        "개그스테이지"
+      ]
+    },
+    {
+      "venueId": "venue_테스트장소_1tofdsj",
+      "officialName": "테스트장소",
+      "address": "서울특별시 중구 을지로 264 11층",
+      "query": "테스트장소 서울 중구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "test inventory(오픈런)",
+        "test inventory(리미티드)"
+      ]
+    },
+    {
+      "venueId": "venue_국립정동극장세실_91fsjg",
+      "officialName": "국립정동극장 세실",
+      "address": "서울 중구 세종대로19길 16",
+      "query": "국립정동극장 세실 서울 중구",
       "priority": 8,
       "performanceCount": 1,
       "reviewFlags": [
         "needs_official_place_lookup"
       ],
       "sampleTitles": [
-        "춘천인형극박물관"
+        "판소리 〈긴긴밤〉"
+      ]
+    },
+    {
+      "venueId": "venue_대학로소극장혜화당_1vp7mf7",
+      "officialName": "대학로 소극장 혜화당",
+      "address": "서울 종로구 대학로12길 63",
+      "query": "대학로 소극장 혜화당 서울 종로구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "같은방"
+      ]
+    },
+    {
+      "venueId": "venue_용인어린이상상의숲공연놀이터_97gsfo",
+      "officialName": "용인어린이상상의숲 공연놀이터",
+      "address": "경기 용인시 기흥구 관곡로 25",
+      "query": "용인어린이상상의숲 공연놀이터 경기 용인시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "용인어린이상상의숲 공연놀이터 〈재주 많은 세 친구〉"
+      ]
+    },
+    {
+      "venueId": "venue_티켓링크1975씨어터_8gmar9",
+      "officialName": "티켓링크 1975 씨어터",
+      "address": "티켓링크 1975 씨어터",
+      "query": "티켓링크 1975 씨어터 티켓링크 1975",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉"
+      ]
+    },
+    {
+      "venueId": "venue_평택아트센터_ff2wq0",
+      "officialName": "평택아트센터",
+      "address": "경기 평택시 중앙로 260",
+      "query": "평택아트센터 경기 평택시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "김창옥 토크콘서트 시즌5 - 평택"
       ]
     }
   ],
@@ -1524,6 +1640,21 @@
       ]
     },
     {
+      "venueId": "venue_경기수원시_13y49be",
+      "officialName": "경기 수원시",
+      "address": "경기 수원시 영통구 이의동 1352 / 주차가능 / 수업시간 : 총90분 / 인원 : 1~8명)",
+      "query": "경기 수원시 경기 수원시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "크리스마스 미니구겔호프 클래스"
+      ]
+    },
+    {
       "venueId": "venue_경기수원시_1mny69v",
       "officialName": "경기 수원시",
       "address": "경기 수원시 장안구 영화동 445-1 / 주차가능 / 수업시간 : 총90분 / 인원 : 8~15명)",
@@ -1979,21 +2110,6 @@
       "sampleTitles": [
         "저당 베이킹 창업 클래스"
       ]
-    },
-    {
-      "venueId": "venue_경남거창군_1nnfjmz",
-      "officialName": "경남 거창군",
-      "address": "경상남도 거창군 거창읍 중앙로 103",
-      "query": "경남 거창군 경남 거창군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<축제> 제14회 거창크리스마스트리문화축제(26/12/13 ~ 12/25)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -2003,7 +2119,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-22T20:28:09.776Z",
+      "checkedAt": "2026-12-23T09:48:50.376Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2012,7 +2128,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-22T20:28:09.776Z",
+      "checkedAt": "2026-12-23T09:48:50.376Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2345,19 +2461,38 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-23T03:18:27.631Z",
+    "checkedAt": "2026-12-23T09:49:04.423Z",
     "status": "warn",
-    "venueCount": 4212,
-    "matchedCount": 2620,
-    "highConfidenceMatchCount": 1970,
+    "venueCount": 4221,
+    "matchedCount": 2621,
+    "highConfidenceMatchCount": 1969,
     "needsReviewCount": 20,
-    "notFoundCount": 669,
-    "pendingLookupCount": 6,
-    "insufficientIdentityCount": 323,
-    "lookupReady": false,
-    "providersConfigured": [],
+    "notFoundCount": 668,
+    "pendingLookupCount": 13,
+    "insufficientIdentityCount": 325,
+    "lookupReady": true,
+    "providersConfigured": [
+      "kakao",
+      "naver"
+    ],
     "staleCacheCount": 0,
     "topQueue": [
+      {
+        "venueId": "venue_대전예술의전당앙상블홀_1nbvizi",
+        "officialName": "대전 예술의전당 앙상블홀",
+        "address": "daejeon 대전 예술의전당 앙상블홀",
+        "query": "대전 예술의전당 앙상블홀 daejeon 대전",
+        "priority": 596,
+        "performanceCount": 2,
+        "reviewFlags": [
+          "invalid_coordinate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "피아노의 숲 피아노 콘서트 - 대전",
+          "류이치 사카모토 트리뷰트 콘서트 - 대전"
+        ]
+      },
       {
         "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
         "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
@@ -2371,6 +2506,22 @@
         ],
         "sampleTitles": [
           "나만의 아트토이 만들기 원데이 클래스"
+        ]
+      },
+      {
+        "venueId": "venue_성수undercity_d5agad",
+        "officialName": "성수 Undercity",
+        "address": "seoul 성수 Undercity",
+        "query": "성수 Undercity seoul 성수",
+        "priority": 588,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "invalid_coordinate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "baby selects “Westwood” Live in Seoul pt.2"
         ]
       },
       {
@@ -2389,60 +2540,99 @@
         ]
       },
       {
-        "venueId": "venue_에스팩토리_10i2ru9",
-        "officialName": "에스팩토리",
-        "address": "서울특별시 성동구 연무장 15길 11 (성수동2가)",
-        "query": "에스팩토리 서울 성동구",
-        "priority": 8,
-        "performanceCount": 1,
+        "venueId": "venue_연희예술극장_ial0gq",
+        "officialName": "연희예술극장",
+        "address": "서울특별시 서대문구 연희맛로 2-3 (연희동)",
+        "query": "연희예술극장 서울 서대문구",
+        "priority": 40,
+        "performanceCount": 5,
         "reviewFlags": [
+          "high_confidence_similarity_merge",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "WITHBILL LIVE: THE NIGHT WE MET"
+          "THE BLACK SHEEP - 튜토리얼 프로젝트 〈서상기〉",
+          "THE BLACK SHEEP - 튜토리얼 프로젝트 〈엔리코 4세〉",
+          "THE BLACK SHEEP - 튜토리얼 프로젝트 〈파랑새〉"
         ]
       },
       {
-        "venueId": "venue_올림픽공원올림픽홀_0jycvd",
-        "officialName": "올림픽공원 올림픽홀",
-        "address": "서울 송파구 올림픽로 424",
-        "query": "올림픽공원 올림픽홀 서울 송파구",
-        "priority": 8,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "2027 LEE YOUNGJI WORLD TOUR 〈2.0〉 IN SEOUL ENCORE"
-        ]
-      },
-      {
-        "venueId": "venue_제이케이홀jkhall_7gpk9b",
-        "officialName": "제이케이홀 JK HALL",
-        "address": "부산광역시 사상구 낙동대로1530번길 7 (삼락동)",
-        "query": "제이케이홀 JK HALL 부산 사상구",
-        "priority": 8,
-        "performanceCount": 1,
+        "venueId": "venue_제천예술의전당_10khije",
+        "officialName": "제천예술의전당",
+        "address": "충청북도 제천시 동명로 77 (명동)",
+        "query": "제천예술의전당 충청북도 제천시",
+        "priority": 32,
+        "performanceCount": 4,
         "reviewFlags": [
           "alias_merge_candidate",
+          "high_confidence_similarity_merge",
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "재즈, 사상을 노래하다"
+          "〈 주현미, 가요 백년을 노래하다 〉 - 제천",
+          "〈 넉살 X 딥플로우 X DJ바비앙 〉 - 제천",
+          "웅산 송년 콘서트: All That Jazz [제천]"
         ]
       },
       {
-        "venueId": "venue_춘천인형극박물관_1bvevea",
-        "officialName": "춘천인형극박물관",
-        "address": "강원특별자치도 춘천시 영서로 3017",
-        "query": "춘천인형극박물관 강원 춘천시",
+        "venueId": "venue_kpopstage_rwm0xv",
+        "officialName": "K-POP STAGE",
+        "address": "서울 마포구 와우산로21길 29 , 지하1층",
+        "query": "K-POP STAGE 서울 마포구",
+        "priority": 24,
+        "performanceCount": 3,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "high_confidence_similarity_merge",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "코쿤쇼 : KOKOON SHOW",
+          "코미디게임",
+          "개그스테이지"
+        ]
+      },
+      {
+        "venueId": "venue_테스트장소_1tofdsj",
+        "officialName": "테스트장소",
+        "address": "서울특별시 중구 을지로 264 11층",
+        "query": "테스트장소 서울 중구",
+        "priority": 16,
+        "performanceCount": 2,
+        "reviewFlags": [
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "test inventory(오픈런)",
+          "test inventory(리미티드)"
+        ]
+      },
+      {
+        "venueId": "venue_국립정동극장세실_91fsjg",
+        "officialName": "국립정동극장 세실",
+        "address": "서울 중구 세종대로19길 16",
+        "query": "국립정동극장 세실 서울 중구",
         "priority": 8,
         "performanceCount": 1,
         "reviewFlags": [
           "needs_official_place_lookup"
         ],
         "sampleTitles": [
-          "춘천인형극박물관"
+          "판소리 〈긴긴밤〉"
+        ]
+      },
+      {
+        "venueId": "venue_대학로소극장혜화당_1vp7mf7",
+        "officialName": "대학로 소극장 혜화당",
+        "address": "서울 종로구 대학로12길 63",
+        "query": "대학로 소극장 혜화당 서울 종로구",
+        "priority": 8,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "같은방"
         ]
       }
     ],
