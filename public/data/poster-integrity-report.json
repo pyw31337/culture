@@ -1,16 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-22T20:28:30.414Z",
+  "checkedAt": "2026-12-23T03:18:31.884Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7968,
-  "verified": 7845,
-  "unavailable": 123,
+  "total": 7979,
+  "verified": 7846,
+  "unavailable": 133,
   "pending": 0,
   "recoveredFromAlternate": 96,
   "unavailableSamples": [
     {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
+      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -51,6 +58,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "movie_마침내_성리",
+      "title": "마침내 성리",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
       "title": "구급! 퀴즈 미션!",
       "source": "remote",
@@ -86,8 +100,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_계절과일_홀케이크_만들기_원데이클래스",
-      "title": "계절과일 홀케이크 만들기 원데이클래스",
+      "id": "class_빠작_휘낭시에_겉바속촉_베이킹_원데이_클래스",
+      "title": "빠작! 휘낭시에 겉바속촉 베이킹 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -95,6 +109,13 @@
     {
       "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
       "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
+      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -114,15 +135,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
-      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
+      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
+      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -135,8 +156,22 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_다양한_베이킹_원데이_클래스_모음전",
+      "title": "다양한 베이킹 원데이 클래스 모음전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
+      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -156,22 +191,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
-      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_ONLY_솜씨당",
-      "title": "ONLY 솜씨당",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_TOP30",
-      "title": "TOP30",
+      "id": "class_2인1개_딸기_생망고_생크림_케이크_커플클래스",
+      "title": "2인1개 딸기/생망고 생크림 케이크 커플클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -184,8 +205,22 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_겨울_한정_크리스마스_귀여운_눈사람_스모어쿠키_만들기",
+      "title": "겨울 한정! 크리스마스 귀여운 눈사람 스모어쿠키 만들기!!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
       "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_달콤상큼_생과일모찌_3구_요거트모찌_3구",
+      "title": "달콤상큼 생과일모찌 3구 & 요거트모찌 3구",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -205,6 +240,27 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
+      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_주렁주렁_트리_생크림케이크_2인1개_라즈베리필링",
+      "title": "주렁주렁 트리 생크림케이크 2인1개;라즈베리필링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_눈사람_마시멜로_케이크_원데이클래스_2인1개_완성",
+      "title": "크리스마스 눈사람 마시멜로 케이크 원데이클래스 (2인1개 완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_크리스마스_머랭롤_딸기케이크_만들기",
       "title": "크리스마스 머랭롤 딸기케이크 만들기",
       "source": "remote",
@@ -212,15 +268,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_멜팅쿠키_3종_만들기_18개완성",
-      "title": "크리스마스 멜팅쿠키 3종 만들기(18개완성)",
+      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
+      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_버터쿠키_만들기_원데이클래스",
-      "title": "크리스마스 버터쿠키 만들기 원데이클래스",
+      "id": "class_크리스마스_분위기_가득_스모어_쿠키_만들기",
+      "title": "크리스마스 분위기 가득! 스모어 쿠키 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_케이크_페인팅_둘이서_하나",
+      "title": "크리스마스 케이크 페인팅 (둘이서 하나)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -242,6 +305,13 @@
     {
       "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
       "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_마침내성리",
+      "title": "마침내 성리",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -656,80 +726,6 @@
     {
       "id": "ott_naver_운명전쟁49",
       "title": "운명전쟁49",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_원경",
-      "title": "원경",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_유퀴즈온더블럭",
-      "title": "유 퀴즈 온 더 블럭",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_은애하는도적님아",
-      "title": "은애하는 도적님아",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이사랑통역되나요?",
-      "title": "이 사랑 통역 되나요?",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이재,곧죽습니다",
-      "title": "이재, 곧 죽습니다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_잠입:클라라와도둑들",
-      "title": "잠입: 클라라와 도둑들",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_조각도시",
-      "title": "조각도시",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_주토피아2",
-      "title": "주토피아 2",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_찬란한너의계절에",
-      "title": "찬란한 너의 계절에",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_천하제빵:베이크유어드림",
-      "title": "천하제빵 : 베이크 유어 드림",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

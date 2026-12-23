@@ -3726,7 +3726,7 @@
     "lat": 37.50217388495991,
     "lng": 126.76654249519434,
     "district": "부천시",
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "bookingLinks": [
       {
         "name": "NHN티켓링크",
@@ -7337,7 +7337,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-06-15 15:00:04.187711",
     "dataCollectedAt": "2026-06-15T21:12:39.297Z",
     "venuePhone": "062-670-7931",
@@ -9781,7 +9781,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009812"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF296523",
@@ -14469,7 +14470,8 @@
         "name": "네이버N예약",
         "url": "https://booking.naver.com/booking/12/bizes/1718232"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF299247",
@@ -14906,7 +14908,7 @@
     ],
     "ageDetail": "만 13세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-08-26 15:00:00.034359",
     "dataCollectedAt": "2026-08-26T20:10:47.699Z",
     "venuePhone": "053-661-3500",
@@ -23764,7 +23766,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-01 15:00:00.102987",
     "dataCollectedAt": "2026-10-10T21:27:38.310Z",
     "venuePhone": "02-580-1300",
@@ -25465,7 +25467,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014955"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF304529",
@@ -27728,7 +27731,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-06 15:00:03.112494",
     "dataCollectedAt": "2026-11-08T23:51:43.693Z",
     "venuePhone": "052-290-4000",
@@ -27944,7 +27947,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-06 15:00:03.112494",
     "dataCollectedAt": "2026-11-08T23:51:46.482Z",
     "venuePhone": "031-481-4000",
@@ -29852,7 +29855,7 @@
     ],
     "ageDetail": "만 8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-05 15:00:03.098692",
     "dataCollectedAt": "2026-11-08T23:52:46.028Z",
     "venuePhone": "051-780-6000",
@@ -34876,7 +34879,7 @@
     ],
     "ageDetail": "만 13세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-10 18:00:03.035831",
     "dataCollectedAt": "2026-11-10T23:06:48.991Z",
     "venuePhone": "02-940-4578",
@@ -38322,7 +38325,7 @@
     ],
     "ageDetail": "만 15세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-11 18:00:03.074637",
     "dataCollectedAt": "2026-11-12T00:23:34.246Z",
     "venueFacilityType": "민간(대학로 외)",
@@ -39084,7 +39087,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-11 18:00:03.074637",
     "dataCollectedAt": "2026-11-12T00:23:42.168Z",
     "venuePhone": "033-259-5841",
@@ -39689,7 +39692,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-11 18:00:03.074637",
     "dataCollectedAt": "2026-11-12T00:23:48.715Z",
     "venuePhone": "02-504-7300",
@@ -41178,7 +41181,7 @@
     ],
     "ageDetail": "36개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-11 15:00:03.033025",
     "dataCollectedAt": "2026-11-12T00:23:59.695Z",
     "venuePhone": "031-230-3200",
@@ -48422,7 +48425,7 @@
     ],
     "ageDetail": "만 5세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-13 18:00:03.346179",
     "dataCollectedAt": "2026-11-13T23:29:56.176Z",
     "venuePhone": "053-666-3300",
@@ -49479,7 +49482,7 @@
     ],
     "ageDetail": "만 10세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-13 15:00:03.532917",
     "dataCollectedAt": "2026-11-13T23:30:05.900Z",
     "venuePhone": "051-749-7651",
@@ -52758,7 +52761,7 @@
     ],
     "ageDetail": "만 8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-05 10:45:44",
     "dataCollectedAt": "2026-11-14T22:14:45.608Z",
     "venuePhone": "062-670-7931",
@@ -60032,7 +60035,7 @@
     ],
     "ageDetail": "48개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-16 18:00:03.025754",
     "dataCollectedAt": "2026-11-16T10:05:50.658Z",
     "venuePhone": "02-747-3809",
@@ -60418,7 +60421,8 @@
         "name": "부산콘서트홀",
         "url": "https://classicbusan.busan.go.kr/product/performance/253357"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF306575",
@@ -62168,7 +62172,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-16 15:00:03.091877",
     "dataCollectedAt": "2026-11-16T10:06:31.686Z",
     "venuePhone": "031-390-3500",
@@ -64068,7 +64072,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-30 15:00:03.089931",
     "dataCollectedAt": "2026-11-16T10:07:10.150Z",
     "venuePhone": "051-607-6000",
@@ -66675,7 +66679,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-29 15:00:00.11594",
     "dataCollectedAt": "2026-11-16T10:08:00.680Z",
     "venuePhone": "02-399-1000",
@@ -67460,7 +67464,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-28 18:00:00.068657",
     "dataCollectedAt": "2026-11-16T10:08:13.929Z",
     "venuePhone": "00-1544-7744",
@@ -68643,7 +68647,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-28 15:00:00.112248",
     "dataCollectedAt": "2026-11-16T10:08:27.697Z",
     "venueFacilityType": "민간(대학로 외)",
@@ -69192,7 +69196,7 @@
     ],
     "ageDetail": "만 6세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-28 15:00:00.112248",
     "dataCollectedAt": "2026-11-16T10:08:40.339Z",
     "venuePhone": "00-1899-5566",
@@ -69835,7 +69839,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-28 15:00:00.112248",
     "dataCollectedAt": "2026-11-16T10:08:55.396Z",
     "venuePhone": "032-427-8401",
@@ -72579,7 +72583,7 @@
     ],
     "ageDetail": "48개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-23 15:00:00.235211",
     "dataCollectedAt": "2026-11-16T10:09:58.963Z",
     "venuePhone": "02-6181-5260",
@@ -73371,7 +73375,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014766"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF304173",
@@ -74899,7 +74904,7 @@
     ],
     "ageDetail": "36개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-13 10:11:16",
     "dataCollectedAt": "2026-11-16T10:10:42.110Z",
     "venuePhone": "051-950-6500",
@@ -75338,7 +75343,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-21 15:00:00.109681",
     "dataCollectedAt": "2026-11-16T10:10:52.247Z",
     "venuePhone": "02-580-1300",
@@ -75409,7 +75414,7 @@
     ],
     "ageDetail": "36개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-10-21 15:00:00.109681",
     "dataCollectedAt": "2026-11-16T10:10:52.808Z",
     "venuePhone": "053-666-3300",
@@ -77686,7 +77691,8 @@
         "name": "롯데콘서트홀",
         "url": "https://www.lotteconcerthall.com/product/performance/261239"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303755",
@@ -78702,7 +78708,8 @@
         "name": "타임티켓",
         "url": "https://timeticket.co.kr/product/7466"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303658",
@@ -79072,7 +79079,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-03 18:00:03.094663",
     "dataCollectedAt": "2026-11-16T10:12:05.280Z",
     "venuePhone": "031-783-8000",
@@ -82668,7 +82675,8 @@
         "name": "롯데콘서트홀",
         "url": "https://www.lotteconcerthall.com/product/performance/261230"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303355",
@@ -83087,7 +83095,8 @@
         "name": "예스24",
         "url": "https://ticket.yes24.com/Perf/60561"
       }
-    ]
+    ],
+    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303313",
@@ -83324,7 +83333,8 @@
         "name": "롯데콘서트홀",
         "url": "https://www.lotteconcerthall.com/product/performance/261234"
       }
-    ]
+    ],
+    "runningTime": "120분(인터미션 15분 포함)"
   },
   {
     "id": "kopis_PF303287",
@@ -84542,7 +84552,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014355"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303103",
@@ -85886,7 +85897,8 @@
         "name": "예스24",
         "url": "https://ticket.yes24.com/Perf/60468"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF303009",
@@ -88190,7 +88202,8 @@
         "name": "예스24",
         "url": "https://ticket.yes24.com/Perf/60304"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF301737",
@@ -91023,7 +91036,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-09-23 13:11:32",
     "dataCollectedAt": "2026-11-16T10:15:51.791Z",
     "venuePhone": "02-580-1300",
@@ -96900,7 +96913,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-07-31 15:00:02.121142",
     "dataCollectedAt": "2026-11-16T10:17:48.603Z",
     "venuePhone": "02-3274-8500",
@@ -102338,7 +102351,7 @@
     "title": "핫식스",
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF215020_230315_130848.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF215020_230315_130848.gif",
-    "date": "2023.04.01 ~ 2026.12.31",
+    "date": "2023.04.01 ~ 2027.01.31",
     "venue": "도토리씨어터",
     "venueId": "FC003374",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF215020",
@@ -108962,7 +108975,7 @@
     ],
     "ageDetail": "48개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-18 18:00:03.13037",
     "dataCollectedAt": "2026-11-19T00:19:50.365Z",
     "venuePhone": "031-260-3351",
@@ -109444,7 +109457,7 @@
     ],
     "ageDetail": "15세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-18 18:00:03.13037",
     "dataCollectedAt": "2026-11-19T00:19:57.321Z",
     "venuePhone": "02-742-0300",
@@ -111428,7 +111441,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-18 15:00:03.110891",
     "dataCollectedAt": "2026-11-19T00:20:48.967Z",
     "venuePhone": "041-350-2911",
@@ -115036,7 +115049,7 @@
     ],
     "ageDetail": "7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-19 15:00:03.237592",
     "dataCollectedAt": "2026-11-19T10:05:15.976Z",
     "venuePhone": "02-399-1000",
@@ -118059,7 +118072,7 @@
     ],
     "ageDetail": "만 10세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-20 18:00:03.032292",
     "dataCollectedAt": "2026-11-20T13:27:39.767Z",
     "venuePhone": "070-4618-5632",
@@ -119686,7 +119699,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-20 15:00:03.040802",
     "dataCollectedAt": "2026-11-20T13:27:48.206Z",
     "venuePhone": "02-580-1300",
@@ -120846,7 +120859,7 @@
     ],
     "ageDetail": "48개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-20 15:00:03.040802",
     "dataCollectedAt": "2026-11-20T13:27:53.745Z",
     "venuePhone": "031-783-8000",
@@ -124467,7 +124480,7 @@
     ],
     "ageDetail": "만 13세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-23 18:00:03.090735",
     "dataCollectedAt": "2026-11-23T13:03:34.969Z",
     "venuePhone": "043-268-0255",
@@ -126319,7 +126332,7 @@
     ],
     "ageDetail": "만 6세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-23 18:00:03.090735",
     "dataCollectedAt": "2026-11-23T13:03:43.801Z",
     "venueFacilityType": "민간(대학로 외)",
@@ -127697,7 +127710,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-23 15:00:03.047714",
     "dataCollectedAt": "2026-11-23T13:03:49.748Z",
     "venueHomepage": "https://www.instagram.com/la_casa_dei_suoni",
@@ -129758,7 +129771,8 @@
         "name": "롯데콘서트홀",
         "url": "https://www.lotteconcerthall.com/product/performance/261295"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF307149",
@@ -130393,7 +130407,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-23 18:00:03.090735",
     "dataCollectedAt": "2026-11-23T13:04:01.976Z",
     "venuePhone": "02-6303-1977",
@@ -138446,7 +138460,7 @@
     ],
     "ageDetail": "만 12세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-25 15:00:03.083677",
     "dataCollectedAt": "2026-11-25T13:03:05.647Z",
     "venuePhone": "010-3749-0221",
@@ -138512,7 +138526,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-25 15:00:03.083677",
     "dataCollectedAt": "2026-11-25T13:03:05.895Z",
     "venuePhone": "051-419-5571",
@@ -140825,7 +140839,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-26 18:00:03.022076",
     "dataCollectedAt": "2026-11-26T13:03:43.371Z",
     "venuePhone": "054-777-2949",
@@ -144704,7 +144718,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-26 15:00:03.018671",
     "dataCollectedAt": "2026-11-26T13:04:02.454Z",
     "venueHomepage": "https://www.instagram.com/azito_livehall",
@@ -150323,7 +150337,7 @@
     ],
     "ageDetail": "만 8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-27 15:00:03.073252",
     "dataCollectedAt": "2026-11-27T13:00:18.513Z",
     "venuePhone": "02-747-5296",
@@ -152300,7 +152314,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-01 15:00:03.039801",
     "dataCollectedAt": "2026-12-01T09:54:48.717Z",
     "venuePhone": "02-747-1912",
@@ -156337,7 +156351,7 @@
     ],
     "ageDetail": "만 12세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-30 18:55:05",
     "dataCollectedAt": "2026-12-01T09:55:10.705Z",
     "venuePhone": "02-765-1544",
@@ -160022,7 +160036,8 @@
         "name": "플레이티켓",
         "url": "http://playticket.co.kr/nav/detail.html?idx=4807"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF307796",
@@ -161132,7 +161147,7 @@
     ],
     "ageDetail": "24개월 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-30 15:00:03.093967",
     "dataCollectedAt": "2026-12-01T09:55:34.396Z",
     "address": "강원도 원주시 중앙로 89",
@@ -161575,7 +161590,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-11-30 15:00:03.093967",
     "dataCollectedAt": "2026-12-01T09:55:36.361Z",
     "venuePhone": "02-559-1333",
@@ -162348,7 +162363,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017122"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF307740",
@@ -165544,7 +165560,8 @@
         "name": "롯데콘서트홀",
         "url": "https://www.lotteconcerthall.com/product/performance/261307"
       }
-    ]
+    ],
+    "runningTime": "100분(인터미션 20분 포함)"
   },
   {
     "id": "kopis_PF308134",
@@ -165820,7 +165837,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017256"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308130",
@@ -169130,7 +169148,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-03 15:00:03.155719",
     "dataCollectedAt": "2026-12-03T09:48:52.555Z",
     "venueHomepage": "http://sinsasquare.co.kr/",
@@ -169191,7 +169209,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-03 15:00:03.155719",
     "dataCollectedAt": "2026-12-03T09:48:52.869Z",
     "venuePhone": "02-322-6406",
@@ -171249,7 +171267,7 @@
     ],
     "ageDetail": "만 12세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-02 15:00:03.111332",
     "dataCollectedAt": "2026-12-03T09:49:00.799Z",
     "venuePhone": "02-337-5961",
@@ -172385,7 +172403,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-02 15:00:03.111332",
     "dataCollectedAt": "2026-12-03T09:49:04.964Z",
     "venuePhone": "02-2288-2864",
@@ -174383,7 +174401,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-02 15:00:03.111332",
     "dataCollectedAt": "2026-12-03T09:49:12.545Z",
     "venuePhone": "010-3441-5877",
@@ -175768,7 +175786,8 @@
         "name": "NHN티켓링크",
         "url": "http://www.ticketlink.co.kr/product/66886"
       }
-    ]
+    ],
+    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308103",
@@ -181404,7 +181423,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017483"
       }
-    ]
+    ],
+    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308574",
@@ -181771,7 +181791,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-09 15:00:03.172044",
     "dataCollectedAt": "2026-12-09T06:43:36.196Z",
     "venuePhone": "02-440-0500",
@@ -182687,7 +182707,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017391"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308543",
@@ -182882,7 +182903,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-09 15:00:03.172044",
     "dataCollectedAt": "2026-12-09T06:43:43.103Z",
     "venuePhone": "02-2204-7571",
@@ -186546,7 +186567,7 @@
     ],
     "ageDetail": "만 3세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-08 15:00:03.080306",
     "dataCollectedAt": "2026-12-09T06:44:06.815Z",
     "venuePhone": "043-850-3914",
@@ -188954,7 +188975,7 @@
     ],
     "ageDetail": "7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-11 18:00:03.024792",
     "dataCollectedAt": "2026-12-12T02:53:26.121Z",
     "venuePhone": "051-607-6000",
@@ -189090,7 +189111,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-11 18:00:03.024792",
     "dataCollectedAt": "2026-12-12T02:53:26.936Z",
     "venuePhone": "053-250-1400",
@@ -190591,7 +190612,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017584"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308750",
@@ -192354,7 +192376,7 @@
     ],
     "ageDetail": "만 6세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-10 18:00:03.075395",
     "dataCollectedAt": "2026-12-12T02:53:45.481Z",
     "address": "서울특별시 강남구 언주로133길 11",
@@ -193320,7 +193342,8 @@
         "name": "네이버N예약",
         "url": "https://booking.naver.com/booking/5/bizes/1791447"
       }
-    ]
+    ],
+    "description": "13인의 라이브 클래식과 스크루지가 만난 가족 음악극! 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308692",
@@ -199307,7 +199330,8 @@
         "name": "나루컬쳐",
         "url": "https://www.naruculture.co.kr/performance/detail.do?concertid=ncts0147936"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308562",
@@ -199769,7 +199793,7 @@
     ],
     "ageDetail": "",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-09 18:00:03.075104",
     "dataCollectedAt": "2026-12-13T07:27:11.269Z",
     "venuePhone": "063-950-1622",
@@ -203872,7 +203896,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-07 15:00:03.077844",
     "dataCollectedAt": "2026-12-13T07:27:38.954Z",
     "venueHomepage": "https://bit.ly/4fFS2qM",
@@ -205101,7 +205125,7 @@
     ],
     "ageDetail": "6세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-07 15:00:03.077844",
     "dataCollectedAt": "2026-12-13T07:27:46.388Z",
     "venuePhone": "061-390-7552",
@@ -205625,7 +205649,7 @@
     ],
     "ageDetail": "7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-14 15:00:03.211331",
     "dataCollectedAt": "2026-12-14T07:42:48.064Z",
     "venuePhone": "054-840-3600",
@@ -206868,7 +206892,8 @@
         "name": "NHN티켓링크",
         "url": "http://www.ticketlink.co.kr/product/67542"
       }
-    ]
+    ],
+    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308859",
@@ -209975,7 +210000,7 @@
     ],
     "ageDetail": "만 8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-07 15:00:03.077844",
     "dataCollectedAt": "2026-12-14T07:43:13.090Z",
     "venuePhone": "053-584-8715",
@@ -212579,7 +212604,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-08 18:00:03.10393",
     "dataCollectedAt": "2026-12-14T07:43:28.277Z",
     "venuePhone": "02-3210-7001",
@@ -213414,7 +213439,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015888"
       }
-    ]
+    ],
+    "description": "자세한 정보는 '바로가기' 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF308937",
@@ -213843,7 +213869,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-14 18:00:03.014888",
     "dataCollectedAt": "2026-12-14T09:47:55.652Z",
     "venuePhone": "054-830-6931",
@@ -214656,7 +214682,7 @@
     ],
     "ageDetail": "만 12세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-14 18:00:03.014888",
     "dataCollectedAt": "2026-12-14T09:47:58.261Z",
     "venuePhone": "00-1600-8325",
@@ -223183,7 +223209,7 @@
     ],
     "ageDetail": "8세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-15 15:00:03.181639",
     "dataCollectedAt": "2026-12-15T09:47:49.987Z",
     "venuePhone": "031-250-5300",
@@ -223672,7 +223698,7 @@
     ],
     "ageDetail": "5세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-15 18:00:03.013742",
     "dataCollectedAt": "2026-12-15T09:47:51.496Z",
     "venuePhone": "02-2029-1700",
@@ -228675,7 +228701,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-16 18:00:03.081498",
     "dataCollectedAt": "2026-12-16T12:57:16.250Z",
     "venuePhone": "02-533-2141",
@@ -231388,7 +231414,7 @@
     ],
     "ageDetail": "전체 관람가",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-17 18:00:03.082261",
     "dataCollectedAt": "2026-12-17T13:00:43.501Z",
     "venuePhone": "02-545-8270",
@@ -234733,7 +234759,7 @@
     ],
     "ageDetail": "만 7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-17 15:00:03.100782",
     "dataCollectedAt": "2026-12-17T13:00:55.012Z",
     "venuePhone": "031-834-3770",
@@ -236092,7 +236118,7 @@
     ],
     "ageDetail": "7세 이상",
     "openRun": false,
-    "performanceState": "공연예정",
+    "performanceState": "공연중",
     "lastModifiedAt": "2026-12-17 18:00:03.082261",
     "dataCollectedAt": "2026-12-17T13:00:59.726Z",
     "venuePhone": "02-580-3300",
@@ -236309,7 +236335,8 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017635"
       }
-    ]
+    ],
+    "description": "자세한 정보는 ‘바로가기’ 링크를 통해 확인하시기 바랍니다. 해당 공연·전시 프로그램은 주최자·공연자 등의 사정에 따라 변경될 수 있습니다. 1688-2220"
   },
   {
     "id": "kopis_PF306439",
@@ -246030,7 +246057,8 @@
       }
     ],
     "lat": 37.581413,
-    "lng": 127.004003
+    "lng": 127.004003,
+    "runningTime": "100분"
   },
   {
     "id": "kopis_PF309294",
@@ -247463,7 +247491,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309445_261222_154304.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309445_261222_154304.gif",
     "date": "2027.02.27 ~ 2027.02.27",
-    "venue": "대전예술의전당 (아트홀)",
+    "venue": "대전예술의전당",
     "venueId": "FC000076",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309445",
     "genre": "서양음악(클래식)",
@@ -247545,7 +247573,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309443_261222_150237.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309443_261222_150237.gif",
     "date": "2027.02.13 ~ 2027.02.13",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309443",
     "genre": "서양음악(클래식)",
@@ -247606,7 +247634,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309442_261222_145059.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309442_261222_145059.gif",
     "date": "2027.03.20 ~ 2027.03.20",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309442",
     "genre": "서양음악(클래식)",
@@ -247666,7 +247694,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309441_261222_143136.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309441_261222_143136.jpg",
     "date": "2027.01.15 ~ 2027.01.17",
-    "venue": "연극실험실 혜화동1번지 (연극실험실 혜화동1번지)",
+    "venue": "연극실험실 혜화동1번지",
     "venueId": "FC001141",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309441",
     "genre": "연극",
@@ -247736,7 +247764,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309439_261222_140945.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309439_261222_140945.jpg",
     "date": "2027.01.16 ~ 2027.01.16",
-    "venue": "아지토 라이브 홀 (라이브 홀 )",
+    "venue": "아지토 라이브 홀",
     "venueId": "FC004583",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309439",
     "genre": "대중음악",
@@ -247796,7 +247824,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309438_261222_140424.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309438_261222_140424.gif",
     "date": "2027.01.18 ~ 2027.01.18",
-    "venue": "KT&G 상상마당 대치아트홀 (KT&G 상상마당 대치아트홀)",
+    "venue": "KT&G 상상마당 대치아트홀",
     "venueId": "FC000052",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309438",
     "genre": "뮤지컬",
@@ -247874,7 +247902,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309437_261222_140113.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309437_261222_140113.jpg",
     "date": "2027.01.18 ~ 2027.01.18",
-    "venue": "얼라이브홀(구. 크랙홀) (얼라이브홀(구. 크랙홀))",
+    "venue": "얼라이브홀(구. 크랙홀)",
     "venueId": "FC001724",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309437",
     "genre": "대중음악",
@@ -247931,7 +247959,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309435_261222_135245.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309435_261222_135245.gif",
     "date": "2027.02.09 ~ 2027.02.09",
-    "venue": "롯데콘서트홀 (롯데콘서트홀)",
+    "venue": "롯데콘서트홀",
     "venueId": "FC001513",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309435",
     "genre": "서양음악(클래식)",
@@ -248020,7 +248048,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309434_261222_134639.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309434_261222_134639.png",
     "date": "2027.01.07 ~ 2027.01.07",
-    "venue": "세종문화회관 (세종대극장)",
+    "venue": "세종문화회관",
     "venueId": "FC000020",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309434",
     "genre": "서양음악(클래식)",
@@ -248088,7 +248116,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309433_261222_134259.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309433_261222_134259.jpg",
     "date": "2027.04.24 ~ 2027.04.24",
-    "venue": "평택아트센터 (대공연장)",
+    "venue": "평택아트센터",
     "venueId": "FC004655",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309433",
     "genre": "대중음악",
@@ -248153,7 +248181,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309431_261222_134046.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309431_261222_134046.jpg",
     "date": "2027.01.29 ~ 2027.01.31",
-    "venue": "KBS스포츠월드(아레나) (KBS아레나)",
+    "venue": "KBS스포츠월드(아레나)",
     "venueId": "FC001589",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309431",
     "genre": "대중음악",
@@ -248212,7 +248240,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309430_261222_133427.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309430_261222_133427.gif",
     "date": "2027.02.27 ~ 2027.02.28",
-    "venue": "제주특별자치도 설문대여성문화센터 (공연장)",
+    "venue": "제주특별자치도 설문대여성문화센터",
     "venueId": "FC000918",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309430",
     "genre": "뮤지컬",
@@ -248287,7 +248315,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309429_261222_133114.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309429_261222_133114.gif",
     "date": "2027.01.16 ~ 2027.01.16",
-    "venue": "구로아트밸리 (예술극장)",
+    "venue": "구로아트밸리",
     "venueId": "FC000783",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309429",
     "genre": "서양음악(클래식)",
@@ -248355,7 +248383,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309428_261222_132845.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309428_261222_132845.jpg",
     "date": "2027.01.09 ~ 2027.01.09",
-    "venue": "포스트극장 (포스트극장)",
+    "venue": "포스트극장",
     "venueId": "FC000069",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309428",
     "genre": "무용(서양/한국무용)",
@@ -248429,7 +248457,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309427_261222_132431.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309427_261222_132431.gif",
     "date": "2027.02.13 ~ 2027.02.13",
-    "venue": "국립극장 (해오름극장)",
+    "venue": "국립극장",
     "venueId": "FC000003",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309427",
     "genre": "서양음악(클래식)",
@@ -248503,7 +248531,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309425_261222_131339.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309425_261222_131339.jpg",
     "date": "2027.02.20 ~ 2027.02.21",
-    "venue": "올림픽공원 (티켓링크 라이브 아레나 (핸드볼경기장))",
+    "venue": "올림픽공원",
     "venueId": "FC001247",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309425",
     "genre": "대중음악",
@@ -248579,7 +248607,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309424_261222_130736.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309424_261222_130736.png",
     "date": "2027.01.01 ~ 2027.01.02",
-    "venue": "KBS스포츠월드(아레나) (KBS아레나)",
+    "venue": "KBS스포츠월드(아레나)",
     "venueId": "FC001589",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309424",
     "genre": "대중음악",
@@ -248642,7 +248670,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309423_261222_130007.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309423_261222_130007.gif",
     "date": "2027.03.06 ~ 2027.03.06",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309423",
     "genre": "서양음악(클래식)",
@@ -248701,7 +248729,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309422_261222_114320.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309422_261222_114320.gif",
     "date": "2027.01.20 ~ 2027.01.31",
-    "venue": "R&J씨어터(구. 연진아트홀) (R&J씨어터(구. 연진아트홀))",
+    "venue": "R&J씨어터(구. 연진아트홀)",
     "venueId": "FC001142",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309422",
     "genre": "연극",
@@ -248762,7 +248790,9 @@
         "name": "놀유니버스",
         "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017851"
       }
-    ]
+    ],
+    "runningTime": "100분",
+    "description": "이용정보\n공연 시작 1시간 전 예매 마감\n공연 시작 30분 전부터 공연장 매표소에서 티켓 배부\n문자/예매내역 제시 및 본인확인 후 수령\n공연 시작 10분 전부터 공연장 입장\n비지정석\n공연장 입장 순서대로 자유석 배정\n\n유의사항\n공연 시작 후 발권 또는 입장 불가\n지각으로 인해 관람하지 못할 시 환불/변경 불가\n지역착오, 연령 미숙지로 관람하지 못할 시 환불/변경 불가\n음식물 반입 금지. 공연 중 사진/동영상 촬영 금지"
   },
   {
     "id": "kopis_PF309421",
@@ -248770,7 +248800,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309421_261222_114149.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309421_261222_114149.gif",
     "date": "2027.04.10 ~ 2027.04.11",
-    "venue": "대전예술의전당 (아트홀)",
+    "venue": "대전예술의전당",
     "venueId": "FC000076",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309421",
     "genre": "연극",
@@ -248852,7 +248882,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309420_261222_113128.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309420_261222_113128.png",
     "date": "2026.12.31 ~ 2026.12.31",
-    "venue": "수원SK아트리움 (대공연장)",
+    "venue": "수원SK아트리움",
     "venueId": "FC001438",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309420",
     "genre": "복합",
@@ -248925,7 +248955,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309419_261222_112827.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309419_261222_112827.jpg",
     "date": "2027.01.23 ~ 2027.01.24",
-    "venue": "올림픽공원 (올림픽홀)",
+    "venue": "올림픽공원",
     "venueId": "FC001247",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309419",
     "genre": "대중음악",
@@ -248990,7 +249020,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309418_261222_111937.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309418_261222_111937.jpg",
     "date": "2027.03.07 ~ 2027.03.07",
-    "venue": "파주운정행복센터 (공연장)",
+    "venue": "파주운정행복센터",
     "venueId": "FC001359",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309418",
     "genre": "뮤지컬",
@@ -249060,7 +249090,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309417_261222_111912.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309417_261222_111912.jpg",
     "date": "2027.01.28 ~ 2027.01.28",
-    "venue": "음악의집 (음악의집)",
+    "venue": "음악의집",
     "venueId": "FC004816",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309417",
     "genre": "대중음악",
@@ -249123,7 +249153,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309416_261222_111538.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309416_261222_111538.jpg",
     "date": "2027.03.21 ~ 2027.03.21",
-    "venue": "파주운정행복센터 (공연장)",
+    "venue": "파주운정행복센터",
     "venueId": "FC001359",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309416",
     "genre": "뮤지컬",
@@ -249193,7 +249223,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309415_261222_111158.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309415_261222_111158.gif",
     "date": "2027.01.29 ~ 2027.01.29",
-    "venue": "에이치아츠 (H-Art) (콘서트홀)",
+    "venue": "에이치아츠 (H-Art)",
     "venueId": "FC003190",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309415",
     "genre": "대중음악",
@@ -249256,7 +249286,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309414_261222_110911.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309414_261222_110911.jpg",
     "date": "2026.12.28 ~ 2026.12.28",
-    "venue": "제이케이홀(JK HALL) (제이케이홀(JK HALL))",
+    "venue": "제이케이홀(JK HALL)",
     "venueId": "FC005272",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309414",
     "genre": "대중음악",
@@ -249303,7 +249333,10 @@
         "name": "네이버N예약",
         "url": "https://booking.naver.com/booking/12/bizes/1109045"
       }
-    ]
+    ],
+    "address": "부산광역시 사상구 낙동대로1530번길 7 (삼락동)",
+    "lat": 35.194383,
+    "lng": 128.985716
   },
   {
     "id": "kopis_PF309413",
@@ -249311,7 +249344,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309413_261222_110454.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309413_261222_110454.jpg",
     "date": "2027.02.21 ~ 2027.02.21",
-    "venue": "예스24 원더로크홀 (예스24 원더로크홀)",
+    "venue": "예스24 원더로크홀",
     "venueId": "FC003954",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309413",
     "genre": "대중음악",
@@ -249370,7 +249403,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309412_261222_110454.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309412_261222_110454.gif",
     "date": "2026.12.24 ~ 2026.12.31",
-    "venue": "에스팩토리 (B동)",
+    "venue": "에스팩토리",
     "venueId": "FC001906",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309412",
     "genre": "대중음악",
@@ -249442,7 +249475,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309411_261222_110002.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309411_261222_110002.gif",
     "date": "2027.03.20 ~ 2027.03.20",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309411",
     "genre": "서양음악(클래식)",
@@ -249507,7 +249540,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309410_261222_105107.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309410_261222_105107.gif",
     "date": "2027.02.20 ~ 2027.02.20",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309410",
     "genre": "한국음악(국악)",
@@ -249570,7 +249603,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309409_261222_105051.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309409_261222_105051.jpg",
     "date": "2027.01.22 ~ 2027.01.22",
-    "venue": "롤링홀 (롤링홀)",
+    "venue": "롤링홀",
     "venueId": "FC000073",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309409",
     "genre": "대중음악",
@@ -249629,7 +249662,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309408_261222_105050.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309408_261222_105050.jpg",
     "date": "2027.02.22 ~ 2027.02.22",
-    "venue": "예술가의 집 (예술가의 집)",
+    "venue": "예술가의 집",
     "venueId": "FC002634",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309408",
     "genre": "한국음악(국악)",
@@ -249695,7 +249728,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309407_261222_104441.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309407_261222_104441.jpg",
     "date": "2027.02.14 ~ 2027.02.14",
-    "venue": "국립극장 (하늘극장)",
+    "venue": "국립극장",
     "venueId": "FC000003",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309407",
     "genre": "한국음악(국악)",
@@ -249773,7 +249806,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309405_261222_104411.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309405_261222_104411.gif",
     "date": "2027.01.14 ~ 2027.01.15",
-    "venue": "대전예술의전당 (앙상블홀)",
+    "venue": "대전예술의전당",
     "venueId": "FC000076",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309405",
     "genre": "서양음악(클래식)",
@@ -249847,7 +249880,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309403_261222_103419.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309403_261222_103419.jpg",
     "date": "2026.12.31 ~ 2026.12.31",
-    "venue": "아지토 라이브 홀 (라이브 홀 )",
+    "venue": "아지토 라이브 홀",
     "venueId": "FC004583",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309403",
     "genre": "대중음악",
@@ -249907,7 +249940,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309401_261222_102958.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309401_261222_102958.png",
     "date": "2027.01.09 ~ 2027.01.23",
-    "venue": "춘천인형극장 (춘천인형극박물관)",
+    "venue": "춘천인형극장",
     "venueId": "FC000680",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309401",
     "genre": "연극",
@@ -249969,7 +250002,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309400_261222_102542.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309400_261222_102542.gif",
     "date": "2027.03.20 ~ 2027.03.21",
-    "venue": "하남문화예술회관 (검단홀(대극장))",
+    "venue": "하남문화예술회관",
     "venueId": "FC000095",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309400",
     "genre": "연극",
@@ -250052,7 +250085,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309399_261222_102356.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309399_261222_102356.jpg",
     "date": "2027.01.19 ~ 2027.02.13",
-    "venue": "아트홀 마당 (아트홀 마당)",
+    "venue": "아트홀 마당",
     "venueId": "FC003387",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309399",
     "genre": "뮤지컬",
@@ -250109,7 +250142,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309398_261222_101510.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309398_261222_101510.gif",
     "date": "2027.01.30 ~ 2027.01.30",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309398",
     "genre": "서양음악(클래식)",
@@ -250171,7 +250204,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309397_261222_101509.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309397_261222_101509.gif",
     "date": "2027.01.30 ~ 2027.01.30",
-    "venue": "오산문화예술회관 (대공연장)",
+    "venue": "오산문화예술회관",
     "venueId": "FC000145",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309397",
     "genre": "대중음악",
@@ -250233,7 +250266,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309396_261222_101422.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309396_261222_101422.gif",
     "date": "2026.12.29 ~ 2026.12.30",
-    "venue": "코델아트홀 (코델아트홀)",
+    "venue": "코델아트홀",
     "venueId": "FC001414",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309396",
     "genre": "연극",
@@ -250298,7 +250331,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309395_261222_101122.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309395_261222_101122.gif",
     "date": "2027.02.27 ~ 2027.02.27",
-    "venue": "금호아트홀 연세 (금호아트홀 연세)",
+    "venue": "금호아트홀 연세",
     "venueId": "FC001556",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309395",
     "genre": "서양음악(클래식)",
@@ -250359,7 +250392,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309393_261222_100128.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309393_261222_100128.jpg",
     "date": "2027.03.28 ~ 2027.03.28",
-    "venue": "부산민주공원 공연장 (큰방(중극장))",
+    "venue": "부산민주공원 공연장",
     "venueId": "FC000853",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309393",
     "genre": "뮤지컬",
@@ -250423,7 +250456,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309392_261222_095557.jpg",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309392_261222_095557.jpg",
     "date": "2027.03.21 ~ 2027.03.21",
-    "venue": "빛고을시민문화관 (공연장)",
+    "venue": "빛고을시민문화관",
     "venueId": "FC000068",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309392",
     "genre": "뮤지컬",
@@ -250483,7 +250516,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309318_261221_130813.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309318_261221_130813.png",
     "date": "2027.01.17 ~ 2027.01.17",
-    "venue": "살롱 문보우 (살롱 문보우)",
+    "venue": "살롱 문보우",
     "venueId": "FC002040",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309318",
     "genre": "대중음악",
@@ -250548,7 +250581,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309285_261221_102904.png",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309285_261221_102904.png",
     "date": "2027.01.29 ~ 2027.01.29",
-    "venue": "수상한창고 (수상한창고)",
+    "venue": "수상한창고",
     "venueId": "FC003365",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309285",
     "genre": "대중음악",
@@ -250689,7 +250722,7 @@
     "image": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF286005_260227_145520.gif",
     "backupPoster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF286005_260227_145520.gif",
     "date": "2026.03.19 ~ 2026.12.31",
-    "venue": "대학로 마로니에소극장(플레이더씨어터) (대학로 마로니에소극장(플레이더씨어터))",
+    "venue": "대학로 마로니에소극장(플레이더씨어터)",
     "venueId": "FC000769",
     "link": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF286005",
     "genre": "연극",
