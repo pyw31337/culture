@@ -247,7 +247,7 @@ const runMovieScroll = async (page, viewport) => {
     await page.waitForTimeout(900);
     const movieButton = page
         .locator('button, a')
-        .filter({ hasText: /^영화(\s|$)/ })
+        .filter({ hasText: /^영화(\s|\d|$)/ })
         .first();
     await movieButton.click({ timeout: 15000 });
     await page.waitForURL(/\/movie/, { timeout: 20000 });
