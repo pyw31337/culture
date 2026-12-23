@@ -118,7 +118,7 @@ const runCalendarDaily = async (page, viewport) => {
     await page.goto(`${BASE}/`, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await waitForApp(page);
 
-    await page.getByRole('button', { name: '달력보기' }).first().click();
+    await page.getByRole('button', { name: '달력', exact: true }).first().click();
     await page.waitForSelector('[data-cf-cal-next]', { timeout: 15000 });
     await page.getByRole('button', { name: '일간', exact: true }).first().click();
     await page.waitForTimeout(600);
