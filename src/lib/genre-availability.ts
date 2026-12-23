@@ -5,6 +5,7 @@ export type GenreCounts = Record<string, number>;
 export type GenreNavigationItem = {
     id: string;
     label: string;
+    count?: number;
     disabled?: boolean;
     offseason?: boolean;
     /** 비활성 항목에 마우스를 올리거나 스크린리더가 읽을 안내 문구 */
@@ -50,7 +51,10 @@ export function getAvailableGenres(counts: GenreCounts) {
 }
 
 export function getGenreNavigationItems(counts: GenreCounts): GenreNavigationItem[] {
-    const availableGenres: GenreNavigationItem[] = getAvailableGenres(counts);
+    const availableGenres: GenreNavigationItem[] = getAvailableGenres(counts).map((genre) => ({
+        ...genre,
+        count: getGenreCount(counts, genre.id),
+    }));
     const availableIds = new Set(availableGenres.map((genre) => genre.id));
     // 데이터가 0건인 카테고리도 숨기지 않고 비활성으로 보여준다.
     // - 스포츠: '(비시즌)'
@@ -61,6 +65,7 @@ export function getGenreNavigationItems(counts: GenreCounts): GenreNavigationIte
             const offseason = OFFSEASON_VISIBLE_GENRES.has(genre.id);
             return {
                 ...genre,
+                count: 0,
                 label: `${genre.label} ${offseason ? '(비시즌)' : '(준비 중)'}`,
                 disabled: true,
                 offseason,

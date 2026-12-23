@@ -315,25 +315,43 @@ export default function BottomNavSheet({
                             <h3 className="text-lg font-extrabold text-white light:text-black px-1 flex items-center gap-2">
                                 <span className={clsx(searchMode === 'location' ? "text-emerald-400" : "text-purple-400")}>#</span> 카테고리
                             </h3>
-                            <div className="grid grid-cols-2 lg:grid-cols-6 gap-2">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2">
                                 {/* All */}
-                                <button
-                                    onClick={() => { onGenreSelect('all'); onClose(); }}
-                                    className={clsx(
-                                        "rounded-xl px-3 py-3 flex items-center gap-2 transition-all border",
-                                        selectedGenre === 'all'
-                                            ? (searchMode === 'location'
-                                                ? "bg-emerald-600 text-white border-emerald-500 shadow-lg shadow-emerald-900/50 light:bg-emerald-50 light:text-emerald-700 light:border-emerald-600 light:shadow-none"
-                                                : "bg-purple-600 text-white border-purple-500 shadow-lg shadow-purple-900/50 light:bg-purple-50 light:text-purple-700 light:border-purple-600 light:shadow-none")
-                                            : "bg-gray-800/50 light:bg-white text-gray-400 light:text-black border-white/5 light:border-black/5 hover:bg-gray-800 light:hover:bg-gray-50 hover:border-white/10"
-                                    )}
-                                >
-                                    <CloverIcon className="w-4 h-4" />
-                                    <span className="text-sm font-semibold">전체</span>
-                                </button>
+                                {(() => {
+                                    const allItem = availableGenres.find(g => g.id === 'all');
+                                    const allCount = typeof allItem?.count === 'number' ? allItem.count : undefined;
+                                    const isAllSelected = selectedGenre === 'all';
+                                    return (
+                                        <button
+                                            onClick={() => { onGenreSelect('all'); onClose(); }}
+                                            className={clsx(
+                                                "rounded-xl px-3.5 py-3 flex items-center justify-between gap-2 text-left transition-all border",
+                                                isAllSelected
+                                                    ? (searchMode === 'location'
+                                                        ? "bg-emerald-600 text-white border-emerald-500 shadow-lg shadow-emerald-900/50 light:bg-emerald-50 light:text-emerald-700 light:border-emerald-600 light:shadow-none"
+                                                        : "bg-purple-600 text-white border-purple-500 shadow-lg shadow-purple-900/50 light:bg-purple-50 light:text-purple-700 light:border-purple-600 light:shadow-none")
+                                                    : "bg-gray-800/50 light:bg-white text-gray-400 light:text-black border-white/5 light:border-black/5 hover:bg-gray-800 light:hover:bg-gray-50 hover:border-white/10"
+                                            )}
+                                        >
+                                            <span className="flex items-center gap-2 min-w-0">
+                                                <CloverIcon className="w-4 h-4 shrink-0" />
+                                                <span className="text-sm font-semibold truncate">전체</span>
+                                            </span>
+                                            {typeof allCount === 'number' && (
+                                                <span className={clsx(
+                                                    "text-xs font-medium tabular-nums shrink-0",
+                                                    isAllSelected ? "opacity-80" : "text-gray-400 light:text-gray-500"
+                                                )}>
+                                                    {allCount.toLocaleString()}
+                                                </span>
+                                            )}
+                                        </button>
+                                    );
+                                })()}
 
                                 {availableGenres.filter(g => g.id !== 'all').map(genre => {
                                     const isSelected = selectedGenre === genre.id;
+                                    const itemCount = typeof genre.count === 'number' ? genre.count : undefined;
                                     return (
                                         <button
                                             key={genre.id}
@@ -346,7 +364,7 @@ export default function BottomNavSheet({
                                                 onClose();
                                             }}
                                             className={clsx(
-                                                "rounded-xl px-3 py-3 flex items-center gap-2 transition-all border",
+                                                "rounded-xl px-3.5 py-3 flex items-center justify-between gap-2 text-left transition-all border",
                                                 genre.disabled
                                                     ? "cursor-not-allowed border-dashed border-white/10 bg-gray-900/30 text-gray-500 opacity-60 light:border-black/10 light:bg-gray-100 light:text-gray-400"
                                                     : isSelected
@@ -356,8 +374,22 @@ export default function BottomNavSheet({
                                                     : "bg-gray-800/50 light:bg-white text-gray-400 light:text-black border-white/5 light:border-black/5 hover:bg-gray-800 light:hover:bg-gray-50 hover:border-white/10"
                                             )}
                                         >
-                                            {getGenreIcon(genre.id, 16)}
-                                            <span className="text-sm font-semibold whitespace-normal break-keep [overflow-wrap:anywhere]">{genre.label}</span>
+                                            <span className="flex items-center gap-2 min-w-0">
+                                                <span className="shrink-0">{getGenreIcon(genre.id, 16)}</span>
+                                                <span className="text-sm font-semibold whitespace-normal break-keep [overflow-wrap:anywhere]">{genre.label}</span>
+                                            </span>
+                                            {typeof itemCount === 'number' && (
+                                                <span className={clsx(
+                                                    "text-xs font-medium tabular-nums shrink-0",
+                                                    genre.disabled
+                                                        ? "text-gray-500 light:text-gray-400"
+                                                        : isSelected
+                                                        ? "opacity-80"
+                                                        : "text-gray-400 light:text-gray-500"
+                                                )}>
+                                                    {itemCount.toLocaleString()}
+                                                </span>
+                                            )}
                                         </button>
                                     );
                                 })}
