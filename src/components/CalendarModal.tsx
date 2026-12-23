@@ -359,7 +359,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                                                     </div>
                                                 )}
                                                 <div className="min-w-0 flex-1 flex flex-col justify-center">
-                                                    <div className="flex items-center gap-2 mb-2">
+                                                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mb-1">
                                                         <span className={clsx("px-2 py-0.5 rounded text-xs font-extrabold tracking-wider text-white uppercase", (GENRE_STYLES as any)[perf.genre]?.twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === perf.genre)?.label}
                                                         </span>
