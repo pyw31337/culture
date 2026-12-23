@@ -132,7 +132,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                             </div>
 
                             {/* Right: Info Section */}
-                            <div className="w-full md:w-3/5 p-6 md:p-10 flex flex-col h-full overflow-y-auto custom-scrollbar">
+                            <div className="w-full md:w-3/5 p-6 md:p-10 flex flex-col h-full overflow-y-auto overflow-x-hidden custom-scrollbar">
                                 {/* Header */}
                                 <div className="flex justify-between items-start mb-6">
                                     <div>

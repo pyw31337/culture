@@ -241,11 +241,11 @@ export default function UnifiedSearchResults({
                                     {entry.genreLabel}
                                 </span>
                             )}
-                            <span className="truncate text-xs text-gray-400 light:text-gray-500">{formatContentDate(entry)}</span>
+                            <span className="text-xs text-gray-400 light:text-gray-500 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{formatContentDate(entry)}</span>
                         </div>
                         <Highlight text={entry.title} query={hit.matchedOn === 'title' ? trimmed : ''}
-                            className="block truncate text-[15px] font-extrabold text-white light:text-gray-900" />
-                        <div className="truncate text-xs text-gray-400 light:text-gray-500">
+                            className="block whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-[15px] font-extrabold text-white light:text-gray-900" />
+                        <div className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-xs text-gray-400 light:text-gray-500">
                             <Highlight text={entry.venue} query={hit.matchedOn === 'venue' ? trimmed : ''} />
                             {hit.sameTitleCount > 1 && <span className="ml-1 text-gray-500">외 {hit.sameTitleCount - 1}곳</span>}
                             {hit.matchedOn === 'cast' && (
@@ -285,12 +285,12 @@ export default function UnifiedSearchResults({
                     </div>
                     <div className="min-w-0 flex-1">
                         <div className="flex items-center gap-1.5">
-                            <Highlight text={entry.name} query={trimmed} className="truncate text-[15px] font-extrabold text-white light:text-gray-900" />
+                            <Highlight text={entry.name} query={trimmed} className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-[15px] font-extrabold text-white light:text-gray-900" />
                             <span className="shrink-0 rounded bg-white/10 light:bg-gray-100 px-1.5 py-[2px] text-xs font-bold text-gray-300 light:text-gray-600">
                                 {entry.category || LOCATION_KIND_LABEL[entry.locationKind]}
                             </span>
                         </div>
-                        <div className="truncate text-xs text-gray-400 light:text-gray-500">
+                        <div className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-xs text-gray-400 light:text-gray-500">
                             {subtitle}
                             {entry.locationKind === 'venue' && entry.count > 0 && (
                                 <span className="ml-1.5 font-bold text-emerald-400 light:text-emerald-600">콘텐츠 {entry.count}개</span>
@@ -383,7 +383,7 @@ export default function UnifiedSearchResults({
                 </div>
             )}
 
-            <div ref={listRef} className="overflow-y-auto overscroll-contain min-h-0 flex-1 pb-2 custom-scrollbar" role="listbox" aria-label="통합 검색 결과">
+            <div ref={listRef} className="overflow-y-auto overflow-x-hidden overscroll-contain min-h-0 flex-1 pb-2 custom-scrollbar" role="listbox" aria-label="통합 검색 결과">
                 {isLoadingIndex && nothing ? (
                     <div className="flex items-center justify-center gap-2 py-8 text-sm text-gray-400">
                         <Loader2 className="w-4 h-4 animate-spin" /> 검색 데이터를 불러오는 중…

@@ -488,8 +488,8 @@ export default function ContentDetailView({ performance: p, allPerformances = []
 
                     {/* Main Content Area */}
                     <div ref={contentScrollRef} className={mode === 'standalone' 
-                        ? "p-6 md:p-8 lg:p-12 space-y-5 flex-1 md:overflow-y-auto md:h-full bg-white dark:bg-gray-900 text-gray-900 dark:text-white" 
-                        : "p-6 sm:p-8 lg:p-12 space-y-4 sm:space-y-8 lg:space-y-10 flex-1 lg:overflow-y-auto lg:h-full bg-white text-gray-900 dark:bg-[#070b14] dark:text-white scrollbar-hide"}>
+                        ? "p-6 md:p-8 lg:p-12 space-y-5 flex-1 md:overflow-y-auto overflow-x-hidden md:h-full bg-white dark:bg-gray-900 text-gray-900 dark:text-white" 
+                        : "p-6 sm:p-8 lg:p-12 space-y-4 sm:space-y-8 lg:space-y-10 flex-1 lg:overflow-y-auto overflow-x-hidden lg:h-full bg-white text-gray-900 dark:bg-[#070b14] dark:text-white scrollbar-hide"}>
                         
                         <div className="space-y-4">
                             <div className="space-y-3">
@@ -997,7 +997,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                     <span className="block text-xs font-extrabold uppercase tracking-[0.12em] text-gray-400 dark:text-gray-500">
                                                         {fact.label}
                                                     </span>
-                                                    <span className="mt-1 block truncate text-sm font-extrabold text-gray-900 dark:text-white" title={fact.value}>
+                                                    <span className="mt-1 block whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-sm font-extrabold text-gray-900 dark:text-white" title={fact.value}>
                                                         {fact.value}
                                                     </span>
                                                 </div>
@@ -1042,7 +1042,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
 
                             {/* Description - Short version for all modes (Hidden for tourism to avoid redundancy) */}
                             {shouldShowShortDescription && (
-                                <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed font-medium italic line-clamp-3 pt-2">
+                                <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed font-medium italic whitespace-normal break-keep [overflow-wrap:anywhere] pt-2">
                                     &quot;{displayDescription}&quot;
                                 </p>
                             )}

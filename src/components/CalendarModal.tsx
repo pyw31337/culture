@@ -226,7 +226,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                 <div className="bg-white dark:bg-gray-900 w-full h-full shadow-2xl flex flex-col border-0">
                     {/* Header */}
                     <div className="flex items-center justify-between p-3 sm:p-6 border-b border-gray-200 dark:border-gray-800 overflow-hidden bg-white dark:bg-gray-900 z-10">
-                        <h2 className="text-base sm:text-2xl font-extrabold text-gray-900 dark:text-white flex items-center gap-1 sm:gap-4 truncate">
+                        <h2 className="text-base sm:text-2xl font-extrabold text-gray-900 dark:text-white flex items-center gap-1 sm:gap-4 min-w-0">
                             <button onClick={() => {
                                 if (calendarView === 'monthly') handlePrevMonth();
                                 else if (calendarView === 'weekly') setCurrentMonth(subWeeks(currentMonth, 1));
@@ -240,7 +240,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                                         ? `${format(startOfWeek(currentMonth), 'M/d')} ~ ${format(endOfWeek(currentMonth), 'M/d')}`
                                         : format(currentMonth, 'yyyy년 M월', { locale: ko })}
                             </span>
-                            <span className="sm:hidden text-base truncate cursor-pointer hover:text-blue-500 dark:hover:text-blue-400 transition-colors" onClick={() => setCurrentMonth(new Date())} title="오늘로 이동">
+                            <span className="sm:hidden text-base whitespace-nowrap cursor-pointer hover:text-blue-500 dark:hover:text-blue-400 transition-colors" onClick={() => setCurrentMonth(new Date())} title="오늘로 이동">
                                 {calendarView === 'daily'
                                     ? format(currentMonth, 'yy.MM.dd', { locale: ko })
                                     : calendarView === 'weekly'
@@ -276,7 +276,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                     </div>
 
                     {/* Category Nav Header (Unified Source of Truth) */}
-                    <div className="w-full px-4 py-3 bg-gray-100/30 dark:bg-black/20 border-b border-gray-200 dark:border-gray-800 overflow-x-auto scrollbar-hide shrink-0 cursor-grab z-10"
+                    <div style={{ touchAction: 'pan-x pan-y' }} className="w-full px-4 py-3 bg-gray-100/30 dark:bg-black/20 border-b border-gray-200 dark:border-gray-800 overflow-x-auto overscroll-x-contain scrollbar-hide select-none [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden shrink-0 cursor-grab active:cursor-grabbing z-10"
                         onMouseDown={onMouseDown} onMouseLeave={onMouseLeave} onMouseUp={onMouseUp} onMouseMove={onMouseMove} ref={scrollRef}>
                         <div className="flex gap-2 w-max">
                             {genreNavigationItems.map((genre) => {
@@ -318,7 +318,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                         <div
                             ref={listRef}
                             onScroll={onListScroll}
-                            className="flex-grow overflow-y-auto p-4 space-y-3 bg-white dark:bg-gray-900 custom-scrollbar"
+                            className="flex-grow overflow-y-auto overflow-x-hidden p-4 space-y-3 bg-white dark:bg-gray-900 custom-scrollbar"
                         >
                             {(() => {
                                 const filteredEvents = localGenre === 'all'
@@ -363,9 +363,9 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                                                         <span className={clsx("px-2 py-0.5 rounded text-xs font-extrabold tracking-wider text-white uppercase", (GENRE_STYLES as any)[perf.genre]?.twBg || 'bg-gray-600')}>
                                                             {GENRES.find(g => g.id === perf.genre)?.label}
                                                         </span>
-                                                        <span className="text-xs text-gray-500 font-bold truncate">{perf.venue}</span>
+                                                        <span className="text-xs text-gray-500 font-bold whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{perf.venue}</span>
                                                     </div>
-                                                    <h4 className="text-sm sm:text-base font-extrabold text-gray-900 dark:text-white leading-tight line-clamp-2 group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
+                                                    <h4 className="text-sm sm:text-base font-extrabold text-gray-900 dark:text-white leading-snug whitespace-normal break-keep [overflow-wrap:anywhere] group-hover:text-blue-500 dark:group-hover:text-blue-400 transition-colors">{perf.title}</h4>
                                                     {/* Mobile: location below title */}
                                                     {(() => {
                                                         const loc = getPerformanceLocationLabel(perf, venues, 2);
@@ -401,7 +401,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
 
                     {/* Weekly View */}
                     {calendarView === 'weekly' && (
-                        <div className="flex-grow overflow-y-auto flex flex-col bg-gray-50 dark:bg-gray-950">
+                        <div className="flex-grow overflow-y-auto overflow-x-hidden flex flex-col bg-gray-50 dark:bg-gray-950">
                             {eachDayOfInterval({
                                 start: startOfWeek(currentMonth, { weekStartsOn: 0 }),
                                 end: endOfWeek(currentMonth, { weekStartsOn: 0 })
@@ -455,7 +455,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                                                         className="flex items-center gap-2 text-xs font-bold text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
                                                     >
                                                         <span className={clsx("w-2 h-2 rounded-full shrink-0", (GENRE_STYLES as any)[perf.genre]?.twBg || 'bg-gray-400')} />
-                                                        <span className="truncate">{perf.title}</span>
+                                                        <span className="whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">{perf.title}</span>
                                                     </a>
                                                 ))}
                                                 {dayEvents.length > 10 && (
@@ -488,7 +488,7 @@ export default function CalendarModal({ performances, onClose, selectedGenre = '
                                 ))}
                             </div>
 
-                            <div className="grid grid-cols-7 flex-grow overflow-y-auto auto-rows-fr bg-gray-100 dark:bg-gray-900/50 gap-[1px]">
+                            <div className="grid grid-cols-7 flex-grow overflow-y-auto overflow-x-hidden auto-rows-fr bg-gray-100 dark:bg-gray-900/50 gap-[1px]">
                                 {dayList.map((day) => {
                                     const dayEvents = getPerformancesForDay(day);
                                     return (

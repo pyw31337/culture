@@ -250,7 +250,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
 
                         <a href={externalLink} target="_blank" rel="noopener noreferrer" className="block group/link" onClick={e => e.stopPropagation()}>
                             <h3 className={clsx(
-                                "text-lg sm:text-xl font-extrabold leading-tight mb-1 transition-colors line-clamp-2",
+                                "text-lg sm:text-xl font-extrabold leading-snug mb-1 transition-colors whitespace-normal break-keep [overflow-wrap:anywhere]",
                                 searchMode === 'location' ? "group-hover/link:text-emerald-400" : "group-hover/link:text-[#a78bfa]",
                                 variant === 'yellow' ? "text-white light:text-black light:font-extrabold" : "text-white light:text-black"
                             )}>
@@ -260,7 +260,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
 
                         <div className="flex items-center gap-1 text-xs sm:text-sm text-gray-400 light:text-black mt-1">
                             {perf.genre === 'movie' ? (
-                                <div className="text-gray-400 text-xs flex items-center gap-1 mb-2 truncate">
+                                <div className="text-gray-400 text-xs flex items-start gap-1 mb-2 whitespace-normal break-keep [overflow-wrap:anywhere]">
                                     {perf.gradeIcon ? (
                                         <img src={perf.gradeIcon} alt="Grade" className="h-[18px] w-auto object-contain" />
                                     ) : (
@@ -271,7 +271,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                     )}
                                 </div>
                             ) : perf.genre === 'travel' ? (
-                                <div className="text-gray-400 light:text-black text-xs flex flex-col gap-0.5 mb-2 truncate">
+                                <div className="text-gray-400 light:text-black text-xs flex flex-col gap-0.5 mb-2 whitespace-normal break-keep [overflow-wrap:anywhere]">
                                     <div className="flex items-center gap-1 font-extrabold text-sky-400">
                                         <Plane className="w-3 h-3" />
                                         {perf.venue.split('|')[0]?.trim()}
@@ -280,10 +280,10 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                             ) : (
                                 <button
                                     onClick={handleLocationClick}
-                                    className="hover:text-white light:hover:text-purple-600 hover:underline truncate text-gray-400 light:text-black text-xs flex items-center gap-1 mb-2"
+                                    className="hover:text-white light:hover:text-purple-600 hover:underline text-left text-gray-400 light:text-black text-xs flex items-start gap-1 mb-2 max-w-full"
                                 >
                                     <MapPin className="w-3 h-3 flex-shrink-0" />
-                                    <span className={clsx("truncate", variant === 'yellow' && "light:font-extrabold")}><HighlightText text={perf.venue} keyword={searchText} /></span>
+                                    <span className={clsx("whitespace-normal break-keep [overflow-wrap:anywhere] text-left", variant === 'yellow' && "light:font-extrabold")}><HighlightText text={perf.venue} keyword={searchText} /></span>
                                 </button>
                             )}
                         </div>
@@ -321,7 +321,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                         {perf.director && (
                                             <div className="flex items-start gap-1">
                                                 <span className="text-gray-500 light:text-gray-600 min-w-[24px]">감독</span>
-                                                <span className="text-gray-300 light:text-black line-clamp-1">
+                                                <span className="text-gray-300 light:text-black whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                     {perf.director.split(',').map((d: string, i: number, arr: string[]) => (
                                                         <span key={i}>
                                                             <a
@@ -343,7 +343,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                         {((perf.castWithLinks && perf.castWithLinks.length > 0) || (perf.cast && Array.isArray(perf.cast) && perf.cast.length > 0)) && (
                                             <div className="flex items-start gap-1">
                                                 <span className="text-gray-500 light:text-gray-600 min-w-[24px]">출연</span>
-                                                <span className="text-gray-300 light:text-black line-clamp-1">
+                                                <span className="text-gray-300 light:text-black whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                     {(perf.castWithLinks || perf.cast).map((c: any, i: number, arr: any[]) => {
                                                         const isObj = typeof c === 'object' && c !== null;
                                                         const name = isObj ? c.name : c;

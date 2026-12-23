@@ -212,10 +212,10 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                         </button>
 
                                         <div className="relative z-10 flex flex-col justify-center min-w-0 h-10 overflow-hidden">
-                                            <span className="text-white font-extrabold text-sm sm:text-base leading-tight truncate">
+                                            <span className="text-white font-extrabold text-sm sm:text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                 <HighlightKeyword text={cleanTitle(perf.title)} keyword={perf.matchedKeyword} />
                                             </span>
-                                            <span className="text-white/60 font-bold text-xs sm:text-xs leading-tight truncate uppercase tracking-tight">
+                                            <span className="text-white/70 font-bold text-xs leading-snug whitespace-normal break-keep [overflow-wrap:anywhere] uppercase tracking-tight">
                                                 <HighlightKeyword text={getPerformanceLocationLabel(perf, EMPTY_VENUES, 3) || perf.venue || ''} keyword={perf.matchedKeyword} />
                                             </span>
                                         </div>

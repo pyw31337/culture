@@ -1042,7 +1042,7 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
 
                         {/* 소스 목록: 콤팩트 테이블 뷰 */}
                         {sourceViewMode === 'table' && (
-                            <div className="mt-6 overflow-x-auto rounded-2xl border border-white/10 light:border-slate-200">
+                            <div className="mt-6 overflow-x-auto overscroll-x-contain scrollbar-hide [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden rounded-2xl border border-white/10 light:border-slate-200">
                                 <table className="w-full text-left text-xs">
                                     <thead className="border-b border-white/10 bg-white/5 uppercase text-slate-400 light:border-slate-200 light:bg-slate-50 light:text-slate-600">
                                         <tr>
@@ -1389,11 +1389,11 @@ export default function AdminDashboard({ buildInfo }: AdminDashboardProps) {
                                                     <span className="flex h-5 w-5 items-center justify-center rounded-full bg-sky-500/20 text-[12px] font-black text-sky-400">
                                                         {idx + 1}
                                                     </span>
-                                                    <span className="truncate text-xs font-bold text-white light:text-slate-900">
+                                                    <span className="whitespace-normal break-keep [overflow-wrap:anywhere] text-xs font-bold text-white light:text-slate-900">
                                                         {venue.officialName}
                                                     </span>
                                                 </div>
-                                                <p className="mt-1 truncate text-[12px] text-slate-400 light:text-slate-500">
+                                                <p className="mt-1 whitespace-normal break-keep [overflow-wrap:anywhere] text-[12px] text-slate-400 light:text-slate-500">
                                                     {venue.address || venue.query}
                                                 </p>
                                             </div>

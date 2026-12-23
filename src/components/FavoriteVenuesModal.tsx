@@ -46,7 +46,7 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                                 </div>
 
                                 {/* Content - Scrollable List */}
-                                <div className="overflow-y-auto p-4 flex-1">
+                                <div className="overflow-y-auto overflow-x-hidden p-4 flex-1">
                                     {favoriteVenues.length > 0 ? (
                                         <div className="space-y-3">
                                             {favoriteVenues.map((favoriteVenue) => (
@@ -60,12 +60,12 @@ const FavoriteVenuesModal = ({ isOpen, onClose, favoriteVenues, onRemove, onVenu
                                                         <div className="min-w-0">
                                                             <button
                                                                 onClick={() => onVenueClick(favoriteVenue)}
-                                                                className="text-gray-200 font-semibold truncate text-left hover:underline decoration-pink-400 decoration-2 underline-offset-4 block"
+                                                                className="text-gray-200 font-semibold whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug text-left hover:underline decoration-pink-400 decoration-2 underline-offset-4 block"
                                                             >
                                                                 {favoriteVenue.venueName}
                                                             </button>
                                                             {favoriteVenue.address ? (
-                                                                <p className="text-xs text-gray-500 mt-1 truncate">
+                                                                <p className="text-xs text-gray-500 mt-1 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                                                                     {favoriteVenue.address}
                                                                 </p>
                                                             ) : null}

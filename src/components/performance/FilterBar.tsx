@@ -1,5 +1,8 @@
 
+'use client';
+
 import React from 'react';
+import { useHorizontalDragScroll } from '@/hooks/useHorizontalDragScroll';
 import { Filter } from 'lucide-react';
 import { clsx } from 'clsx';
 import { GENRES, REGIONS } from '@/lib/constants';
@@ -38,7 +41,7 @@ const FilterDropdown = ({ label, value, options, onChange, icon, color = "purple
             </button>
             {/* Dropdown Menu - Simple Hover/Focus Implementation for Desktop, Click for Mobile if needed */}
             <div className="absolute top-full left-0 mt-2 w-32 bg-gray-900 light:bg-white border border-gray-800 light:border-gray-200 rounded-xl shadow-xl overflow-hidden z-50 hidden group-hover:block transition-all">
-                <div className="max-h-[200px] overflow-y-auto custom-scrollbar p-1">
+                <div className="max-h-[200px] overflow-y-auto overflow-x-hidden custom-scrollbar p-1">
                     <button
                         onClick={() => onChange('all')}
                         className={clsx(
@@ -55,7 +58,7 @@ const FilterDropdown = ({ label, value, options, onChange, icon, color = "purple
                             key={opt.id}
                             onClick={() => onChange(opt.id)}
                             className={clsx(
-                                "w-full text-left px-3 py-2 text-xs rounded-lg transition-colors truncate",
+                                "w-full text-left px-3 py-2 text-xs rounded-lg transition-colors whitespace-normal break-keep [overflow-wrap:anywhere]",
                                 value === opt.id
                                     ? `bg-${color}-500/10 text-${color}-500 font-bold`
                                     : "text-gray-400 light:text-gray-600 hover:bg-gray-800 light:hover:bg-gray-100"
@@ -90,6 +93,7 @@ export default function FilterBar({
     totalCount,
     isLoading
 }: FilterBarProps) {
+    const { ref: genreStripRef, isDragging: isGenreStripDragging, dragHandlers: genreStripDragHandlers } = useHorizontalDragScroll<HTMLDivElement>();
 
     // Sort Genres for Dropdown (Same as PerformanceList logic?)
     // Usually standard GENRES list.
@@ -100,7 +104,7 @@ export default function FilterBar({
             isSticky ? "h-10" : "h-12"
         )}>
             {/* Left: Filters */}
-            <div className="flex items-center gap-2 overflow-x-auto scrollbar-hide pr-4">
+            <div ref={genreStripRef} {...genreStripDragHandlers} style={{ touchAction: 'pan-x pan-y' }} className={clsx("flex items-center gap-2 overflow-x-auto overscroll-x-contain scrollbar-hide select-none pr-4", isGenreStripDragging ? "cursor-grabbing" : "cursor-grab")}>
                 {/* 1. Genre Filter */}
                 <div className="relative group shrink-0">
                     <button className={clsx(
@@ -114,7 +118,7 @@ export default function FilterBar({
                     </button>
                     {/* Dropdown */}
                     <div className="absolute top-full left-0 mt-2 w-40 bg-gray-900 light:bg-white border border-white/10 light:border-gray-200 rounded-xl shadow-2xl overflow-hidden z-50 hidden group-hover:block">
-                        <div className="p-1 max-h-[300px] overflow-y-auto custom-scrollbar">
+                        <div className="p-1 max-h-[300px] overflow-y-auto overflow-x-hidden custom-scrollbar">
                             <button onClick={() => onGenreChange('all')} className="w-full text-left px-3 py-2 text-xs text-gray-400 hover:bg-white/5 rounded-lg mb-1">전체 보기</button>
                             {GENRES.map(g => (
                                 <button

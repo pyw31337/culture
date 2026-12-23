@@ -227,7 +227,7 @@ export default function BottomNavSheet({
                 </div>
 
                 {/* Content Area */}
-                <div className="p-6 h-full overflow-y-auto flex flex-col pb-32">
+                <div className="p-6 h-full overflow-y-auto overflow-x-hidden flex flex-col pb-32">
 
                     {/* VIEW MENU */}
                     {activeMenu === 'view' && (
@@ -357,7 +357,7 @@ export default function BottomNavSheet({
                                             )}
                                         >
                                             {getGenreIcon(genre.id, 16)}
-                                            <span className="text-sm font-semibold truncate">{genre.label}</span>
+                                            <span className="text-sm font-semibold whitespace-normal break-keep [overflow-wrap:anywhere]">{genre.label}</span>
                                         </button>
                                     );
                                 })}
@@ -462,7 +462,7 @@ export default function BottomNavSheet({
                             )}
                             {/* Legacy flat list (only when unified results are not wired) */}
                             {isSearchDropdownOpen && !(unifiedResults && onUnifiedSelect) && (
-                                <div className="w-full flex flex-col gap-1 max-h-[300px] overflow-y-auto custom-scrollbar my-2 p-1 bg-gray-50 dark:bg-black/40 border border-black/5 dark:border-white/10 rounded-2xl animate-in fade-in slide-in-from-top-2 duration-200">
+                                <div className="w-full flex flex-col gap-1 max-h-[300px] overflow-y-auto overflow-x-hidden custom-scrollbar my-2 p-1 bg-gray-50 dark:bg-black/40 border border-black/5 dark:border-white/10 rounded-2xl animate-in fade-in slide-in-from-top-2 duration-200">
                                     {searchResults.length > 0 && searchText.trim().length > 0 ? (
                                         searchResults.map((result, idx) => (
                                             <button
@@ -488,7 +488,7 @@ export default function BottomNavSheet({
                                                 </div>
                                                 <div className="flex-1 min-w-0">
                                                     <div className="flex items-center gap-2">
-                                                        <span className="text-sm font-bold text-gray-900 dark:text-gray-200 truncate">
+                                                        <span className="text-sm font-bold text-gray-900 dark:text-gray-200 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                                                             {result.name}
                                                         </span>
                                                         <span className="inline-flex min-h-[18px] items-center justify-center rounded-full bg-gray-200 px-2 py-0.5 text-xs leading-none text-gray-600 whitespace-nowrap dark:bg-white/10 dark:text-gray-400">
@@ -496,7 +496,7 @@ export default function BottomNavSheet({
                                                         </span>
                                                     </div>
                                                     {result.address && (
-                                                        <div className="text-xs text-gray-500 light:text-gray-500 truncate mt-0.5">
+                                                        <div className="text-xs text-gray-500 light:text-gray-500 whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug mt-0.5">
                                                             {result.address}
                                                         </div>
                                                     )}
@@ -567,7 +567,7 @@ export default function BottomNavSheet({
                                 </div>
                             </div>
 
-                            <div className="overflow-y-auto space-y-3 custom-scrollbar flex-1 pb-safe">
+                            <div className="overflow-y-auto overflow-x-hidden space-y-3 custom-scrollbar flex-1 pb-safe">
                                 {venuePerformances.length === 0 ? (
                                     <div className="text-center py-8 text-gray-500">
                                         공연 정보가 없습니다.
@@ -608,7 +608,7 @@ export default function BottomNavSheet({
                                                     </span>
                                                     <span className="text-xs text-gray-500">{p.date}</span>
                                                 </div>
-                                                <h4 className="text-sm font-bold text-gray-100 light:text-black line-clamp-2 leading-tight">
+                                                <h4 className="text-sm font-bold text-gray-100 light:text-black whitespace-normal break-keep [overflow-wrap:anywhere] leading-snug">
                                                     {p.title}
                                                 </h4>
                                             </div>
