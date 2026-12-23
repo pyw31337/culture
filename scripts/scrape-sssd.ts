@@ -24,6 +24,30 @@ function slugify(text: string): string {
         .replace(/^_|_$/g, '');
 }
 
+// 배지 문구 전체가 제목인 경우만 배지로 판정한다. page.evaluate 콜백 안에서는
+// 바깥 함수를 쓸 수 없어 같은 패턴을 콜백 내부에 복제한다(단일 출처는 이 정규식).
+const BADGE_TITLE_RE = /^(빠른예약|TOP\s*\d+|ONLY\s*솜씨당|솜씨셀렉트|BEST|NEW)$/i;
+function isBadgeTitle(title: unknown): boolean {
+    const t = String(title ?? '').trim();
+    return !t || BADGE_TITLE_RE.test(t);
+}
+function titleFromDescription(description: unknown): string {
+    const m = String(description ?? '').match(/^\[[^\]]+\]\s*(.+?)\s*생생한 리뷰를 확인하고/);
+    const t = m?.[1]?.trim() || '';
+    return isBadgeTitle(t) ? '' : t;
+}
+function ensureUniqueIds(items: any[]): any[] {
+    const seen = new Set<string>();
+    for (const item of items) {
+        if (seen.has(item.id)) {
+            const detailId = String(item.link || '').match(/detail\/(\d+)/)?.[1];
+            item.id = detailId ? `${item.id}_${detailId}` : `${item.id}_${seen.size}`;
+        }
+        seen.add(item.id);
+    }
+    return items;
+}
+
 async function setupKoreanLocale(page: any) {
     await page.setExtraHTTPHeaders({
         'Accept-Language': 'ko-KR,ko;q=0.9',
@@ -97,8 +121,15 @@ async function extractListItems(page: any, listSelector: string) {
             if (!linkEl) return null;
 
             const link = linkEl.href;
+            // 배지 판정 패턴은 파일 상단 BADGE_TITLE_RE와 동일하게 유지한다.
+            const BADGE_RE = /^(빠른예약|TOP\s*\d+|ONLY\s*솜씨당|솜씨셀렉트|BEST|NEW)$/i;
+            const lines = ((linkEl as HTMLElement).innerText || '')
+                .split(String.fromCharCode(10)).map((x: string) => x.trim()).filter(Boolean);
             const titleEl = linkEl.querySelector('div:nth-child(3)');
-            const title = titleEl ? (titleEl as HTMLElement).innerText.trim() : ((linkEl as HTMLElement).innerText || '').trim().split(String.fromCharCode(10))[0].trim();
+            const candidate = titleEl ? (titleEl as HTMLElement).innerText.trim() : '';
+            const title = (candidate && !BADGE_RE.test(candidate))
+                ? candidate
+                : (lines.find((x: string) => x.length >= 8 && !BADGE_RE.test(x) && !/[0-9,]+원/.test(x)) || '');
 
             const imgDiv = linkEl.querySelector('div > div');
             let image = '';
@@ -220,6 +251,7 @@ async function scrapeDetailPage(detailPage: any, item: any) {
             // keeping for richness if it exists alongside new selectors
             const parking = document.querySelector('.detail-car')?.textContent?.trim() || '';
             const metaDescription = document.querySelector('meta[name="description"], meta[property="og:description"]')?.getAttribute('content')?.trim() || '';
+            const ogTitle = document.querySelector('meta[property="og:title"]')?.getAttribute('content')?.trim() || '';
             const canonical = document.querySelector('link[rel="canonical"]')?.getAttribute('href') || window.location.href;
             const keywords = document.querySelector('meta[name="keywords"]')?.getAttribute('content')?.split(',')
                 .map((keyword) => keyword.trim())
@@ -240,6 +272,7 @@ async function scrapeDetailPage(detailPage: any, item: any) {
                 detailImage,
                 parking,
                 metaDescription,
+                ogTitle,
                 canonical,
                 keywords,
                 bodyText: (document.body?.innerText || '').slice(0, 3000),
@@ -391,9 +424,27 @@ async function scrape() {
                 const existing = existingDataMap.get(item.link);
                 const hasRichDetail = existing.address && !String(existing.address).startsWith('http') && existing.description && existing.priceDetail;
                 if (hasRichDetail) {
-                    results.push(existing);
-                    process.stdout.write(` [Skipped - Exists] \r`);
-                    continue;
+                    // 가격·주소 등 rich 필드는 보존하고 제목·id·이미지만 새로 덮는다.
+                    const merged = { ...existing };
+                    if (!isBadgeTitle(item.title)) {
+                        merged.title = item.title.trim();
+                        merged.id = `class_${slugify(merged.title)}`;
+                    } else if (isBadgeTitle(existing.title)) {
+                        const recovered = titleFromDescription(existing.description);
+                        if (recovered) {
+                            merged.title = recovered;
+                            merged.id = `class_${slugify(recovered)}`;
+                        }
+                    }
+                    if (item.image && !item.image.includes('img_loding_bg')) {
+                        merged.image = item.image;
+                    }
+                    if (!isBadgeTitle(merged.title)) {
+                        results.push(merged);
+                        process.stdout.write(` [Skipped - Exists, title refreshed] \r`);
+                        continue;
+                    }
+                    console.warn(`\nBadge title unresolved for ${item.link}; falling through to detail scrape.`);
                 }
             }
 
@@ -411,9 +462,20 @@ async function scrape() {
                     finalImage = detailInfo.detailImage || '';
                 }
 
+                const detailTitle = !isBadgeTitle(item.title)
+                    ? item.title.trim()
+                    : (!isBadgeTitle(detailInfo.ogTitle)
+                        ? detailInfo.ogTitle.trim()
+                        : titleFromDescription(detailInfo.metaDescription));
+                if (!detailTitle) {
+                    console.warn(`\nBadge title unresolved after detail scrape: ${item.link}`);
+                    const existing = existingDataMap.get(item.link);
+                    if (existing) results.push(existing);
+                    continue;
+                }
                 results.push({
-                    id: `class_${slugify(item.title)}`,
-                    title: item.title,
+                    id: `class_${slugify(detailTitle)}`,
+                    title: detailTitle,
                     date: '상시',
                     venue: detailInfo.location && detailInfo.location !== '상세페이지 참조' ? detailInfo.location : '솜씨당 클래스',
                     address: detailInfo.location && detailInfo.location !== '상세페이지 참조' ? detailInfo.location : '',
@@ -459,6 +521,9 @@ async function scrape() {
             fs.mkdirSync(dir, { recursive: true });
         }
 
+        ensureUniqueIds(results);
+        const badgeRemaining = results.filter((x: any) => isBadgeTitle(x.title)).length;
+        if (badgeRemaining > 0) console.warn(`SSSD badge titles remaining after scrape: ${badgeRemaining}/${results.length}`);
         if (results.length === 0) { const retained = Array.from(existingDataMap.values()); if (retained.length > 0) { console.warn('SSSD list scrape found 0 items; retaining ' + retained.length + ' existing items for the next retry.'); atomicWriteJson(OUTPUT_FILE, retained); } else { throw new Error('SSSD list scrape found 0 items and no existing dataset is available.'); } } else { atomicWriteJson(OUTPUT_FILE, results); }
 
     } catch (e) {
