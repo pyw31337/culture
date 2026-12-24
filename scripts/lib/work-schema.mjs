@@ -10,7 +10,7 @@
  */
 import { judgeMatch, titleMatch, workIdentity } from './work-match.mjs';
 
-export const CACHE_SCHEMA = 2;
+export const CACHE_SCHEMA = 3;
 export const MAX_STILLS = 5;
 export const RETRY_MS = 30 * 864e5;
 export const WORK_EXTRA_FIELDS = ['synopsis', 'runtime', 'genres', 'still_images', 'tmdb_type', 'kmdb_id'];
@@ -79,20 +79,27 @@ export function wantsTvFirst(w = {}) {
  * 제목이 비슷할 뿐이거나, 연도를 모르거나, 같은 조건의 후보가 둘 이상이면 고르지 않는다(undefined).
  * 감독까지의 확인은 상세 응답을 받은 뒤 work-match.mjs 의 judgeMatch 가 한다.
  */
-export function pickSearchResult(results, title, year, mediaType = 'movie') {
+export function pickSearchResult(results, title, year, mediaType = 'movie', identity = {}) {
   const nameOf = (x) => (mediaType === 'tv' ? x.name ?? x.title : x.title ?? x.name) ?? '';
   const origOf = (x) => (mediaType === 'tv' ? x.original_name ?? x.original_title : x.original_title ?? x.original_name) ?? '';
   const gapOf = (x) => Math.abs(Number(String(x.release_date || x.first_air_date || '').slice(0, 4) || NaN) - Number(year));
+  const imdbId = String(identity.imdb_id || identity.imdbId || '').trim();
+  const wikidataId = String(identity.wikidata_id || identity.wikidataId || '').trim();
+  const byId = (results || []).find((x) => (imdbId && x.imdb_id === imdbId) || (wikidataId && x.wikidata_id === wikidataId));
+  if (byId) return byId;
   if (!Number(year)) return undefined;
-  const same = (results || []).filter((x) => x.poster_path && gapOf(x) <= 1
-    && titleMatch({ title }, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact');
-  const best = Math.min(...same.map(gapOf));
-  const top = same.filter((x) => gapOf(x) === best);
-  return top.length === 1 ? top[0] : undefined;
+  // 연도만 가까운 다른 제목은 채택하지 않는다(오매칭 폴백 없음). 영문 제목까지 정확히 같으면 연도 ±2, 포스터가 없어도 채택한다.
+  const wanted = { title, titleEn: identity.title_en || identity.titleEn, originalTitle: identity.original_title || identity.originalTitle };
+  const same = (results || []).filter((x) => gapOf(x) <= 2 && titleMatch(wanted, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact');
+  same.sort((a, b) => Number(Boolean(b.poster_path)) - Number(Boolean(a.poster_path)) || gapOf(a) - gapOf(b));
+  if (!same.length) return undefined;
+  const [top, next] = same;
+  if (next && Boolean(next.poster_path) === Boolean(top.poster_path) && gapOf(next) === gapOf(top) && next.id !== top.id) return undefined;
+  return top;
 }
 
 /** 기존 호출 호환용(movie 기준) */
-export const pickResult = (results, title, year) => pickSearchResult(results, title, year, 'movie');
+export const pickResult = (results, title, year, identity = {}) => pickSearchResult(results, title, year, 'movie', identity);
 
 /**
  * 캐시를 스키마 2 로 무손실 마이그레이션한다.
