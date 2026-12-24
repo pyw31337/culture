@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T09:49:08.077Z",
+  "checkedAt": "2026-12-24T11:03:06.185Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8198,
-  "verified": 8065,
-  "unavailable": 133,
+  "total": 8229,
+  "verified": 8098,
+  "unavailable": 131,
   "pending": 0,
-  "recoveredFromAlternate": 91,
+  "recoveredFromAlternate": 90,
   "unavailableSamples": [
     {
       "id": "perf_문산관에_왜_왔니_왜_왔니_문의문화유산단지_저잣거리_문산관_노현리고_8ed39721",
@@ -44,13 +44,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_퍼스널컬러_기반_1_1_맞춤형_디테일_메이크업_클래스",
       "title": "퍼스널컬러 기반! 💖1:1 맞춤형 디테일 메이크업 클래스💖",
       "source": "remote",
@@ -58,15 +51,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_범죄도시5",
-      "title": "범죄도시5",
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_임영웅_아임_히어로_더_스타디움_2",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
+      "id": "movie_본어게인코리아",
+      "title": "본어게인코리아",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -95,13 +95,6 @@
     {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_겨울_감성_가득_컵케이크_4구",
-      "title": "겨울 감성 가득 컵케이크 (4구)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -163,6 +156,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
+      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
       "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
       "source": "remote",
@@ -179,6 +179,13 @@
     {
       "id": "class_2인1개_딸기_생망고_생크림_케이크_커플클래스",
       "title": "2인1개 딸기/생망고 생크림 케이크 커플클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
+      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,13 +226,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
-      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_딸기초코케이크_원데이클래스",
       "title": "딸기초코케이크 원데이클래스",
       "source": "remote",
@@ -242,13 +242,6 @@
     {
       "id": "class_빠작_휘낭시에_겉바속촉_베이킹_원데이_클래스",
       "title": "빠작! 휘낭시에 겉바속촉 베이킹 원데이 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
-      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -319,13 +312,6 @@
     {
       "id": "movie_바다탐험대옥토넛어보브앤비욘드_똘똘뭉쳐대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_임영웅_아임히어로더스타디움2",
-      "title": "임영웅ㅣ아임 히어로 더 스타디움 2",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -726,6 +712,22 @@
     {
       "id": "ott_naver_운명전쟁49",
       "title": "운명전쟁49",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_원경",
+      "title": "원경",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

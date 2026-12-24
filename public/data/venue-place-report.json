@@ -1,18 +1,15 @@
 {
-  "checkedAt": "2026-12-24T09:49:04.666Z",
+  "checkedAt": "2026-12-24T11:03:01.726Z",
   "status": "warn",
-  "venueCount": 4347,
-  "matchedCount": 2662,
-  "highConfidenceMatchCount": 2001,
+  "venueCount": 4338,
+  "matchedCount": 2652,
+  "highConfidenceMatchCount": 1994,
   "needsReviewCount": 20,
-  "notFoundCount": 696,
-  "pendingLookupCount": 7,
+  "notFoundCount": 688,
+  "pendingLookupCount": 20,
   "insufficientIdentityCount": 361,
-  "lookupReady": true,
-  "providersConfigured": [
-    "kakao",
-    "naver"
-  ],
+  "lookupReady": false,
+  "providersConfigured": [],
   "queue": [
     {
       "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
@@ -75,6 +72,23 @@
       ]
     },
     {
+      "venueId": "venue_부산문화회관_1y20as2",
+      "officialName": "부산문화회관",
+      "address": "부산 남구 유엔평화로76번길 1",
+      "query": "부산문화회관 부산 남구",
+      "priority": 112,
+      "performanceCount": 14,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "호두까기 인형",
+        "바다탐험대 옥토넛 시즌4: 숨겨진 보물을 찾아라!",
+        "바리톤 윤오건 독창회: 슈베르트 겨울 나그네"
+      ]
+    },
+    {
       "venueId": "venue_김포아트홀_12g6eea",
       "officialName": "김포아트홀",
       "address": "경기도 김포시 돌문로 26 (사우동)",
@@ -118,6 +132,181 @@
       "sampleTitles": [
         "2027 하절기 FANMEETING in SEOUL ［ENCORE:끝나지 않은 여름］"
       ]
+    },
+    {
+      "venueId": "venue_경상남도거제시옥포중앙로323층더타미_a8o4mx",
+      "officialName": "경상남도 거제시 옥포중앙로 32 3층 더타미",
+      "address": "경상남도 거제시 신부로4길 40 (장승포동) 총명사 인근 몽돌개",
+      "query": "경상남도 거제시 옥포중앙로 32 3층 더타미 경남 거제시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "장승포 신년해맞이 행사"
+      ]
+    },
+    {
+      "venueId": "venue_경상남도거창군거창읍거함대로337260사과전시관천적생태과학관_1hvzktv",
+      "officialName": "경상남도 거창군 거창읍 거함대로 3372-60 \"사과전시관,천적생태과학관\"",
+      "address": "경상남도 거창군 신원면 덕산리 산57 감악산 정상",
+      "query": "경상남도 거창군 거창읍 거함대로 3372-60 \"사과전시관,천적생태과학관\" 경남 거창군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "감악산 해맞이 행사"
+      ]
+    },
+    {
+      "venueId": "venue_광야아트센터_1qkofhh",
+      "officialName": "광야아트센터",
+      "address": "서울 강남구 선릉로 806",
+      "query": "광야아트센터 서울 강남구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "더 북: 성경이 된 사람들"
+      ]
+    },
+    {
+      "venueId": "venue_구리행정복지센터_yci9zg",
+      "officialName": "구리행정복지센터",
+      "address": "경기 구리시 아차산로 453",
+      "query": "구리행정복지센터 경기 구리시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "어린이 서커스 매직쇼 [구리]"
+      ]
+    },
+    {
+      "venueId": "venue_금산다락원생명의집_1od1eld",
+      "officialName": "금산다락원 생명의집",
+      "address": "충남 금산군 금산읍 금산로 1559",
+      "query": "금산다락원 생명의집 충남 금산군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "살포 [금산]"
+      ]
+    },
+    {
+      "venueId": "venue_대구서구문화회관공연장_v61xaj",
+      "officialName": "대구서구문화회관 공연장",
+      "address": "대구광역시 서구 당산로 403 (이현동)",
+      "query": "대구서구문화회관 공연장 대구 서구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "대구서구문화회관 송년음악회: 아듀! 2026"
+      ]
+    },
+    {
+      "venueId": "venue_어울림정육식당서울대입구역점_17gsdg1",
+      "officialName": "어울림정육식당 서울대입구역점",
+      "address": "서울 관악구 남부순환로 1808",
+      "query": "어울림정육식당 서울대입구역점 서울 관악구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "기타가 처음이어도 OK! 함께 즐기는 통기타 원데이 클래스"
+      ]
+    },
+    {
+      "venueId": "venue_위치대한민국부산광역시수영구민락동광남로2711층_1x3wi2j",
+      "officialName": "위치대한민국 부산광역시 수영구 민락동 광남로 271 1층",
+      "address": "부산광역시 수영구 광안해변로 219 (광안동) 광안리해수욕장 일원",
+      "query": "위치대한민국 부산광역시 수영구 민락동 광남로 271 1층 부산 수영구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "카운트다운 부산"
+      ]
+    },
+    {
+      "venueId": "venue_천하제일탈공작소천탈공간_1g6n2i8",
+      "officialName": "천하제일탈공작소 천탈공간",
+      "address": "서울특별시 영등포구 경인로 757 (문래동3가)",
+      "query": "천하제일탈공작소 천탈공간 서울 영등포구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "천탈쌀롱 (12월)"
+      ]
+    },
+    {
+      "venueId": "venue_커먼즈필드춘천_qpo6kr",
+      "officialName": "커먼즈필드 춘천",
+      "address": "강원도 춘천시 공지로 255",
+      "query": "커먼즈필드 춘천 강원 춘천시",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "춘천시립합창단 모닝콘서트, Pause: 쉼 Ⅰ. 겨울, 그리고 봄을 기다리며"
+      ]
+    },
+    {
+      "venueId": "venue_태안군문화예술회관_1nfqoda",
+      "officialName": "태안군문화예술회관",
+      "address": "충청남도 태안군 태안읍 백화로 200",
+      "query": "태안군문화예술회관 충청남도 태안군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "alias_merge_candidate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "태안 드림업콘서트: Beyond the HipHop Festa"
+      ]
+    },
+    {
+      "venueId": "venue_홍주문화회관_1byiugq",
+      "officialName": "홍주문화회관",
+      "address": "충남 홍성군 홍성읍 내포로 164",
+      "query": "홍주문화회관 충남 홍성군",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "홍성군민과 함께하는 국악관현악"
+      ]
     }
   ],
   "insufficientIdentityQueue": [
@@ -127,7 +316,7 @@
       "address": "",
       "query": "장소 확인 필요",
       "priority": 200,
-      "performanceCount": 405,
+      "performanceCount": 407,
       "reviewFlags": [
         "invalid_coordinate",
         "missing_detailed_address",
@@ -703,6 +892,22 @@
       "sampleTitles": [
         "<뮤지컬> (2026년성탄가족 뮤지컬) 산타마을의 루돌프와산타클로스 - 포항 (26/12/25)",
         "<뮤지컬> 호두까기인형 - 포항 (27/01/09)"
+      ]
+    },
+    {
+      "venueId": "venue_광진구_1jffdyp",
+      "officialName": "광진구",
+      "address": "서울 광진구 능동로 216",
+      "query": "광진구 서울 광진구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "마크라메 리본 도어벨 원데이클래스",
+        "마크라메 댕댕터그 원데이클래스"
       ]
     },
     {
@@ -2032,21 +2237,6 @@
       "sampleTitles": [
         "<뮤지컬> 타키포오 몬스터 전쟁의 서막 ; 더 좀비 - 안산 (27/01/16 ~ 27/01/17)"
       ]
-    },
-    {
-      "venueId": "venue_경기안산시_ddqmkf",
-      "officialName": "경기 안산시",
-      "address": "경기도 안산시 단원구 고잔동 817번지",
-      "query": "경기 안산시 경기 안산시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 타키포오 - 안산 (27/01/16 ~ 27/01/17)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -2269,24 +2459,6 @@
       "reason": "name=0.29, address=0.00, distance=unknown"
     },
     {
-      "venueId": "venue_부산광역시부산진구전포동서전로37번길26_1jvlyn4",
-      "status": "needs_review",
-      "provider": "naver",
-      "providerPlaceId": "https://www.instagram.com/531_jewelry/",
-      "officialName": "오삼일주얼리공방",
-      "roadAddressName": "부산광역시 부산진구 서전로37번길 26 B사동 205호",
-      "addressName": "부산광역시 부산진구 전포동 664-7 B사동 205호",
-      "lat": 35.1589204,
-      "lng": 129.0642121,
-      "url": "https://www.instagram.com/531_jewelry/",
-      "categoryName": "생활,편의>공방",
-      "confidence": 0.15,
-      "matchedAt": "",
-      "checkedAt": "2026-12-18T16:29:01.177Z",
-      "query": "부산광역시 부산진구 전포동 서전로37번길 26 부산진구 전포동",
-      "reason": "name=0.00, address=0.00, distance=1m"
-    },
-    {
       "venueId": "venue_용산역_12u1gv7",
       "status": "needs_review",
       "provider": "kakao",
@@ -2396,23 +2568,39 @@
       "checkedAt": "2026-11-20T16:29:35.872Z",
       "query": "김포 딸기체험 김포 딸기체험",
       "reason": "name=0.40, address=0.00, distance=unknown"
+    },
+    {
+      "venueId": "venue_도이조이키즈파크_18h24vb",
+      "status": "needs_review",
+      "provider": "kakao",
+      "providerPlaceId": "581788972",
+      "officialName": "클래비키즈파크",
+      "roadAddressName": "서울 광진구 광나루로 441",
+      "addressName": "서울 광진구 능동 18-11",
+      "lat": 37.5469981333226,
+      "lng": 127.07817585149,
+      "phone": "02-6677-6360",
+      "url": "http://place.map.kakao.com/581788972",
+      "categoryName": "가정,생활 > 유아 > 놀이시설 > 키즈카페",
+      "confidence": 0.2,
+      "matchedAt": "",
+      "checkedAt": "2026-11-20T16:29:35.872Z",
+      "query": "도이조이 키즈파크 도이조이 키즈파크",
+      "reason": "name=0.40, address=0.00, distance=unknown"
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-24T09:49:04.666Z",
+    "checkedAt": "2026-12-24T11:03:01.726Z",
     "status": "warn",
-    "venueCount": 4347,
-    "matchedCount": 2662,
-    "highConfidenceMatchCount": 2001,
+    "venueCount": 4338,
+    "matchedCount": 2652,
+    "highConfidenceMatchCount": 1994,
     "needsReviewCount": 20,
-    "notFoundCount": 696,
-    "pendingLookupCount": 7,
+    "notFoundCount": 688,
+    "pendingLookupCount": 20,
     "insufficientIdentityCount": 361,
-    "lookupReady": true,
-    "providersConfigured": [
-      "kakao",
-      "naver"
-    ],
+    "lookupReady": false,
+    "providersConfigured": [],
     "staleCacheCount": 0,
     "topQueue": [
       {
@@ -2476,6 +2664,23 @@
         ]
       },
       {
+        "venueId": "venue_부산문화회관_1y20as2",
+        "officialName": "부산문화회관",
+        "address": "부산 남구 유엔평화로76번길 1",
+        "query": "부산문화회관 부산 남구",
+        "priority": 112,
+        "performanceCount": 14,
+        "reviewFlags": [
+          "high_confidence_similarity_merge",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "호두까기 인형",
+          "바다탐험대 옥토넛 시즌4: 숨겨진 보물을 찾아라!",
+          "바리톤 윤오건 독창회: 슈베르트 겨울 나그네"
+        ]
+      },
+      {
         "venueId": "venue_김포아트홀_12g6eea",
         "officialName": "김포아트홀",
         "address": "경기도 김포시 돌문로 26 (사우동)",
@@ -2519,6 +2724,36 @@
         "sampleTitles": [
           "2027 하절기 FANMEETING in SEOUL ［ENCORE:끝나지 않은 여름］"
         ]
+      },
+      {
+        "venueId": "venue_경상남도거제시옥포중앙로323층더타미_a8o4mx",
+        "officialName": "경상남도 거제시 옥포중앙로 32 3층 더타미",
+        "address": "경상남도 거제시 신부로4길 40 (장승포동) 총명사 인근 몽돌개",
+        "query": "경상남도 거제시 옥포중앙로 32 3층 더타미 경남 거제시",
+        "priority": 8,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "장승포 신년해맞이 행사"
+        ]
+      },
+      {
+        "venueId": "venue_경상남도거창군거창읍거함대로337260사과전시관천적생태과학관_1hvzktv",
+        "officialName": "경상남도 거창군 거창읍 거함대로 3372-60 \"사과전시관,천적생태과학관\"",
+        "address": "경상남도 거창군 신원면 덕산리 산57 감악산 정상",
+        "query": "경상남도 거창군 거창읍 거함대로 3372-60 \"사과전시관,천적생태과학관\" 경남 거창군",
+        "priority": 8,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "alias_merge_candidate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "감악산 해맞이 행사"
+        ]
       }
     ],
     "topInsufficientIdentityQueue": [
@@ -2528,7 +2763,7 @@
         "address": "",
         "query": "장소 확인 필요",
         "priority": 200,
-        "performanceCount": 405,
+        "performanceCount": 407,
         "reviewFlags": [
           "invalid_coordinate",
           "missing_detailed_address",
