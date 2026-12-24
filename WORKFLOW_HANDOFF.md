@@ -40,3 +40,10 @@ The authoritative workflow files remain in this repository under `.github/workfl
   ```
 - 오래된 브랜치는 예전 이력을 그대로 갖고 있어 저장소를 계속 무겁게 합니다. 쓰지 않는 브랜치는 GitHub에서 삭제하세요.
 - 앞으로도 매일 데이터를 커밋하면 용량이 다시 늘어납니다. 필요할 때 같은 방식(데이터 경로만 이력에서 제거)으로 정리할 수 있습니다.
+
+## 2026-12-24 작품 원장 확장(워크플로 변경 없음)
+
+- `scripts/resolve-work-posters.mjs` 가 TMDB `search/movie`·`search/tv` 이중 검색과 캐시 스키마 2(overview·backdrop_path·genre_ids·tmdb_type·개봉일)를 쓰도록 바뀌었습니다. 선택 환경변수 `KMDB_API_KEY` 가 있으면 KMDb 폴백을 타고, 없으면 TMDB 단독으로 동작합니다.
+- `daily-update.yml` 의 `run_step "Resolve Requested Work Posters" npm run works:posters` 와 `run_step "Rebuild Works Registry" node scripts/build-works-registry.mjs` 가 그대로 새 스크립트를 호출합니다(워크플로 파일 수정 없음).
+- `KMDB_API_KEY` 를 GitHub Actions 에서 쓰려면 저장소 시크릿 추가 + `daily-update.yml` 의 해당 스텝 `env` 에 `KMDB_API_KEY: ${{ secrets.KMDB_API_KEY }}` 한 줄을 넣는 별도 변경이 필요합니다(아직 미적용).
+- 인벤토리(`macmini-workflow-handoff`) 동기화 필요.

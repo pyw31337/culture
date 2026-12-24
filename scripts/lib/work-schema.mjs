@@ -1,0 +1,284 @@
+/**
+ * 작품 원장(works.json)·포스터 캐시 공용 스키마 도우미.
+ *
+ * - 확장 필드 6종(synopsis, runtime, genres, still_images, tmdb_type, kmdb_id)을 기존 필드와
+ *   호환되는 형태로 정규화합니다(없는 값은 "", null, []).
+ * - works-poster-cache.json 스키마 2(movie/tv 이중 검색) 로의 무손실 마이그레이션과
+ *   재조회 판정을 담당합니다.
+ * 외부 의존성 없음(node 22). 비밀값은 다루지 않습니다.
+ */
+import { norm } from './work-norm.mjs';
+
+export const CACHE_SCHEMA = 2;
+export const MAX_STILLS = 5;
+export const RETRY_MS = 30 * 864e5;
+export const WORK_EXTRA_FIELDS = ['synopsis', 'runtime', 'genres', 'still_images', 'tmdb_type', 'kmdb_id'];
+export const TMDB_IMG = 'https://image.tmdb.org/t/p/';
+
+/** "150분" · "1시간 30분" · 94 · "94" → 분(정수) | null */
+export function parseRuntime(v) {
+  if (typeof v === 'number') return Number.isFinite(v) && v > 0 ? Math.round(v) : null;
+  const s = String(v ?? '').trim();
+  if (!s) return null;
+  const hm = s.match(/(\d+)\s*시간(?:\s*(\d+)\s*분)?/);
+  if (hm) {
+    const n = Number(hm[1]) * 60 + Number(hm[2] || 0);
+    return n > 0 ? n : null;
+  }
+  const mm = s.match(/(\d+)\s*분/);
+  if (mm) return Number(mm[1]) || null;
+  const only = s.match(/^(\d+)$/);
+  if (only) return Number(only[1]) || null;
+  return null;
+}
+
+/** 장르 배열/쉼표 문자열 → 중복 없는 문자열 배열 */
+export function splitGenres(v) {
+  const arr = Array.isArray(v) ? v : String(v ?? '').split(/[,·/|]+/);
+  return [...new Set(arr.map((s) => String(s ?? '').trim()).filter(Boolean))];
+}
+
+/** 이미지 URL(배열/문자열) → http(s) 중복 제거(같은 파일의 다른 해상도는 하나로), 최대 max장 */
+export function normalizeImages(v, max = MAX_STILLS) {
+  const arr = Array.isArray(v) ? v : v ? [v] : [];
+  const seen = new Set();
+  const out = [];
+  for (const raw of arr) {
+    const url = String(raw ?? '').trim();
+    if (!/^https?:\/\//.test(url)) continue;
+    const key = url.replace(/\/t\/p\/(?:w\d+|original)\//, '/t/p/');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(url);
+    if (out.length >= max) break;
+  }
+  return out;
+}
+
+/** 확장 필드 6종만 뽑아 기본값과 함께 정규화한다. 기존 필드는 건드리지 않는다. */
+export function workExtras(src = {}) {
+  return {
+    synopsis: String(src.synopsis ?? '').trim(),
+    runtime: parseRuntime(src.runtime),
+    genres: splitGenres(src.genres),
+    still_images: normalizeImages(src.still_images),
+    tmdb_type: src.tmdb_type === 'tv' ? 'tv' : src.tmdb_type === 'movie' ? 'movie' : '',
+    kmdb_id: String(src.kmdb_id ?? '').trim(),
+  };
+}
+
+/** 작품 type 이 드라마/시리즈/TV/예능이면 tv 를 먼저 찾는다. */
+export function wantsTvFirst(w = {}) {
+  const hint = [w.type, w.media_type, w.kind, w.category].filter(Boolean).join(' ');
+  return /(드라마|시리즈|시트콤|예능|티비|\btv\b|series|sitcom|variety|drama)/i.test(hint);
+}
+
+/** 검색 결과에서 제목이 같고 연도 차이가 ±1 이내인 항목 우선, 없으면 연도 있는 같은 제목 우선(movie/tv 공용). */
+export function pickSearchResult(results, title, year, mediaType = 'movie') {
+  const nameOf = (x) => (mediaType === 'tv' ? x.name ?? x.title : x.title ?? x.name) ?? '';
+  const origOf = (x) => (mediaType === 'tv' ? x.original_name ?? x.original_title : x.original_title ?? x.original_name) ?? '';
+  const dateOf = (x) => x.release_date || x.first_air_date || '';
+  const withPoster = (results || []).filter((x) => x.poster_path);
+  const same = withPoster.filter((x) => norm(nameOf(x)) === norm(title) || norm(origOf(x)) === norm(title));
+  const near = (x) => !year || !dateOf(x) || Math.abs(Number(String(dateOf(x)).slice(0, 4)) - year) <= 1;
+  return same.find(near) || withPoster.find((x) => near(x) && (!year || dateOf(x)));
+}
+
+/** 기존 호출 호환용(movie 기준) */
+export const pickResult = (results, title, year) => pickSearchResult(results, title, year, 'movie');
+
+/**
+ * 캐시를 스키마 2 로 무손실 마이그레이션한다.
+ * 기존 기록의 모든 필드·값은 그대로 두고, 비어 있던 schema/tried_tv 만 채운다.
+ * schema 1(= 예전 movie 단일 검색 시절)은 miss 재시도 대상으로 남는다(needsLookup).
+ */
+export function migrateCache(cache) {
+  const src = cache && typeof cache === 'object' ? cache : {};
+  const works = src.works && typeof src.works === 'object' ? src.works : {};
+  const out = { ...src, schema: CACHE_SCHEMA, works: {} };
+  for (const [key, value] of Object.entries(works)) {
+    if (!value || typeof value !== 'object') { out.works[key] = value; continue; }
+    out.works[key] = {
+      ...value,
+      schema: Number(value.schema) || 1,
+      tried_tv: value.tried_tv === true,
+    };
+  }
+  return out;
+}
+
+/**
+ * 이 캐시 항목을 지금 조회해야 하는지.
+ * - 성공(포스터 있음)은 다시 조회하지 않는다(상세 보충은 별도).
+ * - 옛 miss(schema<2 이거나 tv 미시도)는 30일을 기다리지 않고 재시도한다.
+ * - 새 miss 는 30일 뒤 재시도한다.
+ */
+export function needsLookup(prior, now = Date.now()) {
+  if (!prior) return true;
+  if (prior.poster) return false;
+  if (Number(prior.schema || 0) < CACHE_SCHEMA || prior.tried_tv !== true) return true;
+  return now - Date.parse(prior.checked_at || 0) >= RETRY_MS;
+}
+
+/** 포스터는 있지만 상세 기록(film-archive)이 없는 기존 성공분인지 */
+export function needsDetail(prior, hasRecord) {
+  return Boolean(prior?.tmdb && !hasRecord);
+}
+
+export function tmdbDetailPath(mediaType, id) {
+  return `${mediaType === 'tv' ? 'tv' : 'movie'}/${id}`;
+}
+
+export function tmdbSearchParams(title, year, mediaType) {
+  const p = { query: title };
+  if (year) {
+    if (mediaType === 'tv') p.first_air_date_year = String(year);
+    else p.year = String(year);
+  }
+  return p;
+}
+
+/** TMDB 검색 결과 + 상세 응답 → 캐시 한 줄 요약(확장 메타 포함) */
+export function cacheFromTmdb(w, hit, mediaType, detail = null, now = new Date().toISOString(), extra = {}) {
+  const mt = mediaType === 'tv' ? 'tv' : 'movie';
+  const posterPath = hit?.poster_path || detail?.poster_path || '';
+  const backdropPath = hit?.backdrop_path || detail?.backdrop_path || '';
+  const date = mt === 'tv'
+    ? (hit?.first_air_date || detail?.first_air_date || '')
+    : (hit?.release_date || detail?.release_date || '');
+  const genreIds = Array.isArray(hit?.genre_ids)
+    ? hit.genre_ids
+    : (detail?.genres || []).map((g) => g.id).filter((n) => typeof n === 'number');
+  const base = extra.prior || {};
+  return {
+    ...base,
+    id: w.id,
+    title: w.title || w.title_ko,
+    year: Number(w.year) || null,
+    type: mt === 'tv' ? 'tv' : 'movie',
+    tmdb: hit?.id ?? detail?.id ?? base.tmdb ?? '',
+    tmdb_type: mt,
+    poster: posterPath ? `${TMDB_IMG}w500${posterPath}` : (base.poster || ''),
+    source: 'TMDB',
+    overview: hit?.overview || detail?.overview || base.overview || '',
+    backdrop_path: backdropPath || base.backdrop_path || '',
+    genre_ids: genreIds.length ? genreIds : (base.genre_ids || []),
+    release_date: mt === 'movie' ? date : (base.release_date || ''),
+    first_air_date: mt === 'tv' ? date : (base.first_air_date || ''),
+    schema: CACHE_SCHEMA,
+    tried_tv: mt === 'tv' || extra.triedTv === true,
+    checked_at: now,
+  };
+}
+
+/** KMDb 제목의 검색 하이라이트 마크업(!HS…!HE) 제거 */
+export function cleanKmdbTitle(t) {
+  return String(t ?? '').replace(/!HS|!HE/g, '').replace(/\s+/g, ' ').trim();
+}
+
+function kmdbDate(doc) {
+  const raw = String(doc?.repRlsDate || doc?.releaseDate || '').replace(/[^0-9]/g, '');
+  if (raw.length === 8) return `${raw.slice(0, 4)}-${raw.slice(4, 6)}-${raw.slice(6, 8)}`;
+  return '';
+}
+
+/** KMDb search_json2 문서 → 확장 필드 */
+export function kmdbFields(doc = {}) {
+  const plots = doc?.plots?.plot ?? doc?.plot ?? [];
+  const plotArr = Array.isArray(plots) ? plots : [plots];
+  const synopsis = plotArr
+    .map((p) => (typeof p === 'string' ? p : p?.plotText || ''))
+    .map((s) => String(s || '').replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim())
+    .filter(Boolean)
+    .join('\n\n');
+  const list = (s) => String(s || '').split('|').map((u) => u.trim()).filter((u) => /^https?:\/\//.test(u));
+  const posters = list(doc?.posters);
+  const stills = list(doc?.stlls).slice(0, MAX_STILLS);
+  const directors = [doc?.directors?.director].flat().map((d) => d?.directorNm).filter(Boolean);
+  const actors = [doc?.actors?.actor].flat().map((a) => a?.actorNm).filter(Boolean).slice(0, 10);
+  return {
+    kmdb_id: String(doc?.DOCID || doc?.movieSeq || '').trim(),
+    movie_id: String(doc?.movieId || '').trim(),
+    movie_seq: String(doc?.movieSeq || '').trim(),
+    title: cleanKmdbTitle(doc?.title),
+    original_title: cleanKmdbTitle(doc?.titleEng || ''),
+    synopsis,
+    runtime: parseRuntime(doc?.runtime),
+    genres: splitGenres(doc?.genre),
+    poster: posters[0] || '',
+    poster_large: posters[posters.length - 1] || posters[0] || '',
+    still_images: stills,
+    release_date: kmdbDate(doc),
+    directors,
+    cast: actors,
+  };
+}
+
+/** KMDb 검색 결과에서 제목·연도가 맞는 문서 고르기 */
+export function pickKmdbResult(list, title, year) {
+  const rows = (list || []).filter((d) => d && (d.title || d.titleEng));
+  const same = rows.filter((d) => {
+    const t = norm(cleanKmdbTitle(d.title));
+    const e = norm(cleanKmdbTitle(d.titleEng));
+    const q = norm(title);
+    return t === q || (e && e === q);
+  });
+  const near = (d) => {
+    const y = Number(String(d.repRlsDate || d.releaseDate || '').slice(0, 4));
+    return !year || !y || Math.abs(y - year) <= 1;
+  };
+  return same.find(near) || rows.find((d) => near(d)) || null;
+}
+
+/** KMDb 문서 → works-poster-cache 항목(TMDB 미발견 폴백) */
+export function cacheFromKmdb(w, doc, now = new Date().toISOString()) {
+  const f = kmdbFields(doc);
+  return {
+    id: w.id,
+    title: w.title || w.title_ko,
+    year: Number(w.year) || null,
+    type: 'movie',
+    tmdb: '',
+    tmdb_type: '',
+    poster: f.poster,
+    source: 'KMDb',
+    overview: f.synopsis,
+    runtime: f.runtime,
+    genres: f.genres,
+    still_images: f.still_images,
+    release_date: f.release_date,
+    first_air_date: '',
+    kmdb_id: f.kmdb_id,
+    schema: CACHE_SCHEMA,
+    tried_tv: true,
+    checked_at: now,
+  };
+}
+
+/** KMDb 문서 → film-archive 기록(TMDB 기록과 같은 모양, 평점·순위 없음) */
+export function kmdbArchiveRecord(id, doc, now = new Date().toISOString()) {
+  const f = kmdbFields(doc);
+  return {
+    id,
+    tmdb: 0,
+    title: f.title,
+    original_title: f.original_title,
+    tagline: '',
+    overview: f.synopsis,
+    runtime: f.runtime || 0,
+    release: f.release_date,
+    genres: f.genres,
+    poster: f.poster_large || f.poster,
+    poster_large: f.poster_large || f.poster,
+    backdrop: f.still_images[0] || '',
+    stills: f.still_images,
+    trailers: [],
+    cast: f.cast.map((name) => ({ name, character: '', photo: '' })),
+    directors: f.directors,
+    writers: [],
+    kmdb_id: f.kmdb_id,
+    tmdb_type: 'movie',
+    source: 'KMDb',
+    checked_at: now,
+  };
+}

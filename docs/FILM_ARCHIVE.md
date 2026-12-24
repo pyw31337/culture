@@ -5,14 +5,38 @@ Culture Flow 가 작품·포스터의 수직 소유자이고, 렛츠피플은 �
 ## 데이터 흐름
 1. 렛츠피플이 `https://pyw31337.github.io/people/data/works/catalog.json`(KOBIS 작품 5천여 편, id `kobis-<movieCd>`)을 공개합니다.
 2. `scripts/resolve-work-posters.mjs`(daily-update)가 하루 `MAX_LOOKUPS`(기본 600)건씩 TMDB 에서 작품을 찾아
-   `src/data/works-poster-cache.json`(포스터 요약)과 `src/data/film-archive/<NN>.json`(상세)에 누적합니다. 상세가 없는 기존 성공분은 상세만 채웁니다.
+   `src/data/works-poster-cache.json`(포스터 요약 + 확장 메타)과 `src/data/film-archive/<NN>.json`(상세)에 누적합니다. 상세가 없는 기존 성공분은 상세만 채웁니다.
+   - **movie/tv 이중 검색**: 작품 `type` 이 드라마·시리즈·TV·예능이면 `tv` 먼저, 아니면 `movie` 먼저 찾고 miss 면 반대쪽도 폴백합니다.
+   - **캐시 스키마 2**: `overview`·`backdrop_path`·`genre_ids`·`tmdb_type`·`release_date`/`first_air_date`·`schema`·`tried_tv` 를 저장합니다.
+     예전 `movie` 단일 검색 시절의 miss(`schema: 1`, `tried_tv: false`)는 30일을 기다리지 않고 tv 포함 재시도합니다.
+   - **KMDb 폴백(선택)**: 환경변수 `KMDB_API_KEY` 가 있을 때만 `api.koreafilm.or.kr` `search_json2.jsp?collection=kmdb_new2` 를 조회합니다.
+     TMDB miss 면 KMDb 로 포스터·줄거리·러닝타임·장르·스틸·`kmdb_id` 를 대체하고, 한국 영화(`original_language: ko`)면 `kmdb_id` 만 보강합니다.
+     키가 없으면 네트워크 호출 없이 TMDB 단독으로 동작합니다(CI `daily-update.yml` 은 아직 `KMDB_API_KEY` 를 주입하지 않음).
+   - 호출 간격 260ms(`TMDB_CALL_MS` 로 조정), 비밀값은 환경변수에서만 읽고 로그·오류에 남기지 않습니다.
+   - `--migrate-only`: 캐시만 스키마 2 로 무손실 마이그레이션하고 종료합니다(API 호출 없음).
 3. `scripts/build-works-registry.mjs` 가 `public/data/works.json`(포스터 원장)과 `public/data/film-archive/*.json` 을 발행합니다.
 4. 렛츠피플 작품 페이지가 `film-archive/<shard>.json` 에서 `id` 로 줄거리·예고편·출연진·스틸·포스터를 읽습니다.
    shard = `parseInt(sha1(id).slice(0,8),16) % 64` (두 자리 0 채움).
 
+## works.json 스키마(`culture-works/2`)
+기존 12필드(`id, type, title, year, kobis, tmdb, director, cast, poster, poster_remote, link, source`)는 그대로 두고,
+모든 작품에 확장 6필드를 더합니다(없으면 `""` / `null` / `[]`).
+
+| 필드 | 타입 | 출처 |
+|---|---|---|
+| `synopsis` | string | `movies.json`의 `synopsis`/`description`, 공연 `synopsis`/`description`, `film-archive.overview`, 캐시 `overview` |
+| `runtime` | number\|null (분) | `movies.json` `runningTime`("150분"→150), 공연 `runningTime`, `film-archive.runtime`, 캐시 `runtime` |
+| `genres` | string[] | `movies.json` `subGenre`(쉼표 분해), 공연 `subGenre`, `film-archive.genres`, 캐시 `genres` |
+| `still_images` | string[] (최대 5) | `movies.json` `stillImages`, `film-archive.stills`/`backdrop`, 캐시 `still_images`/`backdrop_path` |
+| `tmdb_type` | `"movie"`\|"tv"\|"" | 검색한 TMDB 엔드포인트(캐시·film-archive), `movies.json` 은 `tmdbId` 가 있으면 `movie` |
+| `kmdb_id` | string | KMDb `DOCID`(또는 `movieSeq`) — KMDb 폴백 시 |
+
+`works.json` 최상위에는 `with_synopsis`, `with_runtime`, `with_still_images`, `with_kmdb`, `extra_fields` 실측 카운트가 추가됩니다.
+`type` 은 캐시에서 `movie` 또는 `tv`(TV 로 찾은 작품)입니다.
+
 ## 기록 스키마(`film-archive/NN.json` = `{ "<work id>": record }`)
-`id, tmdb, title, original_title, tagline, overview, runtime, release, genres[], poster(w780), poster_large(original), backdrop(w1280), stills[≤8], trailers[{site:'YouTube',key,name,type,lang}], cast[≤14 {name,character,photo}], directors[], writers[], source:'TMDB', checked_at`
-평점·순위는 담지 않습니다(중립).
+`id, tmdb, title, original_title, tagline, overview, runtime, release, genres[], poster(w780), poster_large(original), backdrop(w1280), stills[≤8], trailers[{site:'YouTube',key,name,type,lang}], cast[≤14 {name,character,photo}], directors[], writers[], tmdb_type('movie'|'tv'), source('TMDB'|'KMDb'), checked_at`
+TV 기록에는 `seasons`, `episodes` 가 더해지고, KMDb 대체 기록에는 `kmdb_id` 가 들어갑니다. 평점·순위는 담지 않습니다(중립).
 
 ## 이미지 보관 방안(검토)
 | 단계 | 내용 | 용량(5천 편 기준) | 상태 |

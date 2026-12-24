@@ -1,62 +1,121 @@
 #!/usr/bin/env node
 /**
  * 요청 작품 수집기 — 렛츠피플(작품 원장)이 공개한 작품 목록 중 Culture Flow 원장에 없는 작품을 TMDB 에서 찾아
- *  ① src/data/works-poster-cache.json  (포스터 원장용 한 줄 요약)
+ *  ① src/data/works-poster-cache.json  (포스터 원장용 한 줄 요약 + 확장 메타)
  *  ② src/data/film-archive/<NN>.json   (줄거리·예고편·출연진·스틸 등 작품 상세 — 렛츠피플 작품 페이지가 읽음)
  * 에 누적합니다. 작품·포스터의 소유자는 Culture Flow 이고 렛츠피플은 가져다 씁니다.
  *
+ * - 이중 검색: 작품 type 이 드라마/시리즈/TV/예능이면 `tv` 먼저, 아니면 `movie` 먼저 찾고 miss 면 반대쪽도 폴백합니다.
+ * - 캐시 스키마 2: overview(한국어 시놉시스)·backdrop_path·genre_ids·tmdb_type·release_date/first_air_date 를 함께 저장합니다.
+ *   예전 movie 단일 검색 시절의 miss(schema 1)는 30일을 기다리지 않고 tv 포함 재시도합니다.
+ * - KMDb 폴백: KMDB_API_KEY 가 있을 때만. TMDB miss(또는 한국 영화)면 KMDb 에서 포스터·줄거리·러닝타임·장르·스틸·kmdb_id 를 보강합니다.
+ *   키가 없으면 TMDB 단독으로 안전하게 동작합니다.
  * - 체크포인트: 캐시에 있는 작품(성공·miss 모두)은 다시 조회하지 않습니다(miss 는 30일 뒤 재시도). 상세가 아직 없는 기존 성공분은 상세만 채웁니다.
- * - Rate limit: 호출 사이 120ms, 1회 실행당 MAX_LOOKUPS(기본 600)건.
+ * - Rate limit: 호출 사이 260ms, 1회 실행당 MAX_LOOKUPS(기본 600)건.
  * - 연도 허용: 같은 제목이면 개봉연도 차이 ±1년까지 같은 작품으로 봅니다(KOBIS 제작연도와 TMDB 개봉연도가 다른 경우).
- * - 키는 환경변수 TMDB_API_KEY 에서만 읽습니다. 사진·포스터는 TMDB 이미지 CDN 주소(원본 w780/original 경로)만 적고 파일은 내려받지 않습니다.
+ * - 키는 환경변수 TMDB_API_KEY · KMDB_API_KEY 에서만 읽습니다. 사진·포스터는 이미지 CDN 주소만 적고 파일은 내려받지 않습니다.
  *   (자체 WebP 보관은 docs/FILM_ARCHIVE.md 의 2단계)
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { norm } from './lib/work-norm.mjs';
+import {
+  CACHE_SCHEMA,
+  MAX_STILLS,
+  TMDB_IMG,
+  cacheFromKmdb,
+  cacheFromTmdb,
+  kmdbArchiveRecord,
+  kmdbFields,
+  migrateCache,
+  needsLookup,
+  normalizeImages,
+  pickKmdbResult,
+  pickResult,
+  pickSearchResult,
+  tmdbDetailPath,
+  tmdbSearchParams,
+  wantsTvFirst,
+} from './lib/work-schema.mjs';
 
 const ROOT = process.cwd();
 const KEY = process.env.TMDB_API_KEY;
+const KMDB_KEY = process.env.KMDB_API_KEY;
 const WANTED_URL = process.env.WORKS_WANTED_URL || 'https://pyw31337.github.io/people/data/works/catalog.json';
 const MAX = Number(process.env.MAX_LOOKUPS || 600);
+const STEP_MS = Number(process.env.TMDB_CALL_MS || 260);
 const CACHE = path.join(ROOT, 'src/data/works-poster-cache.json');
 const ARCHIVE_DIR = path.join(ROOT, 'src/data/film-archive');
 const SHARDS = 64;
-const IMG = 'https://image.tmdb.org/t/p/';
+const IMG = TMDB_IMG;
+const DETAIL_PARAMS = {
+  append_to_response: 'videos,credits,images',
+  include_image_language: 'ko,en,null',
+  include_video_language: 'ko,en,null',
+};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const RETRY_MS = 30 * 864e5;
+
+export { pickResult };
 
 export const shardOf = (id) => parseInt(crypto.createHash('sha1').update(String(id)).digest('hex').slice(0, 8), 16) % SHARDS;
 const shardFile = (n) => path.join(ARCHIVE_DIR, String(n).padStart(2, '0') + '.json');
 
-/** TMDB 상세 응답 → 작품 상세 기록. 평점·순위는 담지 않는다(중립). */
-export function archiveRecord(id, d, now = new Date().toISOString()) {
+/** TMDB 상세 응답 → 작품 상세 기록. 평점·순위는 담지 않는다(중립). movie/tv 공용. */
+export function archiveRecord(id, d, now = new Date().toISOString(), mediaType = 'movie') {
+  const isTv = mediaType === 'tv';
   const trailers = (d.videos?.results || []).filter((v) => v.site === 'YouTube' && /Trailer|Teaser/.test(v.type))
     .sort((a, b) => (b.iso_639_1 === 'ko') - (a.iso_639_1 === 'ko') || (b.official === true) - (a.official === true))
     .slice(0, 2).map((v) => ({ site: 'YouTube', key: v.key, name: v.name, type: v.type, lang: v.iso_639_1 || '' }));
-  const crew = d.credits?.crew || [];
-  const pick = (job) => crew.filter((c) => c.job === job).slice(0, 3).map((c) => c.name);
-  return {
-    id, tmdb: d.id, title: d.title, original_title: d.original_title, tagline: d.tagline || '', overview: d.overview || '',
-    runtime: d.runtime || 0, release: d.release_date || '', genres: (d.genres || []).map((g) => g.name),
+  const crew = [...(d.credits?.crew || []), ...(isTv ? [].concat(...(d.aggregate_credits?.crew || []).map((c) => (c.jobs || []).map((j) => ({ ...c, job: j.job })))) : [])];
+  const pick = (job) => [...new Set(crew.filter((c) => c.job === job).map((c) => c.name))].slice(0, 3);
+  const runtime = d.runtime || (Array.isArray(d.episode_run_time) ? d.episode_run_time[0] : 0) || 0;
+  const record = {
+    id, tmdb: d.id, title: d.title ?? d.name ?? '', original_title: d.original_title ?? d.original_name ?? '',
+    tagline: d.tagline || '', overview: d.overview || '',
+    runtime, release: d.release_date || d.first_air_date || '', genres: (d.genres || []).map((g) => g.name),
     poster: d.poster_path ? `${IMG}w780${d.poster_path}` : '', poster_large: d.poster_path ? `${IMG}original${d.poster_path}` : '',
     backdrop: d.backdrop_path ? `${IMG}w1280${d.backdrop_path}` : '',
     stills: (d.images?.backdrops || []).slice(0, 8).map((b) => `${IMG}w780${b.file_path}`),
     trailers,
     cast: (d.credits?.cast || []).slice(0, 14).map((c) => ({ name: c.name, character: c.character || '', photo: c.profile_path ? `${IMG}w185${c.profile_path}` : '' })),
     directors: pick('Director'), writers: [...new Set([...pick('Screenplay'), ...pick('Writer')])].slice(0, 3),
+    tmdb_type: isTv ? 'tv' : 'movie',
     source: 'TMDB', checked_at: now,
   };
+  if (isTv) { record.seasons = d.number_of_seasons || 0; record.episodes = d.number_of_episodes || 0; }
+  return record;
 }
 
-/** 제목이 같고 연도 차이가 ±1 이내인 결과를 우선, 없으면 연도 없이 제목이 같은 첫 결과. */
-export function pickResult(results, title, year) {
-  const withPoster = (results || []).filter((x) => x.poster_path);
-  const same = withPoster.filter((x) => norm(x.title) === norm(title) || norm(x.original_title) === norm(title));
-  const near = (x) => !year || !x.release_date || Math.abs(Number(x.release_date.slice(0, 4)) - year) <= 1;
-  return same.find(near) || withPoster.find((x) => near(x) && (!year || x.release_date));
+/**
+ * KMDb(koreafilm.or.kr) 검색 — 키가 없으면 네트워크를 호출하지 않고 null.
+ * ServiceKey 는 로그·오류 메시지에 남기지 않는다.
+ */
+export async function searchKmdb(key, title, year, fetchImpl = fetch) {
+  if (!key) return null;
+  const url = (withYear) => {
+    const q = new URLSearchParams({ collection: 'kmdb_new2', ServiceKey: key, title, listCount: '5', detail: 'Y' });
+    if (withYear && year) { q.set('releaseDts', `${year}0101`); q.set('releaseDte', `${year}1231`); }
+    return `https://api.koreafilm.or.kr/openapi-data2/wisenut/search_api/search_json2.jsp?${q}`;
+  };
+  const rows = async (withYear) => {
+    const r = await fetchImpl(url(withYear));
+    if (!r.ok) throw new Error(`KMDb ${r.status}`);
+    const j = await r.json();
+    return (j?.Data || []).flatMap((d) => d?.Result || []);
+  };
+  const hit = pickKmdbResult(await rows(true), title, year);
+  if (hit) return hit;
+  if (!year) return null;
+  return pickKmdbResult(await rows(false), title, null);
 }
+
+const tmdbThrottled = async (pathname, params) => {
+  try { return await tmdb(pathname, params); } finally { await sleep(STEP_MS); }
+};
+const kmdbThrottled = async (title, year) => {
+  try { return await searchKmdb(KMDB_KEY, title, year); } finally { await sleep(STEP_MS); }
+};
 
 async function tmdb(pathname, params) {
   const q = new URLSearchParams({ api_key: KEY, language: 'ko-KR', ...params });
@@ -65,10 +124,54 @@ async function tmdb(pathname, params) {
   return r.json();
 }
 
+function missEntry(w, title, year) {
+  return {
+    id: w.id, title, year, poster: '', tmdb_type: '',
+    overview: '', backdrop_path: '', genre_ids: [], release_date: '', first_air_date: '',
+    schema: CACHE_SCHEMA, tried_tv: true, checked_at: new Date().toISOString(),
+  };
+}
+
+/** 기존 성공분(포스터만 있는 캐시)을 film-archive 기록으로 스키마 2 메타까지 승격(API 호출 없음) */
+function promoteFromRecord(w, prior, rec, mediaType) {
+  const mt = mediaType === 'tv' ? 'tv' : 'movie';
+  const prefix = `${IMG}w1280`;
+  const backdropPath = (rec.backdrop || '').startsWith(prefix)
+    ? rec.backdrop.slice(prefix.length)
+    : (prior.backdrop_path || '');
+  const date = rec.release || '';
+  return {
+    ...prior,
+    id: prior.id || w.id,
+    title: prior.title || w.title || w.title_ko,
+    year: prior.year ?? (Number(w.year) || null),
+    type: prior.type || (mt === 'tv' ? 'tv' : 'movie'),
+    tmdb_type: mt,
+    overview: prior.overview || rec.overview || '',
+    backdrop_path: backdropPath,
+    genre_ids: prior.genre_ids || [],
+    release_date: mt === 'movie' ? (prior.release_date || date) : (prior.release_date || ''),
+    first_air_date: mt === 'tv' ? (prior.first_air_date || date) : (prior.first_air_date || ''),
+    runtime: prior.runtime ?? (rec.runtime || null),
+    genres: prior.genres?.length ? prior.genres : (rec.genres || []),
+    still_images: normalizeImages(prior.still_images?.length ? prior.still_images : (rec.stills || []).slice(0, MAX_STILLS)),
+    kmdb_id: prior.kmdb_id || rec.kmdb_id || '',
+    schema: CACHE_SCHEMA,
+    tried_tv: prior.tried_tv === true || mt === 'tv',
+  };
+}
+
 async function main() {
+  const migrateOnly = process.argv.includes('--migrate-only');
+  const rawCache = (() => { try { return JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch { return { works: {} }; } })();
+  const cache = migrateCache(rawCache);
+  if (migrateOnly) {
+    fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
+    console.log(`works-poster-cache: ${Object.keys(cache.works).length}건을 스키마 ${CACHE_SCHEMA} 로 무손실 마이그레이션`);
+    return;
+  }
   if (!KEY) { console.log('TMDB_API_KEY 없음 — 요청 작품 수집을 건너뜁니다'); return; }
-  const cache = (() => { try { return JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch { return { works: {} }; } })();
-  cache.works ||= {};
+
   const registry = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/works.json'), 'utf8')).works; } catch { return []; } })();
   const have = new Set(registry.filter((w) => w.poster && w.source !== 'TMDB').map((w) => `${norm(w.title)}:${w.year || ''}`));
   fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
@@ -82,7 +185,8 @@ async function main() {
     wanted = await res.json();
   } catch (e) { console.log(`요청 작품 목록을 가져오지 못했습니다(${e.message}) — 종료`); return; }
 
-  let looked = 0, found = 0, miss = 0, filled = 0;
+  console.log(`TMDB 수집 시작 · 최대 ${MAX}건 · 호출 간격 ${STEP_MS}ms · KMDb ${KMDB_KEY ? '활성' : '비활성(TMDB 단독)'}`);
+  let looked = 0, found = 0, movieFound = 0, tvFound = 0, miss = 0, filled = 0, kmdbFound = 0, kmdbHits = 0;
   for (const w of wanted) {
     if (looked >= MAX) break;
     const title = w.title || w.title_ko; const year = Number(w.year) || null;
@@ -91,33 +195,80 @@ async function main() {
     const prior = cache.works[key];
     const rec = load(shardOf(w.id))[w.id];
     if (have.has(key)) continue;
+
     try {
-      if (prior?.tmdb && !rec) {          // 포스터는 있는데 상세가 없는 기존 성공분: 상세만 채운다
-        looked++;
-        load(shardOf(w.id))[w.id] = archiveRecord(w.id, await tmdb(`movie/${prior.tmdb}`, { append_to_response: 'videos,credits,images', include_image_language: 'ko,en,null', include_video_language: 'ko,en,null' }));
-        filled++; await sleep(120); continue;
+      if (prior?.tmdb) {
+        const mt = prior.tmdb_type === 'tv' ? 'tv' : 'movie';
+        if (!rec) {                               // 포스터는 있는데 상세가 없는 기존 성공분: 상세만 채운다
+          looked++;
+          const detail = await tmdbThrottled(tmdbDetailPath(mt, prior.tmdb), DETAIL_PARAMS);
+          load(shardOf(w.id))[w.id] = archiveRecord(w.id, detail, undefined, mt);
+          cache.works[key] = cacheFromTmdb(w, { id: prior.tmdb }, mt, detail, prior.checked_at || new Date().toISOString(), { prior, triedTv: prior.tried_tv === true });
+          filled++;
+        } else if (Number(prior.schema) < CACHE_SCHEMA || !prior.tmdb_type) {
+          cache.works[key] = promoteFromRecord(w, prior, rec, mt);   // 로컬 메타 승격(호출 없음)
+        }
+        continue;
       }
-      if (prior && (prior.poster || Date.now() - Date.parse(prior.checked_at || 0) < RETRY_MS)) continue;
+      if (!needsLookup(prior, Date.now())) continue;
       looked++;
-      const params = { query: title }; if (year) params.year = String(year);
-      let j = await tmdb('search/movie', params);
-      let hit = pickResult(j.results, title, year);
-      if (!hit && year) { delete params.year; j = await tmdb('search/movie', params); hit = pickResult(j.results, title, year); await sleep(120); }
+
+      // movie ↔ tv 이중 검색: type 힌트가 tv 면 tv 우선, 아니면 movie 우선 후 miss 면 반대쪽 폴백
+      const preferTv = wantsTvFirst(w);
+      const order = preferTv ? ['tv', 'movie'] : ['movie', 'tv'];
+      let hit = null, mediaType = '';
+      for (const mt of order) {
+        let j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, year, mt));
+        let h = pickSearchResult(j.results, title, year, mt);
+        if (!h && year) {
+          j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, null, mt));
+          h = pickSearchResult(j.results, title, year, mt);
+        }
+        if (h) { hit = h; mediaType = mt; break; }
+      }
+
       if (hit) {
         found++;
-        const detail = await tmdb(`movie/${hit.id}`, { append_to_response: 'videos,credits,images', include_image_language: 'ko,en,null', include_video_language: 'ko,en,null' });
-        load(shardOf(w.id))[w.id] = archiveRecord(w.id, detail);
-        cache.works[key] = { id: w.id, title, year, type: 'movie', tmdb: hit.id, poster: `${IMG}w500${hit.poster_path}`, source: 'TMDB', checked_at: new Date().toISOString() };
+        if (mediaType === 'tv') tvFound++; else movieFound++;
+        const detail = await tmdbThrottled(tmdbDetailPath(mediaType, hit.id), DETAIL_PARAMS);
+        const record = archiveRecord(w.id, detail, undefined, mediaType);
+        const entry = cacheFromTmdb(w, hit, mediaType, detail, new Date().toISOString(), { prior });
+        if (KMDB_KEY && detail?.original_language === 'ko') {
+          try {
+            const doc = await kmdbThrottled(title, year);
+            if (doc) {
+              const f = kmdbFields(doc);
+              entry.kmdb_id = f.kmdb_id; entry.kmdb_movie_seq = f.movie_seq;
+              if (!record.overview) record.overview = f.synopsis;
+              if (!record.runtime) record.runtime = f.runtime || 0;
+              if (!record.stills?.length) record.stills = f.still_images;
+              kmdbHits++;
+            }
+          } catch (e) { console.log(`KMDb 보강 실패 ${title}: ${e.message}`); }
+        }
+        load(shardOf(w.id))[w.id] = record;
+        cache.works[key] = entry;
       } else {
-        miss++;
-        cache.works[key] = { id: w.id, title, year, poster: '', checked_at: new Date().toISOString() };
+        // TMDB miss → KMDb 폴백(키가 있을 때만)
+        let doc = null;
+        if (KMDB_KEY) {
+          try { doc = await kmdbThrottled(title, year); } catch (e) { console.log(`KMDb 조회 실패 ${title}: ${e.message}`); }
+        }
+        if (doc) {
+          kmdbFound++;
+          cache.works[key] = cacheFromKmdb(w, doc);
+          const shard = load(shardOf(w.id));
+          if (!shard[w.id]) shard[w.id] = kmdbArchiveRecord(w.id, doc);
+        } else {
+          miss++;
+          cache.works[key] = missEntry(w, title, year);
+        }
       }
     } catch (e) { console.log(`조회 실패 ${title}: ${e.message}`); }
-    await sleep(120);
   }
   for (const [n, rows] of shards) fs.writeFileSync(shardFile(n), JSON.stringify(rows));
   fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
-  console.log(`요청 ${wanted.length}건 중 조회 ${looked}건 · 포스터 확보 ${found}건 · 상세 보충 ${filled}건 · 미발견 ${miss}건`);
+  console.log(`요청 ${wanted.length}건 중 조회 ${looked}건 · 포스터 확보 ${found}건(movie ${movieFound}·tv ${tvFound}) · KMDb 대체 ${kmdbFound}건 · KMDb ID 보강 ${kmdbHits}건 · 상세 보충 ${filled}건 · 미발견 ${miss}건`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();
