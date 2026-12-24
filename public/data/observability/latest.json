@@ -1,1 +1,405 @@
-{"schema":"lets_observability_v1","run_id":"culture-20261223T225624Z","observed_at":"2026-12-23T22:56:24.431019+00:00","service_id":"culture","source":"persisted_culture_calendar+analysis","stages":{"collect":{"status":"success","ok":8048,"artifact":true},"analyze":{"status":"success","ok":8048,"metrics":4,"quality_issue_count":6,"detail":"일정 구성·품질 리포트·수집기·파이프라인 분석"},"quality":{"status":"degraded","quality_issue_count":347,"blocking_issue_count":0,"warning_counts":{"bracketLocationMismatchCount":2,"unknownPriceCount":111,"invalidDateCount":6,"outOfSeasonCount":228},"checked_at":"2026-12-23T20:28:18.830Z","checked_item_count":8048},"publish":{"status":"success","artifact":true}},"counts":{"records":8048,"increment":216,"decline":0,"previous_records":7832,"undated":3746,"ending_within_7d":1617,"duplicate_title_venue":233,"quality_warnings":347,"analysis_issues":6},"artifacts":{"calendar":"1a4479cd9709d474bfa98c60e90e560b41f3afb56fb2e4981894779afa56ab4f"},"analysis":{"schema":"lets_culture_analysis_v1","generated_at":"2026-12-23T22:56:24.584920+00:00","metrics_count":4,"quality":{"issue_count":6,"issues":[{"severity":"low","key":"past","title":"종료일이 지난 일정이 게시되고 있어요","detail":"36건 — 생성 단계의 종료일 필터를 통과한 항목이에요.","count":36},{"severity":"medium","key":"dup","title":"같은 제목·장소가 두 번 이상 있어요","detail":"233건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.","count":233},{"severity":"medium","key":"coords","title":"좌표가 없어 지도에 못 놓는 일정","detail":"932건 — 위치 검색·지도 화면에서 빠집니다.","count":932},{"severity":"low","key":"undated","title":"날짜를 읽을 수 없는 일정","detail":"3746건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.","count":3746},{"severity":"medium","key":"quality","title":"품질 경고가 남아 있어요","detail":"outOfSeason 228, unknownPrice 111, invalidDate 6, bracketLocationMismatch 2","count":347},{"severity":"medium","key":"pipeline","title":"최근 파이프라인 실패가 기록돼 있어요","detail":"festival:scraper-failure, museum:timeout","count":2}]},"sections":{"inventory":{"records":8048,"dated":4302,"undated":3746,"ending_today":100,"ending_within_7d":1617,"ending_within_30d":2500,"past_but_published":36,"open_run":90,"by_genre":[{"key":"class","count":1383},{"key":"museum","count":1319},{"key":"activity","count":845},{"key":"tourism","count":814},{"key":"classic_tradition","count":718},{"key":"musical","count":706},{"key":"exhibition","count":698},{"key":"concert","count":615},{"key":"play","count":347},{"key":"basketball","count":211},{"key":"handball","count":149},{"key":"volleyball","count":138}],"by_region":[{"key":"서울","count":3125},{"key":"경기","count":1569},{"key":"부산","count":459},{"key":"제주","count":331},{"key":"인천","count":281},{"key":"강원","count":273},{"key":"경남","count":247},{"key":"충남","count":245},{"key":"경북","count":236},{"key":"대구","count":209},{"key":"충북","count":185},{"key":"전남","count":179}],"duplicate_ids":0,"duplicate_title_venue":233,"missing_price":1636,"missing_image":19,"missing_coords":932,"missing_address":439},"quality_report":{"status":"warn","checked_at":"2026-12-23T20:28:18.830Z","item_count":8048,"blocking":0,"warnings":[{"key":"outOfSeasonCount","count":228,"meaning":"계절과 맞지 않는 시즌 키워드(겨울철 물놀이 등)","samples":[{"id":"perf_크리스마스_콘서트_세종문화회관_세종체임버홀_20261224","title":"크리스마스 콘서트","genre":"classic_tradition","venue":"세종문화회관","value":"2026.12.24 (목)","reason":"현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다.","posterSourceUrls":["https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a536e1cab0c49c6837d4388441079e9772b&streFileNm=1fcae3fd552a725b59a3297cdc34356424078277cccf491c8dad44ed96e373b4","https://culture.seoul.go.kr/cmmn/file/editorImage/4c04e7f4-46dd-4715-b94f-5694bee34036/png.do","https://culture.seoul.go.kr/cmmn/file/editorImage/27b66e89-d8c2-4481-a62d-c38ba8ad8e99/png.do"],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/remote-cache/remote/perf_크리스마스_콘서트_세종문화회관_세종체임버홀_20261224_56688f04759ad661.webp","poster":"/images/posters/remote-cache/remote/perf_크리스마스_콘서트_세종문화회관_세종체임버홀_20261224_56688f04759ad661.webp","posterUrl":"/images/posters/remote-cache/remote/perf_크리스마스_콘서트_세종문화회관_세종체임버홀_20261224_56688f04759ad661.webp","backupPoster":"https://culture.seoul.go.kr/cmmn/file/imageSrc.do?fileStreCours=35367259ca6485b8ea26e64a6b235a536e1cab0c49c6837d4388441079e9772b&streFileNm=1fcae3fd552a725b59a3297cdc34356424078277cccf491c8dad44ed96e373b4"},{"id":"perf_축제_포천백운계곡_동장군축제_26_12_24_27_02_09_축제_포천백운계곡_동장군_71da57fd","title":"<축제> 포천백운계곡 동장군축제 (26/12/24 ~ 27/02/09)","genre":"exhibition","venue":"경기 포천시","value":"2026.12.24 (목) ~ 2027.02.09 (화)","reason":"현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다.","posterSourceUrls":["https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzAwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjI4MX19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzAxLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjIzNn19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzAyLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MzUzLCJoZWlnaHQiOjUwMH19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzAzLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjI4MX19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzA0LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjIzNn19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzA1LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjIzNn19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzA2LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjIzNn19fQ==","https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzA3LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjIzNn19fQ=="],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/remote-cache/remote/perf_축제_포천백운계곡_동장군축제_26_12_24_27_02_09_축제_포천백운계곡_동장군_71da57f_93f5bc505ea26bfb.webp","poster":"/images/posters/remote-cache/remote/perf_축제_포천백운계곡_동장군축제_26_12_24_27_02_09_축제_포천백운계곡_동장군_71da57f_93f5bc505ea26bfb.webp","posterUrl":"/images/posters/remote-cache/remote/perf_축제_포천백운계곡_동장군축제_26_12_24_27_02_09_축제_포천백운계곡_동장군_71da57f_93f5bc505ea26bfb.webp","backupPoster":"https://image.mom-mom.net/eyJidWNrZXQiOiJtb21tb20tbW9tc3RvdWNoIiwia2V5IjoicGxhY2VzL3NlYXNvbmFsLWV2ZW50cy9mZXN0aXZhbC8yODAyNzAyLzAwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NTAwLCJoZWlnaHQiOjI4MX19fQ=="}]},{"key":"unknownPriceCount","count":111,"meaning":"가격 문자열에서 금액을 해석할 수 없음","samples":[{"id":"perf_FWI_세계프로복싱_랭킹전_세텍_제1전시실_20261225","title":"FWI 세계프로복싱 랭킹전","genre":"exhibition","venue":"세텍 제1전시실","value":"상세페이지 참고 / 상세페이지 참고","reason":"가격 노출 기준으로 해석할 수 있는 금액이 없습니다.","posterSourceUrls":[],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/setec/setec_2323.webp","poster":"/images/posters/setec/setec_2323.webp","posterUrl":"/images/posters/setec/setec_2323.webp","backupPoster":"/images/posters/setec/setec_2323.webp"},{"id":"perf_서울일러스트레이션페어V_22_코엑스_Hall_C_20261224","title":"서울일러스트레이션페어V.22","genre":"exhibition","venue":"코엑스 Hall C","value":"상세페이지 참고 / 상세페이지 참고","reason":"가격 노출 기준으로 해석할 수 있는 금액이 없습니다.","posterSourceUrls":[],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/coex/coex_c550b98cf1911496.webp","poster":"/images/posters/coex/coex_c550b98cf1911496.webp","posterUrl":"/images/posters/coex/coex_c550b98cf1911496.webp","backupPoster":"/images/posters/coex/coex_c550b98cf1911496.webp"}]},{"key":"invalidDateCount","count":6,"meaning":"일정 문자열에서 날짜를 추출할 수 없음","samples":[{"id":"perf_거제맥주축제_경상남도_거제시_~","title":"거제맥주축제","genre":"exhibition","venue":"경상남도 거제시 옥포중앙로 32 3층 더타미","value":"~","reason":"일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다.","posterSourceUrls":[],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/festivals/e08a0271_e312_4025_bf88_d1835fc2d9c3.webp","poster":"/images/posters/festivals/e08a0271_e312_4025_bf88_d1835fc2d9c3.webp","posterUrl":"/images/posters/festivals/e08a0271_e312_4025_bf88_d1835fc2d9c3.webp","backupPoster":"/images/posters/festivals/e08a0271_e312_4025_bf88_d1835fc2d9c3.webp"},{"id":"perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲","title":"10월 이벤트 마녀의 숲체험 프라이빗","genre":"exhibition","venue":"장소 확인 필요","value":"마녀의숲 시간표 기준으로 예약가능","reason":"일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다.","posterSourceUrls":["https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/28/qToM/tgaVAHl8Tp.jpg?width=720&quality=80"],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","poster":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","posterUrl":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","backupPoster":"https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/28/qToM/tgaVAHl8Tp.jpg?width=720&quality=80"}]},{"key":"bracketLocationMismatchCount","count":2,"meaning":"제목의 지역 힌트와 장소·주소 불일치","samples":[{"id":"perf_아기돼지_삼형제_용인_경기아트센터_경기국악원_20261225","title":"아기돼지 삼형제 [용인]","genre":"musical","venue":"경기아트센터","value":"용인","reason":"제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다.","posterSourceUrls":["https://www.kopis.or.kr/upload/pfmPoster/PF_PF306762_261118_102806.jpg","https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306762_202611181028065480.jpg"],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/remote-cache/remote/perf_아기돼지_삼형제_용인_경기아트센터_경기국악원_20261225_67e6a3f6199607f3.webp","poster":"/images/posters/remote-cache/remote/perf_아기돼지_삼형제_용인_경기아트센터_경기국악원_20261225_67e6a3f6199607f3.webp","posterUrl":"/images/posters/remote-cache/remote/perf_아기돼지_삼형제_용인_경기아트센터_경기국악원_20261225_67e6a3f6199607f3.webp","backupPoster":"https://www.kopis.or.kr/upload/pfmPoster/PF_PF306762_261118_102806.jpg"},{"id":"perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓","title":"키즈[경기/김포] 페리 마법의 방 마술공연&마술도구 선물 [5세~11세] 13:30티켓","genre":"activity","venue":"페리 마법의 방 & 청운타로","value":"경기/김포","reason":"제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다.","posterSourceUrls":["https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/Mr1k/roYcARrsUC.jpg?width=720&quality=80"],"posterStatus":"verified","posterCheckedAt":"2026-12-24T11:03:06.185Z","image":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","poster":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","posterUrl":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","backupPoster":"https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/Mr1k/roYcARrsUC.jpg?width=720&quality=80"}]}],"warning_total":347},"sources":{"generated_at":"2026-12-23T20:28:20.545Z","totals":{"sources":31,"ok":31,"stale":0,"warning":0,"failing":0,"fresh":31},"biggest":[{"key":"kopis","label":"KOPIS","count":3707,"age_hours":null},{"key":"baseball","label":"KBO","count":2328,"age_hours":null},{"key":"mochaclass","label":"모카클래스","count":1375,"age_hours":null},{"key":"mommom","label":"맘맘","count":1102,"age_hours":null},{"key":"interpark","label":"인터파크 티켓","count":1080,"age_hours":null},{"key":"museum","label":"맘맘 플레이스","count":892,"age_hours":null}],"stale_sources":[]},"pipeline":{"generated_at":"2026-12-23T03:18:21.288Z","run_id":"51231860180","failures":[{"source":"festival","kind":"scraper-failure","action":"retry-and-retain-on-failure","blocking":false},{"source":"museum","kind":"timeout","action":"retained-last-good-data","blocking":false}],"detail_coverage":[{"source":"kopis","sample":120,"missingPrice":0,"missingAge":1,"missingRuntime":1,"policy":"warn-and-report-in-github-fallback"},{"source":"interpark","sample":48,"missingPrice":21,"missingAge":2,"missingRuntime":6,"policy":"warn-and-report"}],"stability_status":"warn"}}},"note":"게시본은 종료된 일정을 거르므로 건수 변화가 곧 수집 손실은 아니다(decline 필드 참고)."}
+{
+  "schema": "lets_observability_v1",
+  "run_id": "culture-20261224T225521Z",
+  "observed_at": "2026-12-24T22:55:21.241113+00:00",
+  "service_id": "culture",
+  "source": "persisted_culture_calendar+analysis",
+  "stages": {
+    "collect": {
+      "status": "success",
+      "ok": 8093,
+      "artifact": true
+    },
+    "analyze": {
+      "status": "success",
+      "ok": 8093,
+      "metrics": 4,
+      "quality_issue_count": 6,
+      "detail": "일정 구성·품질 리포트·수집기·파이프라인 분석"
+    },
+    "quality": {
+      "status": "degraded",
+      "quality_issue_count": 347,
+      "blocking_issue_count": 0,
+      "warning_counts": {
+        "bracketLocationMismatchCount": 2,
+        "unknownPriceCount": 110,
+        "invalidDateCount": 6,
+        "outOfSeasonCount": 229
+      },
+      "checked_at": "2026-12-24T11:03:03.150Z",
+      "checked_item_count": 8093
+    },
+    "publish": {
+      "status": "success",
+      "artifact": true
+    }
+  },
+  "counts": {
+    "records": 8093,
+    "increment": 45,
+    "decline": 0,
+    "previous_records": 8048,
+    "undated": 3742,
+    "ending_within_7d": 1554,
+    "duplicate_title_venue": 233,
+    "quality_warnings": 347,
+    "analysis_issues": 6
+  },
+  "artifacts": {
+    "calendar": "39cc821182ca3d5f22e4fdc0092007bf55a45fc03a1c25cccc62c8e3fb9c25ea"
+  },
+  "analysis": {
+    "schema": "lets_culture_analysis_v1",
+    "generated_at": "2026-12-24T22:55:21.356968+00:00",
+    "metrics_count": 4,
+    "quality": {
+      "issue_count": 6,
+      "issues": [
+        {
+          "severity": "low",
+          "key": "past",
+          "title": "종료일이 지난 일정이 게시되고 있어요",
+          "detail": "135건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+          "count": 135
+        },
+        {
+          "severity": "medium",
+          "key": "dup",
+          "title": "같은 제목·장소가 두 번 이상 있어요",
+          "detail": "233건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.",
+          "count": 233
+        },
+        {
+          "severity": "medium",
+          "key": "coords",
+          "title": "좌표가 없어 지도에 못 놓는 일정",
+          "detail": "938건 — 위치 검색·지도 화면에서 빠집니다.",
+          "count": 938
+        },
+        {
+          "severity": "low",
+          "key": "undated",
+          "title": "날짜를 읽을 수 없는 일정",
+          "detail": "3742건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.",
+          "count": 3742
+        },
+        {
+          "severity": "medium",
+          "key": "quality",
+          "title": "품질 경고가 남아 있어요",
+          "detail": "outOfSeason 229, unknownPrice 110, invalidDate 6, bracketLocationMismatch 2",
+          "count": 347
+        },
+        {
+          "severity": "medium",
+          "key": "pipeline",
+          "title": "최근 파이프라인 실패가 기록돼 있어요",
+          "detail": "museum:timeout",
+          "count": 1
+        }
+      ]
+    },
+    "sections": {
+      "inventory": {
+        "records": 8093,
+        "dated": 4351,
+        "undated": 3742,
+        "ending_today": 201,
+        "ending_within_7d": 1554,
+        "ending_within_30d": 2531,
+        "past_but_published": 135,
+        "open_run": 90,
+        "by_genre": [
+          {
+            "key": "class",
+            "count": 1381
+          },
+          {
+            "key": "museum",
+            "count": 1319
+          },
+          {
+            "key": "activity",
+            "count": 846
+          },
+          {
+            "key": "tourism",
+            "count": 814
+          },
+          {
+            "key": "classic_tradition",
+            "count": 742
+          },
+          {
+            "key": "musical",
+            "count": 715
+          },
+          {
+            "key": "exhibition",
+            "count": 700
+          },
+          {
+            "key": "concert",
+            "count": 623
+          },
+          {
+            "key": "play",
+            "count": 351
+          },
+          {
+            "key": "basketball",
+            "count": 211
+          },
+          {
+            "key": "handball",
+            "count": 149
+          },
+          {
+            "key": "volleyball",
+            "count": 138
+          }
+        ],
+        "by_region": [
+          {
+            "key": "서울",
+            "count": 3140
+          },
+          {
+            "key": "경기",
+            "count": 1575
+          },
+          {
+            "key": "부산",
+            "count": 463
+          },
+          {
+            "key": "제주",
+            "count": 331
+          },
+          {
+            "key": "인천",
+            "count": 285
+          },
+          {
+            "key": "강원",
+            "count": 274
+          },
+          {
+            "key": "경남",
+            "count": 249
+          },
+          {
+            "key": "충남",
+            "count": 248
+          },
+          {
+            "key": "경북",
+            "count": 235
+          },
+          {
+            "key": "대구",
+            "count": 216
+          },
+          {
+            "key": "충북",
+            "count": 185
+          },
+          {
+            "key": "전남",
+            "count": 179
+          }
+        ],
+        "duplicate_ids": 0,
+        "duplicate_title_venue": 233,
+        "missing_price": 1637,
+        "missing_image": 17,
+        "missing_coords": 938,
+        "missing_address": 442
+      },
+      "quality_report": {
+        "status": "warn",
+        "checked_at": "2026-12-24T11:03:03.150Z",
+        "item_count": 8093,
+        "blocking": 0,
+        "warnings": [
+          {
+            "key": "outOfSeasonCount",
+            "count": 229,
+            "meaning": "계절과 맞지 않는 시즌 키워드(겨울철 물놀이 등)",
+            "samples": [
+              {
+                "id": "perf_크리스마스_콘서트_세종문화회관_세종체임버홀_20261224",
+                "title": "크리스마스 콘서트",
+                "genre": "classic_tradition",
+                "venue": "세종문화회관",
+                "value": "2026.12.24 (목)",
+                "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+              },
+              {
+                "id": "perf_축제_포천백운계곡_동장군축제_26_12_24_27_02_09_축제_포천백운계곡_동장군_71da57fd",
+                "title": "<축제> 포천백운계곡 동장군축제 (26/12/24 ~ 27/02/09)",
+                "genre": "exhibition",
+                "venue": "경기 포천시",
+                "value": "2026.12.24 (목) ~ 2027.02.09 (화)",
+                "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+              }
+            ]
+          },
+          {
+            "key": "unknownPriceCount",
+            "count": 110,
+            "meaning": "가격 문자열에서 금액을 해석할 수 없음",
+            "samples": [
+              {
+                "id": "perf_FWI_세계프로복싱_랭킹전_세텍_제1전시실_20261225",
+                "title": "FWI 세계프로복싱 랭킹전",
+                "genre": "exhibition",
+                "venue": "세텍 제1전시실",
+                "value": "상세페이지 참고 / 상세페이지 참고",
+                "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+              },
+              {
+                "id": "perf_서울일러스트레이션페어V_22_코엑스_Hall_C_20261224",
+                "title": "서울일러스트레이션페어V.22",
+                "genre": "exhibition",
+                "venue": "코엑스 Hall C",
+                "value": "상세페이지 참고 / 상세페이지 참고",
+                "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+              }
+            ]
+          },
+          {
+            "key": "invalidDateCount",
+            "count": 6,
+            "meaning": "일정 문자열에서 날짜를 추출할 수 없음",
+            "samples": [
+              {
+                "id": "perf_거제맥주축제_경상남도_거제시_~",
+                "title": "거제맥주축제",
+                "genre": "exhibition",
+                "venue": "경상남도 거제시 옥포중앙로 32 3층 더타미",
+                "value": "~",
+                "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+              },
+              {
+                "id": "perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲",
+                "title": "10월 이벤트 마녀의 숲체험 프라이빗",
+                "genre": "exhibition",
+                "venue": "장소 확인 필요",
+                "value": "마녀의숲 시간표 기준으로 예약가능",
+                "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+              }
+            ]
+          },
+          {
+            "key": "bracketLocationMismatchCount",
+            "count": 2,
+            "meaning": "제목의 지역 힌트와 장소·주소 불일치",
+            "samples": [
+              {
+                "id": "perf_아기돼지_삼형제_용인_경기아트센터_경기국악원_20261225",
+                "title": "아기돼지 삼형제 [용인]",
+                "genre": "musical",
+                "venue": "경기아트센터",
+                "value": "용인",
+                "reason": "제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다."
+              },
+              {
+                "id": "perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓",
+                "title": "키즈[경기/김포] 페리 마법의 방 마술공연&마술도구 선물 [5세~11세] 13:30티켓",
+                "genre": "activity",
+                "venue": "페리 마법의 방 & 청운타로",
+                "value": "경기/김포",
+                "reason": "제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다."
+              }
+            ]
+          }
+        ],
+        "warning_total": 347
+      },
+      "sources": {
+        "generated_at": "2026-12-24T11:03:04.756Z",
+        "totals": {
+          "sources": 31,
+          "ok": 31,
+          "stale": 0,
+          "warning": 0,
+          "failing": 0,
+          "fresh": 31
+        },
+        "biggest": [
+          {
+            "key": "kopis",
+            "label": "KOPIS",
+            "count": 3752,
+            "age_hours": null
+          },
+          {
+            "key": "baseball",
+            "label": "KBO",
+            "count": 2328,
+            "age_hours": null
+          },
+          {
+            "key": "mochaclass",
+            "label": "모카클래스",
+            "count": 1374,
+            "age_hours": null
+          },
+          {
+            "key": "mommom",
+            "label": "맘맘",
+            "count": 1102,
+            "age_hours": null
+          },
+          {
+            "key": "interpark",
+            "label": "인터파크 티켓",
+            "count": 1096,
+            "age_hours": null
+          },
+          {
+            "key": "museum",
+            "label": "맘맘 플레이스",
+            "count": 892,
+            "age_hours": null
+          }
+        ],
+        "stale_sources": []
+      },
+      "pipeline": {
+        "generated_at": "2026-12-24T11:02:55.645Z",
+        "run_id": "51565974292",
+        "failures": [
+          {
+            "source": "museum",
+            "kind": "timeout",
+            "action": "retained-last-good-data",
+            "blocking": false
+          }
+        ],
+        "detail_coverage": [
+          {
+            "source": "kopis",
+            "sample": 120,
+            "missingPrice": 0,
+            "missingAge": 1,
+            "missingRuntime": 1,
+            "policy": "warn-and-report-in-github-fallback"
+          },
+          {
+            "source": "interpark",
+            "sample": 55,
+            "missingPrice": 16,
+            "missingAge": 2,
+            "missingRuntime": 8,
+            "policy": "warn-and-report"
+          }
+        ],
+        "stability_status": "warn"
+      }
+    }
+  },
+  "note": "게시본은 종료된 일정을 거르므로 건수 변화가 곧 수집 손실은 아니다(decline 필드 참고)."
+}
