@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { judgeMatch, judgeWikipedia, sameRomanizedName, titleMatch, tmdbCandidate, workIdentity } from '../scripts/lib/work-match.mjs';
-import { needsLookup, pickKmdbResult, pickResult } from '../scripts/lib/work-schema.mjs';
+import { needsLookup, orderWanted, pickKmdbResult, pickResult } from '../scripts/lib/work-schema.mjs';
 import { cacheKey, fetchKobisInfo } from '../scripts/resolve-work-posters.mjs';
 
 // 아래 값은 2026-12-24 에 KOBIS·TMDB 로 직접 확인한 실제 작품이다.
@@ -25,6 +25,13 @@ test('제목과 연도까지 같아도 감독이 다르면 다른 작품이다',
     [kobis('목격자', 2017, { en: 'The Witness', open: '20180815', rt: 111, dir: ['조규장', 'CHO Kyu-jang'] }), tmdb('목격자', '目擊者', '2017-03-30', { rt: 118, lang: 'zh', dir: '程偉豪' })],
   ];
   for (const [w, c] of cases) assert.deepEqual(judgeMatch(w, c), { ok: false, reason: '감독 다름' }, w.title);
+});
+
+test('큐 순서와 포스터 없는 정확 일치, 연도만 가까운 오매칭 방지', () => {
+  const detail = { id: 'detail' }; const retry = { id: 'retry' }; const fresh = { id: 'fresh' };
+  assert.deepEqual(orderWanted([fresh, retry, detail], { isDetailWaiting: (w) => w === detail, isRetry: (w) => w === retry }), [detail, retry, fresh]);
+  assert.equal(pickResult([{ id: 1, title: 'Oldboy', release_date: '2005-01-01', poster_path: null }], '올드보이', 2003, { title_en: 'Oldboy' })?.id, 1);
+  assert.equal(pickResult([{ id: 2, title: '다른 영화', release_date: '2003-01-01', poster_path: '/x.jpg' }], '올드보이', 2003, { title_en: 'Oldboy' }), undefined);
 });
 
 test('제목이 같아도 연도가 다르면 다른 작품이다', () => {
