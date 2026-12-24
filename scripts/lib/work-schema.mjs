@@ -5,6 +5,7 @@
  *   호환되는 형태로 정규화합니다(없는 값은 "", null, []).
  * - works-poster-cache.json 스키마 2(movie/tv 이중 검색) 로의 무손실 마이그레이션과
  *   재조회 판정을 담당합니다.
+ * - 요청 작품(catalog.json)의 백필 우선순위 정렬(orderWanted)을 담당합니다.
  * 외부 의존성 없음(node 22). 비밀값은 다루지 않습니다.
  */
 import { norm } from './work-norm.mjs';
@@ -281,4 +282,72 @@ export function kmdbArchiveRecord(id, doc, now = new Date().toISOString()) {
     source: 'KMDb',
     checked_at: now,
   };
+}
+
+// ---------- 요청 작품 백필 우선순위 ----------
+
+export const PRIORITY_YEAR_MIN = 1990;
+export const PRIORITY_YEAR_MAX = 2026;
+const NON_FEATURE_TYPE = /(단편|옴니버스|기타|광고|뮤직비디오|실험)/;
+
+function countOf(v) {
+  const n = Number(v);
+  return Number.isFinite(n) && n > 0 ? n : 0;
+}
+
+/** 렛츠피플이 발급한 영문 슬러그 ID(예: the-host-2006, parasite-2019)인지 — KOBIS·KMDb 번호 ID 보다 우선한다. */
+export function isSlugWorkId(id) {
+  const s = String(id ?? '').trim();
+  return Boolean(s) && !/^(kobis|kmdb)[-_]/i.test(s);
+}
+
+/** type 이 단편·옴니버스·기타가 아닌 장편 영화인지(type 이 없으면 장편으로 본다). */
+export function isFeatureFilm(w = {}) {
+  const t = String(w.type ?? '').trim();
+  return !t || !NON_FEATURE_TYPE.test(t);
+}
+
+/** 백필 우선순위 키 — 앞의 값이 클수록 먼저 조회한다. */
+export function wantedRank(w = {}) {
+  const year = Number(w.year) || 0;
+  const rawPriority = w.priority;
+  const priority = rawPriority == null || rawPriority === '' ? NaN : Number(rawPriority);
+  return {
+    priority: Number.isFinite(priority) ? priority : 0,
+    hasYear: year > 0 ? 1 : 0,
+    slug: isSlugWorkId(w.id) ? 1 : 0,
+    people: Math.max(countOf(w.credits_count), countOf(w.people_count)),
+    feature: year >= PRIORITY_YEAR_MIN && year <= PRIORITY_YEAR_MAX && isFeatureFilm(w) ? 1 : 0,
+    year,
+  };
+}
+
+/**
+ * 요청 작품 비교자(a 가 먼저면 음수).
+ *  1) w.priority 높은 순(렛츠피플 제공 시)
+ *  2) year 있는 작품 먼저(연도 없는 중복·불완전 KOBIS 레코드 후순위)
+ *  3) 영문 슬러그 ID(국내·주요 작품) 먼저, 그다음 credits_count/people_count 높은 순
+ *  4) 1990~2026 장편 영화 먼저, 그다음 최근 연도 내림차순
+ */
+export function compareWanted(a, b) {
+  const ra = wantedRank(a);
+  const rb = wantedRank(b);
+  return (rb.priority - ra.priority)
+    || (rb.hasYear - ra.hasYear)
+    || (rb.slug - ra.slug)
+    || (rb.people - ra.people)
+    || (rb.feature - ra.feature)
+    || (rb.year - ra.year);
+}
+
+/**
+ * 요청 작품 목록을 백필 우선순위로 정렬한 새 배열을 돌려준다(입력 배열은 바꾸지 않는다).
+ * isRetry(w) 가 참인 항목(이미 miss 기록이 있는 재시도 건)은 신규 미조회 건 뒤로 미루고,
+ * 각 그룹 안에서는 같은 우선순위를 따른다 — 회차 조회 한도를 신규 우선순위 작품부터 쓴다.
+ */
+export function orderWanted(wanted = [], { isRetry = () => false } = {}) {
+  return (Array.isArray(wanted) ? wanted : [])
+    .map((w, i) => ({ w, i, retry: isRetry(w) ? 1 : 0 }))
+    .sort((a, b) => (a.retry - b.retry) || compareWanted(a.w, b.w) || (a.i - b.i))
+    .map((x) => x.w);
 }
