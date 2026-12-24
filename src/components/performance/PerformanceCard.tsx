@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo, memo, useRef } from 'react';
 import { clsx } from 'clsx';
-import { Heart, Star, MapPin, Share2 } from 'lucide-react';
+import { Heart, Star, MapPin, Share2, ChevronRight } from 'lucide-react';
 import BuildingStadium from '../BuildingStadium';
 import { GENRES, GENRE_STYLES } from '@/lib/constants';
-import { extractFirstPrice, cleanTitle, formatUnifiedDate } from '@/lib/utils';
+import { extractFirstPrice, cleanTitle, formatUnifiedDate, compactDateRange } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
 import { useDdayLabel } from '@/lib/use-dday';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
@@ -109,7 +109,11 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
 
     const dDay = useDdayLabel(perf);
     const isMovie = perf.genre === 'movie';
-    const formattedDate = formatUnifiedDate(perf.date);
+    const formattedDate = compactDateRange(formatUnifiedDate(perf.date));
+    // 영화는 가격 대신 상영 상태와 '상세정보'를 보여 준다. 상태는 오늘 날짜가 필요해 마운트 뒤(dDay가 정해진 뒤)에만 채운다.
+    const movieStatus = isMovie
+        ? (dDay === 'D-Day' ? '오늘 개봉' : /^D-\d+/.test(dDay || '') ? '개봉예정' : '상영중')
+        : '';
     const shouldShowDateChip = Boolean(formattedDate && formattedDate !== dDay);
     const sportsTicketBay = useMemo(() => getSportsTicketBaySummary(perf), [perf]);
     const priceText = typeof perf.price === 'string' && perf.price.trim()
@@ -340,8 +344,8 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                             <div className="pointer-events-none absolute inset-0 z-30 flex flex-col justify-end">
                                 <SportsTeamLogoOverlay
                                     performance={perf}
-                                    className="relative z-10 flex min-h-0 flex-1 items-center justify-between px-3 pb-2 pt-9 pointer-events-none"
-                                    logoFrameClassName="flex h-16 w-20 shrink-0 items-center justify-center sm:h-[60px] sm:w-[76px] [&_img]:drop-shadow-lg"
+                                    className="relative z-10 flex min-h-0 flex-1 items-center justify-between px-3 pb-2 pt-9 pointer-events-none [container-type:inline-size]"
+                                    logoFrameClassName="flex h-[30cqw] max-h-[104px] w-[38cqw] max-w-[132px] shrink-0 items-center justify-center [&_img]:drop-shadow-lg"
                                     vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90 sm:text-base md:text-xl"
                                 />
                                 <div className="pointer-events-auto relative z-30 flex shrink-0 flex-col justify-end">
@@ -396,6 +400,12 @@ function PerformanceCard({ perf, distLabel, venueInfo, onLocationClick, variant 
                                                 </div>
                                                 {perf.discount && <span className="whitespace-nowrap text-red-500 font-extrabold text-base sm:text-lg leading-none pb-1">{perf.discount}</span>}
                                             </div>
+                                            {isMovie && (
+                                                <div className="flex min-w-0 flex-1 items-center justify-end gap-2 pb-1 text-sm font-extrabold leading-none text-white/90">
+                                                    {dDay && <span className={clsx("whitespace-nowrap", movieStatus === '상영중' ? "text-emerald-300" : "text-amber-300")}>{movieStatus}</span>}
+                                                    <span className="inline-flex items-center gap-0.5 whitespace-nowrap text-white/75">상세정보<ChevronRight className="h-4 w-4" aria-hidden="true" /></span>
+                                                </div>
+                                            )}
                                             {!isMovie && <div className="flex min-w-0 flex-1 flex-col items-end">
                                                 {perf.originalPrice && perf.originalPrice !== perf.price && <span className="mb-0.5 max-w-full break-words text-right text-xs text-gray-500 line-through [overflow-wrap:anywhere]">{perf.originalPrice}</span>}
                                                 <div className="flex max-w-full min-w-0 items-baseline gap-1 whitespace-nowrap text-white">
