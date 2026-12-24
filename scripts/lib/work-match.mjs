@@ -2,7 +2,7 @@
  * 요청 작품과 외부 후보(TMDB·KMDb·위키백과)가 같은 작품인지 판정한다.
  *
  * 원칙: 제목이 같거나 비슷하다는 것만으로는 근거가 되지 않는다. 확인할 수 없으면 비워 둔다.
- *  - 제목이 정확히 같고 연도(±1)가 맞아야 한다.
+ *  - 제목이 정확히 같고 연도(±2)가 맞아야 한다.
  *  - 양쪽 감독을 알면 감독까지 맞아야 한다. 표기 문자가 달라 비교가 안 되면(예: 김승주 / Kim Seung-ju, 宮繁之 / 미야 시게유키)
  *    상영시간·국내 개봉일·출연·원제로 확인한다.
  *  - 제목이 일부만 같거나 영어 제목만 같으면 감독과 상영시간이 모두 맞을 때만 인정한다(다른 판본의 포스터를 막는다).
@@ -59,7 +59,9 @@ export function workIdentity(w = {}, info = null) {
   const people = (list) => (list || []).flatMap((p) => [p?.peopleNm, p?.peopleNmEn]).filter(Boolean);
   return {
     title: w.title || w.title_ko || '',
-    titleEn: [w.title_en, info?.movieNmEn].filter(Boolean),
+    titleEn: [w.title_en, w.titleEn, info?.movieNmEn].flat().filter(Boolean),
+    imdbId: String(w.imdb_id || w.imdbId || info?.imdb_id || '').trim() || null,
+    wikidataId: String(w.wikidata_id || w.wikidataId || info?.wikidata_id || '').trim() || null,
     titleOg: info?.movieNmOg || '',
     years: [...new Set([Number(w.year) || null, yearOf(info?.prdtYear), yearOf(info?.openDt)].filter(Boolean))],
     openDate: info?.openDt || '',
@@ -82,6 +84,9 @@ export function tmdbCandidate(d = {}) {
     date,
     koreanDates: [date, ...kr.flatMap((r) => (r.release_dates || []).map((x) => x.release_date))].filter(Boolean),
     runtime: Number(d.runtime) || 0,
+    imdbId: d.imdb_id || d.external_ids?.imdb_id || null,
+    wikidataId: d.wikidata_id || d.external_ids?.wikidata_id || null,
+    posterPath: d.poster_path || null,
     language: d.original_language || '',
     mediaType: d.name !== undefined && d.title === undefined ? 'tv' : 'movie',
     directors: people(crew.filter((c) => c.job === 'Director')),
@@ -104,7 +109,7 @@ export function titleMatch(identity, cand) {
 
 export function yearMatch(identity, cand) {
   const y = yearOf(cand.date);
-  return Boolean(y) && (identity.years || []).some((want) => Math.abs(want - y) <= 1);
+  return Boolean(y) && (identity.years || []).some((want) => Math.abs(want - y) <= 2);
 }
 
 /**
@@ -113,6 +118,8 @@ export function yearMatch(identity, cand) {
  */
 export function judgeMatch(identity, cand) {
   const no = (reason) => ({ ok: false, reason });
+  // IMDb·위키데이터 ID가 같으면 제목 표기·연도 차이와 무관하게 같은 작품이다.
+  if ((identity.imdbId && cand.imdbId === identity.imdbId) || (identity.wikidataId && cand.wikidataId === identity.wikidataId)) return { ok: true, confirmed: true };
   const title = titleMatch(identity, cand);
   if (!title) return no('제목 다름');
 
@@ -145,13 +152,13 @@ export function judgeMatch(identity, cand) {
 
 /** 검색 결과에서 상세를 확인해 볼 만한 후보만 추린다(정확한 제목·가까운 연도 순). */
 export function searchCandidates(results, identity, max = 4) {
-  return (results || []).filter((r) => r?.poster_path)
+  return (results || []).filter((r) => r)
     .map((r, i) => {
       const c = tmdbCandidate(r);
       return { r, i, title: titleMatch(identity, c), year: yearMatch(identity, c) };
     })
     .filter((x) => x.title)
-    .sort((a, b) => (b.title === 'exact') - (a.title === 'exact') || b.year - a.year || a.i - b.i)
+    .sort((a, b) => (b.title === 'exact') - (a.title === 'exact') || b.year - a.year || Boolean(b.r.poster_path) - Boolean(a.r.poster_path) || a.i - b.i)
     .slice(0, max).map((x) => x.r);
 }
 
