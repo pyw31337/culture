@@ -3,7 +3,7 @@ import { ChevronLeft, ChevronRight, MapPin, Sparkles } from 'lucide-react';
 import { clsx } from 'clsx';
 import type { Performance } from '@/types';
 import { GENRES } from '@/lib/constants';
-import { cleanTitle } from '@/lib/utils';
+import { cleanTitle, compactDateRange } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
 import { useHorizontalDragScroll } from '@/hooks/useHorizontalDragScroll';
@@ -11,7 +11,7 @@ import { useHorizontalDragScroll } from '@/hooks/useHorizontalDragScroll';
 
 function formatPosterSchedule(date?: string) {
     if (!date) return '';
-    return date
+    return compactDateRange(date)
         .replace(/\s+/g, ' ')
         .replace(/\s*~\s*/g, ' ~ ')
         .replace(/\.$/, '')
@@ -178,7 +178,7 @@ export default function PersonalizedSection({
                                 <SportsTeamLogoOverlay
                                     performance={performance}
                                     className="pointer-events-none absolute inset-x-0 bottom-24 top-11 z-[15] flex items-center justify-between px-3"
-                                    logoFrameClassName="flex h-16 w-20 shrink-0 items-center justify-center sm:h-[60px] sm:w-[76px] [&_img]:drop-shadow-lg"
+                                    logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-[66px] w-[82px] sm:h-20 sm:w-[100px]"
                                     vsClassName="inline-flex items-center justify-center rounded-full border border-white/10 bg-black/50 px-2 py-0.5 text-xs font-extrabold italic leading-none tabular-nums text-white/90"
                                 />
 

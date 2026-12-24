@@ -562,3 +562,14 @@ export function decodePunycodeUrl(url?: string | null): string {
         return url;
     }
 }
+
+
+/**
+ * 카드처럼 좁은 곳에 한 줄로 넣기 위한 기간 축약. 기간("~")일 때만 연도를 두 자리로 줄인다.
+ * '2026.12.24 (목) ~ 2027.01.10 (일)' → '26.12.24 (목) ~ 27.01.10 (일)'. 하루짜리 날짜는 그대로 둔다.
+ */
+export function compactDateRange(value?: string | null): string {
+    const text = String(value || '');
+    if (!text.includes('~')) return text;
+    return text.replace(/(^|[^\d])20(\d{2})\./g, '$1$2.');
+}

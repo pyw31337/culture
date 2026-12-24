@@ -197,8 +197,8 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                     />
 
                                     {/* Bottom Action Bar (Permanent) */}
-                                    <div className="absolute inset-x-0 bottom-0 z-30 p-3 flex items-center gap-3 pointer-events-none">
-                                        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/90 via-black/60 to-transparent z-0" />
+                                    <div className="absolute inset-x-0 bottom-0 z-30 p-3 flex items-end gap-3 pointer-events-none">
+                                        <div className="absolute inset-x-0 bottom-0 -top-8 bg-gradient-to-t from-black/90 via-black/60 to-transparent z-0" />
 
                                         <button
                                             onClick={(e) => {
@@ -211,7 +211,7 @@ function KeywordSection({ keywordItems, onDetail, onDetailPrepare, searchMode = 
                                             <Share2 size={18} />
                                         </button>
 
-                                        <div className="relative z-10 flex flex-col justify-center min-w-0 h-10 overflow-hidden">
+                                        <div className="relative z-10 flex flex-col justify-end min-w-0 min-h-10">
                                             <span className="text-white font-extrabold text-sm sm:text-base leading-snug whitespace-normal break-keep [overflow-wrap:anywhere]">
                                                 <HighlightKeyword text={cleanTitle(perf.title)} keyword={perf.matchedKeyword} />
                                             </span>

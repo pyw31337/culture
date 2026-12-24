@@ -3,7 +3,7 @@ import { Sparkles, ChevronLeft, ChevronRight, Share2 } from 'lucide-react';
 import ImageWithFallback from '../ImageWithFallback';
 import { GENRES } from '@/lib/constants';
 import { getPerformanceLocationLabel } from '@/lib/location-display';
-import { cleanTitle } from '@/lib/utils';
+import { cleanTitle, compactDateRange } from '@/lib/utils';
 import { useUserActivity } from '@/hooks/useUserActivity';
 import { clsx } from 'clsx';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
@@ -21,7 +21,7 @@ type RecommendedPerformance = Performance & {
 
 function formatPosterSchedule(date?: string) {
     if (!date) return '';
-    return date
+    return compactDateRange(date)
         .replace(/\s+/g, ' ')
         .replace(/\s*~\s*/g, ' ~ ')
         .replace(/\.$/, '')
@@ -291,7 +291,7 @@ export default function RecommendedSection({
                                     <SportsTeamLogoOverlay
                                         performance={perf}
                                         className="absolute top-1/2 left-0 w-full -translate-y-1/2 flex justify-between px-3 items-center z-20 pointer-events-none"
-                                        logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-12 w-16"
+                                        logoFrameClassName="flex shrink-0 items-center justify-center [&_img]:drop-shadow-lg h-14 w-[72px] sm:h-20 sm:w-[100px]"
                                         vsClassName="text-white/80 font-extrabold text-sm italic bg-black/40 px-2 rounded border border-white/10"
                                         showBackgroundIcon
                                         backgroundIconSize={120}
