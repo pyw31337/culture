@@ -89,8 +89,8 @@ export function pickSearchResult(results, title, year, mediaType = 'movie', iden
   if (byId) return byId;
   if (!Number(year)) return undefined;
   // 연도만 가까운 다른 제목은 채택하지 않는다(오매칭 폴백 없음). 영문 제목까지 정확히 같으면 연도 ±2, 포스터가 없어도 채택한다.
-  const wanted = { title, titleEn: identity.title_en || identity.titleEn, originalTitle: identity.original_title || identity.originalTitle };
-  const same = (results || []).filter((x) => gapOf(x) <= 2 && titleMatch(wanted, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact');
+  const enTitle = identity.title_en || identity.titleEn; const wanted = { title, titleEn: [enTitle].flat().filter(Boolean), originalTitle: identity.original_title || identity.originalTitle };
+  const same = (results || []).filter((x) => gapOf(x) <= 2 && (titleMatch(wanted, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact' || [enTitle].flat().some((t) => t && titleMatch({ title: t }, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact')));
   same.sort((a, b) => Number(Boolean(b.poster_path)) - Number(Boolean(a.poster_path)) || gapOf(a) - gapOf(b));
   if (!same.length) return undefined;
   const [top, next] = same;
