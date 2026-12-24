@@ -7,6 +7,8 @@ Culture Flow 가 작품·포스터의 수직 소유자이고, 렛츠피플은 �
 2. `scripts/resolve-work-posters.mjs`(daily-update)가 하루 `MAX_LOOKUPS`(기본 600)건씩 TMDB 에서 작품을 찾아
    `src/data/works-poster-cache.json`(포스터 요약 + 확장 메타)과 `src/data/film-archive/<NN>.json`(상세)에 누적합니다. 상세가 없는 기존 성공분은 상세만 채웁니다.
    - **movie/tv 이중 검색**: 작품 `type` 이 드라마·시리즈·TV·예능이면 `tv` 먼저, 아니면 `movie` 먼저 찾고 miss 면 반대쪽도 폴백합니다.
+   - **백필 우선순위**: 요청 목록을 `priority`(높은 순) → `year` 있는 작품 → 영문 슬러그 ID(`the-host-2006`·`memories-of-murder-2003` 등 주요 작품)와 `credits_count`/`people_count` 높은 순 → 1990~2026 장편 영화 → 최근 연도순으로 정렬해 조회합니다(`orderWanted`).
+     연도 없는 중복·불완전 KOBIS 레코드는 뒤로 밀리고, 이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룹니다. `MAX_LOOKUPS`(기본 600) 한도도 이 순서대로 씁니다.
    - **캐시 스키마 2**: `overview`·`backdrop_path`·`genre_ids`·`tmdb_type`·`release_date`/`first_air_date`·`schema`·`tried_tv` 를 저장합니다.
      예전 `movie` 단일 검색 시절의 miss(`schema: 1`, `tried_tv: false`)는 30일을 기다리지 않고 tv 포함 재시도합니다.
    - **KMDb 폴백(선택)**: 환경변수 `KMDB_API_KEY` 가 있을 때만 `api.koreafilm.or.kr` `search_json2.jsp?collection=kmdb_new2` 를 조회합니다.

@@ -11,14 +11,19 @@ import {
   WORK_EXTRA_FIELDS,
   cacheFromKmdb,
   cacheFromTmdb,
+  compareWanted,
+  isFeatureFilm,
+  isSlugWorkId,
   kmdbArchiveRecord,
   kmdbFields,
   migrateCache,
   needsLookup,
+  orderWanted,
   parseRuntime,
   pickKmdbResult,
   pickSearchResult,
   splitGenres,
+  wantedRank,
   wantsTvFirst,
   workExtras,
 } from '../scripts/lib/work-schema.mjs';
@@ -461,6 +466,132 @@ test('resolve-work-posters: KMDB_API_KEY 가 있으면 TMDB miss 를 KMDb 로 �
   assert.equal(archive['kobis-7']?.source, 'KMDb', out.stdout + out.stderr);
   assert.equal(archive['kobis-7'].kmdb_id, 'KMD777');
   assert.match(out.stdout, /KMDb 대체 1건/);
+});
+
+// ---------- 백필 우선순위 정렬 ----------
+
+test('orderWanted: year 있는 작품이 연도 없는 중복·불완전 KOBIS 레코드보다 먼저다', () => {
+  const list = [
+    { id: 'kobis-19828159', title: '괴물', type: '영화' },
+    { id: 'kobis-20234114', title: '괴물', year: 2023, type: '영화' },
+    { id: 'kobis-20000024', title: '플란다스의 개', year: 2000, type: '장편' },
+  ];
+  const ordered = orderWanted(list).map((w) => w.id);
+  assert.deepEqual(ordered, ['kobis-20234114', 'kobis-20000024', 'kobis-19828159']);
+  assert.equal(list[0].id, 'kobis-19828159'); // 입력 배열은 그대로 둔다
+  assert.equal(list.length, 3);
+});
+
+test('orderWanted: priority 숫자 필드는 연도·슬러그보다 먼저 작용한다(높은 순)', () => {
+  const list = [
+    { id: 'the-host-2006', title: '괴물', year: 2006, type: '영화' },
+    { id: 'kobis-20240001', title: '새 영화', year: 2024, type: '장편' },
+    { id: 'kobis-19950002', title: '주요 고전', year: 1995, type: '장편', priority: 900 },
+    { id: 'kobis-20190003', title: '덜 주요', year: 2019, type: '장편', priority: 100 },
+  ];
+  const ordered = orderWanted(list).map((w) => w.id);
+  assert.deepEqual(ordered, ['kobis-19950002', 'kobis-20190003', 'the-host-2006', 'kobis-20240001']);
+  // 숫자가 아닌 priority 는 무시한다
+  assert.equal(wantedRank({ id: 'kobis-1', year: 2020, priority: 'high' }).priority, 0);
+  assert.equal(compareWanted({ id: 'a', year: 2020, priority: 5 }, { id: 'b', year: 2020 }), -5);
+});
+
+test('orderWanted: credits_count/people_count 가 높은 작품이 먼저다', () => {
+  const list = [
+    { id: 'kobis-20200001', title: '적은 인물', year: 2020, type: '장편', credits_count: 3 },
+    { id: 'kobis-20150004', title: '정보 없음', year: 2015, type: '장편' },
+    { id: 'kobis-20100002', title: '많은 인물', year: 2010, type: '장편', credits_count: 120 },
+    { id: 'kobis-20050003', title: '사람 수', year: 2005, type: '장편', people_count: 250 },
+  ];
+  const ordered = orderWanted(list).map((w) => w.id);
+  assert.deepEqual(ordered, ['kobis-20050003', 'kobis-20100002', 'kobis-20200001', 'kobis-20150004']);
+});
+
+test('orderWanted: 영문 슬러그 ID(the-host-2006·memories-of-murder-2003)가 연도 없는 kobis-* 중복보다 앞선다', () => {
+  const list = [
+    { id: 'kobis-19828159', title: '괴물', type: '영화' },
+    { id: 'kobis-20234114', title: '괴물', type: '영화' },
+    { id: 'kobis-20001591', title: '플란다스의 개', type: '영화' },
+    { id: 'kobis-20000024', title: '플란다스의 개', year: 2000, type: '장편' },
+    { id: 'memories-of-murder-2003', title: '살인의 추억', year: 2003, type: '영화' },
+    { id: 'parasite-2019', title: '기생충', year: 2019, type: '영화' },
+    { id: 'the-host-2006', title: '괴물', year: 2006, type: '영화' },
+  ];
+  const ordered = orderWanted(list).map((w) => w.id);
+  // 슬러그 작품끼리는 최근 연도 순
+  assert.deepEqual(ordered.slice(0, 4), ['parasite-2019', 'the-host-2006', 'memories-of-murder-2003', 'kobis-20000024']);
+  assert.ok(ordered.indexOf('the-host-2006') < ordered.indexOf('kobis-19828159'));
+  assert.ok(ordered.indexOf('memories-of-murder-2003') < ordered.indexOf('kobis-20234114'));
+  // 연도 없는 kobis-* 레코드는 맨 뒤
+  assert.deepEqual(ordered.slice(-3), ['kobis-19828159', 'kobis-20234114', 'kobis-20001591']);
+  assert.equal(isSlugWorkId('the-host-2006'), true);
+  assert.equal(isSlugWorkId('memories-of-murder-2003'), true);
+  assert.equal(isSlugWorkId('kobis-20000024'), false);
+  assert.equal(isSlugWorkId('kmdb-12345'), false);
+  assert.equal(isSlugWorkId(''), false);
+});
+
+test('orderWanted: 1990~2026 장편 영화가 먼저, 그다음 최근 연도순이고 단편·범위 밖 연도는 뒤로 간다', () => {
+  const list = [
+    { id: 'kobis-20240001', title: '단편', year: 2024, type: '단편' },
+    { id: 'kobis-20270002', title: '개봉 예정', year: 2027, type: '장편' },
+    { id: 'kobis-19900003', title: '90년대', year: 1990, type: '장편' },
+    { id: 'kobis-20230004', title: '최근', year: 2023, type: '영화' },
+    { id: 'kobis-20050005', title: '중간', year: 2005, type: '장편' },
+    { id: 'kobis-19850006', title: '옛날', year: 1985, type: '장편' },
+  ];
+  const ordered = orderWanted(list).map((w) => w.id);
+  assert.deepEqual(ordered, ['kobis-20230004', 'kobis-20050005', 'kobis-19900003', 'kobis-20270002', 'kobis-20240001', 'kobis-19850006']);
+  assert.equal(isFeatureFilm({ type: '장편' }), true);
+  assert.equal(isFeatureFilm({ type: '영화' }), true);
+  assert.equal(isFeatureFilm({ type: '단편' }), false);
+  assert.equal(isFeatureFilm({ type: '옴니버스' }), false);
+});
+
+test('orderWanted: miss 재시도 건은 신규 미조회 건 뒤로 미루고 각 그룹은 우선순위를 따른다', () => {
+  const list = [
+    { id: 'kobis-20000024', title: '플란다스의 개', year: 2000, type: '장편' },
+    { id: 'memories-of-murder-2003', title: '살인의 추억', year: 2003, type: '영화' },
+    { id: 'the-host-2006', title: '괴물', year: 2006, type: '영화' },
+    { id: 'kobis-20190009', title: '옛 미스', year: 2019, type: '장편' },
+  ];
+  const retryIds = new Set(['memories-of-murder-2003', 'kobis-20190009']);
+  const ordered = orderWanted(list, { isRetry: (w) => retryIds.has(w.id) }).map((w) => w.id);
+  assert.deepEqual(ordered, ['the-host-2006', 'kobis-20000024', 'memories-of-murder-2003', 'kobis-20190009']);
+});
+
+test('resolve-work-posters: 우선순위 높은 작품부터 조회하고 miss 재시도 건은 뒤로 미룬다', () => {
+  const recent = '2026-12-23T00:00:00.000Z';
+  const scenario = {
+    wanted: [
+      { id: 'kobis-19828159', title: '괴물', type: '영화' },
+      { id: 'kobis-20190009', title: '옛 미스', year: 2019, type: '장편' },
+      { id: 'the-host-2006', title: '괴물', year: 2006, type: '영화' },
+      { id: 'kobis-20001591', title: '플란다스의 개', type: '영화' },
+    ],
+    cache: { works: {
+      [`${norm('옛 미스')}:2019`]: { id: 'kobis-20190009', title: '옛 미스', year: 2019, poster: '', checked_at: recent },
+    } },
+    tmdb: {},
+  };
+
+  // 1건만 조회하면 슬러그 ID + 연도가 있는 the-host-2006(2006) 부터 시작한다
+  const first = runResolveWithMock(scenario, { MAX_LOOKUPS: '1', KMDB_API_KEY: '' });
+  assert.equal(first.out.status, 0, first.out.stderr);
+  const tmdbCalls = (r) => r.calls.map((u) => decodeURIComponent(u.replace(/\+/g, ' '))).filter((u) => u.includes('api.themoviedb.org'));
+  const firstCalls = tmdbCalls(first);
+  assert.ok(firstCalls.length >= 1);
+  assert.ok(firstCalls[0].includes('/search/movie') && firstCalls[0].includes('괴물') && firstCalls[0].includes('year=2006'), firstCalls[0]);
+  assert.equal(firstCalls.some((u) => u.includes('옛 미스')), false, 'miss 재시도 건은 신규 우선순위 작품 뒤로 밀린다');
+  assert.equal(firstCalls.some((u) => u.includes('플란다스의 개')), false);
+  assert.match(first.out.stdout, /우선순위 정렬/);
+
+  // 2건을 조회해도 신규 미조회 건( the-host-2006 → 연도 없는 kobis-* )을 먼저 쓰고 miss 재시도 건에는 닿지 않는다
+  const second = runResolveWithMock(scenario, { MAX_LOOKUPS: '2', KMDB_API_KEY: '' });
+  const secondCalls = tmdbCalls(second);
+  assert.equal(secondCalls.some((u) => u.includes('옛 미스')), false);
+  assert.ok(secondCalls.some((u) => u.includes('/search/movie') && u.includes('괴물') && u.includes('year=2006')));
+  assert.equal(second.out.status, 0, second.out.stderr);
 });
 
 // ---------- works.json 확장 스키마 ----------

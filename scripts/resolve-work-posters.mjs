@@ -11,6 +11,9 @@
  * - KMDb 폴백: KMDB_API_KEY 가 있을 때만. TMDB miss(또는 한국 영화)면 KMDb 에서 포스터·줄거리·러닝타임·장르·스틸·kmdb_id 를 보강합니다.
  *   키가 없으면 TMDB 단독으로 안전하게 동작합니다.
  * - 체크포인트: 캐시에 있는 작품(성공·miss 모두)은 다시 조회하지 않습니다(miss 는 30일 뒤 재시도). 상세가 아직 없는 기존 성공분은 상세만 채웁니다.
+ * - 백필 우선순위: 요청 목록을 `priority` 높은 순 → `year` 있는 작품 → 영문 슬러그 ID(국내·주요 작품)·`credits_count`/`people_count` 높은 순 →
+ *   1990~2026 장편 영화 → 최근 연도 순으로 정렬해 조회합니다. 연도 없는 중복·불완전 KOBIS 레코드는 뒤로 밀리고,
+ *   이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룹니다.
  * - Rate limit: 호출 사이 260ms, 1회 실행당 MAX_LOOKUPS(기본 600)건.
  * - 연도 허용: 같은 제목이면 개봉연도 차이 ±1년까지 같은 작품으로 봅니다(KOBIS 제작연도와 TMDB 개봉연도가 다른 경우).
  * - 키는 환경변수 TMDB_API_KEY · KMDB_API_KEY 에서만 읽습니다. 사진·포스터는 이미지 CDN 주소만 적고 파일은 내려받지 않습니다.
@@ -31,6 +34,7 @@ import {
   migrateCache,
   needsLookup,
   normalizeImages,
+  orderWanted,
   pickKmdbResult,
   pickResult,
   pickSearchResult,
@@ -185,7 +189,17 @@ async function main() {
     wanted = await res.json();
   } catch (e) { console.log(`요청 작품 목록을 가져오지 못했습니다(${e.message}) — 종료`); return; }
 
-  console.log(`TMDB 수집 시작 · 최대 ${MAX}건 · 호출 간격 ${STEP_MS}ms · KMDb ${KMDB_KEY ? '활성' : '비활성(TMDB 단독)'}`);
+  // 백필 우선순위: priority → 연도 있음 → 슬러그 ID·인원수 → 1990~2026 장편 → 최근 연도.
+  // 이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룬다.
+  wanted = orderWanted(wanted, {
+    isRetry: (w) => {
+      const title = w.title || w.title_ko;
+      const prior = cache.works[`${norm(title)}:${Number(w.year) || ''}`];
+      return Boolean(prior && !prior.poster);
+    },
+  });
+
+  console.log(`TMDB 수집 시작 · 요청 ${wanted.length}건(우선순위 정렬) · 최대 ${MAX}건 · 호출 간격 ${STEP_MS}ms · KMDb ${KMDB_KEY ? '활성' : '비활성(TMDB 단독)'}`);
   let looked = 0, found = 0, movieFound = 0, tvFound = 0, miss = 0, filled = 0, kmdbFound = 0, kmdbHits = 0;
   for (const w of wanted) {
     if (looked >= MAX) break;
