@@ -256,8 +256,9 @@ test('KMDb 결과는 제목 일치·연도 ±1 우선으로 고른다', () => {
   ];
   assert.equal(pickKmdbResult(list, '한국 영화', 2024).DOCID, 'A');
   assert.equal(pickKmdbResult([{ title: 'zzz', repRlsDate: '19900101' }], '한국 영화', 2024), null);
-  // 제목 표기가 조금 달라도 연도가 맞으면 받아들인다(검색어 관련 결과)
-  assert.equal(pickKmdbResult([{ title: '한국 영화 : 극장판', repRlsDate: '20240501', DOCID: 'C' }], '한국영화', 2024).DOCID, 'C');
+  // 띄어쓰기만 다르면 같은 제목, 뒤에 다른 말이 붙으면 다른 작품일 수 있으므로 고르지 않는다
+  assert.equal(pickKmdbResult([{ title: '한국 영화', repRlsDate: '20240501', DOCID: 'C' }], '한국영화', 2024).DOCID, 'C');
+  assert.equal(pickKmdbResult([{ title: '한국 영화 : 극장판', repRlsDate: '20240501', DOCID: 'D' }], '한국영화', 2024), null);
 });
 
 test('KMDb 문서는 캐시 항목과 film-archive 기록으로 변환된다', () => {
@@ -331,7 +332,7 @@ test('TMDB_API_KEY 없이 resolve-work-posters.mjs 를 실행하면 안전하게
 });
 
 /** resolve-work-posters.mjs 의 main() 을 가짜 fetch 로 끝까지 돌린다(실제 API 호출 없음). */
-function runResolveWithMock(scenario, extraEnv = {}) {
+function runResolveWithMock(scenario, extraEnv = {}, args = []) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'culture-resolve-'));
   fs.mkdirSync(path.join(dir, 'public/data'), { recursive: true });
   fs.mkdirSync(path.join(dir, 'src/data'), { recursive: true });
@@ -364,6 +365,9 @@ globalThis.fetch = async (url) => {
     return respond(body);
   };
   if (u.startsWith('https://pyw31337.github.io/people/')) return respond(scenario.wanted);
+  if (u.includes('kobis.or.kr')) {
+    return respond({ movieInfoResult: { movieInfo: (scenario.kobis || {})[new URL(u).searchParams.get('movieCd')] || null } });
+  }
   if (u.includes('koreafilm.or.kr')) {
     const plain = decodeURIComponent(u.split('+').join(' '));
     const key = Object.keys(scenario.kmdb || {}).find((t) => plain.includes(t));
@@ -392,13 +396,14 @@ globalThis.fetch = async (url) => {
   const env = {
     ...process.env,
     TMDB_API_KEY: 'mock-key',
+    KOBIS_API_KEY: '',
     TMDB_CALL_MS: '0',
     WIKI_CALL_MS: '0',
     MOCK_SCENARIO: JSON.stringify(scenario),
     MOCK_CALLS: callsFile,
     ...extraEnv,
   };
-  const out = spawnSync(process.execPath, ['--import', pathToFileURL(stub).href, path.join(ROOT, 'scripts/resolve-work-posters.mjs')], { cwd: dir, env, encoding: 'utf8' });
+  const out = spawnSync(process.execPath, ['--import', pathToFileURL(stub).href, path.join(ROOT, 'scripts/resolve-work-posters.mjs'), ...args], { cwd: dir, env, encoding: 'utf8' });
   const calls = fs.readFileSync(callsFile, 'utf8').split('\n').filter(Boolean);
   const cache = JSON.parse(fs.readFileSync(path.join(dir, 'src/data/works-poster-cache.json'), 'utf8'));
   const archive = {};
@@ -508,6 +513,45 @@ test('resolve-work-posters: KMDB_API_KEY 가 있으면 TMDB miss 를 KMDb 로 �
   assert.equal(archive['kobis-7']?.source, 'KMDb', out.stdout + out.stderr);
   assert.equal(archive['kobis-7'].kmdb_id, 'KMD777');
   assert.match(out.stdout, /KMDb 대체 1건/);
+});
+
+const SAME_TITLE = {
+  kobis: { 20200474: { movieNm: '기적', prdtYear: '2020', openDt: '20210915', showTm: '116', nations: [{ nationNm: '한국' }], directors: [{ peopleNm: '이장훈', peopleNmEn: 'LEE Janghoon' }], actors: [] } },
+  wrong: { id: 762574, title: '기적', original_title: '기적', original_language: 'ko', release_date: '2020-11-26', runtime: 82, poster_path: '/wrong.jpg', credits: { cast: [], crew: [{ job: 'Director', name: '민병훈' }] } },
+  right: { id: 800000, title: '기적', original_title: '기적', original_language: 'ko', release_date: '2021-09-15', runtime: 117, poster_path: '/right.jpg', credits: { cast: [], crew: [{ job: 'Director', name: '이장훈' }] } },
+};
+
+test('resolve-work-posters: 동명 작품은 KOBIS 감독과 맞는 쪽만 쓰고, 없으면 비워 둔다', () => {
+  const { kobis, wrong, right } = SAME_TITLE;
+  const wanted = [{ id: 'kobis-20200474', title: '기적', year: 2020, type: '장편' }];
+  const env = { KMDB_API_KEY: '', KOBIS_API_KEY: 'kobis-key' };
+  const tmdb = { 'search/movie|기적|2020': { results: [wrong] }, 'movie/762574': wrong, 'movie/800000': right };
+
+  const both = runResolveWithMock({ wanted, kobis, tmdb: { ...tmdb, 'search/movie|기적|': { results: [wrong, right] } } }, env);
+  assert.equal(both.out.status, 0, both.out.stderr);
+  assert.equal(both.cache.works['기적:2020'].tmdb, 800000);
+  assert.deepEqual(both.archive['kobis-20200474'].directors, ['이장훈']);
+
+  const only = runResolveWithMock({ wanted, kobis, tmdb: { ...tmdb, 'search/movie|기적|': { results: [wrong] } } }, env);
+  assert.equal(only.cache.works['기적:2020'].poster, '');
+  assert.equal(only.archive['kobis-20200474'], undefined);
+});
+
+test('resolve-work-posters --reverify: 다른 작품의 포스터를 상세 기록까지 비우고 맞는 매칭은 그대로 둔다', () => {
+  const { kobis, wrong, right } = SAME_TITLE;
+  const wanted = [{ id: 'kobis-20200474', title: '기적', year: 2020, type: '장편' }];
+  const entry = (tmdb) => ({ schema: 2, works: { '기적:2020': { id: 'kobis-20200474', title: '기적', year: 2020, type: 'movie', tmdb, tmdb_type: 'movie', poster: 'https://p/x.jpg', source: 'TMDB', schema: 2, tried_tv: true, checked_at: '2026-12-14T00:00:00.000Z' } } });
+  const tmdb = { 'movie/762574': wrong, 'movie/800000': right, 'search/movie|기적': { results: [wrong] } };
+  const env = { KMDB_API_KEY: '', KOBIS_API_KEY: 'kobis-key' };
+
+  const bad = runResolveWithMock({ wanted, kobis, tmdb, cache: entry(762574) }, env, ['--reverify']);
+  assert.equal(bad.out.status, 0, bad.out.stderr);
+  assert.equal(bad.cache.works['기적:2020'].poster, '');
+  assert.equal(bad.cache.works['기적:2020'].recheck, true);
+  assert.equal('kobis-20200474' in bad.archive, false);
+
+  const good = runResolveWithMock({ wanted, kobis, tmdb, cache: entry(800000) }, env, ['--reverify']);
+  assert.deepEqual(good.cache.works, entry(800000).works);
 });
 
 // ---------- KMDb 일일 트래픽 가드(일 90건) ----------

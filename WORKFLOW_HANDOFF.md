@@ -47,3 +47,10 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - `daily-update.yml` 의 `run_step "Resolve Requested Work Posters" npm run works:posters` 와 `run_step "Rebuild Works Registry" node scripts/build-works-registry.mjs` 가 그대로 새 스크립트를 호출합니다(워크플로 파일 수정 없음).
 - `KMDB_API_KEY` 를 GitHub Actions 에서 쓰려면 저장소 시크릿 추가 + `daily-update.yml` 의 해당 스텝 `env` 에 `KMDB_API_KEY: ${{ secrets.KMDB_API_KEY }}` 한 줄을 넣는 별도 변경이 필요합니다(아직 미적용).
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
+
+## 2026-12-24 요청 작품 포스터에 감독 대조 추가
+
+- `daily-update.yml` 의 데이터 생성 스텝 `env` 에 `KOBIS_API_KEY: ${{ secrets.KOBIS_API_KEY }}` 한 줄을 추가했습니다(같은 워크플로의 앞 스텝에서 이미 쓰던 시크릿, 새 시크릿 없음). 트리거·스케줄·커밋/푸시 동작은 그대로입니다.
+- `scripts/resolve-work-posters.mjs` 가 조회하는 작품마다 KOBIS 영화 상세를 1건 불러(하루 최대 `MAX_LOOKUPS` 600건) 감독·원제·개봉일을 대조합니다. 키가 없으면 제목·연도가 정확히 맞는 유일한 후보만 씁니다.
+- 되돌리기: 위 한 줄을 지우면 됩니다.
+- 인벤토리(`macmini-workflow-handoff`) 동기화 필요.

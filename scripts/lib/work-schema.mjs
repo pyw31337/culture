@@ -8,7 +8,7 @@
  * - 요청 작품(catalog.json)의 백필 우선순위 정렬(orderWanted)을 담당합니다.
  * 외부 의존성 없음(node 22). 비밀값은 다루지 않습니다.
  */
-import { norm } from './work-norm.mjs';
+import { judgeMatch, titleMatch, workIdentity } from './work-match.mjs';
 
 export const CACHE_SCHEMA = 2;
 export const MAX_STILLS = 5;
@@ -74,15 +74,21 @@ export function wantsTvFirst(w = {}) {
   return /(드라마|시리즈|시트콤|예능|티비|\btv\b|series|sitcom|variety|drama)/i.test(hint);
 }
 
-/** 검색 결과에서 제목이 같고 연도 차이가 ±1 이내인 항목 우선, 없으면 연도 있는 같은 제목 우선(movie/tv 공용). */
+/**
+ * 검색 결과에서 제목이 정확히 같고 연도 차이가 ±1 이내인 항목만 고른다(movie/tv 공용).
+ * 제목이 비슷할 뿐이거나, 연도를 모르거나, 같은 조건의 후보가 둘 이상이면 고르지 않는다(undefined).
+ * 감독까지의 확인은 상세 응답을 받은 뒤 work-match.mjs 의 judgeMatch 가 한다.
+ */
 export function pickSearchResult(results, title, year, mediaType = 'movie') {
   const nameOf = (x) => (mediaType === 'tv' ? x.name ?? x.title : x.title ?? x.name) ?? '';
   const origOf = (x) => (mediaType === 'tv' ? x.original_name ?? x.original_title : x.original_title ?? x.original_name) ?? '';
-  const dateOf = (x) => x.release_date || x.first_air_date || '';
-  const withPoster = (results || []).filter((x) => x.poster_path);
-  const same = withPoster.filter((x) => norm(nameOf(x)) === norm(title) || norm(origOf(x)) === norm(title));
-  const near = (x) => !year || !dateOf(x) || Math.abs(Number(String(dateOf(x)).slice(0, 4)) - year) <= 1;
-  return same.find(near) || withPoster.find((x) => near(x) && (!year || dateOf(x)));
+  const gapOf = (x) => Math.abs(Number(String(x.release_date || x.first_air_date || '').slice(0, 4) || NaN) - Number(year));
+  if (!Number(year)) return undefined;
+  const same = (results || []).filter((x) => x.poster_path && gapOf(x) <= 1
+    && titleMatch({ title }, { title: nameOf(x), originalTitle: origOf(x) }) === 'exact');
+  const best = Math.min(...same.map(gapOf));
+  const top = same.filter((x) => gapOf(x) === best);
+  return top.length === 1 ? top[0] : undefined;
 }
 
 /** 기존 호출 호환용(movie 기준) */
@@ -117,6 +123,7 @@ export function migrateCache(cache) {
 export function needsLookup(prior, now = Date.now()) {
   if (!prior) return true;
   if (prior.poster) return false;
+  if (prior.recheck) return true; // 잘못된 매칭을 비운 항목: 다음 실행에서 KMDb·위키백과까지 다시 찾는다
   if (Number(prior.schema || 0) < CACHE_SCHEMA || prior.tried_tv !== true) return true;
   return now - Date.parse(prior.checked_at || 0) >= RETRY_MS;
 }
@@ -215,20 +222,22 @@ export function kmdbFields(doc = {}) {
   };
 }
 
-/** KMDb 검색 결과에서 제목·연도가 맞는 문서 고르기 */
-export function pickKmdbResult(list, title, year) {
-  const rows = (list || []).filter((d) => d && (d.title || d.titleEng));
-  const same = rows.filter((d) => {
-    const t = norm(cleanKmdbTitle(d.title));
-    const e = norm(cleanKmdbTitle(d.titleEng));
-    const q = norm(title);
-    return t === q || (e && e === q);
-  });
-  const near = (d) => {
-    const y = Number(String(d.repRlsDate || d.releaseDate || '').slice(0, 4));
-    return !year || !y || Math.abs(y - year) <= 1;
+/** KMDb 문서 → 대조용 후보 */
+function kmdbCandidate(doc) {
+  const f = kmdbFields(doc);
+  const date = f.release_date || String(doc?.repRlsDate || doc?.releaseDate || doc?.prodYear || '');
+  return {
+    title: f.title, originalTitle: f.original_title, date, koreanDates: [date], runtime: f.runtime || 0,
+    language: /대한민국|한국/.test(doc?.nation || '') ? 'ko' : '', directors: f.directors, cast: f.cast,
   };
-  return same.find(near) || rows.find((d) => near(d)) || null;
+}
+
+/** KMDb 검색 결과에서 제목·연도(알면 감독)가 맞는 문서 고르기 — 비슷한 제목이나 구분되지 않는 동명 작품은 고르지 않는다. */
+export function pickKmdbResult(list, title, year, identity = workIdentity({ title, year })) {
+  const judged = (list || []).filter((d) => d && (d.title || d.titleEng))
+    .map((d) => ({ d, j: judgeMatch(identity, kmdbCandidate(d)) })).filter((x) => x.j.ok);
+  const confirmed = judged.find((x) => x.j.confirmed);
+  return (confirmed || (judged.length === 1 ? judged[0] : null))?.d || null;
 }
 
 /** KMDb 문서 → works-poster-cache 항목(TMDB 미발견 폴백) */
