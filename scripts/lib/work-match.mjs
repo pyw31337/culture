@@ -2,7 +2,7 @@
  * 요청 작품과 외부 후보(TMDB·KMDb·위키백과)가 같은 작품인지 판정한다.
  *
  * 원칙: 제목이 같거나 비슷하다는 것만으로는 근거가 되지 않는다. 확인할 수 없으면 비워 둔다.
- *  - 제목이 정확히 같고 연도(±1)가 맞아야 한다.
+ *  - 제목이 정확히 같고 연도(±2)가 맞아야 한다.
  *  - 양쪽 감독을 알면 감독까지 맞아야 한다. 표기 문자가 달라 비교가 안 되면(예: 김승주 / Kim Seung-ju, 宮繁之 / 미야 시게유키)
  *    상영시간·국내 개봉일·출연·원제로 확인한다.
  *  - 제목이 일부만 같거나 영어 제목만 같으면 감독과 상영시간이 모두 맞을 때만 인정한다(다른 판본의 포스터를 막는다).
@@ -84,6 +84,9 @@ export function tmdbCandidate(d = {}) {
     date,
     koreanDates: [date, ...kr.flatMap((r) => (r.release_dates || []).map((x) => x.release_date))].filter(Boolean),
     runtime: Number(d.runtime) || 0,
+    imdbId: d.imdb_id || d.external_ids?.imdb_id || null,
+    wikidataId: d.wikidata_id || d.external_ids?.wikidata_id || null,
+    posterPath: d.poster_path || null,
     language: d.original_language || '',
     mediaType: d.name !== undefined && d.title === undefined ? 'tv' : 'movie',
     directors: people(crew.filter((c) => c.job === 'Director')),
