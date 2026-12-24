@@ -104,7 +104,7 @@ export function titleMatch(identity, cand) {
 
 export function yearMatch(identity, cand) {
   const y = yearOf(cand.date);
-  return Boolean(y) && (identity.years || []).some((want) => Math.abs(want - y) <= 1);
+  return Boolean(y) && (identity.years || []).some((want) => Math.abs(want - y) <= 2);
 }
 
 /**
@@ -113,6 +113,8 @@ export function yearMatch(identity, cand) {
  */
 export function judgeMatch(identity, cand) {
   const no = (reason) => ({ ok: false, reason });
+  // IMDb·위키데이터 ID가 같으면 제목 표기·연도 차이와 무관하게 같은 작품이다.
+  if ((identity.imdbId && cand.imdbId === identity.imdbId) || (identity.wikidataId && cand.wikidataId === identity.wikidataId)) return { ok: true, confirmed: true };
   const title = titleMatch(identity, cand);
   if (!title) return no('제목 다름');
 
@@ -145,13 +147,13 @@ export function judgeMatch(identity, cand) {
 
 /** 검색 결과에서 상세를 확인해 볼 만한 후보만 추린다(정확한 제목·가까운 연도 순). */
 export function searchCandidates(results, identity, max = 4) {
-  return (results || []).filter((r) => r?.poster_path)
+  return (results || []).filter((r) => r)
     .map((r, i) => {
       const c = tmdbCandidate(r);
       return { r, i, title: titleMatch(identity, c), year: yearMatch(identity, c) };
     })
     .filter((x) => x.title)
-    .sort((a, b) => (b.title === 'exact') - (a.title === 'exact') || b.year - a.year || a.i - b.i)
+    .sort((a, b) => (b.title === 'exact') - (a.title === 'exact') || b.year - a.year || Boolean(b.r.poster_path) - Boolean(a.r.poster_path) || a.i - b.i)
     .slice(0, max).map((x) => x.r);
 }
 
