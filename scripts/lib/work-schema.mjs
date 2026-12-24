@@ -284,6 +284,164 @@ export function kmdbArchiveRecord(id, doc, now = new Date().toISOString()) {
   };
 }
 
+// ---------- KMDb 일일 트래픽 예산 ----------
+
+/** KMDb 제공 트래픽 기본 한도 — 일 100건 중 10건을 남기는 안전 버퍼. */
+export const KMDB_DAILY_LIMIT = 90;
+
+/** KST(UTC+9, 서머타임 없음) 기준 YYYY-MM-DD */
+export function kstDateString(now = new Date()) {
+  const t = now instanceof Date ? now.getTime() : Number(now);
+  return new Date(t + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/** 저장된 kmdb_usage 를 오늘 날짜 기준으로 정리한다(날짜가 바뀌면 카운터 0). */
+export function normalizeKmdbUsage(usage, today = kstDateString()) {
+  if (usage && usage.date === today) {
+    const n = Math.floor(Number(usage.count));
+    return { date: today, count: Number.isFinite(n) && n > 0 ? n : 0 };
+  }
+  return { date: today, count: 0 };
+}
+
+/**
+ * 캐시 최상위 객체(cache.kmdb_usage)에 일일 KMDb 호출 횟수를 누적하는 예산 관리자.
+ * 같은 날 여러 번 실행해도 cache.kmdb_usage.count 를 이어서 합산하므로 하루 한도를 넘기지 않는다.
+ * 날짜(KST)가 바뀌면 카운터가 0 으로 리셋된다.
+ */
+export function createKmdbBudget(cache, { limit = KMDB_DAILY_LIMIT, now = () => new Date() } = {}) {
+  const lim = Number.isFinite(Number(limit)) && Number(limit) >= 0 ? Math.floor(Number(limit)) : KMDB_DAILY_LIMIT;
+  const today = () => kstDateString(typeof now === 'function' ? now() : now);
+  const current = () => {
+    const u = normalizeKmdbUsage(cache.kmdb_usage, today());
+    if (!cache.kmdb_usage || cache.kmdb_usage.date !== u.date || cache.kmdb_usage.count !== u.count) cache.kmdb_usage = u;
+    return cache.kmdb_usage;
+  };
+  return {
+    limit: lim,
+    date: () => current().date,
+    count: () => current().count,
+    remaining: () => Math.max(0, lim - current().count),
+    canCall: () => current().count < lim,
+    consume(n = 1) {
+      const u = current();
+      u.count += n;
+      return u.count;
+    },
+  };
+}
+
+// ---------- TMDB 429 Retry-After ----------
+
+/** Retry-After 헤더(초 또는 HTTP 날짜) → 대기 밀리초. 해석할 수 없으면 null. */
+export function parseRetryAfterMs(value, nowMs = Date.now()) {
+  if (value == null) return null;
+  const s = String(value).trim();
+  if (!s) return null;
+  if (/^\d+(?:\.\d+)?$/.test(s)) return Math.max(0, Math.round(Number(s) * 1000));
+  const t = Date.parse(s);
+  if (!Number.isFinite(t)) return null;
+  return Math.max(0, t - nowMs);
+}
+
+// ---------- 위키백과 3차 폴백 ----------
+
+/** 위키미디어 REST API 정책상 명시가 필요한 User-Agent. */
+export const WIKIPEDIA_USER_AGENT = 'CultureFlow-WorkResolver/1.0 (https://pyw31337.github.io/culture)';
+
+const WIKI_WORK_RE = /(영화(?!관)|드라마|시리즈|감독|개봉|방영|방송|애니메이션|텔레비전|\bfilm\b|\bmovie\b|\bdrama\b|\bseries\b|\btelevision\b|\bdirected by\b|\breleased\b|\baired\b)/i;
+const WIKI_PERSON_RE = /(배우|가수|정치인|코미디언|방송인|아나운서|성우|모델|기업인|교수|의사|변호사|판사|검사|군인|운동선수|축구 선수|야구 선수)(이다|입니다)?$/;
+const WIKI_DIRECTOR_PERSON_RE = /(영화|드라마|연극|애니메이션)\s*감독(이다|입니다)?$/;
+const WIKI_EN_PERSON_RE = /\b(actor|actress|singer|politician|footballer|player|director|writer|author|comedian|model)\b$/i;
+
+/** 위키백과 요약이 작품(영화·드라마·시리즈) 문서인지 — 동음이의·인물·무관 문서는 거부한다. */
+export function isWorkSummary(summary) {
+  if (!summary || typeof summary !== 'object') return false;
+  if (summary.type === 'disambiguation') return false;
+  const desc = String(summary.description ?? '').trim();
+  const extract = String(summary.extract ?? '').trim();
+  if (/동음이의|disambiguation/i.test(desc) || /동음이의 문서|may refer to/i.test(extract)) return false;
+  if (WIKI_PERSON_RE.test(desc) || WIKI_DIRECTOR_PERSON_RE.test(desc) || WIKI_EN_PERSON_RE.test(desc)) return false;
+  return WIKI_WORK_RE.test(desc) || WIKI_WORK_RE.test(extract.slice(0, 200));
+}
+
+/** 요약이 저장할 가치가 있는지 — 작품 문서이고 extract 와 썸네일이 모두 있어야 한다. */
+export function isUsableWorkSummary(summary) {
+  return isWorkSummary(summary)
+    && Boolean(String(summary.extract ?? '').trim())
+    && Boolean(summary.thumbnail?.source);
+}
+
+/** 위키백과에서 찾아볼 제목 후보 — `<제목> (영화)`/`(드라마)` 우선, 그다음 원제목, 필요 시 en.wikipedia.org. */
+export function wikipediaTitleCandidates(title, { tvFirst = false } = {}) {
+  const t = String(title ?? '').trim();
+  if (!t) return [];
+  const ko = tvFirst ? [`${t} (드라마)`, `${t} (영화)`, t] : [`${t} (영화)`, `${t} (드라마)`, t];
+  const en = tvFirst ? [`${t} (TV series)`, `${t} (film)`, t] : [`${t} (film)`, `${t} (TV series)`, t];
+  return [
+    ...ko.map((name) => ({ lang: 'ko', title: name })),
+    ...en.map((name) => ({ lang: 'en', title: name })),
+  ];
+}
+
+/** 위키백과 요약 문서 → works-poster-cache 항목(3차 폴백) */
+export function cacheFromWikipedia(w, summary, { lang = 'ko', now = new Date().toISOString() } = {}) {
+  const desc = String(summary?.description ?? '');
+  const isTv = /(드라마|시리즈|TV|television|series)/i.test(desc) && !/(영화|film|movie)/i.test(desc);
+  return {
+    id: w.id,
+    title: w.title || w.title_ko,
+    year: Number(w.year) || null,
+    type: isTv ? 'tv' : 'movie',
+    tmdb: '',
+    tmdb_type: '',
+    poster: summary?.thumbnail?.source || '',
+    source: 'Wikipedia',
+    overview: String(summary?.extract ?? '').trim(),
+    runtime: null,
+    genres: [],
+    still_images: [],
+    release_date: '',
+    first_air_date: '',
+    wiki_title: summary?.title || w.title || w.title_ko || '',
+    wiki_lang: lang,
+    source_url: summary?.content_urls?.desktop?.page || '',
+    schema: CACHE_SCHEMA,
+    tried_tv: true,
+    checked_at: now,
+  };
+}
+
+/** 위키백과 요약 문서 → film-archive 기록(TMDB·KMDb 기록과 같은 모양, 평점·순위 없음) */
+export function wikipediaArchiveRecord(id, summary, { lang = 'ko', now = new Date().toISOString() } = {}) {
+  const poster = summary?.thumbnail?.source || '';
+  return {
+    id,
+    tmdb: 0,
+    title: summary?.title || '',
+    original_title: summary?.titles?.canonical || '',
+    tagline: '',
+    overview: String(summary?.extract ?? '').trim(),
+    runtime: 0,
+    release: '',
+    genres: [],
+    poster,
+    poster_large: poster,
+    backdrop: '',
+    stills: [],
+    trailers: [],
+    cast: [],
+    directors: [],
+    writers: [],
+    tmdb_type: '',
+    source: 'Wikipedia',
+    source_url: summary?.content_urls?.desktop?.page || '',
+    wiki_title: summary?.title || '',
+    wiki_lang: lang,
+    checked_at: now,
+  };
+}
+
 // ---------- 요청 작품 백필 우선순위 ----------
 
 export const PRIORITY_YEAR_MIN = 1990;
