@@ -216,7 +216,7 @@ async function findTmdb(w, identity) {
     }
   }
   // 국문 제목과 카탈로그 영문 제목을 모두 검색한다(영문 제목이 잘려 전달되던 문제).
-  const queries = [...new Set([identity.title, identity.titleEn].map((t) => String(t || '').trim()).filter(Boolean))];
+  const queries = [...new Set([identity.title, identity.titleEn].flat().map((t) => String(t || '').trim()).filter(Boolean))];
   for (const mt of mediaTypes) {
     const seen = new Set();
     const plausible = [];
