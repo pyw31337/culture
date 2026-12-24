@@ -22,8 +22,10 @@
  *   1990~2026 장편 영화 → 최근 연도 순으로 정렬해 조회합니다. 연도 없는 중복·불완전 KOBIS 레코드는 뒤로 밀리고,
  *   이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룹니다.
  * - Rate limit: 호출 사이 260ms, 1회 실행당 MAX_LOOKUPS(기본 600)건.
- * - 연도 허용: 같은 제목이면 개봉연도 차이 ±1년까지 같은 작품으로 봅니다(KOBIS 제작연도와 TMDB 개봉연도가 다른 경우).
- * - 키는 환경변수 TMDB_API_KEY · KMDB_API_KEY 에서만 읽습니다. 사진·포스터는 이미지 CDN 주소만 적고 파일은 내려받지 않습니다.
+ * - 같은 작품 판정(lib/work-match.mjs): 제목이 정확히 같고 연도 차이가 ±1년 이내이며, KOBIS 감독과 맞는 후보만 씁니다.
+ *   비슷한 제목·동명 작품·다른 판본은 쓰지 않고, 확인할 수 없으면 비워 둡니다. KMDb·위키백과 폴백도 같은 기준입니다.
+ * - `--reverify`: 이미 저장된 TMDB 매칭 전부를 같은 기준으로 다시 대조해 다른 작품을 비웁니다(KOBIS_API_KEY 필요).
+ * - 키는 환경변수 TMDB_API_KEY · KMDB_API_KEY · KOBIS_API_KEY 에서만 읽습니다. 사진·포스터는 이미지 CDN 주소만 적고 파일은 내려받지 않습니다.
  *   (자체 WebP 보관은 docs/FILM_ARCHIVE.md 의 2단계)
  */
 import fs from 'node:fs';
@@ -50,17 +52,18 @@ import {
   parseRetryAfterMs,
   pickKmdbResult,
   pickResult,
-  pickSearchResult,
   tmdbDetailPath,
   tmdbSearchParams,
   wantsTvFirst,
   wikipediaArchiveRecord,
   wikipediaTitleCandidates,
 } from './lib/work-schema.mjs';
+import { judgeMatch, judgeWikipedia, searchCandidates, tmdbCandidate, workIdentity } from './lib/work-match.mjs';
 
 const ROOT = process.cwd();
 const KEY = process.env.TMDB_API_KEY;
 const KMDB_KEY = process.env.KMDB_API_KEY;
+const KOBIS_KEY = process.env.KOBIS_API_KEY;
 // 한국 영화 단순 kmdb_id 보강은 일일 트래픽이 아까워 기본 비활성 — KMDB_ENRICH_ID=1 일 때만 한다.
 const KMDB_ENRICH_ID = process.env.KMDB_ENRICH_ID === '1';
 const KMDB_LIMIT = (() => {
@@ -85,6 +88,8 @@ const DETAIL_PARAMS = {
   include_image_language: 'ko,en,null',
   include_video_language: 'ko,en,null',
 };
+/** 대조에 쓰는 국내 개봉일은 movie 에만 있다. */
+const detailParams = (mt) => (mt === 'tv' ? DETAIL_PARAMS : { ...DETAIL_PARAMS, append_to_response: `${DETAIL_PARAMS.append_to_response},release_dates` });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export { pickResult };
@@ -122,7 +127,7 @@ export function archiveRecord(id, d, now = new Date().toISOString(), mediaType =
  * KMDb(koreafilm.or.kr) 검색 — 키가 없으면 네트워크를 호출하지 않고 null.
  * ServiceKey 는 로그·오류 메시지에 남기지 않는다.
  */
-export async function searchKmdb(key, title, year, fetchImpl = fetch, { beforeRequest } = {}) {
+export async function searchKmdb(key, title, year, fetchImpl = fetch, { beforeRequest, identity = workIdentity({ title, year }) } = {}) {
   if (!key) return null;
   const url = (withYear) => {
     const q = new URLSearchParams({ collection: 'kmdb_new2', ServiceKey: key, title, listCount: '5', detail: 'Y' });
@@ -137,10 +142,10 @@ export async function searchKmdb(key, title, year, fetchImpl = fetch, { beforeRe
     const j = await r.json();
     return (j?.Data || []).flatMap((d) => d?.Result || []);
   };
-  const hit = pickKmdbResult(await rows(true), title, year);
+  const hit = pickKmdbResult(await rows(true), title, year, identity);
   if (hit) return hit;
   if (!year) return null;
-  return pickKmdbResult(await rows(false), title, null);
+  return pickKmdbResult(await rows(false), title, year, identity);
 }
 
 /**
@@ -172,12 +177,52 @@ export async function tmdbRequest(pathname, params, {
 const tmdbThrottled = async (pathname, params) => {
   try { return await tmdb(pathname, params); } finally { await sleep(STEP_MS); }
 };
-const kmdbThrottled = async (title, year) => {
-  try { return await searchKmdb(KMDB_KEY, title, year, fetch, { beforeRequest: kmdbBeforeRequest }); } finally { await sleep(STEP_MS); }
+const kmdbThrottled = async (title, year, identity) => {
+  try { return await searchKmdb(KMDB_KEY, title, year, fetch, { beforeRequest: kmdbBeforeRequest, identity }); } finally { await sleep(STEP_MS); }
 };
 
 async function tmdb(pathname, params) {
   return tmdbRequest(pathname, params);
+}
+
+/**
+ * KOBIS 영화 상세(감독·원제·개봉일·상영시간·출연) — 동명 작품을 가르는 기준. 키가 없거나 kobis-* 작품이 아니면 null.
+ * 응답 오류는 throw 한다: 확인하지 못한 채 제목만으로 채택하지 않고 다음 실행에서 다시 본다.
+ */
+export async function fetchKobisInfo(id, { key = KOBIS_KEY, fetchImpl = fetch } = {}) {
+  const code = String(id ?? '').match(/^kobis-(\w+)$/)?.[1];
+  if (!key || !code) return null;
+  const q = new URLSearchParams({ key, movieCd: code });
+  const r = await fetchImpl(`https://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieInfo.json?${q}`);
+  if (!r.ok) throw new Error(`KOBIS ${r.status}`);
+  const j = await r.json();
+  if (j?.faultInfo) throw new Error(`KOBIS 오류 ${j.faultInfo.errorCode || ''}`);
+  return j?.movieInfoResult?.movieInfo || null;
+}
+
+/** TMDB movie ↔ tv 이중 검색 — 후보마다 상세를 받아 같은 작품으로 확인된 것만 돌려준다. 확신이 없으면 null. */
+async function findTmdb(w, identity) {
+  const { title } = identity;
+  const year = Number(w.year) || null;
+  for (const mt of wantsTvFirst(w) ? ['tv', 'movie'] : ['movie', 'tv']) {
+    const seen = new Set();
+    const plausible = [];
+    for (const y of year ? [year, null] : [null]) {
+      const j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, y, mt));
+      for (const hit of searchCandidates(j.results, identity)) {
+        if (seen.has(hit.id)) continue;
+        seen.add(hit.id);
+        const detail = await tmdbThrottled(tmdbDetailPath(mt, hit.id), detailParams(mt));
+        const verdict = judgeMatch(identity, tmdbCandidate({ ...hit, ...detail }));
+        if (verdict.confirmed) return { hit, detail, mediaType: mt };
+        if (verdict.ok) plausible.push({ hit, detail, mediaType: mt });
+      }
+      if (plausible.length) break;
+    }
+    if (plausible.length === 1) return plausible[0];
+    if (plausible.length > 1) return null; // 감독으로 가를 수 없는 동명 작품
+  }
+  return null;
 }
 
 /** 위키백과 REST 요약 한 건 — 404 는 null, 그 밖의 오류는 throw. */
@@ -198,12 +243,13 @@ class KmdbBudgetExceeded extends Error {}
 let kmdbBeforeRequest = null;
 
 /** 3차 폴백: 위키백과 요약에서 작품 문서(extract + thumbnail)를 찾는다. */
-async function wikipediaFallback(w, title) {
+async function wikipediaFallback(w, title, identity) {
   for (const cand of wikipediaTitleCandidates(title, { tvFirst: wantsTvFirst(w) })) {
     let summary = null;
     try { summary = await wikiThrottled(cand); } catch (e) { console.log(`위키백과 조회 실패 ${cand.lang}:${cand.title}: ${e.message}`); continue; }
     if (!summary) continue;
     if (!isUsableWorkSummary(summary)) continue;
+    if (!judgeWikipedia(identity, summary).ok) continue;
     return { summary, lang: cand.lang };
   }
   return null;
@@ -246,6 +292,59 @@ function promoteFromRecord(w, prior, rec, mediaType) {
   };
 }
 
+/**
+ * 캐시 키 — 기본은 `제목:연도`. 제목과 연도가 같은 다른 작품(id 가 다름)이 이미 쓰고 있으면 id 를 붙여 나눈다.
+ * 같은 키를 나눠 쓰면 먼저 찾은 작품의 포스터가 동명 작품에 그대로 붙는다.
+ */
+export function cacheKey(works, w) {
+  const base = `${norm(w.title || w.title_ko)}:${Number(w.year) || ''}`;
+  const owner = works[base]?.id;
+  return owner && owner !== w.id ? `${base}:${w.id}` : base;
+}
+
+/**
+ * --reverify: 포스터가 있는 기존 TMDB 매칭을 모두 KOBIS 감독·원제·연도로 다시 대조한다.
+ * 다른 작품이면 상세 기록을 지우고 다시 찾으며, 확인되는 작품이 없으면 비운다. 결과 목록은 REVERIFY_REPORT 경로에 적는다.
+ */
+async function reverify(cache, wantedById, load) {
+  if (!KOBIS_KEY) throw new Error('--reverify 에는 KOBIS_API_KEY 가 필요합니다(감독 대조)');
+  const todo = Object.entries(cache.works).filter(([, v]) => v?.poster && v.tmdb);
+  const rows = [];
+  let next = 0, failed = 0;
+  const worker = async () => {
+    while (next < todo.length) {
+      const [key, entry] = todo[next++];
+      try {
+        const w = { type: '', ...wantedById.get(entry.id), id: entry.id, title: entry.title, year: entry.year };
+        const info = await fetchKobisInfo(entry.id);
+        const identity = workIdentity(w, info);
+        const mt = entry.tmdb_type === 'tv' ? 'tv' : 'movie';
+        const cand = tmdbCandidate(await tmdbThrottled(tmdbDetailPath(mt, entry.tmdb), detailParams(mt)));
+        const verdict = judgeMatch(identity, cand);
+        if (verdict.ok) continue;
+        const found = await findTmdb(w, identity);
+        const shard = load(shardOf(entry.id));
+        delete shard[entry.id];
+        if (found) {
+          shard[entry.id] = archiveRecord(entry.id, found.detail, undefined, found.mediaType);
+          cache.works[key] = cacheFromTmdb(w, found.hit, found.mediaType, found.detail);
+        } else {
+          cache.works[key] = { ...missEntry(w, entry.title, entry.year), recheck: true };
+        }
+        rows.push({
+          id: entry.id, title: entry.title, year: entry.year, director: info?.directors?.[0]?.peopleNm || '', runtime: identity.runtime,
+          wrong: { tmdb: entry.tmdb, title: cand.title, original_title: cand.originalTitle, date: cand.date, director: cand.directors[0] || '', runtime: cand.runtime },
+          reason: verdict.reason, now: found ? { tmdb: found.hit.id, title: found.detail.title ?? found.detail.name, date: found.detail.release_date ?? found.detail.first_air_date } : null,
+        });
+      } catch (e) { failed++; console.log(`대조 실패 ${entry.title}: ${e.message}`); }
+    }
+  };
+  await Promise.all(Array.from({ length: 8 }, worker));
+  rows.sort((a, b) => a.id.localeCompare(b.id));
+  if (process.env.REVERIFY_REPORT) fs.writeFileSync(process.env.REVERIFY_REPORT, JSON.stringify(rows, null, 1));
+  console.log(`재대조 ${todo.length}건 · 다른 작품 ${rows.length}건(바로잡음 ${rows.filter((r) => r.now).length} · 비움 ${rows.filter((r) => !r.now).length}) · 대조 실패 ${failed}건`);
+}
+
 async function main() {
   const migrateOnly = process.argv.includes('--migrate-only');
   const rawCache = (() => { try { return JSON.parse(fs.readFileSync(CACHE, 'utf8')); } catch { return { works: {} }; } })();
@@ -277,12 +376,22 @@ async function main() {
     wanted = await res.json();
   } catch (e) { console.log(`요청 작품 목록을 가져오지 못했습니다(${e.message}) — 종료`); return; }
 
+  const save = () => {
+    for (const [n, rows] of shards) fs.writeFileSync(shardFile(n), JSON.stringify(rows));
+    fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
+  };
+  if (process.argv.includes('--reverify')) {
+    await reverify(cache, new Map(wanted.map((w) => [w.id, w])), load);
+    save();
+    return;
+  }
+  if (!KOBIS_KEY) console.log('KOBIS_API_KEY 없음 — 감독 대조 없이 제목·연도가 정확히 맞는 유일한 후보만 씁니다');
+
   // 백필 우선순위: priority → 연도 있음 → 슬러그 ID·인원수 → 1990~2026 장편 → 최근 연도.
   // 이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룬다.
   wanted = orderWanted(wanted, {
     isRetry: (w) => {
-      const title = w.title || w.title_ko;
-      const prior = cache.works[`${norm(title)}:${Number(w.year) || ''}`];
+      const prior = cache.works[cacheKey(cache.works, w)];
       return Boolean(prior && !prior.poster);
     },
   });
@@ -299,17 +408,17 @@ async function main() {
     if (looked >= MAX) break;
     const title = w.title || w.title_ko; const year = Number(w.year) || null;
     if (!title || !w.id) continue;
-    const key = `${norm(title)}:${year || ''}`;
+    const key = cacheKey(cache.works, w);
     const prior = cache.works[key];
     const rec = load(shardOf(w.id))[w.id];
-    if (have.has(key)) continue;
+    if (have.has(`${norm(title)}:${year || ''}`)) continue;
 
     try {
       if (prior?.tmdb) {
         const mt = prior.tmdb_type === 'tv' ? 'tv' : 'movie';
         if (!rec) {                               // 포스터는 있는데 상세가 없는 기존 성공분: 상세만 채운다
           looked++;
-          const detail = await tmdbThrottled(tmdbDetailPath(mt, prior.tmdb), DETAIL_PARAMS);
+          const detail = await tmdbThrottled(tmdbDetailPath(mt, prior.tmdb), detailParams(mt));
           load(shardOf(w.id))[w.id] = archiveRecord(w.id, detail, undefined, mt);
           cache.works[key] = cacheFromTmdb(w, { id: prior.tmdb }, mt, detail, prior.checked_at || new Date().toISOString(), { prior, triedTv: prior.tried_tv === true });
           filled++;
@@ -321,30 +430,20 @@ async function main() {
       if (!needsLookup(prior, Date.now())) continue;
       looked++;
 
-      // movie ↔ tv 이중 검색: type 힌트가 tv 면 tv 우선, 아니면 movie 우선 후 miss 면 반대쪽 폴백
-      const preferTv = wantsTvFirst(w);
-      const order = preferTv ? ['tv', 'movie'] : ['movie', 'tv'];
-      let hit = null, mediaType = '';
-      for (const mt of order) {
-        let j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, year, mt));
-        let h = pickSearchResult(j.results, title, year, mt);
-        if (!h && year) {
-          j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, null, mt));
-          h = pickSearchResult(j.results, title, year, mt);
-        }
-        if (h) { hit = h; mediaType = mt; break; }
-      }
+      // 동명 작품을 가르는 기준(감독·원제·개봉일)을 먼저 확보하고, 확인된 후보만 쓴다.
+      const identity = workIdentity(w, await fetchKobisInfo(w.id));
+      const match = await findTmdb(w, identity);
 
-      if (hit) {
+      if (match) {
+        const { hit, detail, mediaType } = match;
         found++;
         if (mediaType === 'tv') tvFound++; else movieFound++;
-        const detail = await tmdbThrottled(tmdbDetailPath(mediaType, hit.id), DETAIL_PARAMS);
         const record = archiveRecord(w.id, detail, undefined, mediaType);
         const entry = cacheFromTmdb(w, hit, mediaType, detail, new Date().toISOString(), { prior });
         // 한국 영화 단순 kmdb_id 보강 — 일일 트래픽을 아끼려 기본 비활성, KMDB_ENRICH_ID=1 일 때만.
         if (KMDB_KEY && KMDB_ENRICH_ID && kmdbBudget.canCall() && detail?.original_language === 'ko') {
           try {
-            const doc = await kmdbThrottled(title, year);
+            const doc = await kmdbThrottled(title, year, identity);
             if (doc) {
               const f = kmdbFields(doc);
               entry.kmdb_id = f.kmdb_id; entry.kmdb_movie_seq = f.movie_seq;
@@ -365,7 +464,7 @@ async function main() {
         let doc = null;
         if (KMDB_KEY) {
           if (kmdbBudget.canCall()) {
-            try { doc = await kmdbThrottled(title, year); } catch (e) {
+            try { doc = await kmdbThrottled(title, year, identity); } catch (e) {
               if (e instanceof KmdbBudgetExceeded) logKmdbLimitOnce();
               else console.log(`KMDb 조회 실패 ${title}: ${e.message}`);
             }
@@ -380,7 +479,7 @@ async function main() {
           if (!shard[w.id]) shard[w.id] = kmdbArchiveRecord(w.id, doc);
         } else {
           // TMDB·KMDb 모두 miss(또는 KMDb 한도 도달) → 위키백과 3차 폴백
-          const wiki = await wikipediaFallback(w, title);
+          const wiki = await wikipediaFallback(w, title, identity);
           if (wiki) {
             wikiFound++;
             cache.works[key] = cacheFromWikipedia(w, wiki.summary, { lang: wiki.lang });
@@ -394,8 +493,7 @@ async function main() {
       }
     } catch (e) { console.log(`조회 실패 ${title}: ${e.message}`); }
   }
-  for (const [n, rows] of shards) fs.writeFileSync(shardFile(n), JSON.stringify(rows));
-  fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
+  save();
   console.log(`요청 ${wanted.length}건 중 조회 ${looked}건 · 포스터 확보 ${found}건(movie ${movieFound}·tv ${tvFound}) · KMDb 대체 ${kmdbFound}건 · KMDb ID 보강 ${kmdbHits}건 · 위키백과 대체 ${wikiFound}건 · 상세 보충 ${filled}건 · 미발견 ${miss}건 · KMDb 오늘 ${kmdbBudget.count()}/${KMDB_LIMIT}건`);
 }
 

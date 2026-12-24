@@ -14,6 +14,10 @@ Culture Flow 가 작품·포스터의 수직 소유자이고, 렛츠피플은 �
    - **KMDb 폴백(선택)**: 환경변수 `KMDB_API_KEY` 가 있을 때만 `api.koreafilm.or.kr` `search_json2.jsp?collection=kmdb_new2` 를 조회합니다.
      TMDB miss 면 KMDb 로 포스터·줄거리·러닝타임·장르·스틸·`kmdb_id` 를 대체하고, 한국 영화(`original_language: ko`)면 `kmdb_id` 만 보강합니다.
      키가 없으면 네트워크 호출 없이 TMDB 단독으로 동작합니다(CI `daily-update.yml` 은 아직 `KMDB_API_KEY` 를 주입하지 않음).
+   - **같은 작품 판정**(`scripts/lib/work-match.mjs`): 제목이 같다는 것만으로는 쓰지 않습니다. 제목이 정확히 같고 연도(±1)가 맞아야 하며, KOBIS 영화 상세의 감독과도 맞아야 합니다.
+     감독 이름의 표기 문자가 달라 비교가 안 되면 상영시간·국내 개봉일·출연·원제로 확인합니다. 제목이 일부만 같으면 감독과 상영시간(±3분)이 모두 맞을 때만 씁니다(확장판 등 다른 판본 제외).
+     감독을 알 수 없는 동명 후보가 둘 이상이거나 확인할 수 없으면 비워 둡니다. KMDb·위키백과 폴백도 같은 기준입니다. `KOBIS_API_KEY` 가 없으면 감독 대조 없이 제목·연도가 맞는 유일한 후보만 씁니다.
+   - `--reverify`: 저장된 TMDB 매칭 전부를 같은 기준으로 다시 대조해, 다른 작품이면 상세 기록까지 지우고 다시 찾거나 비웁니다(`REVERIFY_REPORT=<경로>` 에 목록 저장).
    - 호출 간격 260ms(`TMDB_CALL_MS` 로 조정), 비밀값은 환경변수에서만 읽고 로그·오류에 남기지 않습니다.
    - `--migrate-only`: 캐시만 스키마 2 로 무손실 마이그레이션하고 종료합니다(API 호출 없음).
 3. `scripts/build-works-registry.mjs` 가 `public/data/works.json`(포스터 원장)과 `public/data/film-archive/*.json` 을 발행합니다.
