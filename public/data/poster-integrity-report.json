@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T20:28:21.777Z",
+  "checkedAt": "2026-12-24T09:49:08.077Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 8184,
-  "verified": 8050,
-  "unavailable": 134,
+  "total": 8198,
+  "verified": 8065,
+  "unavailable": 133,
   "pending": 0,
   "recoveredFromAlternate": 91,
   "unavailableSamples": [
@@ -142,8 +142,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_test_inventory_오픈런_테스트장소_OPEN",
-      "title": "test inventory(오픈런)",
+      "id": "class_묘약_담금주500_원데이클래스_하이볼시음",
+      "title": "묘약 담금주500 원데이클래스,하이볼시음",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_글로벌_연말_파티_게임_주류_음료_제공",
+      "title": "글로벌 연말 파티(게임,주류,음료 제공)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -156,8 +163,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
-      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
+      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
+      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_2인_가능_생크림_딸기_케이크_만들기",
+      "title": "2인 가능 생크림 딸기 케이크 만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -165,13 +179,6 @@
     {
       "id": "class_2인1개_딸기_생망고_생크림_케이크_커플클래스",
       "title": "2인1개 딸기/생망고 생크림 케이크 커플클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
-      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -191,15 +198,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_고디바_요거트_과일모찌_클래스",
-      "title": "고디바&요거트 과일모찌 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_글로벌_연말_파티_게임_주류_제공",
-      "title": "글로벌 연말 파티(게임,주류 제공)",
+      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
+      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,8 +219,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_매일_받는_듯한_샵_메이크업_직접_배우기",
-      "title": "매일 받는 듯한 샵 메이크업, 직접 배우기!",
+      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
+      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_딸기초코케이크_원데이클래스",
+      "title": "딸기초코케이크 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -235,20 +242,6 @@
     {
       "id": "class_빠작_휘낭시에_겉바속촉_베이킹_원데이_클래스",
       "title": "빠작! 휘낭시에 겉바속촉 베이킹 원데이 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_숲속에서_화덕피자_만들기",
-      "title": "숲속에서 화덕피자 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_좋아하는_캐릭터로_만드는_나만의_도자기_접시",
-      "title": "좋아하는 캐릭터로 만드는 나만의 도자기 접시",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -282,22 +275,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_크리스마스_분위기_가득_스모어_쿠키_만들기",
-      "title": "크리스마스 분위기 가득! 스모어 쿠키 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_케이크_페인팅_둘이서_하나",
-      "title": "크리스마스 케이크 페인팅 (둘이서 하나)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_크리스마스_쿠키_만들기_원데이_클래스",
       "title": "크리스마스 쿠키 만들기 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스ver_맛과_비주얼_둘_다_잡은_버터쿠키클래스_20개완성",
+      "title": "크리스마스ver.맛과 비주얼 둘 다 잡은 버터쿠키클래스(20개완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스케이크_원데이_클래스",
+      "title": "크리스마스케이크 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -726,6 +719,13 @@
     {
       "id": "ott_naver_우주를줄게",
       "title": "우주를 줄게",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_운명전쟁49",
+      "title": "운명전쟁49",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"

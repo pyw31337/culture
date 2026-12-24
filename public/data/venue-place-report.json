@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-23T20:28:17.610Z",
+  "checkedAt": "2026-12-24T09:49:04.666Z",
   "status": "warn",
-  "venueCount": 4345,
-  "matchedCount": 2663,
-  "highConfidenceMatchCount": 2002,
+  "venueCount": 4347,
+  "matchedCount": 2662,
+  "highConfidenceMatchCount": 2001,
   "needsReviewCount": 20,
-  "notFoundCount": 697,
-  "pendingLookupCount": 2,
-  "insufficientIdentityCount": 362,
+  "notFoundCount": 696,
+  "pendingLookupCount": 7,
+  "insufficientIdentityCount": 361,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
@@ -30,6 +30,36 @@
       ]
     },
     {
+      "venueId": "venue_전남광주통합특별시예술의전당_98f13v",
+      "officialName": "전남광주통합특별시예술의전당",
+      "address": "gwangju 전남광주통합특별시예술의전당 대극장",
+      "query": "전남광주통합특별시예술의전당 gwangju 전남광주통합특별시예술의전당",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "월드 애니메이션 OST 콘서트 - 광주"
+      ]
+    },
+    {
+      "venueId": "venue_해당공연공연장_서울_pj7aee",
+      "officialName": "해당공연 공연장－서울",
+      "address": "seoul 해당공연 공연장－서울",
+      "query": "해당공연 공연장－서울 seoul 해당공연",
+      "priority": 588,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "invalid_coordinate",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "뮤지컬 〈노트르담 드 파리〉 한국어버전 20주년 시즌 패키지"
+      ]
+    },
+    {
       "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
       "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
       "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -42,6 +72,51 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
+      ]
+    },
+    {
+      "venueId": "venue_김포아트홀_12g6eea",
+      "officialName": "김포아트홀",
+      "address": "경기도 김포시 돌문로 26 (사우동)",
+      "query": "김포아트홀 경기 김포시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "high_confidence_similarity_merge",
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2027 김포문화재단 신년음악회 with 평택시립국악관현악단 - 김포",
+        "김포아트홀 크리스마스 특별기획공연: 호두까기 인형"
+      ]
+    },
+    {
+      "venueId": "venue_성남아트리움_1o0dfjb",
+      "officialName": "성남아트리움",
+      "address": "경기 성남시 수정구 수정로171번길 10",
+      "query": "성남아트리움 경기 성남시",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2027 김경호 전국투어 콘서트 : 발라드를 위한 時 - 성남",
+        "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 성남"
+      ]
+    },
+    {
+      "venueId": "venue_nol씨어터합정동양생명홀_1kcnrw5",
+      "officialName": "NOL 씨어터 합정 동양생명홀",
+      "address": "서울 마포구 양화로 45",
+      "query": "NOL 씨어터 합정 동양생명홀 서울 마포구",
+      "priority": 8,
+      "performanceCount": 1,
+      "reviewFlags": [
+        "needs_official_place_lookup"
+      ],
+      "sampleTitles": [
+        "2027 하절기 FANMEETING in SEOUL ［ENCORE:끝나지 않은 여름］"
       ]
     }
   ],
@@ -903,6 +978,22 @@
       "sampleTitles": [
         "<뮤지컬> 조선 마법사관 진준 (26/11/07 ~ 26/12/31)",
         "<뮤지컬> 넘버블록스 시즌2 : 자이언트 랜드를 찾아서 (27/01/08 ~ 27/03/01)"
+      ]
+    },
+    {
+      "venueId": "venue_서울용산구_1urh0jb",
+      "officialName": "서울 용산구",
+      "address": "서울 용산구 한강로2가 80-2 / 주차불가 / 수업시간 : 총90분 / 인원 : 1~24명)",
+      "query": "서울 용산구 서울 용산구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "크리스마스케이크 원데이 클래스",
+        "크리스마스 쿠키 만들기 원데이 클래스"
       ]
     },
     {
@@ -1956,21 +2047,6 @@
       "sampleTitles": [
         "<뮤지컬> 타키포오 - 안산 (27/01/16 ~ 27/01/17)"
       ]
-    },
-    {
-      "venueId": "venue_경기안성시_mvx3zh",
-      "officialName": "경기 안성시",
-      "address": "경기도 안성시 공도읍 서동대로 3930-39 스타필드 안성 1층",
-      "query": "경기 안성시 경기 안성시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<팝업> 안성 스타필드 레고 크리스마스 팩토리(26/11/14 - 27/01/06)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -1980,7 +2056,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-23T20:27:58.657Z",
+      "checkedAt": "2026-12-24T09:48:51.829Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -1989,7 +2065,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-23T20:27:58.657Z",
+      "checkedAt": "2026-12-24T09:48:51.829Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2323,15 +2399,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-23T20:28:17.610Z",
+    "checkedAt": "2026-12-24T09:49:04.666Z",
     "status": "warn",
-    "venueCount": 4345,
-    "matchedCount": 2663,
-    "highConfidenceMatchCount": 2002,
+    "venueCount": 4347,
+    "matchedCount": 2662,
+    "highConfidenceMatchCount": 2001,
     "needsReviewCount": 20,
-    "notFoundCount": 697,
-    "pendingLookupCount": 2,
-    "insufficientIdentityCount": 362,
+    "notFoundCount": 696,
+    "pendingLookupCount": 7,
+    "insufficientIdentityCount": 361,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -2355,6 +2431,36 @@
         ]
       },
       {
+        "venueId": "venue_전남광주통합특별시예술의전당_98f13v",
+        "officialName": "전남광주통합특별시예술의전당",
+        "address": "gwangju 전남광주통합특별시예술의전당 대극장",
+        "query": "전남광주통합특별시예술의전당 gwangju 전남광주통합특별시예술의전당",
+        "priority": 588,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "invalid_coordinate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "월드 애니메이션 OST 콘서트 - 광주"
+        ]
+      },
+      {
+        "venueId": "venue_해당공연공연장_서울_pj7aee",
+        "officialName": "해당공연 공연장－서울",
+        "address": "seoul 해당공연 공연장－서울",
+        "query": "해당공연 공연장－서울 seoul 해당공연",
+        "priority": 588,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "invalid_coordinate",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "뮤지컬 〈노트르담 드 파리〉 한국어버전 20주년 시즌 패키지"
+        ]
+      },
+      {
         "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
         "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
         "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -2367,6 +2473,51 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
+        ]
+      },
+      {
+        "venueId": "venue_김포아트홀_12g6eea",
+        "officialName": "김포아트홀",
+        "address": "경기도 김포시 돌문로 26 (사우동)",
+        "query": "김포아트홀 경기 김포시",
+        "priority": 16,
+        "performanceCount": 2,
+        "reviewFlags": [
+          "high_confidence_similarity_merge",
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "2027 김포문화재단 신년음악회 with 평택시립국악관현악단 - 김포",
+          "김포아트홀 크리스마스 특별기획공연: 호두까기 인형"
+        ]
+      },
+      {
+        "venueId": "venue_성남아트리움_1o0dfjb",
+        "officialName": "성남아트리움",
+        "address": "경기 성남시 수정구 수정로171번길 10",
+        "query": "성남아트리움 경기 성남시",
+        "priority": 16,
+        "performanceCount": 2,
+        "reviewFlags": [
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "2027 김경호 전국투어 콘서트 : 발라드를 위한 時 - 성남",
+          "2027 김종서 전국투어 콘서트 : 모두의 김종서 - 성남"
+        ]
+      },
+      {
+        "venueId": "venue_nol씨어터합정동양생명홀_1kcnrw5",
+        "officialName": "NOL 씨어터 합정 동양생명홀",
+        "address": "서울 마포구 양화로 45",
+        "query": "NOL 씨어터 합정 동양생명홀 서울 마포구",
+        "priority": 8,
+        "performanceCount": 1,
+        "reviewFlags": [
+          "needs_official_place_lookup"
+        ],
+        "sampleTitles": [
+          "2027 하절기 FANMEETING in SEOUL ［ENCORE:끝나지 않은 여름］"
         ]
       }
     ],
