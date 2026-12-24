@@ -20,9 +20,9 @@
  * - 체크포인트: 캐시에 있는 작품(성공·miss 모두)은 다시 조회하지 않습니다(miss 는 30일 뒤 재시도). 상세가 아직 없는 기존 성공분은 상세만 채웁니다.
  * - 백필 우선순위: 요청 목록을 `priority` 높은 순 → `year` 있는 작품 → 영문 슬러그 ID(국내·주요 작품)·`credits_count`/`people_count` 높은 순 →
  *   1990~2026 장편 영화 → 최근 연도 순으로 정렬해 조회합니다. 연도 없는 중복·불완전 KOBIS 레코드는 뒤로 밀리고,
- *   이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룹니다.
+ *   큐 순서는 상세 대기 → 미발견 재시도 → 미조회입니다.
  * - Rate limit: 호출 사이 260ms, 1회 실행당 MAX_LOOKUPS(기본 600)건.
- * - 같은 작품 판정(lib/work-match.mjs): 제목이 정확히 같고 연도 차이가 ±1년 이내이며, KOBIS 감독과 맞는 후보만 씁니다.
+ * - 같은 작품 판정(lib/work-match.mjs): 제목(영문 제목 포함)이 정확히 같고 연도 차이가 ±2년 이내이거나 IMDb·위키데이터 ID가 같으며, KOBIS 감독과 맞는 후보만 씁니다.
  *   비슷한 제목·동명 작품·다른 판본은 쓰지 않고, 확인할 수 없으면 비워 둡니다. KMDb·위키백과 폴백도 같은 기준입니다.
  * - `--reverify`: 이미 저장된 TMDB 매칭 전부를 같은 기준으로 다시 대조해 다른 작품을 비웁니다(KOBIS_API_KEY 필요).
  * - 키는 환경변수 TMDB_API_KEY · KMDB_API_KEY · KOBIS_API_KEY 에서만 읽습니다. 사진·포스터는 이미지 CDN 주소만 적고 파일은 내려받지 않습니다.
@@ -202,25 +202,41 @@ export async function fetchKobisInfo(id, { key = KOBIS_KEY, fetchImpl = fetch } 
 
 /** TMDB movie ↔ tv 이중 검색 — 후보마다 상세를 받아 같은 작품으로 확인된 것만 돌려준다. 확신이 없으면 null. */
 async function findTmdb(w, identity) {
-  const { title } = identity;
   const year = Number(w.year) || null;
-  for (const mt of wantsTvFirst(w) ? ['tv', 'movie'] : ['movie', 'tv']) {
-    const seen = new Set();
-    const plausible = [];
-    for (const y of year ? [year, null] : [null]) {
-      const j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(title, y, mt));
-      for (const hit of searchCandidates(j.results, identity)) {
-        if (seen.has(hit.id)) continue;
-        seen.add(hit.id);
+  const mediaTypes = wantsTvFirst(w) ? ['tv', 'movie'] : ['movie', 'tv'];
+  // 카탈로그 IMDb ID가 있으면 제목 검색보다 먼저 정확히 찾는다.
+  if (identity.imdbId) {
+    const found = await tmdbThrottled(`find/${encodeURIComponent(identity.imdbId)}`, { external_source: 'imdb_id', language: 'ko-KR' });
+    for (const mt of mediaTypes) {
+      for (const hit of found?.[`${mt}_results`] || []) {
         const detail = await tmdbThrottled(tmdbDetailPath(mt, hit.id), detailParams(mt));
         const verdict = judgeMatch(identity, tmdbCandidate({ ...hit, ...detail }));
-        if (verdict.confirmed) return { hit, detail, mediaType: mt };
-        if (verdict.ok) plausible.push({ hit, detail, mediaType: mt });
+        if (verdict.confirmed || verdict.ok) return { hit, detail, mediaType: mt };
+      }
+    }
+  }
+  // 국문 제목과 카탈로그 영문 제목을 모두 검색한다(영문 제목이 잘려 전달되던 문제).
+  const queries = [...new Set([identity.title, identity.titleEn].map((t) => String(t || '').trim()).filter(Boolean))];
+  for (const mt of mediaTypes) {
+    const seen = new Set();
+    const plausible = [];
+    for (const query of queries) {
+      for (const y of year ? [year, null] : [null]) {
+        const j = await tmdbThrottled(`search/${mt}`, tmdbSearchParams(query, y, mt));
+        for (const hit of searchCandidates(j.results, identity)) {
+          if (seen.has(hit.id)) continue;
+          seen.add(hit.id);
+          const detail = await tmdbThrottled(tmdbDetailPath(mt, hit.id), detailParams(mt));
+          const verdict = judgeMatch(identity, tmdbCandidate({ ...hit, ...detail }));
+          if (verdict.confirmed) return { hit, detail, mediaType: mt };
+          if (verdict.ok) plausible.push({ hit, detail, mediaType: mt });
+        }
+        if (plausible.length) break;
       }
       if (plausible.length) break;
     }
     if (plausible.length === 1) return plausible[0];
-    if (plausible.length > 1) return null; // 감독으로 가를 수 없는 동명 작품
+    if (plausible.length > 1) return null;
   }
   return null;
 }
@@ -388,11 +404,15 @@ async function main() {
   if (!KOBIS_KEY) console.log('KOBIS_API_KEY 없음 — 감독 대조 없이 제목·연도가 정확히 맞는 유일한 후보만 씁니다');
 
   // 백필 우선순위: priority → 연도 있음 → 슬러그 ID·인원수 → 1990~2026 장편 → 최근 연도.
-  // 이미 miss 기록이 있는 재시도 건은 신규 미조회 건 뒤로 미룬다.
+  // 큐 순서: 상세 대기(포스터·TMDB 확보, 상세 없음) → 미발견 재시도 → 미조회.
   wanted = orderWanted(wanted, {
+    isDetailWaiting: (w) => {
+      const prior = cache.works[cacheKey(cache.works, w)];
+      return Boolean(prior?.tmdb && w.id && !load(shardOf(w.id))[w.id]);
+    },
     isRetry: (w) => {
       const prior = cache.works[cacheKey(cache.works, w)];
-      return Boolean(prior && !prior.poster);
+      return Boolean(prior && !prior.poster && !prior.tmdb);
     },
   });
 
