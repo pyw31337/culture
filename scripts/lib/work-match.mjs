@@ -59,7 +59,9 @@ export function workIdentity(w = {}, info = null) {
   const people = (list) => (list || []).flatMap((p) => [p?.peopleNm, p?.peopleNmEn]).filter(Boolean);
   return {
     title: w.title || w.title_ko || '',
-    titleEn: [w.title_en, info?.movieNmEn].filter(Boolean),
+    titleEn: [w.title_en, w.titleEn, info?.movieNmEn].flat().filter(Boolean),
+    imdbId: String(w.imdb_id || w.imdbId || info?.imdb_id || '').trim() || null,
+    wikidataId: String(w.wikidata_id || w.wikidataId || info?.wikidata_id || '').trim() || null,
     titleOg: info?.movieNmOg || '',
     years: [...new Set([Number(w.year) || null, yearOf(info?.prdtYear), yearOf(info?.openDt)].filter(Boolean))],
     openDate: info?.openDt || '',
