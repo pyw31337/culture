@@ -8,8 +8,15 @@
  * - 이중 검색: 작품 type 이 드라마/시리즈/TV/예능이면 `tv` 먼저, 아니면 `movie` 먼저 찾고 miss 면 반대쪽도 폴백합니다.
  * - 캐시 스키마 2: overview(한국어 시놉시스)·backdrop_path·genre_ids·tmdb_type·release_date/first_air_date 를 함께 저장합니다.
  *   예전 movie 단일 검색 시절의 miss(schema 1)는 30일을 기다리지 않고 tv 포함 재시도합니다.
- * - KMDb 폴백: KMDB_API_KEY 가 있을 때만. TMDB miss(또는 한국 영화)면 KMDb 에서 포스터·줄거리·러닝타임·장르·스틸·kmdb_id 를 보강합니다.
+ * - KMDb 폴백: KMDB_API_KEY 가 있을 때만. TMDB miss 가 난 작품을 KMDb 에서 포스터·줄거리·러닝타임·장르·스틸·kmdb_id 로 대체합니다.
  *   키가 없으면 TMDB 단독으로 안전하게 동작합니다.
+ *   · 일일 트래픽 가드: KMDB_DAILY_LIMIT(기본 90건, KMDb 제공 100건 대비 10건 버퍼). KST 날짜별 사용량을
+ *     cache.kmdb_usage = { date: 'YYYY-MM-DD', count: N } 에 누적해 같은 날 여러 번 실행해도 합산 한도를 넘기지 않습니다.
+ *   · 한국 영화(original_language === 'ko')의 단순 kmdb_id 보강은 기본 비활성화이고 KMDB_ENRICH_ID=1 일 때만 합니다.
+ * - 위키백과 폴백(3차): TMDB·KMDb 모두 miss 거나 KMDb 일일 한도에 닿으면 ko.wikipedia.org REST 요약(필요 시 en)으로
+ *   포스터(thumbnail.source)·요약(extract)·출처 URL(content_urls.desktop.page)을 저장합니다(source: 'Wikipedia').
+ *   `<제목> (영화)`/`<제목> (드라마)` 제목을 먼저 시도하고, 작품과 무관한 문서·동음이의·인물 문서는 저장하지 않습니다. 호출 간격 200ms.
+ * - TMDB 429: Retry-After 헤더(또는 2s→4s 지수 백오프)를 지켜 최대 2회 재시도합니다.
  * - 체크포인트: 캐시에 있는 작품(성공·miss 모두)은 다시 조회하지 않습니다(miss 는 30일 뒤 재시도). 상세가 아직 없는 기존 성공분은 상세만 채웁니다.
  * - 백필 우선순위: 요청 목록을 `priority` 높은 순 → `year` 있는 작품 → 영문 슬러그 ID(국내·주요 작품)·`credits_count`/`people_count` 높은 순 →
  *   1990~2026 장편 영화 → 최근 연도 순으로 정렬해 조회합니다. 연도 없는 중복·불완전 KOBIS 레코드는 뒤로 밀리고,
@@ -25,30 +32,50 @@ import crypto from 'node:crypto';
 import { norm } from './lib/work-norm.mjs';
 import {
   CACHE_SCHEMA,
+  KMDB_DAILY_LIMIT,
   MAX_STILLS,
   TMDB_IMG,
+  WIKIPEDIA_USER_AGENT,
   cacheFromKmdb,
   cacheFromTmdb,
+  cacheFromWikipedia,
+  createKmdbBudget,
+  isUsableWorkSummary,
   kmdbArchiveRecord,
   kmdbFields,
   migrateCache,
   needsLookup,
   normalizeImages,
   orderWanted,
+  parseRetryAfterMs,
   pickKmdbResult,
   pickResult,
   pickSearchResult,
   tmdbDetailPath,
   tmdbSearchParams,
   wantsTvFirst,
+  wikipediaArchiveRecord,
+  wikipediaTitleCandidates,
 } from './lib/work-schema.mjs';
 
 const ROOT = process.cwd();
 const KEY = process.env.TMDB_API_KEY;
 const KMDB_KEY = process.env.KMDB_API_KEY;
+// 한국 영화 단순 kmdb_id 보강은 일일 트래픽이 아까워 기본 비활성 — KMDB_ENRICH_ID=1 일 때만 한다.
+const KMDB_ENRICH_ID = process.env.KMDB_ENRICH_ID === '1';
+const KMDB_LIMIT = (() => {
+  const raw = process.env.KMDB_DAILY_LIMIT;
+  if (raw == null || raw === '') return KMDB_DAILY_LIMIT;
+  const n = Number(raw);
+  return Number.isFinite(n) && n >= 0 ? Math.floor(n) : KMDB_DAILY_LIMIT;
+})();
 const WANTED_URL = process.env.WORKS_WANTED_URL || 'https://pyw31337.github.io/people/data/works/catalog.json';
 const MAX = Number(process.env.MAX_LOOKUPS || 600);
 const STEP_MS = Number(process.env.TMDB_CALL_MS || 260);
+const WIKI_STEP_MS = Number(process.env.WIKI_CALL_MS ?? 200);
+export const TMDB_MAX_RETRIES = 2;
+export const TMDB_BACKOFF_MS = [2000, 4000, 8000];
+export const TMDB_RETRY_AFTER_CAP_MS = 30000;
 const CACHE = path.join(ROOT, 'src/data/works-poster-cache.json');
 const ARCHIVE_DIR = path.join(ROOT, 'src/data/film-archive');
 const SHARDS = 64;
@@ -95,7 +122,7 @@ export function archiveRecord(id, d, now = new Date().toISOString(), mediaType =
  * KMDb(koreafilm.or.kr) 검색 — 키가 없으면 네트워크를 호출하지 않고 null.
  * ServiceKey 는 로그·오류 메시지에 남기지 않는다.
  */
-export async function searchKmdb(key, title, year, fetchImpl = fetch) {
+export async function searchKmdb(key, title, year, fetchImpl = fetch, { beforeRequest } = {}) {
   if (!key) return null;
   const url = (withYear) => {
     const q = new URLSearchParams({ collection: 'kmdb_new2', ServiceKey: key, title, listCount: '5', detail: 'Y' });
@@ -103,6 +130,8 @@ export async function searchKmdb(key, title, year, fetchImpl = fetch) {
     return `https://api.koreafilm.or.kr/openapi-data2/wisenut/search_api/search_json2.jsp?${q}`;
   };
   const rows = async (withYear) => {
+    // 실제 요청 한 건 한 건을 호출 예산에 계상한다(연도 필터 실패 후 연도 없이 다시 찾는 요청도 포함).
+    if (beforeRequest) beforeRequest();
     const r = await fetchImpl(url(withYear));
     if (!r.ok) throw new Error(`KMDb ${r.status}`);
     const j = await r.json();
@@ -114,18 +143,70 @@ export async function searchKmdb(key, title, year, fetchImpl = fetch) {
   return pickKmdbResult(await rows(false), title, null);
 }
 
+/**
+ * TMDB 요청 — 429 응답이면 Retry-After 헤더(또는 2s→4s 지수 백오프)를 지켜 최대 2회 재시도한다.
+ * 헤더가 너무 길면 TMDB_RETRY_AFTER_CAP_MS 로 제한한다.
+ */
+export async function tmdbRequest(pathname, params, {
+  key = KEY, fetchImpl = fetch, sleepImpl = sleep, maxRetries = TMDB_MAX_RETRIES,
+} = {}) {
+  const q = new URLSearchParams({ api_key: key, language: 'ko-KR', ...params });
+  const url = `https://api.themoviedb.org/3/${pathname}?${q}`;
+  for (let attempt = 0; ; attempt++) {
+    const r = await fetchImpl(url);
+    if (r.status === 429 && attempt < maxRetries) {
+      const raw = r.headers?.get?.('retry-after') ?? r.headers?.['retry-after'];
+      const parsed = parseRetryAfterMs(raw);
+      const wait = parsed == null
+        ? (TMDB_BACKOFF_MS[attempt] ?? TMDB_BACKOFF_MS[TMDB_BACKOFF_MS.length - 1])
+        : Math.min(parsed, TMDB_RETRY_AFTER_CAP_MS);
+      console.log(`TMDB 429 — ${wait}ms 후 재시도 (${attempt + 1}/${maxRetries})`);
+      await sleepImpl(wait);
+      continue;
+    }
+    if (!r.ok) throw new Error(`TMDB ${r.status}`);
+    return r.json();
+  }
+}
+
 const tmdbThrottled = async (pathname, params) => {
   try { return await tmdb(pathname, params); } finally { await sleep(STEP_MS); }
 };
 const kmdbThrottled = async (title, year) => {
-  try { return await searchKmdb(KMDB_KEY, title, year); } finally { await sleep(STEP_MS); }
+  try { return await searchKmdb(KMDB_KEY, title, year, fetch, { beforeRequest: kmdbBeforeRequest }); } finally { await sleep(STEP_MS); }
 };
 
 async function tmdb(pathname, params) {
-  const q = new URLSearchParams({ api_key: KEY, language: 'ko-KR', ...params });
-  const r = await fetch(`https://api.themoviedb.org/3/${pathname}?${q}`);
-  if (!r.ok) throw new Error(`TMDB ${r.status}`);
+  return tmdbRequest(pathname, params);
+}
+
+/** 위키백과 REST 요약 한 건 — 404 는 null, 그 밖의 오류는 throw. */
+export async function fetchWikipediaSummary(lang, title, fetchImpl = fetch) {
+  const host = lang === 'en' ? 'en.wikipedia.org' : 'ko.wikipedia.org';
+  const url = `https://${host}/api/rest_v1/page/summary/${encodeURIComponent(title)}`;
+  const r = await fetchImpl(url, { headers: { 'User-Agent': WIKIPEDIA_USER_AGENT, accept: 'application/json' } });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`Wikipedia ${r.status}`);
   return r.json();
+}
+
+const wikiThrottled = async (cand) => {
+  try { return await fetchWikipediaSummary(cand.lang, cand.title); } finally { await sleep(WIKI_STEP_MS); }
+};
+
+class KmdbBudgetExceeded extends Error {}
+let kmdbBeforeRequest = null;
+
+/** 3차 폴백: 위키백과 요약에서 작품 문서(extract + thumbnail)를 찾는다. */
+async function wikipediaFallback(w, title) {
+  for (const cand of wikipediaTitleCandidates(title, { tvFirst: wantsTvFirst(w) })) {
+    let summary = null;
+    try { summary = await wikiThrottled(cand); } catch (e) { console.log(`위키백과 조회 실패 ${cand.lang}:${cand.title}: ${e.message}`); continue; }
+    if (!summary) continue;
+    if (!isUsableWorkSummary(summary)) continue;
+    return { summary, lang: cand.lang };
+  }
+  return null;
 }
 
 function missEntry(w, title, year) {
@@ -176,6 +257,13 @@ async function main() {
   }
   if (!KEY) { console.log('TMDB_API_KEY 없음 — 요청 작품 수집을 건너뜁니다'); return; }
 
+  // KMDb 일일 트래픽 예산 — cache.kmdb_usage 에 KST 날짜별로 누적한다.
+  const kmdbBudget = createKmdbBudget(cache, { limit: KMDB_LIMIT });
+  kmdbBeforeRequest = () => {
+    if (!kmdbBudget.canCall()) throw new KmdbBudgetExceeded('KMDb 일일 한도 도달');
+    kmdbBudget.consume(1);
+  };
+
   const registry = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/works.json'), 'utf8')).works; } catch { return []; } })();
   const have = new Set(registry.filter((w) => w.poster && w.source !== 'TMDB').map((w) => `${norm(w.title)}:${w.year || ''}`));
   fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
@@ -199,8 +287,14 @@ async function main() {
     },
   });
 
-  console.log(`TMDB 수집 시작 · 요청 ${wanted.length}건(우선순위 정렬) · 최대 ${MAX}건 · 호출 간격 ${STEP_MS}ms · KMDb ${KMDB_KEY ? '활성' : '비활성(TMDB 단독)'}`);
-  let looked = 0, found = 0, movieFound = 0, tvFound = 0, miss = 0, filled = 0, kmdbFound = 0, kmdbHits = 0;
+  console.log(`TMDB 수집 시작 · 요청 ${wanted.length}건(우선순위 정렬) · 최대 ${MAX}건 · 호출 간격 ${STEP_MS}ms · KMDb ${KMDB_KEY ? `활성(오늘 ${kmdbBudget.count()}/${KMDB_LIMIT}건 사용)` : '비활성(TMDB 단독)'}${KMDB_KEY && !KMDB_ENRICH_ID ? ' · KMDb ID 보강 비활성(기본)' : ''} · 위키백과 폴백 ${WIKI_STEP_MS}ms`);
+  let looked = 0, found = 0, movieFound = 0, tvFound = 0, miss = 0, filled = 0, kmdbFound = 0, kmdbHits = 0, wikiFound = 0, kmdbLimitLogged = false;
+  const logKmdbLimitOnce = () => {
+    if (kmdbLimitLogged) return;
+    kmdbLimitLogged = true;
+    console.log(`KMDb 일일 한도(${KMDB_LIMIT}건) 도달 — 남은 작품은 KMDb 를 건너뛰고 위키백과로 폴백합니다`);
+  };
+
   for (const w of wanted) {
     if (looked >= MAX) break;
     const title = w.title || w.title_ko; const year = Number(w.year) || null;
@@ -247,7 +341,8 @@ async function main() {
         const detail = await tmdbThrottled(tmdbDetailPath(mediaType, hit.id), DETAIL_PARAMS);
         const record = archiveRecord(w.id, detail, undefined, mediaType);
         const entry = cacheFromTmdb(w, hit, mediaType, detail, new Date().toISOString(), { prior });
-        if (KMDB_KEY && detail?.original_language === 'ko') {
+        // 한국 영화 단순 kmdb_id 보강 — 일일 트래픽을 아끼려 기본 비활성, KMDB_ENRICH_ID=1 일 때만.
+        if (KMDB_KEY && KMDB_ENRICH_ID && kmdbBudget.canCall() && detail?.original_language === 'ko') {
           try {
             const doc = await kmdbThrottled(title, year);
             if (doc) {
@@ -258,15 +353,25 @@ async function main() {
               if (!record.stills?.length) record.stills = f.still_images;
               kmdbHits++;
             }
-          } catch (e) { console.log(`KMDb 보강 실패 ${title}: ${e.message}`); }
+          } catch (e) {
+            if (e instanceof KmdbBudgetExceeded) logKmdbLimitOnce();
+            else console.log(`KMDb 보강 실패 ${title}: ${e.message}`);
+          }
         }
         load(shardOf(w.id))[w.id] = record;
         cache.works[key] = entry;
       } else {
-        // TMDB miss → KMDb 폴백(키가 있을 때만)
+        // TMDB miss → KMDb 폴백(키가 있고 일일 예산이 남았을 때만)
         let doc = null;
         if (KMDB_KEY) {
-          try { doc = await kmdbThrottled(title, year); } catch (e) { console.log(`KMDb 조회 실패 ${title}: ${e.message}`); }
+          if (kmdbBudget.canCall()) {
+            try { doc = await kmdbThrottled(title, year); } catch (e) {
+              if (e instanceof KmdbBudgetExceeded) logKmdbLimitOnce();
+              else console.log(`KMDb 조회 실패 ${title}: ${e.message}`);
+            }
+          } else {
+            logKmdbLimitOnce();
+          }
         }
         if (doc) {
           kmdbFound++;
@@ -274,15 +379,24 @@ async function main() {
           const shard = load(shardOf(w.id));
           if (!shard[w.id]) shard[w.id] = kmdbArchiveRecord(w.id, doc);
         } else {
-          miss++;
-          cache.works[key] = missEntry(w, title, year);
+          // TMDB·KMDb 모두 miss(또는 KMDb 한도 도달) → 위키백과 3차 폴백
+          const wiki = await wikipediaFallback(w, title);
+          if (wiki) {
+            wikiFound++;
+            cache.works[key] = cacheFromWikipedia(w, wiki.summary, { lang: wiki.lang });
+            const shard = load(shardOf(w.id));
+            if (!shard[w.id]) shard[w.id] = wikipediaArchiveRecord(w.id, wiki.summary, { lang: wiki.lang });
+          } else {
+            miss++;
+            cache.works[key] = missEntry(w, title, year);
+          }
         }
       }
     } catch (e) { console.log(`조회 실패 ${title}: ${e.message}`); }
   }
   for (const [n, rows] of shards) fs.writeFileSync(shardFile(n), JSON.stringify(rows));
   fs.writeFileSync(CACHE, JSON.stringify(cache, null, 1));
-  console.log(`요청 ${wanted.length}건 중 조회 ${looked}건 · 포스터 확보 ${found}건(movie ${movieFound}·tv ${tvFound}) · KMDb 대체 ${kmdbFound}건 · KMDb ID 보강 ${kmdbHits}건 · 상세 보충 ${filled}건 · 미발견 ${miss}건`);
+  console.log(`요청 ${wanted.length}건 중 조회 ${looked}건 · 포스터 확보 ${found}건(movie ${movieFound}·tv ${tvFound}) · KMDb 대체 ${kmdbFound}건 · KMDb ID 보강 ${kmdbHits}건 · 위키백과 대체 ${wikiFound}건 · 상세 보충 ${filled}건 · 미발견 ${miss}건 · KMDb 오늘 ${kmdbBudget.count()}/${KMDB_LIMIT}건`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();
