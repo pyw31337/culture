@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T11:02:55.645Z",
-  "runId": "51565974292",
-  "commit": "1542f813b3a25d19943fed3b77bca0d93903fe53",
+  "generatedAt": "2026-12-25T23:21:04.540Z",
+  "runId": "51858585528",
+  "commit": "375fbaa8d6666476905e6a6f6b9b0b9785e19045",
   "failures": [
     {
       "source": "museum",
@@ -12,80 +12,9 @@
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 4,
-    "changedFields": 10,
-    "details": [
-      {
-        "id": "kopis_PF309476",
-        "source": "kopis",
-        "field": "runningTime",
-        "fromSource": "timeticket.json",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF309476",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "timeticket.json",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF300754",
-        "source": "kopis",
-        "field": "runningTime",
-        "fromSource": "timeticket.json",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF300754",
-        "source": "kopis",
-        "field": "description",
-        "fromSource": "timeticket.json",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "kopis_PF309536",
-        "source": "kopis",
-        "field": "runningTime",
-        "fromSource": "interpark.json",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_이현님_LIVE_공백지",
-        "source": "interpark.json",
-        "field": "age",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_이현님_LIVE_공백지",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_이현님_LIVE_공백지",
-        "source": "interpark.json",
-        "field": "runtime",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_이현님_LIVE_공백지",
-        "source": "interpark.json",
-        "field": "backupPoster",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_이현님_LIVE_공백지",
-        "source": "interpark.json",
-        "field": "bookingLinks",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      }
-    ]
+    "changedRecords": 0,
+    "changedFields": 0,
+    "details": []
   },
   "detailCoverage": [
     {
@@ -98,8 +27,8 @@
     },
     {
       "source": "interpark",
-      "sample": 55,
-      "missingPrice": 16,
+      "sample": 53,
+      "missingPrice": 15,
       "missingAge": 2,
       "missingRuntime": 8,
       "policy": "warn-and-report"
