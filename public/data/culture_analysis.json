@@ -1,6 +1,6 @@
 {
  "schema": "lets_culture_analysis_v1",
- "generated_at": "2026-12-24T22:55:21.356968+00:00",
+ "generated_at": "2026-12-25T22:55:23.076231+00:00",
  "ok": true,
  "metrics_count": 4,
  "sections": {
@@ -8,10 +8,10 @@
    "records": 8093,
    "dated": 4351,
    "undated": 3742,
-   "ending_today": 201,
-   "ending_within_7d": 1554,
-   "ending_within_30d": 2531,
-   "past_but_published": 135,
+   "ending_today": 219,
+   "ending_within_7d": 1389,
+   "ending_within_30d": 2337,
+   "past_but_published": 336,
    "open_run": 90,
    "by_genre": [
     {
@@ -222,7 +222,7 @@
    "warning_total": 347
   },
   "sources": {
-   "generated_at": "2026-12-24T11:03:04.756Z",
+   "generated_at": "2026-12-24T22:56:12.083Z",
    "totals": {
     "sources": 31,
     "ok": 31,
@@ -310,8 +310,8 @@
     "severity": "low",
     "key": "past",
     "title": "종료일이 지난 일정이 게시되고 있어요",
-    "detail": "135건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-    "count": 135
+    "detail": "336건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+    "count": 336
    },
    {
     "severity": "medium",
