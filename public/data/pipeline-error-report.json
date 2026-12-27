@@ -1,79 +1,36 @@
 {
-  "generatedAt": "2026-12-26T22:29:13.955Z",
-  "runId": "52011852943",
-  "commit": "ce58aab74efb81b62e083b1d1f1de436bb88ee42",
-  "failures": [],
+  "generatedAt": "2026-12-27T22:42:24.083Z",
+  "runId": "52177691398",
+  "commit": "fd32ce0e926ddfc6ad4871567911fb2c9f1f9ea8",
+  "failures": [
+    {
+      "source": "museum",
+      "kind": "timeout",
+      "action": "retained-last-good-data",
+      "blocking": false
+    }
+  ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 1,
-    "changedFields": 7,
-    "details": [
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "price",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "priceList",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "age",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "ageDetail",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "runtime",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "backupPoster",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      },
-      {
-        "id": "perf_지브리_디즈니_오케스트라_콘서트_with_유진박",
-        "source": "interpark.json",
-        "field": "bookingLinks",
-        "fromSource": "kopis",
-        "reason": "same-title-venue-overlapping-date"
-      }
-    ]
+    "changedRecords": 0,
+    "changedFields": 0,
+    "details": []
   },
   "detailCoverage": [
     {
       "source": "kopis",
       "sample": 120,
       "missingPrice": 0,
-      "missingAge": 1,
+      "missingAge": 0,
       "missingRuntime": 1,
       "policy": "warn-and-report-in-github-fallback"
     },
     {
       "source": "interpark",
-      "sample": 52,
-      "missingPrice": 15,
-      "missingAge": 2,
-      "missingRuntime": 8,
+      "sample": 51,
+      "missingPrice": 16,
+      "missingAge": 3,
+      "missingRuntime": 9,
       "policy": "warn-and-report"
     }
   ],

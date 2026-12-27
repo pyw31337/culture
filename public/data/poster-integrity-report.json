@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-26T22:29:29.302Z",
+  "checkedAt": "2026-12-27T22:42:34.773Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7931,
-  "verified": 7800,
-  "unavailable": 131,
+  "total": 7711,
+  "verified": 7585,
+  "unavailable": 126,
   "pending": 0,
-  "recoveredFromAlternate": 89,
+  "recoveredFromAlternate": 90,
   "unavailableSamples": [
     {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
-      "title": "빛, 생명을 처방하다",
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -37,13 +37,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
-      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
       "source": "remote",
@@ -51,8 +44,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_꼬마마법사_주니토니_극장판_후다닥_마법학원_대소동",
-      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "id": "class_깨먹는_하트_티라미수_만들기",
+      "title": "깨먹는 하트 티라미수 만들기",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -72,13 +65,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_엄마가_이제_이_세계에_없다_해도",
-      "title": "엄마가 이제 이 세계에 없다 해도",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
       "source": "remote",
@@ -86,22 +72,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261222",
-      "title": "빛, 생명을 처방하다",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261222",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261222",
-      "title": "구급! 퀴즈 미션!",
+      "id": "movie_엄마가_이제_이_세계에_없다_해도",
+      "title": "엄마가 이제 이 세계에 없다 해도",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -114,162 +86,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_딸기초코케이크_원데이클래스",
-      "title": "딸기초코케이크 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_정통_진저브래드_쿠키_꾸미기",
-      "title": "크리스마스! 정통 진저브래드 쿠키 꾸미기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_민서쌤_첫인상을_바꾸는_1_1_메이크업_클래스",
-      "title": "민서쌤, 첫인상을 바꾸는 1:1 메이크업 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_대표원장_pure_daily_makeup",
-      "title": "대표원장 pure daily makeup",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_좋아하는_캐릭터로_만드는_나만의_도자기_접시",
-      "title": "좋아하는 캐릭터로 만드는 나만의 도자기 접시",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_고디바_요거트_과일모찌_클래스",
-      "title": "고디바&요거트 과일모찌 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_진저브래드_과자집_만들기",
-      "title": "크리스마스 진저브래드 과자집 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
-      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_100_만족_339",
-      "title": "100% 만족(339)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_2인1개_딸기_생망고_생크림_케이크_커플클래스",
-      "title": "2인1개 딸기/생망고 생크림 케이크 커플클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
-      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_겉쫀속촉_휘낭시에_크리스마스_원데이",
-      "title": "겉쫀속촉 휘낭시에 크리스마스 원데이",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
-      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_묘약_담금주500_원데이클래스_하이볼시음",
-      "title": "묘약 담금주500 원데이클래스,하이볼시음",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
-      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_연인과_함께_만드는_딸기생크림_케이크_2인1_개",
-      "title": "연인과 함께 만드는 딸기생크림 케이크(2인1 개)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
-      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_카넬라_아늑한_한옥특별한_향수클래스50ml",
-      "title": "카넬라 아늑한 한옥특별한 향수클래스50ml",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_크리스마스_2인1결제_케이크만들기",
-      "title": "크리스마스 2인1결제 케이크만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_타플랫폼_1위_모두의와인",
-      "title": "타플랫폼 1위! 모두의와인",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_타플랫폼_1위_모두의커피",
-      "title": "타플랫폼 1위! 모두의커피",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
-      "title": "폭닥폭닥 딸기 머랭롤 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_프랑스_오리지널_사브레_쿠키_원데이클래스",
-      "title": "프랑스 오리지널 사브레 쿠키 원데이클래스",
+      "id": "class_자유롭게_즐기는_미니물레_체험",
+      "title": "자유롭게 즐기는 미니물레 체험",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -282,8 +100,148 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_꼬마마법사주니토니극장판후다닥마법학원대소동",
-      "title": "꼬마마법사 주니토니 극장판 후다닥 마법학원 대소동",
+      "id": "class_대표원장_썸을_부르는_1_1_메이크업클래스_퍼스널컬러_진단",
+      "title": "대표원장, 썸을 부르는 1:1 메이크업클래스 퍼스널컬러 진단",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
+      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_12월특가_대표직강1_1메이크업클래스_퍼스널컬러",
+      "title": "12월특가 대표직강1:1메이크업클래스&퍼스널컬러",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_대표원장_pure_daily_makeup",
+      "title": "대표원장 pure daily makeup",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_크리스마스_정통_진저브래드_쿠키_꾸미기",
+      "title": "크리스마스! 정통 진저브래드 쿠키 꾸미기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나만의_작은_정원_테라리움_원데이클래스",
+      "title": "나만의 작은 정원, 테라리움 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
+      "title": "허선구 고가에서 나누는 특별한 하루",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
+      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_겉쫀속촉_휘낭시에_크리스마스_원데이",
+      "title": "겉쫀속촉 휘낭시에 크리스마스 원데이",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_고디바_요거트_과일모찌_클래스",
+      "title": "고디바&요거트 과일모찌 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나는솔로_메이크오버_담당_1_1_이미지_분석_메이크업_원데이클래스",
+      "title": "‘나는솔로’ 메이크오버 담당 1:1 이미지 분석 / 메이크업 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나의_추구미를_찾아가는_1_1_퍼스널_메이크업_클래스",
+      "title": "나의 추구미를 찾아가는 1:1 퍼스널 메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_내_얼굴에_딱맞는_1_1_메이크업클래스",
+      "title": "내 얼굴에 딱맞는 1:1 메이크업클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_다양한_베이킹_원데이_클래스_모음전",
+      "title": "다양한 베이킹 원데이 클래스 모음전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_딸기초코케이크_원데이클래스",
+      "title": "딸기초코케이크 원데이클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
+      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_민서쌤_첫인상을_바꾸는_1_1_메이크업_클래스",
+      "title": "민서쌤, 첫인상을 바꾸는 1:1 메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
+      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
+      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
+      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_행운의_꼬북이_행운_가득_귀여운_거북이_버터쿠키_초코_or_말차",
+      "title": "행운의 꼬북이! 행운 가득 귀여운 거북이 버터쿠키 (초코 or 말차)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -728,6 +686,50 @@
     {
       "id": "ott_naver_이사랑통역되나요?",
       "title": "이 사랑 통역 되나요?",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_이재,곧죽습니다",
+      "title": "이재, 곧 죽습니다",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_잠입:클라라와도둑들",
+      "title": "잠입: 클라라와 도둑들",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_조각도시",
+      "title": "조각도시",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_주토피아2",
+      "title": "주토피아 2",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_찬란한너의계절에",
+      "title": "찬란한 너의 계절에",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_천하제빵:베이크유어드림",
+      "title": "천하제빵 : 베이크 유어 드림",
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
