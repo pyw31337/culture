@@ -18,7 +18,8 @@ import { getSportsTicketingInfo } from '@/lib/sports-ticketing';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
 import { useUserPreferences } from '@/hooks/useUserPreferences';
 import SessionCalendar from './performance/SessionCalendar';
-import SectionInfoPopover from './performance/SectionInfoPopover';
+import SectionInfoPopover from './performance/SectionInfoPopover'; import { cleanPersonName, normalizePersonName, resolveLetsPeopleLinks, splitPersonNames } from '@/lib/letspeople';
+
 
 interface ContentDetailViewProps {
     performance: Performance;
@@ -46,7 +47,7 @@ type DetailInfoItem = {
     href?: string;
     onClick?: React.MouseEventHandler;
     linkTitle?: string;
-    rightText?: string | null;
+    rightText?: string | null; personNames?: string[];
 };
 
 const formatKoreanNumber = (value: string | number) => {
@@ -211,10 +212,7 @@ const formatPersonName = (value: unknown) => compactDetailText(value)
     .replace(/\s*(?:등|외\s*\d*명?)$/u, '')
     .trim();
 
-const buildNaverPersonSearchUrl = (name: string) => {
-    const query = encodeURIComponent(name);
-    return `https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=${query}`;
-};
+
 
 const dedupeDetailInfoItems = <T extends { label: string; text?: unknown }>(items: T[]) => {
     const seen = new Set<string>();
@@ -256,15 +254,15 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                 if (!key || seen.has(key)) return null;
                 seen.add(key);
 
-                const explicitUrl = typeof cast === 'string' ? undefined : cast.url;
+
                 return {
                     name,
-                    url: explicitUrl || buildNaverPersonSearchUrl(name),
+
                 };
             })
-            .filter((cast): cast is { name: string; url: string } => Boolean(cast));
+            .filter((cast): cast is { name: string } => Boolean(cast));
     }, [p.cast]);
-    const hasCast = castMembers.length > 0;
+    const hasCast = castMembers.length > 0; const [personLinks, setPersonLinks] = useState<Map<string, string | null>>(new Map()); const directorNames = useMemo(() => splitPersonNames(p.director), [p.director]); const crewMembers = useMemo(() => (p.crew ?? []).slice(0, 5).map((label) => ({ label, name: cleanPersonName(label) })).filter(({ name }) => name), [p.crew]); useEffect(() => { let canceled = false; const names = [...castMembers.map(({ name }) => name), ...directorNames, ...(mode === 'standalone' ? crewMembers.map(({ name }) => name) : [])]; if (names.length) resolveLetsPeopleLinks(names).then((links) => { if (!canceled) setPersonLinks(links); }).catch(() => undefined); return () => { canceled = true; }; }, [castMembers, directorNames, crewMembers, mode]); const personLink = (name: string) => personLinks.get(normalizePersonName(cleanPersonName(name))) ?? null;
     const rawImg = p.image || p.poster || p.backupPoster || p.posterUrl || '';
     const [imgSrc, setImgSrc] = useState(rawImg ? getDetailHeroImageUrl(rawImg) : '');
     useEffect(() => {
@@ -687,11 +685,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                             label: '감독', 
                                             text: p.director, 
                                             color: 'text-indigo-500', 
-                                            isLink: isMovie, 
-                                            onClick: () => {
-                                                const url = `https://search.naver.com/search.naver?query=${encodeURIComponent(p.director || '')}`;
-                                                window.open(isMobile ? toMobileUrl(url) : url, '_blank');
-                                            }
+                                            personNames: directorNames,
                                         });
                                     }
 
@@ -789,12 +783,8 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                             icon: Globe, 
                                             label: '홈페이지', 
                                             text: formatWebsiteLabel(p.website),
-                                            color: 'text-cyan-400', 
-                                            isLink: true, 
-                                            onClick: () => {
-                                                const url = p.website!.startsWith('http') ? p.website! : `https://${p.website}`;
-                                                window.open(isMobile ? toMobileUrl(url) : url, '_blank');
-                                            }
+                                            color: 'text-cyan-400', onClick: () => { const url = p.website!.startsWith('http') ? p.website! : `https://${p.website}`; window.open(isMobile ? toMobileUrl(url) : url, '_blank'); }, 
+                                            isLink: true,
                                         });
                                     }
 
@@ -835,7 +825,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                     <span className="text-xs font-bold text-gray-500 dark:text-gray-400 whitespace-nowrap leading-4">{item.label}</span>
                                                 </div>
                                                 <div className="flex flex-col gap-1 flex-1 min-w-0">
-                                                    {item.isLink ? (
+                                                    {item.personNames?.length ? (<span className="flex flex-wrap items-center gap-x-1 text-base font-bold text-gray-700 dark:text-gray-300">{item.personNames.map((name, nameIdx) => { const url = personLink(name); return (<Fragment key={name}>{nameIdx > 0 && <span aria-hidden="true">, </span>}{url ? (<a href={url} target="_blank" rel="noopener noreferrer" title={`${name} 렛츠피플 인물`} aria-label={`${name} 렛츠피플 인물 새창열기`} className="font-extrabold text-emerald-600 hover:underline dark:text-emerald-400" onClick={(e) => e.stopPropagation()}>{name}</a>) : (<span>{name}</span>)}</Fragment>); })}</span>) : item.isLink ? (
                                                         item.href ? (
                                                             <a
                                                                 href={item.href}
@@ -1063,18 +1053,18 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                              {hasCast && (
                                 <div className="flex flex-wrap gap-2 pt-2">
                                     <span className="w-full text-xs font-bold text-gray-500 dark:text-gray-400">출연진</span>
-                                    {castMembers.slice(0, 10).map(({ name, url }) => {
+                                    {castMembers.slice(0, 10).map(({ name }) => { const url = personLink(name);
                                         const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none text-gray-400 transition-colors dark:border-white/5 dark:bg-white/5 dark:text-gray-500";
                                         
                                         return (
                                             <a 
                                                 key={name}
-                                                href={isMobile ? toMobileUrl(url) : url} 
+                                                href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
-                                                title={`${name} 네이버 인물검색`}
-                                                aria-label={`${name} 네이버 인물검색 새창열기`}
-                                                className={`${castClasses} hover:bg-gray-100 dark:hover:bg-white/10 text-emerald-500`}
+                                                title={url ? `${name} 렛츠피플 인물` : undefined}
+                                                aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
+                                                className={url ? `${castClasses} hover:bg-gray-100 dark:hover:bg-white/10 text-emerald-500` : castClasses}
                                                 onClick={(e) => e.stopPropagation()}
                                             >
                                                 {name}
@@ -1087,16 +1077,16 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                              {p.crew && p.crew.length > 0 && mode === 'standalone' && (
                                 <div className="flex flex-wrap gap-2 pt-2 border-t border-gray-100 dark:border-white/5 mt-2">
                                     <span className="w-full text-xs font-bold text-gray-500 dark:text-gray-400">제작진</span>
-                                    {p.crew!.slice(0, 5).map((c, idx) => {
-                                        const url = `https://search.naver.com/search.naver?query=${encodeURIComponent(`${c} ${p.title}`)}`;
+                                    {crewMembers.map(({ label: c, name }, idx) => {
+                                        const url = personLink(name);
                                         const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none text-gray-400 transition-colors dark:border-white/5 dark:bg-white/5 dark:text-gray-500";
                                         return (
                                             <a 
-                                                key={idx} 
-                                                href={isMobile ? toMobileUrl(url) : url} 
+                                                key={idx} title={url ? `${name} 렛츠피플 인물` : undefined} aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
+                                                href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
-                                                className={`${castClasses} hover:bg-gray-100 dark:hover:bg-white/10`}
+                                                className={url ? `${castClasses} hover:bg-gray-100 dark:hover:bg-white/10 text-emerald-500` : castClasses}
                                                 onClick={(e) => e.stopPropagation()}
                                             >
                                                 {c}
