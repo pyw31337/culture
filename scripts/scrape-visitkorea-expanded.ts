@@ -6,6 +6,7 @@ import path from 'path';
 import { Performance } from '../src/types';
 import pLimit from 'p-limit';
 import { atomicWriteJson } from './utils/scraper-utils';
+import { createRunBudget, scraperRunBudgetMs } from './utils/scraper-budget';
 
 const DATA_FILE = path.join(process.cwd(), 'src/data/tourism.json');
 const baseApiUrl = 'https://korean.visitkorea.or.kr';
@@ -13,6 +14,11 @@ const baseImageURL = 'https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=';
 const PUPPETEER_DETAIL_TIMEOUT_MS = Number(process.env.TOURISM_PUPPETEER_TIMEOUT_MS || 25000);
 const BROWSER_EVAL_BOOTSTRAP = 'window.__name = window.__name || function(fn){ return fn; };';
 const TOURISM_MAX_PAGES = Number(process.env.TOURISM_MAX_PAGES || 25);
+// Whole-run budget counted from process start. This scraper is `critical` in the
+// GitHub fallback plan (timeout 480s): stop starting new pages in time to save
+// what has been collected (existing rows not reached are kept by main()).
+const RUN_BUDGET = createRunBudget(scraperRunBudgetMs('TOURISM_RUN_BUDGET_MS', 400_000));
+const PAGE_RESERVE_MS = 60_000;
 
 const AREA_MAP: Record<string, string> = {
     '1': '서울', '2': '인천', '3': '대전', '4': '대구', '5': '광주', '6': '부산', '7': '울산', '8': '세종',
@@ -483,6 +489,10 @@ async function scrapeVisitKoreaPlaces(maxPages = 25) {
     const results: Performance[] = [];
 
     for (let page = 1; page <= maxPages; page++) {
+        if (RUN_BUDGET.expired(PAGE_RESERVE_MS)) {
+            console.log(`  Run budget reached before page ${page}; keeping ${results.length} collected items.`);
+            break;
+        }
         console.log(`  Processing Page ${page}...`);
         try {
             const response = await axios.post(endpoint, { page, offset: 15, device: 'PC', hotPlaceType: 'Place', regionCode: '', order: 'POPULAR', type: 'place' }, {

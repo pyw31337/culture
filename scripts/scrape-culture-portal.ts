@@ -6,6 +6,7 @@ import { XMLParser } from 'fast-xml-parser';
 import * as cheerio from 'cheerio';
 import pLimit from 'p-limit';
 import { requireEnv } from './utils/env';
+import { createRunBudget, scraperRunBudgetMs } from './utils/scraper-budget';
 
 const API_KEY = requireEnv('KCISA_API_KEY');
 const BASE_URL = 'https://api.kcisa.kr/openapi/CNV_060/request';
@@ -22,6 +23,13 @@ const DETAIL_STALE_DAYS = positiveInt(process.env.CULTURE_PORTAL_DETAIL_STALE_DA
 const DETAIL_CONCURRENCY = positiveInt(process.env.CULTURE_PORTAL_DETAIL_CONCURRENCY, 5);
 const DEBUG_DETAILS = process.env.CULTURE_PORTAL_DEBUG_DETAILS === '1';
 const RUN_CHECKED_AT = new Date().toISOString();
+// Whole-run budget counted from process start. The workflow wraps the scraper in
+// `timeout 240s` (optional) and restores the pre-run checkpoint on any non-zero
+// exit, so stop starting new API pages / detail pages early, keep what has been
+// collected (plus existing rows when the API scan was cut short) and save.
+const RUN_BUDGET = createRunBudget(scraperRunBudgetMs('CULTURE_PORTAL_RUN_BUDGET_MS'));
+const API_PAGE_RESERVE_MS = 60_000;
+const DETAIL_RESERVE_MS = 15_000;
 
 interface CulturePerformance {
     id: string;
@@ -47,6 +55,8 @@ interface CulturePerformance {
     sourceKey?: string;
     detailCheckedAt?: string;
     detailStatus?: 'enriched' | 'checked';
+    /** 목록/상세를 이번 실행에서 실제로 받아온 시각(신선도 감시용) */
+    dataCollectedAt?: string;
     [key: string]: any; // Allow indexing
 }
 
@@ -75,6 +85,26 @@ function isDetailStale(item: CulturePerformance): boolean {
     const checkedAt = Date.parse(item.detailCheckedAt);
     if (!Number.isFinite(checkedAt)) return true;
     return Date.now() - checkedAt > DETAIL_STALE_DAYS * 24 * 60 * 60 * 1000;
+}
+
+/** 종료일이 7일 이상 지난 항목은 비활성으로 본다(API 목록 단계와 같은 기준). */
+function isActivePerformance(perf: Pick<CulturePerformance, 'date'>): boolean {
+    if (!perf.date || !perf.date.includes('~')) return true;
+    try {
+        const parts = perf.date.split('~');
+        const endStr = parts[1].trim();
+        const datePattern = /(\d{2,4})[-.](\d{1,2})[-.](\d{1,2})/;
+        if (!datePattern.test(endStr)) return true;
+        const [y, m, d] = endStr.split(/[-.]/).map(Number);
+        if (y && m && d) {
+            const year = y < 100 ? y + 2000 : y;
+            const endDate = new Date(year, m - 1, d);
+            const today = new Date();
+            today.setDate(today.getDate() - 7); // 7 days grace period
+            return !(endDate < today);
+        }
+    } catch (e) {}
+    return true;
 }
 
 // Safe write to prevent corruption during crash
@@ -281,10 +311,17 @@ async function scrapeCulturePortal() {
     let pageNo = 1;
     let hasMore = true;
     let fetchedRows = 0;
+    let stoppedEarly = false;
 
     // Phase 1: API Collection
     console.log(`Phase 1: API Index Collection (max pages: ${MAX_API_PAGES}, max active: ${MAX_ACTIVE_ITEMS})...`);
     while (hasMore) {
+        // Keep enough of the run budget for saving and detail enrichment.
+        if (RUN_BUDGET.expired(API_PAGE_RESERVE_MS)) {
+            stoppedEarly = true;
+            console.log(`\nRun budget reached before API page ${pageNo}; keeping ${newList.length} active entries collected so far.`);
+            break;
+        }
         process.stdout.write(`Fetching Page ${pageNo}... `);
         try {
             const data = await fetchWithRetry(BASE_URL, {
@@ -300,12 +337,14 @@ async function scrapeCulturePortal() {
 
             if (String(header?.resultCode) !== '0000' && String(header?.resultCode) !== '0') {
                 console.error(`API Error Code: ${header?.resultCode}`);
+                stoppedEarly = true;
                 break;
             }
 
             const items = body?.items?.item;
             if (!items) {
                 console.log('No more items.');
+                if (fetchedRows === 0) stoppedEarly = true;
                 break;
             }
 
@@ -344,7 +383,8 @@ async function scrapeCulturePortal() {
                         genre: genre,
                         source: 'culture-portal',
                         isFestival: genre === 'festival',
-                        sourceKey
+                        sourceKey,
+                        dataCollectedAt: RUN_CHECKED_AT
                     };
                 } else {
                     perf = {
@@ -357,7 +397,9 @@ async function scrapeCulturePortal() {
                         genre,
                         source: 'culture-portal',
                         isFestival: genre === 'festival',
-                        sourceKey
+                        sourceKey,
+                        // 이번 실행의 API 목록에서 실제로 받아온 항목
+                        dataCollectedAt: RUN_CHECKED_AT
                     };
                 }
 
@@ -369,27 +411,7 @@ async function scrapeCulturePortal() {
                 }
 
                 // Active date filter (Skip ONLY if BOTH start and end exist AND end is past)
-                let isActive = true;
-                if (perf.date && perf.date.includes('~')) {
-                    try {
-                        const parts = perf.date.split('~');
-                        const endStr = parts[1].trim();
-
-                        const datePattern = /(\d{2,4})[-.](\d{1,2})[-.](\d{1,2})/;
-                        if (datePattern.test(endStr)) {
-                            const [y, m, d] = endStr.split(/[-.]/).map(Number);
-                            if (y && m && d) {
-                                const year = y < 100 ? y + 2000 : y;
-                                const endDate = new Date(year, m - 1, d);
-                                const today = new Date();
-                                today.setDate(today.getDate() - 7); // 7 days grace period
-                                if (endDate < today) isActive = false;
-                            }
-                        }
-                    } catch (e) {}
-                }
-
-                if (isActive) {
+                if (isActivePerformance(perf)) {
                     newList.push(perf);
                 }
             }
@@ -434,17 +456,37 @@ async function scrapeCulturePortal() {
 
         } catch (e: any) {
             console.error(`\nError fetching API page ${pageNo}:`, e.message);
+            stoppedEarly = true;
             break;
         }
     }
 
-    safeWrite(OUTPUT_FILE, newList);
+    // If the API scan was cut short (budget/error), keep the active existing
+    // entries the scan did not reach so a partial scan never shrinks the source.
+    let finalList = newList;
+    if (stoppedEarly && pageNo > 1) {
+        const carried = existingItems.filter(it => {
+            const key = it.sourceKey || itemKey(it.title || '', it.date || '');
+            return !seenKeys.has(key) && !seenKeys.has(itemKey(it.title || '', it.date || '')) && isActivePerformance(it);
+        });
+        if (carried.length > 0) {
+            console.log(`Carried over ${carried.length} existing entries the partial API scan did not reach.`);
+            finalList = [...newList, ...carried];
+        }
+    }
+
+    if (finalList.length === 0 && existingItems.length > 0) {
+        console.error(`Culture Portal API returned nothing (page 1); keeping the previous ${existingItems.length} entries.`);
+        return;
+    }
+
+    safeWrite(OUTPUT_FILE, finalList);
     
     // Phase 2: Detail Enrichment
-    console.log(`\nPhase 2: HTML Enrichment for ${newList.length} items...`);
+    console.log(`\nPhase 2: HTML Enrichment for ${finalList.length} items...`);
     
     // Process a bounded rolling subset so daily runs do not re-check thousands of low-value detail pages.
-    const detailCandidates = newList.filter(item => {
+    const detailCandidates = finalList.filter(item => {
         const missingCoreDetails = !item.price && !item.time && !item.contact;
         return missingCoreDetails && item.link && item.link.includes('mcst.go.kr') && isDetailStale(item);
     });
@@ -453,33 +495,42 @@ async function scrapeCulturePortal() {
 
     const limit = pLimit(DETAIL_CONCURRENCY); // Parallel requests
     let enrichedCount = 0;
+    let deferredDetails = 0;
 
     const tasks = toEnrich.map((item, idx) => limit(async () => {
+        if (RUN_BUDGET.expired(DETAIL_RESERVE_MS)) {
+            deferredDetails += 1;
+            return;
+        }
         const enriched = await enrichDetails({ ...item });
         
         if (DEBUG_DETAILS && (enriched.price || enriched.time || enriched.contact)) {
             console.log(`[DEBUG] Enriched: ${item.title} | Price: ${enriched.price} | Time: ${enriched.time}`);
         }
 
-        // Find the index in the actual newList to update it
-        const origIdx = newList.findIndex(i => i.id === item.id);
+        // Find the index in the actual finalList to update it
+        const origIdx = finalList.findIndex(i => i.id === item.id);
         if (origIdx !== -1) {
-            newList[origIdx] = { ...newList[origIdx], ...enriched };
+            finalList[origIdx] = { ...finalList[origIdx], ...enriched };
         }
         
         enrichedCount++;
         if (enrichedCount % 10 === 0) {
             console.log(`Enriched ${enrichedCount} / ${toEnrich.length}...`);
-            safeWrite(OUTPUT_FILE, newList); // Incremental safe save
+            safeWrite(OUTPUT_FILE, finalList); // Incremental safe save
         }
     }));
 
     await Promise.all(tasks);
 
+    if (deferredDetails > 0) {
+        console.log(`Detail budget reached: deferred ${deferredDetails} item(s) to the next run.`);
+    }
+
     // Final Save
-    safeWrite(OUTPUT_FILE, newList);
+    safeWrite(OUTPUT_FILE, finalList);
     console.log(`\n✅ Finished Processing Culture Portal.`);
-    console.log(`Collected total valid entries: ${newList.length}`);
+    console.log(`Collected total valid entries: ${finalList.length}`);
 }
 
 scrapeCulturePortal();

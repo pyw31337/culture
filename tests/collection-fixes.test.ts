@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseLocalLog, evaluateSource } from '../scripts/report-source-freshness.mjs';
-import { parseNolGoodsDetail, parseNolSchedules } from '../scripts/utils/interpark-api';
+import { parseNolGoodsDetail, parseNolSchedules, nolCatalogPageUrls, extractNolGoodsCodes } from '../scripts/utils/interpark-api';
 import { mapProduct, mapGenre } from '../scripts/scrape-timeticket';
 import { parseMochaSitemap, parseMochaOg, normalizeMochaLink } from '../scripts/scrape-mochaclass';
 
@@ -41,6 +41,16 @@ test('interpark(NOL): goodsDetail and schedules parse', () => {
     assert.deepEqual(d.prices, [{ label: 'R석', price: '77,000원' }]);
     const s = parseNolSchedules({ content: [{ playSeq: '201', playDate: '2026-12-17', playTime: '19:30' }, { playSeq: '201', playDate: '2026-12-17', playTime: '19:30' }] });
     assert.deepEqual(s, [{ date: '2026-12-17', time: '19:30', seq: '201' }]);
+});
+
+test('interpark(NOL): catalog pages use live NOL pages instead of the dead ranking API and 404 leisure slug', () => {
+    const urls = nolCatalogPageUrls();
+    assert.ok(urls.includes('https://nol.yanolja.com/ticket/display/ranking/musical'), 'NOL ranking pages replace the 404 ranking API');
+    assert.ok(urls.includes('https://nol.yanolja.com/ticket/genre/exhibition'), 'exhibition is the live genre slug');
+    assert.ok(!urls.some((url) => url.includes('/genre/leisure')), 'NOL has no leisure genre page (404)');
+    assert.ok(!urls.some((url) => url.includes('contents/api/ranking')), 'tickets.interpark.com ranking API returns 404 since the NOL move');
+    const codes = extractNolGoodsCodes('<a href="/ticket/products/26013993">x</a><script>{"productId":"26014015"}</script>');
+    assert.deepEqual(codes.sort(), ['26013993', '26014015']);
 });
 
 test('timeticket: product JSON maps to our item shape', () => {

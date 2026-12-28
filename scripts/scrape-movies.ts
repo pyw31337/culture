@@ -309,6 +309,8 @@ async function scrapeMovies() {
 
             // If it's already in the data and valid, just update rank and move on
             existing.rank = m.rank;
+            // KOBIS 목록(오늘 발견 목록)에서 이번 실행에 확인한 항목
+            existing.dataCollectedAt = new Date().toISOString();
             finalMovies.push(existing);
             progressBar.increment();
             continue;
@@ -447,7 +449,8 @@ async function scrapeMovies() {
                     ? Math.round(((finalRevenue - finalBudget) / finalBudget) * 100) + '%'
                     : existing?.roi,
                 lastCollected: new Date().toISOString(),
-                statsCollectedAt: new Date().toISOString()
+                statsCollectedAt: new Date().toISOString(),
+                dataCollectedAt: new Date().toISOString()
             };
 
             // --- DATA VALIDITY CHECK ---

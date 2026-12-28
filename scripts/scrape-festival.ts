@@ -21,6 +21,7 @@ import {
     rankPoster,
     readImageSize,
 } from './lib/festival-poster';
+import { createRunBudget, scraperRunBudgetMs } from './utils/scraper-budget';
 
 // --- Image Processor Utility (Inlined) ---
 const DOWNLOAD_DOMAINS = ['namu.wiki', 'i.namu.wiki', 'pstatic.net', 'naver.com', 'kakaocdn.net', 'daumcdn.net', 'justwatch.com', 'images.justwatch.com', 'kfescdn.visitkorea.or.kr', 'tong.visitkorea.or.kr', 'cdn.visitkorea.or.kr'];
@@ -141,6 +142,19 @@ const DETAIL_BASE_URL = `${BASE_URL}/kfes/detail/fstvlDetail.do`;
 const CONCURRENCY = 5;
 const SAVE_INTERVAL = 50;
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36';
+// Whole-run budget counted from process start. The workflow runs this scraper
+// inside `timeout 240s` (optional) and restores the pre-run checkpoint on any
+// non-zero exit — on 2026-12-23 the load-more loop alone hit that timeout
+// (exit=143) and threw away the run. Stop starting new work in time to save.
+const RUN_BUDGET = createRunBudget(scraperRunBudgetMs('FESTIVAL_RUN_BUDGET_MS'));
+const CLOSE_RESERVE_MS = 10_000;
+// page.goto in scrapeDetailPage allows 30s, so never start a detail page with
+// less than that (+ closing) left.
+const DETAIL_START_RESERVE_MS = CLOSE_RESERVE_MS + 60_000;
+// Keep at least this much for the detail phase when the list is very long.
+const DETAIL_PHASE_RESERVE_MS = 60_000;
+// Stamp for items confirmed/collected in this run (item-level freshness evidence).
+const RUN_COLLECTED_AT = new Date().toISOString();
 
 const REGION_MAP: Record<string, string> = {
     '서울': 'seoul', '경기': 'gyeonggi', '인천': 'incheon', '부산': 'busan', '대구': 'daegu',
@@ -180,6 +194,8 @@ interface FestivalItem {
     latitude?: number | string;
     longitude?: number | string;
     lastEnriched?: string;
+    /** 목록/상세를 이번 실행에서 확인·수집한 시각(신선도 감시용) */
+    dataCollectedAt?: string;
 }
 
 interface ListItem {
@@ -657,7 +673,8 @@ async function scrapeDetailPage(page: Page, item: ListItem): Promise<FestivalIte
             foodVendors: detailData.foodVendors || [],
             latitude: detailData.latitude,
             longitude: detailData.longitude,
-            lastEnriched: new Date().toISOString()
+            lastEnriched: new Date().toISOString(),
+            dataCollectedAt: RUN_COLLECTED_AT
         };
     } catch (error) {
         console.error(`Detail scrape error for ${item.id}:`, error);
@@ -679,7 +696,8 @@ async function scrapeDetailPage(page: Page, item: ListItem): Promise<FestivalIte
             region: parseRegion(item.venue || ''),
             link: url,
             genre: 'festival',
-            lastEnriched: new Date().toISOString()
+            lastEnriched: new Date().toISOString(),
+            dataCollectedAt: RUN_COLLECTED_AT
         };
     }
 }
@@ -690,6 +708,7 @@ async function scrapeFestivals() {
 
     let existingItems: FestivalItem[] = [];
     let results: FestivalItem[] = []; // Hoisted for safe saving
+    let listScanIncomplete = false;
     const existingMap = new Map<string, FestivalItem>();
 
     if (fs.existsSync(OUTPUT_FILE)) {
@@ -733,6 +752,13 @@ async function scrapeFestivals() {
         let noChangeCount = 0;
 
         for (let p = 1; p <= maxPages; p++) {
+            // Leave enough time for detail pages and the final save.
+            if (RUN_BUDGET.expired(DETAIL_PHASE_RESERVE_MS)) {
+                listScanIncomplete = true;
+                console.log(`List scan budget reached at iteration ${p} (${uniqueListItems.size} items); keeping loaded items and continuing.`);
+                break;
+            }
+
             // Intelligent Throttling: Random delay between actions
             await delay(Math.random() * 2000 + 1000);
 
@@ -773,8 +799,17 @@ async function scrapeFestivals() {
                 break;
             }
 
-            // Wait for list to expand
-            await new Promise(resolve => setTimeout(resolve, 3000));
+            // Wait for the list to expand: poll until the card count grows
+            // instead of always sleeping 3s (40 load-more steps used to eat the
+            // whole 240s optional timeout on slower days).
+            const waitUntil = Date.now() + 3000;
+            while (Date.now() < waitUntil) {
+                await delay(300);
+                const listCount = await listPage
+                    .evaluate(() => document.querySelectorAll('#fstvlList > li').length)
+                    .catch(() => 0);
+                if (listCount > items.length) break;
+            }
         }
 
         await listPage.close();
@@ -818,6 +853,7 @@ async function scrapeFestivals() {
             }
         };
 
+        const seenExistingIds = new Set<string>();
         for (const item of Array.from(uniqueListItems.values())) {
             // OPTIMIZATION: Discard expired items immediately
             if (isItemExpired(item.date || '')) {
@@ -831,13 +867,27 @@ async function scrapeFestivals() {
                 if (item.thumbnailImage && (!existing.image || existing.image.startsWith('http'))) {
                     existing.image = item.thumbnailImage;
                 }
+                // This item was confirmed on today's live list.
+                existing.dataCollectedAt = RUN_COLLECTED_AT;
+                seenExistingIds.add(existing.id);
                 skippedItems.push(existing);
             } else {
+                if (existing) seenExistingIds.add(existing.id);
                 newItems.push(item);
             }
         }
 
-        console.log(`Skipped (Recent): ${skippedItems.length}. To Enrich: ${newItems.length}`);
+        // When the list scan stopped early (budget), keep existing items that
+        // were not reached yet so they and their posters are not dropped.
+        if (listScanIncomplete) {
+            for (const existing of existingItems) {
+                if (seenExistingIds.has(existing.id)) continue;
+                if (isItemExpired(existing.date || '')) continue;
+                skippedItems.push(existing);
+            }
+        }
+
+        console.log(`Skipped (Recent): ${skippedItems.length}. To Enrich: ${newItems.length}.` + (listScanIncomplete ? ' (list scan incomplete — budget)' : ''));
 
         if (newItems.length === 0) {
             console.log('No new items to enrich. Done.');
@@ -870,6 +920,12 @@ async function scrapeFestivals() {
 
         const workerTask = async (page: Page) => {
             while (detailQueue.length > 0) {
+                // page.goto allows 30s: do not start a detail page when it could
+                // overrun the run budget and lose the whole run (exit=143).
+                if (RUN_BUDGET.expired(DETAIL_START_RESERVE_MS)) {
+                    console.log(`Detail budget reached at ${processedCount}/${totalDetails}. Remaining items retained for the next run.`);
+                    break;
+                }
                 const item = detailQueue.shift();
                 if (!item) break;
 
@@ -899,6 +955,21 @@ async function scrapeFestivals() {
         };
 
         await Promise.all(workers.map(p => workerTask(p)));
+
+        // Items left in the queue because the run budget ran out: keep the
+        // existing versions of already-known festivals, drop unseen new ones
+        // (they are picked up again on the next run).
+        if (detailQueue.length > 0) {
+            const keptIds = new Set(results.map(item => item.id));
+            for (const item of detailQueue) {
+                const existing = existingMap.get(item.id);
+                if (existing && !keptIds.has(existing.id)) {
+                    results.push(existing);
+                    keptIds.add(existing.id);
+                }
+            }
+            console.log(`Deferred ${detailQueue.length} detail item(s); kept ${results.length} existing/processed items.`);
+        }
         console.log('Done.');
 
     } catch (e) {
@@ -914,8 +985,12 @@ async function scrapeFestivals() {
             fs.writeFileSync(tempFile, JSON.stringify(results, null, 2));
             fs.renameSync(tempFile, OUTPUT_FILE);
 
-            // Cleanup Logic
-            cleanupExpiredImages(results.map(i => i.id));
+            // Cleanup Logic: never delete posters from a partial list scan.
+            if (!listScanIncomplete) {
+                cleanupExpiredImages(results.map(i => i.id));
+            } else {
+                console.log('Poster cleanup skipped: the list scan was incomplete (budget).');
+            }
 
             console.log(`Scraping Complete. Exit code: 0`);
         } else {

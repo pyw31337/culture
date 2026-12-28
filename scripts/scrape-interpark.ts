@@ -9,7 +9,7 @@ import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import crypto from 'crypto';
 import cliProgress from 'cli-progress';
 import { atomicWriteJson, atomicWriteJsonPreserve } from './utils/scraper-utils';
-import { fetchInterparkApiEnrichment, fetchInterparkSummary, getInterparkApiStats, type InterparkSession } from './utils/interpark-api';
+import { fetchInterparkApiEnrichment, fetchInterparkSummary, getInterparkApiStats, extractNolGoodsCodes, nolCatalogPageUrls, type InterparkSession } from './utils/interpark-api';
 
 puppeteer.use(StealthPlugin());
 
@@ -48,6 +48,8 @@ interface Performance {
     sessions?: InterparkSession[];
     sessionsCheckedAt?: string;
     lastApiEnriched?: string;
+    /** 목록/상세/회차를 이번 실행에서 실제로 받아온 시각(신선도 감시용) */
+    dataCollectedAt?: string;
 }
 
 const outputPath = path.resolve(process.cwd(), 'src/data/interpark.json');
@@ -285,11 +287,6 @@ const NOL_API_HEADERS = {
     'Accept': 'application/json, text/plain, */*',
 };
 
-const NOL_RANKING_GENRES = ['MUSICAL', 'DRAMA', 'KIDS', 'CLASSIC', 'CONCERT', 'EXHIBIT', 'LEISURE', 'SPORTS', 'ALL'];
-const NOL_RANKING_PERIODS = ['D', 'W', 'M'];
-const NOL_GENRE_PAGES = ['musical', 'play', 'family', 'classic', 'concert', 'sports', 'leisure'];
-const NOL_UPCOMING_GENRES = ['musical', 'play', 'kids', 'classic', 'concert', 'sports', 'exhibit', 'family'];
-
 const GENRE_CODE_MAP: Record<string, string> = {
     '01011': 'musical',
     '01003': 'concert',
@@ -445,50 +442,14 @@ async function collectFromAspRegions(): Promise<Performance[]> {
     return allItems;
 }
 
-async function collectFromNolRanking(): Promise<Performance[]> {
-    const items: Performance[] = [];
-    const seen = new Set<string>();
-
-    for (const period of NOL_RANKING_PERIODS) {
-        for (const genre of NOL_RANKING_GENRES) {
-            try {
-                const url = `https://tickets.interpark.com/contents/api/ranking?genre=${genre}&page=1&pageSize=100&period=${period}`;
-                const { data } = await axios.get(url, { headers: NOL_API_HEADERS, timeout: 20000 });
-                for (const arr of Object.values(data || {})) {
-                    if (!Array.isArray(arr)) continue;
-                    for (const row of arr) {
-                        const goodsCode = String(row?.goodsCode || '');
-                        if (!goodsCode || seen.has(goodsCode)) continue;
-                        seen.add(goodsCode);
-                        const item = performanceFromGoods({
-                            goodsCode,
-                            title: row.goodsName,
-                            venue: row.placeName,
-                            image: row.imageUrl,
-                            date: formatPlayDate(row.playStartDate || row.sDate, row.playEndDate || row.eDate),
-                            region: inferRegionFromText(row.goodsName, row.placeName),
-                            genre: row.genre || row.genreCode || genre,
-                        });
-                        if (item) items.push(item);
-                    }
-                }
-            } catch (error) {
-                console.warn(`NOL ranking failed genre=${genre} period=${period}:`, (error as Error)?.message || error);
-            }
-            await new Promise(resolve => setTimeout(resolve, 120));
-        }
-    }
-
-    console.log(`NOL ranking collect: ${items.length} items`);
-    return items;
-}
-
 async function collectGoodsCodesFromNolHtml(): Promise<string[]> {
     const codes = new Set<string>();
-    const pages = [
-        ...NOL_GENRE_PAGES.map(g => `https://nol.yanolja.com/ticket/genre/${g}`),
-        ...NOL_UPCOMING_GENRES.map(g => `https://nol.yanolja.com/ticket/display/upcoming?genre=${g}`),
-    ];
+    // 장르·예정·랭킹 페이지를 모두 NOL HTML로 읽는다. 예전
+    // tickets.interpark.com/contents/api/ranking 은 404(NOL 이전)라 그 응답을
+    // 받으려던 27번 호출을 없애고, 같은 랭킹을 NOL 페이지(/ticket/display/ranking)로
+    // 바로 읽는다. 예전 장르 목록의 'leisure' 슬러그도 NOL에는 없다(404) —
+    // exhibition으로 교정됐다.
+    const pages = nolCatalogPageUrls();
 
     for (const url of pages) {
         try {
@@ -502,49 +463,31 @@ async function collectGoodsCodesFromNolHtml(): Promise<string[]> {
                 // axios may follow redirects to NOL genre pages
                 maxRedirects: 5,
             });
-            const html = String(data || '');
-            for (const match of html.matchAll(/\/(?:ticket\/(?:places\/[^/]+\/)?products|goods)\/([A-Za-z0-9]+)/g)) {
-                if (match[1] && !match[1].startsWith('L')) codes.add(match[1]);
-            }
-            for (const match of html.matchAll(/productId["']?\s*[:=]\s*["']?([0-9]{5,})/g)) {
-                codes.add(match[1]);
-            }
+            for (const code of extractNolGoodsCodes(String(data || ''))) codes.add(code);
         } catch (error) {
             console.warn(`NOL HTML harvest failed ${url}:`, (error as Error)?.message || error);
         }
         await new Promise(resolve => setTimeout(resolve, 150));
     }
 
-    console.log(`NOL HTML harvest: ${codes.size} goods codes`);
+    console.log(`NOL HTML harvest: ${codes.size} goods codes (${pages.length} catalog pages)`);
     return Array.from(codes);
 }
 
 async function collectFromNolCatalog(_existingCodes: Set<string>): Promise<Performance[]> {
-    const rankingItems = await collectFromNolRanking();
     const htmlCodes = await collectGoodsCodesFromNolHtml();
-    // Hydrate only newly discovered NOL codes. Existing long-tail goods are
+    // Hydrate only NOL-discovered codes. Existing long-tail goods are
     // carried forward separately so daily runs do not hammer summary for 3k+ SKUs.
-    const codeSet = new Set<string>([
-        ...rankingItems.map(i => extractGoodsCode(i.link)).filter(Boolean) as string[],
-        ...htmlCodes,
-    ]);
+    const codeSet = new Set<string>(htmlCodes);
 
     console.log(`Hydrating ${codeSet.size} NOL-discovered goods via summary API...`);
     const hydrated: Performance[] = [];
-    const rankingByCode = new Map<string, Performance>();
-    for (const item of rankingItems) {
-        const code = extractGoodsCode(item.link);
-        if (code) rankingByCode.set(code, item);
-    }
 
     const codes = Array.from(codeSet);
     const concurrency = Number(process.env.INTERPARK_SUMMARY_CONCURRENCY || 4);
     for (let i = 0; i < codes.length; i += concurrency) {
         const batch = codes.slice(i, i + concurrency);
-        const results = await Promise.all(batch.map(async (code) => {
-            const seed = rankingByCode.get(code);
-            return hydrateGoodsCode(code, seed);
-        }));
+        const results = await Promise.all(batch.map(async (code) => hydrateGoodsCode(code)));
         for (const item of results) {
             if (item) hydrated.push(item);
         }
@@ -625,7 +568,14 @@ async function collectAllInterparkPerformances(existingMap: Map<string, Performa
     if (merged.length === 0) {
         throw new Error('Interpark list collection returned no items; existing data was preserved.');
     }
-    return merged;
+    // 오늘 NOL 목록에서 찾아 요약 API로 실제 받아온 상품만 수집 시각을 찍는다
+    // (예전부터 이어온 carried 항목은 옛 수집 시각을 그대로 둔다).
+    const collectedAt = new Date().toISOString();
+    const freshCodes = new Set(nolItems.map((item) => extractGoodsCode(item.link)).filter(Boolean) as string[]);
+    return merged.map((item) => {
+        const code = extractGoodsCode(item.link);
+        return code && freshCodes.has(code) ? { ...item, dataCollectedAt: collectedAt } : item;
+    });
 }
 
 
@@ -1567,12 +1517,16 @@ async function enrichViaInterparkApi(items: Performance[], existingMap: Map<stri
                 // Only mark the item as checked when the API really answered.
                 // A blocked network (e.g. GitHub-hosted runners get 403) must not
                 // push the item out of the next local run's 72h retry window.
-                if (api.detailsReachable || api.priceList?.length) next.lastApiEnriched = new Date().toISOString();
+                if (api.detailsReachable || api.priceList?.length) {
+                    next.lastApiEnriched = new Date().toISOString();
+                    next.dataCollectedAt = next.lastApiEnriched;
+                }
                 if (api.priceList?.length || api.ageRating || api.runningTime) filled += 1;
             }
             if (wantSessions && api.sessions) {
                 next.sessions = api.sessions;
                 next.sessionsCheckedAt = api.sessionsCheckedAt;
+                next.dataCollectedAt = api.sessionsCheckedAt || new Date().toISOString();
                 if (api.sessions.length > 0) sessionHits += 1;
                 // Open-run shows are often extended after the listing date was
                 // scraped; trust the official session schedule for the end date.

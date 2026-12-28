@@ -54,3 +54,18 @@ The authoritative workflow files remain in this repository under `.github/workfl
 - `scripts/resolve-work-posters.mjs` 가 조회하는 작품마다 KOBIS 영화 상세를 1건 불러(하루 최대 `MAX_LOOKUPS` 600건) 감독·원제·개봉일을 대조합니다. 키가 없으면 제목·연도가 정확히 맞는 유일한 후보만 씁니다.
 - 되돌리기: 위 한 줄을 지우면 됩니다.
 - 인벤토리(`macmini-workflow-handoff`) 동기화 필요.
+
+## 2026-12-28 수집 멈춤 복구(스크래퍼 자체 예산·엔드포인트, 워크플로 변경 없음)
+
+- `.github/workflows/daily-update.yml` 은 건드리지 않았습니다. 아래 변경은 모두 `scripts/` 안에서 이뤄졌습니다.
+- **원인**: 2026-12-25~27 로컬 스케줄러(맥미니)가 돌지 않아 GitHub fallback만 실행됐고, `museum` 이 자체 스크롤(~179s) 뒤 상세 예산(180s)을 세느라 240s optional 타임아웃(`exit=143`)에 걸려 체크포인트 복원으로 진행분을 버렸습니다. 그 240s 로 인해 step 시작 시각 기준 optional 예산(`SCRAPER_OPTIONAL_BUDGET_SECONDS=1200`, critical 시간 포함)이 초과되어 뒤의 `culture-portal`·`tourism`·`mommom*` 등 모든 optional 스크래퍼가 스킵됐습니다.
+- **스크래퍼 자체 예산**(`scripts/utils/scraper-budget.ts`): 스크래퍼가 프로세스 시작 시각 기준 예산을 스스로 지켜, 외부 `timeout` 전에 새 작업을 멈추고 부분 결과를 저장하고 `exit 0` 으로 끝납니다. 기본값은 GitHub Actions(`GITHUB_ACTIONS=true`)에서만 적용하고(optional 210s·critical 480s 타임아웃 아래), 로컬 스케줄러에서는 예전처럼 자체 제한 없이 돕니다(`<NAME>_RUN_BUDGET_MS` 환경변수로 양쪽 모두 지정 가능).
+  - `scrape-museum.ts`: CI 전체 210s(`MUSEUM_RUN_BUDGET_MS`), 스크롤은 상세용 100s(`MUSEUM_DETAIL_RESERVE_MS`)를 남기고 중단, 스크롤 대기를 2s 고정 수면→250ms 폴링, 상세는 마감을 넘길 작업은 시작하지 않고 20건마다 중간 저장, 항목에 `dataCollectedAt` 기록.
+  - `scrape-festival.ts`: CI 전체 210s(`FESTIVAL_RUN_BUDGET_MS`), 더보기 대기 3s 고정→카드 수 폴링, 목록/상세 마감 시 기존 항목 유지 + 부분 목록에서는 포스터 정리 생략, `dataCollectedAt` 기록.
+  - `scrape-culture-portal.ts`: CI 전체 210s(`CULTURE_PORTAL_RUN_BUDGET_MS`), API 페이지/상세 마감, 부분 스캔 시 기존 활성 항목 이월(0건이면 파일 유지), `dataCollectedAt` 기록.
+  - `scrape-visitkorea-expanded.ts`(tourism): CI 전체 400s(`TOURISM_RUN_BUDGET_MS`), 페이지 루프 마감 시 수집분 저장(기존 항목은 main()이 보존).
+  - `scrape-movies.ts`: 목록 확인·상세 수집 항목에 `dataCollectedAt` 기록(신선도 감시가 CI 실행에서도 item 근거를 봅니다).
+- **Interpark/NOL 엔드포인트**: 사라진 `tickets.interpark.com/contents/api/ranking`(404) 호출 제거, 같은 랭킹을 NOL 페이지(`/ticket/display/ranking/{slug}`)로 수집. NOL에 없는 `genre/leisure`(404) 슬러그를 `exhibition` 으로 교정. 429 로 인한 null 상세 캐시 고정 방지. NOL 목록에서 요약 API로 실제로 받아온 상품에 `dataCollectedAt` 기록.
+- **`scripts/scraper-plan.json` github 계획**: `museum`·`culture-portal`·`tourism` 을 `critical` 로 올려 optional 예산과 무관하게 실행되며(`timeout 480s`), `museum` 은 예산 안에 드는 optional 묶음(`mochaclass`) 뒤에 둬서 다른 소스를 밀어내지 않습니다. `local`·`local-light` 계획은 그대로입니다.
+- **남은 워크플로 제안**(코드로 해결 불가, 별도 `workflows` 권한 필요): optional 예산을 critical 시간까지 합산한 step 시작 시각이 아니라 "optional 스크래퍼가 실제로 쓴 시간" 기준으로 세고(예: `SCRAPER_OPTIONAL_BUDGET_SECONDS` 상향 또는 선택 블록 시작 시각 기준), `report-source-freshness.mjs --log` 에 CI 실행 로그(`[local-update] >>> name` / `<<< name exit=N`)를 넘기는 것. 자세한 YAML 은 PR 본문 참고.
+- 인벤토리(`macmini-workflow-handoff`) 동기화 필요.

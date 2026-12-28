@@ -4,6 +4,7 @@ import StealthPlugin from 'puppeteer-extra-plugin-stealth';
 import fs from 'fs';
 import path from 'path';
 import { atomicWriteJson } from './utils/scraper-utils';
+import { budgetMsFromEnv, createRunBudget, scraperRunBudgetMs } from './utils/scraper-budget';
 
 puppeteer.use(StealthPlugin());
 
@@ -16,6 +17,21 @@ const DETAIL_NAV_TIMEOUT_MS = Number(process.env.MUSEUM_DETAIL_TIMEOUT_MS || 250
 const DETAIL_BUDGET_MS = Number(process.env.MUSEUM_DETAIL_BUDGET_MS || 35 * 60 * 1000);
 const LIST_TARGET_COUNT = Number(process.env.MUSEUM_LIST_TARGET_COUNT || 880);
 const LIST_MAX_SCROLLS = Number(process.env.MUSEUM_LIST_MAX_SCROLLS || 120);
+// Whole-run wall-clock budget, counted from process start. The workflow wraps
+// this scraper in `timeout 240s` (optional) / `480s` and restores the pre-run
+// checkpoint on any non-zero exit, so the scroll phase and the detail phase
+// together have to finish below that timeout and save what they have.
+// Before 2026-12-28 the detail budget only started counting after a ~3 minute
+// scroll, so the run was killed at 240s (exit=143) with 132/160 details done
+// and nothing written — and the optional budget for every source after museum
+// was already exhausted.
+const RUN_BUDGET_MS = scraperRunBudgetMs('MUSEUM_RUN_BUDGET_MS');
+const RUN_BUDGET = createRunBudget(RUN_BUDGET_MS);
+// Keep this much of the run for detail pages (scroll stops earlier if needed).
+const DETAIL_RESERVE_MS = budgetMsFromEnv('MUSEUM_DETAIL_RESERVE_MS', 100_000);
+// Browser close + atomic write at the end of the run.
+const CLOSE_RESERVE_MS = 8_000;
+const SAVE_EVERY_ITEMS = Number(process.env.MUSEUM_SAVE_EVERY_ITEMS || 20);
 const BROWSER_EVAL_BOOTSTRAP = 'window.__name = window.__name || function(fn){ return fn; };';
 
 function slugify(text: string): string {
@@ -49,6 +65,8 @@ interface MuseumItem {
     targetAudience?: string;
     sourceUpdatedAt?: string;
     lastCollected?: string;
+    /** 실제로 이번 실행에서 목록/상세를 받아온 시각(신선도 감시용) */
+    dataCollectedAt?: string;
     tips?: string;
     longDescription?: string;
     facilities?: string;
@@ -101,6 +119,7 @@ function mergeMuseumItem(item: MuseumListItem, existing: MuseumItem | undefined,
         targetAudience: item.usageStat || detailData.targetAudience || existing?.targetAudience,
         genre: 'museum',
         lastCollected: collectedAt,
+        dataCollectedAt: collectedAt,
     };
 }
 
@@ -269,11 +288,23 @@ async function scrapeMuseum() {
         // 1. Robust Infinite Scroll
         console.log('Scrolling to load all items...');
         let previousHeight = 0;
+        let previousCount = 0;
         let noChangeAttempts = 0;
         const MAX_NO_CHANGE = 10; // Stop after 10 attempts (~20 sec) of no new content
 
         let scrollAttempts = 0;
+        let scrollStoppedByBudget = false;
         while (noChangeAttempts < MAX_NO_CHANGE && scrollAttempts < LIST_MAX_SCROLLS) {
+            // Scrolling used to take ~3 minutes on its own (880 items, a fixed
+            // 2s sleep per step), which left less than the detail budget under
+            // the 240s external timeout. Stop scrolling in time to keep
+            // DETAIL_RESERVE_MS for detail pages.
+            if (RUN_BUDGET.expired(DETAIL_RESERVE_MS)) {
+                scrollStoppedByBudget = true;
+                console.log(`\nScroll budget reached after ${scrollAttempts} steps (${previousCount}/${LIST_TARGET_COUNT}); continuing with loaded items.`);
+                break;
+            }
+
             let currentHeight = previousHeight;
             let count = 0;
             try {
@@ -291,6 +322,7 @@ async function scrapeMuseum() {
                 console.warn(`\nList scroll evaluate failed after ${scrollAttempts} attempts. Continuing with loaded items.`);
                 break;
             }
+            previousCount = count;
 
             if (currentHeight > previousHeight) {
                 previousHeight = currentHeight;
@@ -299,8 +331,18 @@ async function scrapeMuseum() {
                 noChangeAttempts++;
             }
 
-            // Wait for load (variable delay)
-            await new Promise(r => setTimeout(r, 2000));
+            // Poll for the next lazy-loaded batch instead of always sleeping 2s.
+            const waitUntil = Date.now() + 2000;
+            while (Date.now() < waitUntil) {
+                await new Promise(r => setTimeout(r, 250));
+                const loadedCount = await page
+                    .evaluate(() => document.querySelectorAll('a[href*="/travel/places/"]').length)
+                    .catch(() => count);
+                if (loadedCount > count) {
+                    count = loadedCount;
+                    break;
+                }
+            }
 
             // Log progress
             process.stdout.write(`\rLoaded ${count} items...`);
@@ -313,7 +355,9 @@ async function scrapeMuseum() {
         }
         console.log('\nFinished scrolling.');
 
-        await new Promise(r => setTimeout(r, 3000)); // Final wait
+        if (!scrollStoppedByBudget && !RUN_BUDGET.expired(CLOSE_RESERVE_MS + 5000)) {
+            await new Promise(r => setTimeout(r, 3000)); // Final wait
+        }
 
         // 2. Extract List Items
         console.log('Extracting list items...');
@@ -409,22 +453,33 @@ async function scrapeMuseum() {
 
         console.log(`Detail refresh candidates: ${refreshCandidates.length}. This run: ${detailTargets.length}. Deferred/retained: ${Math.max(0, deferredCount)}.`);
 
-        // 3. Detail Scraping (Batched)
-        const chunkedItems = [];
-        for (let i = 0; i < detailTargets.length; i += CONCURRENCY_LIMIT) {
-            chunkedItems.push(detailTargets.slice(i, i + CONCURRENCY_LIMIT));
-        }
-
+        // 3. Detail Scraping (deadline-aware workers)
         let processedCount = 0;
+        let lastSavedCount = 0;
         const detailStartedAt = Date.now();
+        // The budget used to be checked only between 4-item chunks and only
+        // against DETAIL_BUDGET_MS counted from the start of the detail phase,
+        // so the run was killed by the external timeout before ever saving.
+        // Now the deadline is shared by the whole run (process start) and a
+        // detail page is only started when a full navigation still fits.
+        const detailDeadlineAt = Math.min(
+            detailStartedAt + DETAIL_BUDGET_MS,
+            RUN_BUDGET.startedAt + RUN_BUDGET_MS,
+        ) - CLOSE_RESERVE_MS;
+        const canStartDetail = () => detailDeadlineAt - Date.now() >= DETAIL_NAV_TIMEOUT_MS + 2000;
+        const detailQueue = [...detailTargets];
+        const saveProgress = () => {
+            atomicWriteJson(DATA_PATH, Array.from(finalById.values()));
+            lastSavedCount = processedCount;
+        };
 
-        for (const chunk of chunkedItems) {
-            if (Date.now() - detailStartedAt > DETAIL_BUDGET_MS) {
-                console.log(`\nDetail budget reached after ${processedCount}/${detailTargets.length}. Remaining items retained from cache/basic list.`);
-                break;
-            }
+        const worker = async () => {
+            while (detailQueue.length > 0) {
+                if (!canStartDetail()) break;
+                const item = detailQueue.shift();
+                if (!item) break;
 
-            await Promise.all(chunk.map(async (item) => {
+                const navTimeout = Math.max(5000, Math.min(DETAIL_NAV_TIMEOUT_MS, detailDeadlineAt - Date.now() - 1000));
                 const detailPage = await browser.newPage();
                 await detailPage.evaluateOnNewDocument(BROWSER_EVAL_BOOTSTRAP);
                 // Block images/fonts/css to speed up
@@ -439,7 +494,7 @@ async function scrapeMuseum() {
 
                 let detailData: Partial<MuseumItem> = {};
                 try {
-                    await detailPage.goto(item.link, { waitUntil: 'domcontentloaded', timeout: DETAIL_NAV_TIMEOUT_MS });
+                    await detailPage.goto(item.link, { waitUntil: 'domcontentloaded', timeout: navTimeout });
                     await detailPage.evaluate(BROWSER_EVAL_BOOTSTRAP).catch(() => undefined);
 
                     // Selector: body > div.container > main > div:nth-child(1) > article > div.main-container > section > ul > li:nth-child(1) > p.value
@@ -455,13 +510,20 @@ async function scrapeMuseum() {
                 finalById.set(id, mergeMuseumItem(item, finalById.get(id), detailData, now));
 
                 processedCount++;
-            }));
+                process.stdout.write(`\rProgress: ${processedCount}/${detailTargets.length}`);
+                // Keep partial detail progress on disk in case the network gets
+                // slower than the run budget.
+                if (processedCount - lastSavedCount >= SAVE_EVERY_ITEMS) saveProgress();
+            }
+        };
 
-            process.stdout.write(`\rProgress: ${processedCount}/${detailTargets.length}`);
-            // Small delay between chunks to be nice
-            await new Promise(r => setTimeout(r, 500));
+        await Promise.all(
+            Array.from({ length: Math.min(CONCURRENCY_LIMIT, Math.max(1, detailTargets.length)) }, () => worker()),
+        );
+
+        if (detailQueue.length > 0) {
+            console.log(`\nRun budget reached after ${processedCount}/${detailTargets.length} details. Remaining ${detailQueue.length} items stay on their cached/list data for the next run.`);
         }
-
         console.log('\nScraping complete.');
 
         // 4. Persistence (Strict Retention)
