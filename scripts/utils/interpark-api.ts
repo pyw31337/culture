@@ -20,6 +20,37 @@ const NOL_ORIGIN = 'https://nol.yanolja.com';
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const TIMEOUT_MS = Number(process.env.INTERPARK_API_TIMEOUT_MS || 15000);
 
+// NOL 장르 목록 페이지 슬러그. 'leisure'는 NOL에 없는 슬러그(404)라
+// 'exhibition'으로 바로잡았다(2026-12-28 실측: musical·play·family·classic·
+// concert·sports·exhibition만 200, leisure 404).
+export const NOL_GENRE_SLUGS = ['musical', 'play', 'family', 'classic', 'concert', 'sports', 'exhibition'];
+// 예전 tickets.interpark.com/contents/api/ranking API는 404로 사라졌다(NOL 이전).
+// 같은 랭킹은 NOL 화면 페이지(/ticket/display/ranking/{slug})로 그대로 볼 수 있다.
+export const NOL_RANKING_SLUGS = ['musical', 'play', 'classic', 'concert', 'sports', 'family', 'exhibition'];
+export const NOL_UPCOMING_GENRES = ['musical', 'play', 'kids', 'classic', 'concert', 'sports', 'exhibit', 'family'];
+
+/** NOL 목록 HTML에서 상품 링크·내장 productId를 긁어낸다. */
+export function extractNolGoodsCodes(html: string): string[] {
+    const codes = new Set<string>();
+    const text = String(html || '');
+    for (const match of text.matchAll(/\/(?:ticket\/(?:places\/[^/]+\/)?products|goods)\/([A-Za-z0-9]+)/g)) {
+        if (match[1] && !match[1].startsWith('L')) codes.add(match[1]);
+    }
+    for (const match of text.matchAll(/productId["']?\s*[:=]\s*["']?([0-9]{5,})/g)) {
+        if (match[1]) codes.add(match[1]);
+    }
+    return Array.from(codes);
+}
+
+/** NOL 카탈로그(장르·예정·랭킹) HTML 페이지 주소 목록. */
+export function nolCatalogPageUrls(): string[] {
+    return [
+        ...NOL_GENRE_SLUGS.map((slug) => `${NOL_ORIGIN}/ticket/genre/${slug}`),
+        ...NOL_UPCOMING_GENRES.map((genre) => `${NOL_ORIGIN}/ticket/display/upcoming?genre=${genre}`),
+        ...NOL_RANKING_SLUGS.map((slug) => `${NOL_ORIGIN}/ticket/display/ranking/${slug}`),
+    ];
+}
+
 export type InterparkSession = {
     /** YYYY-MM-DD (KST) */
     date: string;
@@ -162,7 +193,9 @@ export async function fetchNolGoodsDetail(goodsCode: string): Promise<NolGoodsDe
     if (detailCache.has(goodsCode)) return detailCache.get(goodsCode) || null;
     const res = await getRaw(NOL_ORIGIN + '/ticket/products/' + encodeURIComponent(goodsCode), 'text/html', NOL_ORIGIN + '/ticket');
     const detail = res && res.status === 200 ? parseNolGoodsDetail(String(res.data || '')) : null;
-    detailCache.set(goodsCode, detail);
+    // 429/네트워크 오류는 일시적이다. null을 캐시하면 같은 상품의 회차 조회와
+    // 다음 실행까지 실패가 고정되므로, 영구적인 응답(200/404 등)만 캐시한다.
+    if (res && (detail || res.status !== 429)) detailCache.set(goodsCode, detail);
     return detail;
 }
 
