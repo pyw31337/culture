@@ -201,6 +201,7 @@ export function mergeItems(a: any, b: any): any {
     if (!merged.instagram && loser.instagram) merged.instagram = loser.instagram;
     if (!merged.foodInfo && loser.foodInfo) merged.foodInfo = loser.foodInfo;
     if (!merged.venueKey && loser.venueKey) merged.venueKey = loser.venueKey;
+    if (!merged.venueHallName && loser.venueHallName) merged.venueHallName = loser.venueHallName;
     if (!merged.locationKey && loser.locationKey) merged.locationKey = loser.locationKey;
 
     // Poster/Image
