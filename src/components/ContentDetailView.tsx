@@ -1054,7 +1054,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                 <div className="flex flex-wrap gap-2 pt-2">
                                     <span className="w-full text-xs font-bold text-gray-500 dark:text-gray-400">출연진</span>
                                     {castMembers.slice(0, 10).map(({ name }) => { const url = personLink(name);
-                                        const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none text-gray-400 transition-colors dark:border-white/5 dark:bg-white/5 dark:text-gray-500";
+                                        const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none transition-colors dark:border-white/5 dark:bg-white/5";
                                         
                                         return (
                                             <a 
@@ -1064,7 +1064,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                 rel="noopener noreferrer" 
                                                 title={url ? `${name} 렛츠피플 인물` : undefined}
                                                 aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
-                                                className={url ? `${castClasses} hover:bg-gray-100 dark:hover:bg-white/10 text-emerald-500` : castClasses}
+                                                className={url ? `${castClasses} text-emerald-600 hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-500/10` : `${castClasses} text-gray-400 dark:text-gray-500`}
                                                 onClick={(e) => e.stopPropagation()}
                                             >
                                                 {name}
@@ -1079,14 +1079,14 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     <span className="w-full text-xs font-bold text-gray-500 dark:text-gray-400">제작진</span>
                                     {crewMembers.map(({ label: c, name }, idx) => {
                                         const url = personLink(name);
-                                        const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none text-gray-400 transition-colors dark:border-white/5 dark:bg-white/5 dark:text-gray-500";
+                                        const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none transition-colors dark:border-white/5 dark:bg-white/5";
                                         return (
                                             <a 
                                                 key={idx} title={url ? `${name} 렛츠피플 인물` : undefined} aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
                                                 href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
-                                                className={url ? `${castClasses} hover:bg-gray-100 dark:hover:bg-white/10 text-emerald-500` : castClasses}
+                                                className={url ? `${castClasses} text-emerald-600 hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-500/10` : `${castClasses} text-gray-400 dark:text-gray-500`}
                                                 onClick={(e) => e.stopPropagation()}
                                             >
                                                 {c}
