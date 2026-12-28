@@ -817,6 +817,53 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         infoItems.push({ icon: Bath, label: '화장실', text: p.restrooms, color: 'text-blue-300' });
                                     }
 
+                                    // Already-collected fields that were not rendered yet. Only show real values, skipping duplicates of venue/contact/website.
+                                    if (p.venueHallName && compactDetailText(p.venueHallName) !== compactDetailText(p.venue)) {
+                                        infoItems.push({ icon: Building2, label: '공연장 홀', text: p.venueHallName, color: 'text-emerald-500' });
+                                    }
+
+                                    if (p.tagline) {
+                                        infoItems.push({ icon: Sparkles, label: '태그라인', text: p.tagline, color: 'text-purple-400' });
+                                    }
+
+                                    if (p.trailer && p.trailer.startsWith('http')) {
+                                        infoItems.push({ icon: Play, label: '예고편', text: '예고편 보기', color: 'text-rose-500', isLink: true, href: p.trailer, linkTitle: '예고편 새 창에서 보기' });
+                                    }
+
+                                    if (p.targetAudience) {
+                                        infoItems.push({ icon: Users, label: '대상', text: p.targetAudience, color: 'text-indigo-400' });
+                                    }
+
+                                    if (p.productionCountry) {
+                                        infoItems.push({ icon: Globe, label: '제작국가', text: p.productionCountry, color: 'text-cyan-500' });
+                                    }
+
+                                    if (p.venuePhone && compactDetailText(p.venuePhone) !== compactDetailText(p.contact)) {
+                                        infoItems.push({ icon: Phone, label: '장소 전화', text: p.venuePhone, color: 'text-emerald-400' });
+                                    }
+
+                                    if (p.venueHomepage && formatWebsiteLabel(p.venueHomepage) !== formatWebsiteLabel(p.website || '')) {
+                                        const venueHomepageUrl = p.venueHomepage.startsWith('http') ? p.venueHomepage : 'https://' + p.venueHomepage;
+                                        infoItems.push({ icon: Globe, label: '장소 홈페이지', text: formatWebsiteLabel(p.venueHomepage), color: 'text-cyan-400', isLink: true, href: venueHomepageUrl, linkTitle: '장소 홈페이지 새 창에서 보기' });
+                                    }
+
+                                    if (p.venueTheaterCount) {
+                                        const theaterText = String(p.venueTheaterCount).includes('개') ? String(p.venueTheaterCount) : String(p.venueTheaterCount) + '개 공연장';
+                                        infoItems.push({ icon: Building2, label: '공연장 수', text: theaterText, color: 'text-slate-400' });
+                                    }
+
+                                    if (p.venueOpenedAt) {
+                                        infoItems.push({ icon: Calendar, label: '장소 개관', text: p.venueOpenedAt, color: 'text-slate-400' });
+                                    }
+
+                                    if (p.placeCategory) {
+                                        infoItems.push({ icon: MapPin, label: '장소 분류', text: p.placeCategory, color: 'text-gray-400' });
+                                    }
+
+                                    if (p.placeUrl && p.placeUrl.startsWith('http')) {
+                                        infoItems.push({ icon: MapPin, label: '장소 정보', text: '장소 정보 보기', color: 'text-emerald-500', isLink: true, href: p.placeUrl, linkTitle: '장소 정보 새 창에서 보기' });
+                                    }
+
                                     return dedupeDetailInfoItems(infoItems).map((item, idx) => (
                                         <div key={idx} className="flex items-start justify-between gap-4 py-2 border-b border-gray-50 dark:border-white/5 last:border-0">
                                             <div className="flex items-start gap-3 min-w-0 flex-1">
