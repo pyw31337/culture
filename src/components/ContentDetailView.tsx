@@ -783,7 +783,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                             icon: Globe, 
                                             label: '홈페이지', 
                                             text: formatWebsiteLabel(p.website),
-                                            color: 'text-cyan-400', 
+                                            color: 'text-cyan-400', onClick: () => { const url = p.website!.startsWith('http') ? p.website! : `https://${p.website}`; window.open(isMobile ? toMobileUrl(url) : url, '_blank'); }, 
                                             isLink: true,
                                         });
                                     }
@@ -1082,7 +1082,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none text-gray-400 transition-colors dark:border-white/5 dark:bg-white/5 dark:text-gray-500";
                                         return (
                                             <a 
-                                                key={idx} 
+                                                key={idx} title={url ? `${name} 렛츠피플 인물` : undefined} aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
                                                 href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
