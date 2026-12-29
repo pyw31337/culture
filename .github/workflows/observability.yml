@@ -51,3 +51,16 @@ jobs:
               git pull --rebase -X theirs origin main || git rebase --abort || true
             done
           fi
+
+  deploy:
+    needs: source-freshness
+    if: always() && needs.source-freshness.result != 'cancelled'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml
+    with:
+      checkout-sha: main
+    secrets:
+      NEXT_PUBLIC_KAKAO_JS_KEY: ${{ secrets.NEXT_PUBLIC_KAKAO_JS_KEY }}
