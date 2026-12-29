@@ -492,11 +492,16 @@ async function scrapeKopis() {
                             venueId: existing.venueId || stub.venueId,
                             source: 'kopis',
                             isFestival: existing.isFestival ?? stub.isFestival,
-                            dataCollectedAt: existing.dataCollectedAt || stub.dataCollectedAt,
+                            dataCollectedAt: stub.dataCollectedAt,
                         });
                         process.stdout.write(`u`);
                     } else {
                         // Keep rich row, but refresh state/date/venue from the live list.
+                        // The row was just confirmed against the live KOPIS API this run, so refresh
+                        // its collection stamp too. Without this, smart-skipped rich rows kept an
+                        // old stamp and the freshness monitor flagged kopis as stale even though
+                        // the scraper had collected the full list successfully (2026-12-29 #125).
+                        existing.dataCollectedAt = stub.dataCollectedAt;
                         existing.date = stub.date || existing.date;
                         existing.venue = stub.venue || existing.venue;
                         existing.region = stub.region || existing.region;
