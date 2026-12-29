@@ -1,7 +1,7 @@
 {
   "schema": "lets_observability_v1",
-  "run_id": "culture-20261229T015441Z",
-  "observed_at": "2026-12-29T01:54:41.294773+00:00",
+  "run_id": "culture-20261229T094418Z",
+  "observed_at": "2026-12-29T09:44:18.842845+00:00",
   "service_id": "culture",
   "source": "persisted_culture_calendar+analysis",
   "stages": {
@@ -38,8 +38,8 @@
   "counts": {
     "records": 7570,
     "increment": 0,
-    "decline": 523,
-    "previous_records": 8093,
+    "decline": 0,
+    "previous_records": 7570,
     "undated": 3736,
     "ending_within_7d": 960,
     "duplicate_title_venue": 218,
@@ -51,7 +51,7 @@
   },
   "analysis": {
     "schema": "lets_culture_analysis_v1",
-    "generated_at": "2026-12-29T01:54:41.403641+00:00",
+    "generated_at": "2026-12-29T09:44:18.971002+00:00",
     "metrics_count": 4,
     "quality": {
       "issue_count": 6,
@@ -311,14 +311,14 @@
         "warning_total": 339
       },
       "sources": {
-        "generated_at": "2026-12-27T22:42:33.201Z",
+        "generated_at": "2026-12-29T01:55:06.127Z",
         "totals": {
           "sources": 31,
-          "ok": 26,
-          "stale": 5,
+          "ok": 25,
+          "stale": 6,
           "warning": 0,
           "failing": 0,
-          "fresh": 26
+          "fresh": 25
         },
         "biggest": [
           {
@@ -363,7 +363,8 @@
           "timeticket",
           "festival",
           "movie",
-          "culture-portal"
+          "culture-portal",
+          "kopis"
         ]
       },
       "pipeline": {
