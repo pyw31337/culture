@@ -269,6 +269,37 @@ if (Array.isArray(mapVenues)) {
     );
 }
 
+// ---------------------------------------------------------------- page index
+// /#p=<id> 깊은 링크가 목록에 없는 항목도 그 항목이 든 페이지만 불러 열 수 있게
+// id(와 aliasIds) → 1-based 페이지 번호 표를 만든다 (PerformanceList → src/lib/deep-link-lookup.ts).
+const pageManifest = readJson('pages/manifest.json', null);
+let pageIndexIds = 0;
+if (pageManifest && Array.isArray(pageManifest.pages)) {
+    const ids = {};
+    pageManifest.pages.forEach((pagePath, index) => {
+        let pageItems = [];
+        try {
+            pageItems = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', String(pagePath).replace(/^\/+/, '')), 'utf8'));
+        } catch {
+            pageItems = [];
+        }
+        for (const item of Array.isArray(pageItems) ? pageItems : []) {
+            if (!item || typeof item.id !== 'string' || !item.id) continue;
+            ids[item.id.normalize('NFC')] = index + 1;
+            if (Array.isArray(item.aliasIds)) {
+                for (const alias of item.aliasIds) {
+                    if (typeof alias === 'string' && alias) ids[alias.normalize('NFC')] = index + 1;
+                }
+            }
+        }
+    });
+    pageIndexIds = Object.keys(ids).length;
+    fs.writeFileSync(
+        path.join(dataDir, 'performance-page-index.json'),
+        JSON.stringify({ v: 1, generatedAt: new Date().toISOString(), pages: pageManifest.pages, ids }),
+    );
+}
+
 const size = (f) => {
     try {
         return Math.round(fs.statSync(path.join(dataDir, f)).size / 1024) + 'KB';
@@ -278,5 +309,6 @@ const size = (f) => {
 };
 console.log(
     '[search-index] contents=' + contents.length + ' locations=' + locations.length + ' (' + size('search-index.json') + ')' +
-    ' | [map-index] groups=' + mapGroupsOut + ' perfs=' + mapPerfsOut + ' (' + size('map-index.json') + ')',
+    ' | [map-index] groups=' + mapGroupsOut + ' perfs=' + mapPerfsOut + ' (' + size('map-index.json') + ')' +
+    ' | [page-index] ids=' + pageIndexIds + ' (' + size('performance-page-index.json') + ')',
 );

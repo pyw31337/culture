@@ -43,6 +43,7 @@ import { warmPosterImages } from '@/lib/poster-preload';
 import { persistRegionSelection } from '@/lib/region-selection';
 import { stripBasePath } from '@/lib/base-path';
 import { lockBodyScroll } from '@/lib/body-scroll-lock';
+import { lookupPerformanceById } from '@/lib/deep-link-lookup';
 
 // Custom Hooks
 import { useUserPreferences } from '@/hooks/useUserPreferences';
@@ -52,6 +53,14 @@ import type { UnifiedSelection } from '@/components/search/UnifiedSearchResults'
 import { usePerformanceFilters } from '@/hooks/usePerformanceFilters';
 import { useHeroTemplates } from '@/hooks/useHeroTemplates';
 import { useUserActivity } from '@/hooks/useUserActivity';
+
+function safeDecodeId(raw: string): string | null {
+    try {
+        return decodeURIComponent(raw);
+    } catch {
+        return null;
+    }
+}
 
 // Dynamic Modals for Code Splitting (Map & Calendar are now separate pages)
 const FavoriteVenuesModal = dynamic(() => import('./FavoriteVenuesModal'), { ssr: false });
@@ -111,7 +120,14 @@ export default function PerformanceList({
     const [shouldLoadVenueData, setShouldLoadVenueData] = useState(false);
     const observerTarget = useRef<HTMLDivElement>(null);
     const deepLinkHandled = useRef(false);
+    const deepLinkLookupRef = useRef<string | null>(null);
+    const mountedRef = useRef(true);
     const modalReturnScrollY = useRef(0);
+
+    useEffect(() => {
+        mountedRef.current = true;
+        return () => { mountedRef.current = false; };
+    }, []);
 
     // searchParams is populated by <SearchParamsBridge> after mount. During
     // static prerender it stays at EMPTY_SEARCH_PARAMS, which means the
@@ -646,35 +662,57 @@ export default function PerformanceList({
 
     // 2. Deep Link Support (Shared Content Modal)
     useEffect(() => {
-        if (deepLinkHandled.current || !scopedPerformances.length) return;
+        if (deepLinkHandled.current) return;
 
         const hash = window.location.hash;
         const match = hash.match(/^#p=(.+)$/);
-        if (match && match[1]) {
-            const id = decodeURIComponent(match[1]);
-            const perf = scopedPerformances.find(p => p.id === id || p.aliasIds?.includes(id));
-            if (perf) {
-                setSharedPerf(perf);
-                deepLinkHandled.current = true;
-                // Clean the hash from the URL so it doesn't reopen on refresh
-                window.history.replaceState(null, '', window.location.pathname + window.location.search);
-            }
-        }
+        if (!match?.[1]) return;
+
+        const id = safeDecodeId(match[1]);
+        if (!id) return;
+        const openFromDeepLink = (perf: Performance) => {
+            if (deepLinkHandled.current) return;
+            deepLinkHandled.current = true;
+            setSharedPerf(perf);
+            // Clean the hash from the URL so it doesn't reopen on refresh
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        };
+
+        // 이미 불러온 목록에 있으면 곧바로 연다.
+        const perf = scopedPerformances.find(p => p.id === id || p.aliasIds?.includes(id));
+        if (perf) { openFromDeepLink(perf); return; }
+
+        // 목록에 아직 없는 항목(정적 상세 404 → /#p=<id>)은 그 항목이 든 페이지만 찾아 연다.
+        if (deepLinkLookupRef.current === id) return;
+        deepLinkLookupRef.current = id;
+        void lookupPerformanceById(id).then((found) => {
+            if (!found || !mountedRef.current || deepLinkHandled.current) return;
+            // 조회 중 주소가 바뀌었으면 열지 않는다.
+            if (window.location.hash !== hash) return;
+            openFromDeepLink(found);
+        }).catch(() => { deepLinkLookupRef.current = null; });
     }, [scopedPerformances]);
 
     useEffect(() => {
         const handlePopState = () => {
-            const match = window.location.hash.match(/^#p=(.+)$/);
+            const hash = window.location.hash;
+            const match = hash.match(/^#p=(.+)$/);
             if (!match?.[1]) {
                 setSharedPerf(null);
                 window.requestAnimationFrame(() => window.scrollTo({ top: modalReturnScrollY.current, behavior: 'auto' }));
                 return;
             }
 
-            const id = decodeURIComponent(match[1]);
-            const perf = scopedPerformances.find((item) => item.id === id || item.aliasIds?.includes(id));
+            const id = safeDecodeId(match[1]);
+            if (!id) return;
             modalReturnScrollY.current = window.scrollY;
-            setSharedPerf(perf || null);
+            const perf = scopedPerformances.find((item) => item.id === id || item.aliasIds?.includes(id));
+            if (perf) { setSharedPerf(perf); return; }
+            setSharedPerf(null);
+            void lookupPerformanceById(id).then((found) => {
+                if (!found || !mountedRef.current || window.location.hash !== hash) return;
+                setSharedPerf(found);
+            }).catch(() => {});
         };
 
         window.addEventListener('popstate', handlePopState);
