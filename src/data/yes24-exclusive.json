@@ -56,9 +56,9 @@
     "contact": "",
     "description": "※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한 : 선예매 회차별 1인 2매 / 일반예매 회차별 1인 4매(팬클럽 매수 포함)\n※ 일괄배송 : 12월 8일(화)\n※ 기존 공지에 안내된 좌석배치도가 변경되었으니, 예매 전 반드시 변경된 좌석배치도 및 좌석별 유의사항을 확인하신 후 예매해 주시기 바랍니다.\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.※ 지원이 중단된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
     "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261110/60840KK.jpg"
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/60840_2.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:17.380Z",
+    "dataCollectedAt": "2026-12-29T09:58:12.741Z",
     "image": "/images/posters/concert/yes24_2026_AKMU_CONCERT_소문의_낙원_Paradise_of_Rumors_ENCORE.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-60840_1.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -260,51 +260,6 @@
     "dataCollectedAt": "2026-11-16T10:33:57.276Z",
     "image": "/images/posters/concert/yes24_2026_2027_마이진_콘서트_ORIGIN.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261104/20261104-60989.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60154",
-    "title": "[부산] 2026 조용필 ＆ 위대한탄생 콘서트",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-60154.jpg/dims/quality/70/",
-    "date": "2026.12.12 ~ 2026.12.13",
-    "venue": "부산 벡스코 제1전시장",
-    "link": "https://ticket.yes24.com/Perf/60154",
-    "genre": "concert",
-    "region": "서울",
-    "price": "VIP석 176,000원, R석 165,000원, S석 143,000원, A석 110,000원",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "176,000원"
-      },
-      {
-        "label": "R석",
-        "price": "165,000원"
-      },
-      {
-        "label": "S석",
-        "price": "143,000원"
-      },
-      {
-        "label": "A석",
-        "price": "110,000원"
-      }
-    ],
-    "priceDetail": "할인정보\n-장애인(1~3급/동반 1인까지) 20% R석,S석,A석에 한함\n-장애인(4~6급/본인 한정) 20% R석,S석,A석에 한함\n* 당일 복지카드 지참. 미지참시 차액지불",
-    "ageRating": "8세 이상",
-    "runningTime": "총 130분",
-    "performanceTime": "2026년 12월 12일(토) 오후 6시\n2026년 12월 13일(일) 오후 5시",
-    "reservationInfo": "본 상품은 일괄배송 상품으로 2026년 11월 17일부터 순차 배송됩니다.",
-    "host": "/주관: 주식회사 에스제이이엔티",
-    "organizer": "",
-    "contact": "",
-    "description": "※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한 : 회차별 1인 10매\n※ 일괄배송 : 11월 17일(화)\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/60154b.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T10:33:59.873Z",
-    "image": "/images/posters/concert/yes24_부산_2026_조용필_위대한탄생_콘서트.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-60154.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -598,7 +553,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261106/제프버넷_상세페이지_한글.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:36.160Z",
+    "dataCollectedAt": "2026-12-29T09:58:33.188Z",
     "image": "/images/posters/concert/yes24_제프_버넷_내한_공연_Jeff_Bernat_Live_Luv_Language_Tour_2027_in_Seoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61043.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -682,47 +637,6 @@
     "dataCollectedAt": "2026-11-16T10:34:21.250Z",
     "image": "/images/posters/concert/yes24_부산_2026_이승철_40주년_콘서트_THE_VOICE_LEE_SEUNG_CHUL.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260930/20260930-59666.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60700",
-    "title": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60700.jpg/dims/quality/70/",
-    "date": "2026.12.11 ~ 2026.12.13",
-    "venue": "올림픽공원 內 올림픽홀",
-    "link": "https://ticket.yes24.com/Perf/60700",
-    "genre": "concert",
-    "region": "서울",
-    "price": "VIP석 165,000원, R석 143,000원, S석 121,000원",
-    "priceList": [
-      {
-        "label": "VIP석",
-        "price": "165,000원"
-      },
-      {
-        "label": "R석",
-        "price": "143,000원"
-      },
-      {
-        "label": "S석",
-        "price": "121,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 108,900원 ~ 최고가 148,500원\n할인정보\n[고객센터 전화예매시 1544-6399]\n-국가유공자(본인만) 10%\n-장애인(1~3급,중증/동반1인) 10%\n-장애인(4~6급,경증/본인만) 10%\n※ 할인증빙서류 미지참시 현장에서 정가대비 차액을 지불하셔야 합니다.",
-    "ageRating": "초등학생 이상 (미취학아동이상)",
-    "runningTime": "총 120분",
-    "performanceTime": "2026년 12월 11일(금) 오후 7시\n2026년 12월 12일(토) 오후 5시\n2026년 12월 13일(일) 오후 4시",
-    "reservationInfo": "현장 수령 또는 배송(등기우편)",
-    "host": "(주)그레이스이엔엠",
-    "organizer": "㈜ 쇼7",
-    "contact": "1544-6399",
-    "description": "※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 회차별 1인 4매\n※ 일괄배송: 11월 16일(월)\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261019/26101908.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T10:34:25.867Z",
-    "image": "/images/posters/concert/yes24_2026_박지현_팬콘서트_멤버쉽_시즌2_2026_박지현_어워즈.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60700.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -840,41 +754,6 @@
     "dataCollectedAt": "2026-11-16T10:34:36.765Z",
     "image": "/images/posters/concert/yes24_고양_김건모_35TH_ANNIVERSARY_LIVE_TOUR.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-60238.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_61032",
-    "title": "2026 ASC2NT FANMEETING [PARTY’S ON]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61032.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "성암아트홀",
-    "link": "https://ticket.yes24.com/Perf/61032",
-    "genre": "concert",
-    "region": "서울",
-    "price": "전석 99,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "99,000원"
-      }
-    ],
-    "priceDetail": "",
-    "ageRating": "미취학 아동 입장 불가",
-    "runningTime": "90분",
-    "performanceTime": "2026년 12월 13일(일) 오후 3시",
-    "reservationInfo": "모바일 티켓",
-    "host": "㈜뉴웨이즈컴퍼니",
-    "organizer": "㈜에버라인",
-    "contact": "",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 1인 1매\n※ 본 공연은 예매 시 무통장입금 선택이 불가합니다.\n※ 판매/취소마감시간 : 12월 10일(목) 17:00\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261106/610321_01.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261106/610321_02.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261106/610321_03.jpg"
-    ],
-    "dataCollectedAt": "2026-12-06T20:20:29.611Z",
-    "image": "/images/posters/concert/yes24_2026_ASC2NT_FANMEETING_PARTY_S_ON.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61032.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -1117,7 +996,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261113/WEB-상세페이지(대전).jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:22.474Z",
+    "dataCollectedAt": "2026-12-29T09:58:19.602Z",
     "image": "/images/posters/concert/yes24_대전_2026_27_FORESTELLA_CONCERT_BEYOND_EDGE_OF_LIGHT_in_Daejeon.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261113/20261113-61128.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -1287,43 +1166,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_61135",
-    "title": "2026 손빈아 FAN MEETING 〈빛별이 빛나는 밤에〉 별, 빛, 밤 2",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-61135.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "성신여대 운정그린캠퍼스 대강당",
-    "link": "https://ticket.yes24.com/Perf/61135",
-    "genre": "concert",
-    "region": "서울",
-    "price": "R석 99,000원, S석 88,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "99,000원"
-      },
-      {
-        "label": "S석",
-        "price": "88,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 70,400원 ~ 최고가 79,200원\n할인정보\n[고객센터 전화예매시 1544-6399]\n-국가유공자(본인만) 20%\n-장애인(1~3급,중증/동반1인) 20%\n-장애인(4~6급,경증/본인만) 20%\n※ 할인증빙서류 미지참시 현장에서 정가대비 차액을 지불하셔야 합니다.",
-    "ageRating": "8세 이상",
-    "runningTime": "총 120분",
-    "performanceTime": "2026년 12월 13일(일) 오후 1시, 6시",
-    "reservationInfo": "본 상품은 일괄배송 상품으로 2026년 11월 20일부터 순차 배송됩니다.",
-    "host": "㈜우리기획",
-    "organizer": "",
-    "contact": "1544-6399",
-    "description": "※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한: 회차별 1인 4매\n※ 일괄배송: 11월 20일(금)\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261116/26111605.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T10:36:46.844Z",
-    "image": "/images/posters/concert/yes24_2026_손빈아_FAN_MEETING_빛별이_빛나는_밤에_별_빛_밤_2.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-61135.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_61179",
     "title": "2026 JANG HANEUM FAN-CON [Haneum’s Birthday Dream]",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-61179.jpg/dims/quality/70/",
@@ -1361,43 +1203,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_61014",
-    "title": "2026 KIM JONGHYEON FAN CONCERT [HAPPY CEREMONY] : 2026 Mapo Winter Edition",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261110/20261110-61014.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "마포아트센터 아트홀맥",
-    "link": "https://ticket.yes24.com/Perf/61014",
-    "genre": "concert",
-    "region": "서울",
-    "price": "1층 지정석 121,000원, 2층 지정석 110,000원",
-    "priceList": [
-      {
-        "label": "1층 지정석",
-        "price": "121,000원"
-      },
-      {
-        "label": "2층 지정석",
-        "price": "110,000원"
-      }
-    ],
-    "priceDetail": "",
-    "ageRating": "만 7세 이상",
-    "runningTime": "총 100분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 13일(일) 오후 6시",
-    "reservationInfo": "현장 수령 또는 배송(등기우편)",
-    "host": "(재)마포문화재단, 주식회사 롤링홀",
-    "organizer": "주식회사 롤링홀",
-    "contact": "",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 팬클럽 선예매 1인 1매 / 일반예매 1인 4매 (선예매 매수 포함)\n※ 일괄배송: 11월 20일(금)\n※ 본 공연은 팬클럽 선예매 시 무통장 입금 선택이 불가합니다.\n※ 일반예매 오픈 준비로 인해 11/11(수) 오후 5시 ~ 7시 59분까지 취소가 불가합니다.\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261120/김종현_상세페이지_예스24_1119%20복사.jpg"
-    ],
-    "dataCollectedAt": "2026-12-06T20:20:34.749Z",
-    "image": "/images/posters/concert/yes24_2026_KIM_JONGHYEON_FAN_CONCERT_HAPPY_CEREMONY_2026_Mapo_Winter_Edition.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261110/20261110-61014.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_60484",
     "title": "식스 더 뮤지컬(SIX THE MUSICAL)",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60484_2.jpg/dims/quality/70/",
@@ -1428,7 +1233,7 @@
     "priceDetail": "할인 적용 시 최저가 30,000원 ~ 최고가 108,000원",
     "ageRating": "14세 이상",
     "runningTime": "총 80분 (인터미션 없음)",
-    "performanceTime": "화,수,목 20:00 / 금,토 17:00, 20:30 / 일 15:00 (월 공연 없음)\n* 12/24(목) 17:00, 20:30\n* 12/31(목) 17:00, 1/8(금) 17:00 공연있음\n* 1/1(금) 17:00 1회 공연",
+    "performanceTime": "화,수,목 20:00 / 금,토 17:00, 20:30 / 일 15:00 (월 공연 없음)\n* 12/31(목) 17:00, 20:30\n* 1/1(금) 17:00 1회 공연",
     "reservationInfo": "현장 수령만 가능",
     "host": "㈜아이엠컬처",
     "organizer": "",
@@ -1438,13 +1243,12 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261221/detail_six.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202611/20261113/60484_b.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202611/20261117/60484_ja.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261224/60484_10.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261221/60484_nnnn.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261117/60484_dr.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261215/60484_dc.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261216/60484_20_01.jpg"
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/60484_dc1228.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261216/60484_20_01.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261216/60484_20_02.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:36.243Z",
+    "dataCollectedAt": "2026-12-29T09:59:32.948Z",
     "image": "/images/posters/musical/yes24_식스_더_뮤지컬_SIX_THE_MUSICAL.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60484_2.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -1601,79 +1405,6 @@
     "dataCollectedAt": "2026-12-19T00:20:56.696Z",
     "image": "/images/posters/musical/yes24_다예쁜_다예뿐_뮤지컬배우_정다예_10주년_콘서트.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61010.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60903",
-    "title": "[평택] ART LINK：지역예술인 동행 시리즈 Ⅳ. 뮤지컬 [2026 GREASE]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261103/20261103-60903.jpg/dims/quality/70/",
-    "date": "2026.12.12 ~ 2026.12.13",
-    "venue": "평택아트센터 소공연장",
-    "link": "https://ticket.yes24.com/Perf/60903",
-    "genre": "musical",
-    "region": "서울",
-    "price": "전석 0원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "0원"
-      }
-    ],
-    "priceDetail": "할인정보\n-휠체어석(6석) 예매 문의 031-669-0912",
-    "ageRating": "8세이상",
-    "runningTime": "총 120분 (인터미션 15분)",
-    "performanceTime": "2026년 12월 12일(토)~13일(일) 오후 3시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관: (재)평택시문화재단",
-    "organizer": "",
-    "contact": "031-669-0912",
-    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 회차별 1인 4매",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261104/26110410.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T10:37:48.963Z",
-    "image": "/images/posters/musical/yes24_평택_ART_LINK_지역예술인_동행_시리즈_뮤지컬_2026_GREASE.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261103/20261103-60903.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_59650",
-    "title": "연극 〈스타크로스드〉",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-59650.jpg/dims/quality/70/",
-    "date": "2026.09.22 ~ 2026.12.13",
-    "venue": "예스24아트원 2관",
-    "link": "https://ticket.yes24.com/Perf/59650",
-    "genre": "play",
-    "region": "서울",
-    "price": "R석 66,000원, S석 44,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "66,000원"
-      },
-      {
-        "label": "S석",
-        "price": "44,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 22,000원 ~ 최고가 52,800원",
-    "ageRating": "고등학생 이상 관람가",
-    "runningTime": "총 110분 (인터미션 없음)",
-    "performanceTime": "평일 오후 7시 30분 / 주말 토 오후 3시, 오후 7시 / 일 오후 2시, 6시\n(11/25(수), 12/2(수), 12/9(수) 15:00 공연 있음)\n(단, 매주 월요일 공연없음)",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "",
-    "organizer": "달 컴퍼니,(주)위즈덤엔터테인먼트",
-    "contact": "02-744-4033",
-    "description": "※ 매수제한: 회차별 1인 4매\n무통장 입금 예매 제한 : 11월 10일(화) 15:00 ~ 11월 17일(화) 23:59",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202608/20260810/2026081007.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261002/좌석배치도.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261020/2026102003_1.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260908/스타크로스드%20상세페이지%20수정본.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T10:38:04.138Z",
-    "image": "/images/posters/play/yes24_연극_스타크로스드.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-59650.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -2541,42 +2272,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_60275",
-    "title": "[부산센텀] 2026 크리스마스 가족뮤지컬 [산타클로스와 브레멘음악대]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60275.jpg/dims/quality/70/",
-    "date": "2026.12.12 ~ 2026.12.13",
-    "venue": "부산 신세계센텀시티 9층 문화홀",
-    "link": "https://ticket.yes24.com/Perf/60275",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 16,000원 ~ 최고가 20,000원\n할인정보\n기본할인 20,000원 / 상시할인\n조이컬쳐(부산) 카톡채널추가할인 18,000원 / 카톡채널추가시 적용_미증빙시 차액지불\n조이컬쳐 인스타 팔로워 할인 17,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n신세계신용카드 및 백화점어플 소지자 할인 16,000원 / 신세계백화점 제휴 카드 및 백화점 어플 소지자 할인_미증빙시 차액지불\n맘맘 멤버십회원 할인 16,000원 / 티켓수령시 육아앰(맘맘) 유료멤버십회원 확인_미증빙시 차액지불",
-    "ageRating": "24개월 이상",
-    "runningTime": "총 55분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 12일(토)~13일(일)\n토/일 11시, 14시, 16시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관 : ㈜조이컬처",
-    "organizer": "",
-    "contact": "070-4045-2302",
-    "description": "- 좌석배치도 A열~D열 까지는 바닥 단차가 없는 평지 좌석에 이동식 의자입니다(예매시 참고 바랍니다)\n- 어린이 단독 입장 불가 (본 공연장은 안전한 관람을 위하여 초등학생까지는 성인보호자 동반없이 입장 절대 불가 합니다.)\n- 24개월 이상 표를 구입합니다. /24개월미만 무료입장(단. 부모님안고관람)\n- 공연중에는 사진촬영, 동영상촬영, 음식물 반입이 금지되어 있습니다.\n- 1인 1티켓 적용 (본 공연은 부모님과 자녀 모두 소지하셔야 합니다.)\n- 어린이 보조방석 있음 (보조방석이 구비 되어있음으로 필요하신분들은 입장시 직원통해 받으시면 됩니다.)\n- 당일 변경 및 취소 불가 (공연당일 현장에서의 취소, 변경, 환불은 불가하며, 개인사정, 공연 중 울고보채는 아이로 퇴장하는 경우에도 환불은 불가합니다.)\n- 공연당일 주차하기까지 소요되는 시간이 길게는 2시간이상 소요되오니 참고하시어 공연관람에 어려움없도록 해주시고, 주차로인한 환불은 안됩니다.\n- 대중교통 이용을 권장드립니다.\n- 주차 2시간 무료",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202606/20260609/알립니다.신세계용-(4).jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202607/20260727/%EC%A1%B0%EC%9D%B4%EC%BB%AC%EC%B3%90(%EB%B6%80%EC%82%B0)%EC%B1%84%EB%84%90%EC%B6%94%EA%B0%80%EB%B0%A9%EB%B2%95.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260904/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%8C%94%EB%A1%9C%EC%9A%B0.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/부산%20산타와.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:33:58.982Z",
-    "image": "/images/posters/kids/yes24_부산센텀_2026_크리스마스_가족뮤지컬_산타클로스와_브레멘음악대.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60275.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_60488",
     "title": "[고양] 2026 크리스마스특집 가족뮤지컬 [산타클로스와 브레멘음악대]",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60488.jpg/dims/quality/70/",
@@ -2686,42 +2381,6 @@
     "dataCollectedAt": "2026-11-16T13:34:07.367Z",
     "image": "/images/posters/kids/yes24_서울_양천_2026_크리스마스_가족뮤지컬_산타와루돌프.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260911/20260911-60132.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60721",
-    "title": "[고양] 2026 겨울특집 가족매직쇼 [산타의 선물]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60721.jpg/dims/quality/70/",
-    "date": "2026.12.11 ~ 2026.12.13",
-    "venue": "현대백화점 킨텍스점 9층 문화홀",
-    "link": "https://ticket.yes24.com/Perf/60721",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 13,000원 ~ 최고가 18,000원\n할인정보\n기본할인 18,000원 / 상시할인\n카톡채널추가할인 15,000원 / 채널명 : 조이컬쳐(고양) 카톡채널 추가시할인(미증빙시 차액지불)\n현대백화점카드 또는 h.point 회원할인 15,000원 / 티켓발권시 현장증빙(미증빙시 차액지불)\n맘맘멤버쉽회원할인 15,000원 / 현장티켓수령시 회원증빙필(미증빙시 차액지불)\n조이컬쳐 인스타 팔로워 할인 15,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n조기예매할인(카톡채널추가시) 13,000원 / ~ 11월 29일까지, 조이컬쳐(고양) 카톡채널추가시 적용_미증빙시 차액지불",
-    "ageRating": "24개월 이상",
-    "runningTime": "총 55분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 11일(금) ~ 12월 13일(일)\n금 14시, 16시\n토/일 11시, 14시, 16시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관 : ㈜조이컬처",
-    "organizer": "",
-    "contact": "070-4045-2302",
-    "description": "■ 공연당일 한시간전 온라인 판매 마감후 현장에서 한시간 전부터 나머지 판매 합니다 ■\n- 11시 공연은 백화점 오픈시간으로 인하여 10시30분 매표소 오픈되오니 참고 바랍니다\n- 공연이 시작된 이후에는 입장이 제한될 수 있으며, 다른 관객의 관람에 방해되지 않도록 지정된 입장 시간을 통해 본인 좌석이 아닌 곳으로 안내받으실 수 있습니다.\n- 가열~나열은 가변석(간이의자)으로 좌석이 불편할 수 있으며, 좌석 사이에 단차가 없어 시야를 가릴 수 있으니 예매시 참고해주시기 바랍니다.\n- 공연장 주변 교통이 혼잡하며, 주말엔 주차가 매우 혼잡할 수 있으니 가급적 대중교통을 이용해주시고, 당일 주차 혼잡으로 인한 취소, 환불, 회차 변경은 불가합니다.\n- 객석 맨앞 두줄은 가변석(간이의자)으로 좌석이 불편할 수 있으며, 좌석 사이에 단차가 없어 시야를 가릴 수 있으니 예매시 참고해주시기 바랍니다.\n- 예매티켓은 공연당일 현장 수령만 가능하며, 티켓을 분실하실 경우 재발권이 불가하오니 유의해주시기 바랍니다.(당일 현장 판매는 공연시작 30분 전부터 가능하십니다)\n- 본 공연장은 어린이용 보조방석이 구비되어 있지 않습니다.(필요하신분은 개인지참하여 주시기 바랍니다.)\n- 24개월 이상 표를 구매합니다.\n- 공연중에는 사진촬영 ,동영상촬영,음식물 반입이 금지되어있습니다.\n- 본 공연은 가족 모두가 함께 관람 할 수 있습니다.(24개월 미만 부모님 동반입장 가능-증빙서류지참)\n- 1인 1티켓적용 (본 공연은 부모님과 자녀 모두 티켓을 소지하셔야 합니다.)\n- 미취학아동 단독입장 불가 (본공연은 안전한 관람을 위하여 미취학 아동은 성인보호자와 동반 입장을 권장합니다.)\n- 당일 변경 및 취소 불가 (공연당일 현장에서의 취소, 변경, 환불은 불가하며, 개인사정, 공연 중 울고보채는 아이로 퇴장하는 경우에도 환불은 불가합니다.\n- 주차는 현장매표소에서 공연관람전 또는 공연관람후 주차 패드로 직접등록 해주셔야 하며, 무료 3시간 등록 가능하십니다.(꼭!! 공연관람전,후 등록하시고 가셔야 합니다)\n- 공연장 주변 교통이 혼잡하며, 주차가 매우 혼잡할 수 있으니 가급적 대중교통을 이용해주시고, 당일 주차 혼잡으로 인한 취소, 환불, 회차 변경은 불가합니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202507/20250730/54743.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202509/20250922/%EC%A1%B0%EC%9D%B4%EC%BB%AC%EC%B3%90(%EA%B3%A0%EC%96%91)%EC%B1%84%EB%84%90%EC%B6%94%EA%B0%80%EB%B0%A9%EB%B2%95_1.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260903/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%8C%94%EB%A1%9C%EC%9A%B0.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261019/산타의선물_상세페이지(원본)%20(1).jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:34:14.602Z",
-    "image": "/images/posters/kids/yes24_고양_2026_겨울특집_가족매직쇼_산타의_선물.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60721.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -2867,42 +2526,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_60281",
-    "title": "[울산] 2026 크리스마스 가족뮤지컬 [산타와 루돌프]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60281.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "울산 북구문화예술회관",
-    "link": "https://ticket.yes24.com/Perf/60281",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 16,000원 ~ 최고가 22,000원\n할인정보\n기본할인 22,000원 / 상시할인\n조이컬쳐(울산) 카톡채널추가할인 20,000원 / 카톡채널추가시 적용_미증빙시 차액지불\n조이컬쳐 인스타 팔로워 할인 19,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n맘맘 멤버십회원 할인 17,000원 / 티켓수령시 회원 확인_미증빙시 차액지불\n장애인 및 국가유공자 할인 16,000원 / 본인포함 4매까지, 증빙필요_미증빙시 차액지불\n조기예매할인(카톡채널추가시) 15,000원 / ~ 10월 25일까지, 조이컬쳐(울산) 카톡채널추가시 적용_미증빙시 차액지불",
-    "ageRating": "24개월이상 관람가",
-    "runningTime": "총 55분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 13일(일)\n일요일 13시, 15시, 17시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "조이컬쳐",
-    "organizer": "놀이터",
-    "contact": "070-7807-0701",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n- 24개월 이상 표를 구입합니다.\n- 공연중에는 사진촬영, 동영상촬영, 음식물 반입이 금지되어 있습니다.\n- 본 공연은 가족 모두가 함께 관람할 수 있습니다. (24개월 미만 부모님 동반입장 가능-증빙서류지참)\n- 1인 1티켓 적용 (본 공연은 부모님과 자녀 모두 소지하셔야 합니다.)\n- 미취학 아동 단독 입장 불가 (본 공연은 안전한 관람을 위하여 성인보호자 동반없이 입장 불가 합니다.)\n- 당일 변경 및 취소 불가 (공연당일 현장에서의 취소, 변경, 환불은 불가하며, 개인사정, 공연 중 울고보채는 아이로 퇴장하는 경우에도 환불은 불가합니다.)\n- 주차 1시간 무료 / 30분당 500원",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202601/20260109/26010903.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%EC%B9%B4%ED%86%A1%EC%9A%B8%EC%82%B0.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%8C%94%EB%A1%9C%EC%9A%B0_3.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/울산%20산타와.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:34:41.574Z",
-    "image": "/images/posters/kids/yes24_울산_2026_크리스마스_가족뮤지컬_산타와_루돌프.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60281.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_61092",
     "title": "[김해] 클랩 그림책 콘서트",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261111/20261111-61092.jpg/dims/quality/70/",
@@ -3006,42 +2629,6 @@
     "dataCollectedAt": "2026-11-16T13:35:06.172Z",
     "image": "/images/posters/kids/yes24_대전_2026_크리스마스_가족매직쇼_산타의_선물.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260923/20260923-60366.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60278",
-    "title": "[대전] 2026 크리스마스 가족뮤지컬 [루돌프와 산타클로스]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60278.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "대전 평송청소년문화센터 소극장",
-    "link": "https://ticket.yes24.com/Perf/60278",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 16,000원 ~ 최고가 22,000원\n할인정보\n기본할인 22,000원 / 상시할인\n조이컬쳐(대전) 카톡채널추가할인 20,000원 / 카톡채널추가시 적용_미증빙시 차액지불\n조이컬쳐 인스타 팔로워 할인 19,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n맘맘 멤버십회원 할인 17,000원 / 티켓수령시 회원 확인_미증빙시 차액지불\n장애인 및 국가유공자 할인 16,000원 / 본인포함 4매까지, 증빙필요_미증빙시 차액지불\n조기예매할인(카톡채널추가시) 15,000원 / ~ 10월 25일까지, 조이컬쳐(대전) 카톡채널추가시 적용_미증빙시 차액지불",
-    "ageRating": "24개월이상 관람가",
-    "runningTime": "총 55분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 13일(일)\n일요일 13시, 15시, 17시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관 : ㈜조이컬처",
-    "organizer": "",
-    "contact": "070-7807-0701",
-    "description": "- 24개월 이상 표를 구입합니다.\n- 공연중에는 사진촬영, 동영상촬영, 음식물 반입이 금지되어 있습니다.\n- 본 공연은 가족 모두가 함께 관람할 수 있습니다. (24개월 미만 부모님 동반입장 가능-증빙서류지참)\n- 1인 1티켓 적용 (본 공연은 부모님과 자녀 모두 소지하셔야 합니다.)\n- 어린이 단독 입장 불가 (본 공연은 안전한 관람을 위하여 성인보호자 동반없이 입장 불가 합니다.)\n- 어린이 보조방석 없음 (보조방석이 구비 되어있지 않음으로 필요하신분들은 개인준비 바랍니다.)\n- 당일 변경 및 취소 불가 (공연당일 현장에서의 취소, 변경, 환불은 불가하며, 개인사정, 공연 중 울고보채는 아이로 퇴장하는 경우에도 환불은 불가합니다.)\n- 공연장 주변 교통이 혼잡하며, 주차공간이 부족하오니 가급적 대중교통을 이용해 주시기 바랍니다.\n- 무료주차 3시간",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202508/20250821/55011_n.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%EB%8C%80%EC%A0%84%EC%B9%B4%ED%86%A1.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%8C%94%EB%A1%9C%EC%9A%B0.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/대전%20루돌프와.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:35:08.942Z",
-    "image": "/images/posters/kids/yes24_대전_2026_크리스마스_가족뮤지컬_루돌프와_산타클로스.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60278.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -3359,7 +2946,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202611/20261116/61144DC1.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202611/20261116/61144.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:45:50.435Z",
+    "dataCollectedAt": "2026-12-29T10:00:36.619Z",
     "image": "/images/posters/kids/yes24_부산센텀_2027_명작동화_가족뮤지컬_백설공주.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-61144.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -3394,7 +2981,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202611/20261113/61129dc.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202611/20261113/61129.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:45:48.330Z",
+    "dataCollectedAt": "2026-12-29T10:00:34.866Z",
     "image": "/images/posters/kids/yes24_부산센텀_2027_명작동화_가족뮤지컬_빨간모자.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261113/20261113-61129.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -3469,42 +3056,6 @@
     "dataCollectedAt": "2026-11-16T13:35:52.124Z",
     "image": "/images/posters/kids/yes24_서울_영등포_2026_크리스마스특집_가족뮤지컬_산타클로스와_브레멘_음악대.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261105/20261105-61023.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_60285",
-    "title": "[수원] 2026 크리스마스 뮤지컬 [메리크리스마스 산타할아버지]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60285.jpg/dims/quality/70/",
-    "date": "2026.12.12 ~ 2026.12.13",
-    "venue": "수원 장안구민회관 한누리아트홀",
-    "link": "https://ticket.yes24.com/Perf/60285",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 16,000원 ~ 최고가 22,000원\n할인정보\n기본할인 22,000원 / 상시할인\n조이컬쳐(수원) 카톡채널추가할인 20,000원 / 카톡채널추가시 적용_미증빙시 차액지불\n조이컬쳐 인스타 팔로워 할인 19,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n맘맘 멤버십회원 할인 17,000원 / 티켓수령시 회원 확인_미증빙시 차액지불\n장애인 및 국가유공자 할인 16,000원 / 본인포함 4매까지, 증빙필요_미증빙시 차액지불\n조기예매할인(카톡채널추가시) 15,000원 / ~ 10월 31일까지, 조이컬쳐(수원) 카톡채널추가시 적용_미증빙시 차액지불",
-    "ageRating": "24개월이상 관람가",
-    "runningTime": "총 60분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 12일(토)~13일(일)\n토요일 13시, 15시, 17시\n일요일 11시, 14시, 16시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관 : ㈜조이컬처",
-    "organizer": "",
-    "contact": "070-7807-0701",
-    "description": "- 24개월 이상 표를 구입합니다.\n- 공연중에는 사진촬영,동영상 촬영,음식물 반입이 금지되어 있습니다.\n- 본 공연은 가족 모두가 함께 관람할 수 있습니다.(24개월 미만 부모님 동반입장 가능-증빙서류 지참)\n- 1인 1티켓 적용(본 공연은 안전한 관람을 위하여 성인보호자 동반없이 입장 불가합니다.)\n- 어린이 보조방석이 구비되어 있습니다.\n- 당일 변경 및 취소 불가(공연당일 현장에서의 취소,변경,환불은 불가하며,개인사정,공연 중 울고보채는 아이로 인하여 퇴장하는 경우에도 환불은 불가합니다.)\n- 공연장 주변 교통이 혼잡하여 주차 공간이 부족하오니 가급적 대중교통을 이용하시기 바라며 부득이 개인차량이용시 가급적 혼잡한 시간을 피하여 공연 관람에 불편함이 없기를 바랍니다.\n- 공연 당일 교통사정으로 인한 공연 관람 불가에 대한 교환이나 환불은 불가 하오니 이 점 양해부탁드립니다.\n- 해당 공연장은 주차비가 유료입니다.(3시간 2,000원) 이점 숙지하시어 대중교통을 이용하여 주시면 감사하겠습니다.\n- 야구시합이 있는날은 주차가 어렵습니다. 대중교통을 이용하여 주시기 바랍니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202508/20250821/55011_n.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/조이컬쳐(수원)채널추가방법.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/인스타팔로우_1.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260917/수원%20메리크리스마스.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:36:00.090Z",
-    "image": "/images/posters/kids/yes24_수원_2026_크리스마스_뮤지컬_메리크리스마스_산타할아버지.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260917/20260917-60285.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -3614,42 +3165,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_60286",
-    "title": "[파주] 2026 크리스마스 뮤지컬 [산타클로스와 브레멘음악대]",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260918/20260918-60286.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "파주운정행복센터 대공연장",
-    "link": "https://ticket.yes24.com/Perf/60286",
-    "genre": "kids",
-    "region": "서울",
-    "price": "전석 40,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "40,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 16,000원 ~ 최고가 22,000원\n할인정보\n기본할인 22,000원 / 상시할인\n조이컬쳐(파주) 카톡채널추가할인 20,000원 / 카톡채널추가시 적용_미증빙시 차액지불\n조이컬쳐 인스타 팔로워 할인 19,000원 / 티켓수령시 인스타(joyculture_official) 팔로우 확인_미증빙시 차액지불\n맘맘 멤버십회원 할인 17,000원 / 티켓수령시 회원 확인_미증빙시 차액지불\n장애인 및 국가유공자 할인 16,000원 / 본인포함 4매까지, 증빙필요_미증빙시 차액지불\n조기예매할인(카톡채널추가시) 15,000원 / ~ 10월 31일까지, 조이컬쳐(파주) 카톡채널추가시 적용_미증빙시 차액지불",
-    "ageRating": "24개월이상 관람가",
-    "runningTime": "총 60분 (인터미션 없음)",
-    "performanceTime": "2026년 12월 13일(일)\n일요일 14시, 16시, 18시 30분",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관 : 조이컬쳐",
-    "organizer": "",
-    "contact": "070-7807-0701",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n- 24개월 이상 표를 구입합니다.\n- 공연중에는 사진촬영,동영상 촬영,음식물 반입이 금지되어 있습니다.\n- 본 공연은 가족 모두가 함께 관람할 수 있습니다.(24개월 미만 부모님 동반입장 가능-증빙서류 지참)\n- 1인 1티켓 적용(본 공연은 안전한 관람을 위하여 성인보호자 동반없이 입장 불가합니다.)\n- 당일 변경 및 취소 불가(공연당일 현장에서의 취소,변경,환불은 불가하며,개인사정,공연 중 울고보채는 아이로 인하여 퇴장하는 경우에도 환불은 불가합니다.)\n- 공연장 주변 교통이 혼잡하여 주차 공간이 부족하오니 가급적 대중교통을 이용하시기 바라며 부득이 개인차량이용시 가급적 혼잡한 시간을 피하여 공연 관람에 불편함이 없기를 바랍니다.\n- 공연 당일 교통사정으로 인한 공연 관람 불가에 대한 교환이나 환불은 불가 하오니 이 점 양해부탁드립니다.\n- 주차 2시간 무료(주차장이 협소합니다. 대중교통이용을 부탁드립니다. )",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202601/20260109/26010903.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%ED%8C%8C%EC%A3%BC%EC%B9%B4%ED%86%A1%EC%B1%84%EB%84%90%EC%B6%94%EA%B0%80%20(2).jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260916/%EC%9D%B8%EC%8A%A4%ED%83%80%ED%8C%94%EB%A1%9C%EC%9A%B0_7.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202609/20260918/파주%20산타클로스와.jpg"
-    ],
-    "dataCollectedAt": "2026-11-16T13:36:28.399Z",
-    "image": "/images/posters/kids/yes24_파주_2026_크리스마스_뮤지컬_산타클로스와_브레멘음악대.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260918/20260918-60286.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_61203",
     "title": "헤일리 윌리엄스 첫 단독 내한공연 “The Hayley Williams Show” Live in South Korea",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61203.jpg/dims/quality/70/",
@@ -3721,43 +3236,6 @@
     "dataCollectedAt": "2026-12-24T09:43:25.920Z",
     "image": "/images/posters/concert/yes24_2026_2am_콘서트_다시_오늘.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61207.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_61214",
-    "title": "[광주] 기획공연 영 스테이지Ⅴ 스탠딩 에그 ‘Little Star’",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61214.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "전남광주통합특별시예술의전당 소극장",
-    "link": "https://ticket.yes24.com/Perf/61214",
-    "genre": "concert",
-    "region": "서울",
-    "price": "R석 30,000원, S석 20,000원",
-    "priceList": [
-      {
-        "label": "R석",
-        "price": "30,000원"
-      },
-      {
-        "label": "S석",
-        "price": "20,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 10,000원 ~ 최고가 21,000원\n할인정보\n-국가유공자, 5.18민주유공자할인(동반1인) 50%\n-장애인(중증/동반 1인) 50%\n-장애인(경증/본인) 50%\n-예술인패스(본인만) 30%\n-문화누리카드 소지자(본인만) 30%\n※ 할인증빙서류 미지참시 현장에서 정가대비 차액을 지불하셔야 합니다.\n[광주예술의전당 홈페이지에서 예매가능]\n-광주예술의전당 VIP 회원 30%\n-광주예술의전당 골드 회원 30%\n-광주예술의전당 블루 회원 30%\n-광주예술의전당 그린 회원 30%",
-    "ageRating": "8세 이상 (초등학생 이상)",
-    "runningTime": "총 90분",
-    "performanceTime": "2026년 12월 13일(일) 오후 4시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "/주관: 전남광주통합특별시예술의전당",
-    "organizer": "",
-    "contact": "062-613-8233",
-    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한: 회차별 1인 10매\n※ 11월 20일(금) 오전 11시 전까지 광주 예술의 전당 유료회원 선예매기간으로 일반예매 불가합니다.\n※ 유료회원 선예매 및 광주예술의전당 유료회원할인의 경우 광주예술의전당 홈페이지에서 예매 가능합니다.\n※ 유료회원 무료관람권(바우처)은 단독으로만 사용 가능합니다.\n※ 유료회원 할인 및 기타 할인권종은 무료관람권과 중복 사용이 불가하며, 해당 할인 선택 후 별도로 예매하셔야 합니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261117/26111714.jpg"
-    ],
-    "dataCollectedAt": "2026-11-19T10:17:09.495Z",
-    "image": "/images/posters/concert/yes24_광주_기획공연_영_스테이지_스탠딩_에그_Little_Star.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61214.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -3842,39 +3320,6 @@
     "dataCollectedAt": "2026-11-19T10:19:30.235Z",
     "image": "/images/posters/musical/yes24_김해_뮤지컬_살리에르.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61093.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_61206",
-    "title": "[김해] 고분의 결, 소리로 잇다 - 오래된 가야의 혼을 잇는 춤과 소리의 의식",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61206.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "김해문화의전당 누리홀",
-    "link": "https://ticket.yes24.com/Perf/61206",
-    "genre": "classic",
-    "region": "서울",
-    "price": "전석 10,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "10,000원"
-      }
-    ],
-    "priceDetail": "할인 적용 시 최저가 5,000원 ~ 최고가 8,000원\n할인정보\n-장애인(1~3급,중증/동반1인) 50%\n-장애인(4~6급,경증/본인만) 50%\n-국가유공자할인(동반1인) 50%\n-보훈보상대상자(동반1인) 50%\n-의상자(1~2급,동반1인) 50%\n-의상자(3급 이하,본인만) 50%\n-국가유공자, 의상자, 보훈보상대상자 유족(본인만) 50%\n-병역명문가(본인) 50%\n-경로할인(만65세이상,본인만) 20%\n-임신부 할인(본인만) 20%\n-다자녀 할인(두 자녀 이상/미성년 자녀 최소 1명) 20%\n-문화성장기할인(2002년 이후 출생자/본인) 20%\n-청년문화예술패스(본인만) 20%\n-문화예술인할인(본인만) 20%\n-문화누리카드할인(본인만) 20%\n-단체할인(10~30인이상), 휠체어석(기획사문의)\n※ 할인증빙서류 미지참시 현장에서 정가대비 차액을 지불하셔야 합니다.",
-    "ageRating": "24개월 이상",
-    "runningTime": "80분",
-    "performanceTime": "2026년 12월 13일(일) 오후 5시",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "김해시",
-    "organizer": "풍류가 흐르는 연이재",
-    "contact": "010-2223-7324, 010-3939-7324",
-    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202611/20261117/26111709.jpg"
-    ],
-    "dataCollectedAt": "2026-11-19T10:20:49.978Z",
-    "image": "/images/posters/classic/yes24_김해_고분의_결_소리로_잇다_오래된_가야의_혼을_잇는_춤과_소리의_의식.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61206.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -4155,7 +3600,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202609/20260930/260928_NANAOAKARI%20_04.png",
       "https://tkfile.yes24.com/Upload2/Board/202609/20260930/260928_NANAOAKARI%20_05.png"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:42.168Z",
+    "dataCollectedAt": "2026-12-29T09:58:35.075Z",
     "image": "/images/posters/concert/yes24_ALL_EYES_in_Seoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260930/20260930-60411.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4188,7 +3633,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202609/20260911/aosaka%20상세%20안내.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:43.643Z",
+    "dataCollectedAt": "2026-12-29T09:58:39.580Z",
     "image": "/images/posters/concert/yes24_Aosaka_kurayamisaka_parannoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260911/20260911-60147.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4227,7 +3672,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202609/20260916/60207k_02.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202609/20260916/60207k_03.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:53.056Z",
+    "dataCollectedAt": "2026-12-29T09:58:49.022Z",
     "image": "/images/posters/concert/yes24_Hump_Back_HELLO_ANEW_TOUR_SEOUL_2027.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-60207.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4260,7 +3705,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기_2.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:00.713Z",
+    "dataCollectedAt": "2026-12-29T09:58:55.768Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_수요일_노래교실_오전반_1층_지정석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58575.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4293,7 +3738,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기_3.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:03.011Z",
+    "dataCollectedAt": "2026-12-29T09:58:57.937Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_수요일_노래교실_오전반_2층_자유석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58576.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4326,7 +3771,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기_4.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:05.045Z",
+    "dataCollectedAt": "2026-12-29T09:59:00.068Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_수요일_노래교실_오후반_1층_지정석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58575.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4359,7 +3804,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기_5.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:07.199Z",
+    "dataCollectedAt": "2026-12-29T09:59:01.699Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_수요일_노래교실_오후반_2층_자유석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58576.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4392,7 +3837,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:10.308Z",
+    "dataCollectedAt": "2026-12-29T09:59:04.236Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_화요일_노래교실_1층_지정석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58571.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4425,7 +3870,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261112/8%20공연상세정보_101기_1.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:12.186Z",
+    "dataCollectedAt": "2026-12-29T09:59:06.404Z",
     "image": "/images/posters/concert/yes24_KBS부산_제_101기_화요일_노래교실_2층_자유석.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202605/20260521/20260521-58572.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4604,7 +4049,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261208/2026120809.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261208/2026120810.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:58.318Z",
+    "dataCollectedAt": "2026-12-29T09:58:53.342Z",
     "image": "/images/posters/concert/yes24_indigo_la_End_ONEMAN_LIVE_in_KOREA_Blue_Laundry.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-60869.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -4900,7 +4345,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202611/20261123/허키비프리%20상세.png"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:51.330Z",
+    "dataCollectedAt": "2026-12-29T09:58:46.656Z",
     "image": "/images/posters/concert/yes24_Free_Hukky_Shibaseki_the_God_Sun_Symphony_Group_Odyssey_1_Concert.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261123/20261123-61301.png/dims/quality/70/",
     "category": "독점공연"
@@ -5149,7 +4594,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202610/20261028/60860_02.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202610/20261028/60860_03.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:19.200Z",
+    "dataCollectedAt": "2026-12-29T09:59:10.374Z",
     "image": "/images/posters/concert/yes24_THE_NERDCONNECTION_2026.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261028/20261028-60860.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -5646,7 +5091,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261201/HVOB_.png"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:56.430Z",
+    "dataCollectedAt": "2026-12-29T09:58:51.392Z",
     "image": "/images/posters/concert/yes24_HVOB_LIVE_IN_SEOUL_2027_오스트리아_일렉트로닉_듀오_HVOB_첫_내한공연.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261201/20261201-61434.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -5831,7 +5276,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261203/61379.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:30.739Z",
+    "dataCollectedAt": "2026-12-29T09:58:23.995Z",
     "image": "/images/posters/concert/yes24_2027_KAI_B_day_PARTY_곰일파티_2.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261203/20261203-61379.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -5909,7 +5354,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261202/2026120221.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261202/2026120222.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:56.564Z",
+    "dataCollectedAt": "2026-12-29T09:59:49.949Z",
     "image": "/images/posters/play/yes24_연극_인트라_무로스_INTRA_MUROS_혜공_전관_그래이공_DAY.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261012/20261012-60587.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -5961,75 +5406,6 @@
     "dataCollectedAt": "2026-12-03T10:00:43.179Z",
     "image": "/images/posters/classic/yes24_부산_개관1주년_빈소년합창단_천상의_하모니.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261202/20261202-61446.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_61195",
-    "title": "[포토티켓] 2026시즌 불꽃파이터즈 시빌워 X 레어온",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261202/20261202-61195.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "포토티켓",
-    "link": "https://ticket.yes24.com/Perf/61195",
-    "genre": "exhibition",
-    "region": "서울",
-    "price": "포토티켓 3,000원",
-    "priceList": [
-      {
-        "label": "포토티켓",
-        "price": "3,000원"
-      }
-    ],
-    "priceDetail": "",
-    "ageRating": "--",
-    "runningTime": "--",
-    "performanceTime": "",
-    "reservationInfo": "현장 수령만 가능",
-    "host": "",
-    "organizer": "",
-    "contact": "",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한 1인 4매 (예외등급 구매시 티켓매수와 동일하게 적용)",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261203/fighters_1213.jpg",
-      "https://tkfile.yes24.com/img/event/2026/fighters/ban_fighters_ticket.jpg"
-    ],
-    "dataCollectedAt": "2026-12-06T20:22:48.387Z",
-    "image": "/images/posters/exhibition/yes24_포토티켓_2026시즌_불꽃파이터즈_시빌워_X_레어온.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261202/20261202-61195.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
-    "id": "yes24_61194",
-    "title": "2026시즌 불꽃파이터즈 시빌워 X 레어온",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261202/20261202-61194.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "고척스카이돔",
-    "link": "https://ticket.yes24.com/Perf/61194",
-    "genre": "exhibition",
-    "region": "서울",
-    "price": "",
-    "priceList": [],
-    "priceDetail": "할인 적용 시 최저가 8,000원 ~ 최고가 32,000원",
-    "ageRating": "--",
-    "runningTime": "--",
-    "performanceTime": "",
-    "reservationInfo": "모바일 티켓",
-    "host": ",주관 : STUDIO C1",
-    "organizer": "",
-    "contact": "",
-    "description": "※ 본 상품은 문화비 소득공제 제외 상품입니다.\n※ 본 상품은 가상계좌 입금 마감 시간이 예매 당일 23시 29분이오니, 무통장 입금 선택 예매 시 착오 없으시기 바랍니다.\n※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261202/61194N.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261202/61194DC.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261202/61194_21.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261202/611942.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261202/611943.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202507/20250715/clipboardImage_25_0707_144108_825.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202509/20250924/ban_cap_960%20copy.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202509/20250924/ban_cap_960%20copy%203.jpg"
-    ],
-    "dataCollectedAt": "2026-12-06T20:22:50.082Z",
-    "image": "/images/posters/exhibition/yes24_2026시즌_불꽃파이터즈_시빌워_X_레어온.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261202/20261202-61194.jpg/dims/quality/70/",
     "category": "독점공연"
   },
   {
@@ -6101,41 +5477,6 @@
     "category": "독점공연"
   },
   {
-    "id": "yes24_60839",
-    "title": "Rothy 2nd Concert: This Is My Home",
-    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261028/20261028-60839.jpg/dims/quality/70/",
-    "date": "2026.12.13 ~ 2026.12.13",
-    "venue": "예스24 원더로크홀",
-    "link": "https://ticket.yes24.com/Perf/60839",
-    "genre": "concert",
-    "region": "서울",
-    "price": "전석 99,000원",
-    "priceList": [
-      {
-        "label": "전석",
-        "price": "99,000원"
-      }
-    ],
-    "priceDetail": "",
-    "ageRating": "8세 이상",
-    "runningTime": "100분",
-    "performanceTime": "2026년 12월 13일(일) 오후 7시",
-    "reservationInfo": "현장 수령 또는 배송(등기우편)",
-    "host": "주식회사 이고그룹",
-    "organizer": "원더로크",
-    "contact": "",
-    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 1인 4매\n※ 일괄배송: 11월 19일(목)\n※ 본 공연의 예매/취소는 관람 전일 오전 11시까지 가능합니다. 예매/취소 마감 후에는 티켓의 취소, 환불이 불가합니다.\n※ 실물 티켓의 분실/훼손 시 재발권 및 관람이 절대 불가하니 보관에 유의해주시기 바랍니다.\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
-    "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261028/60839_01.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261028/60839_02.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202610/20261028/60839_03.jpg"
-    ],
-    "dataCollectedAt": "2026-12-06T20:21:40.063Z",
-    "image": "/images/posters/concert/yes24_Rothy_2nd_Concert_This_Is_My_Home.webp",
-    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261028/20261028-60839.jpg/dims/quality/70/",
-    "category": "독점공연"
-  },
-  {
     "id": "yes24_61287",
     "title": "THE ORAL CIGARETTES ‘WHAT’S GOOD? ASIA’ in Seoul",
     "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261130/20261130-61287.jpg/dims/quality/70/",
@@ -6168,7 +5509,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261203/2026120380.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261203/2026120381.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:21.519Z",
+    "dataCollectedAt": "2026-12-29T09:59:13.310Z",
     "image": "/images/posters/concert/yes24_THE_ORAL_CIGARETTES_WHAT_S_GOOD_ASIA_in_Seoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261130/20261130-61287.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -6283,7 +5624,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261208/김우석_(긴)공연정보.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:18.948Z",
+    "dataCollectedAt": "2026-12-29T09:58:17.754Z",
     "image": "/images/posters/concert/yes24_2027_KIM_WOOSEOK_FANMEETING_Nice_to_WOO_You.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-61524.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -6519,7 +5860,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261209/Minami_TT27_상세페이지_KR-1(1203).jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261209/Minami_TT27_상세페이지_KR-2(1203).jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:24.067Z",
+    "dataCollectedAt": "2026-12-29T09:58:21.837Z",
     "image": "/images/posters/concert/yes24_Minami_Timesick_Traveler_2027_in_Seoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61530.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -6594,7 +5935,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261211/Bleech93%20BABO_상세페이지.PNG"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:45.116Z",
+    "dataCollectedAt": "2026-12-29T09:58:42.480Z",
     "image": "/images/posters/concert/yes24_Bleech_9_3_BABO.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261210/20261210-61559.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -6765,7 +6106,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261222/61512_21222.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:45:26.524Z",
+    "dataCollectedAt": "2026-12-29T10:00:17.886Z",
     "image": "/images/posters/exhibition/yes24_대구_김용빈_특별_사진전_Belle_Epoque_YONGBIN_s_Memory.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-61512.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -6793,7 +6134,7 @@
     "priceDetail": "",
     "ageRating": "전연령",
     "runningTime": "60분",
-    "performanceTime": "10시~ 19시(입장마감 18시)\n*매주 월요일 및 설 연휴(2.08.~09.) 휴관",
+    "performanceTime": "10시~ 19시(입장마감 18시)\n*매주 월요일 및 설 연휴(2.7(일) ~ 8(월)) 휴관",
     "reservationInfo": "현장 수령만 가능",
     "host": "(재)창원문화재단",
     "organizer": "(재)창원문화재단",
@@ -6802,7 +6143,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261207/61498_2.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:45:32.289Z",
+    "dataCollectedAt": "2026-12-29T10:00:22.113Z",
     "image": "/images/posters/exhibition/yes24_얼리버드_창원_꽃을_사랑한_화가_미셸_앙리_1_8_2_28_기간_내_자유관람.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261207/20261207-61498.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7415,7 +6756,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261218/kr_02.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261218/kr_03.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:04.905Z",
+    "dataCollectedAt": "2026-12-29T09:58:26.402Z",
     "image": "/images/posters/concert/yes24_2027_LEE_CHAEYEON_1ST_CONCERT_LEVITATE.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61587.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7453,7 +6794,7 @@
       "https://tkfile.yes24.com/Upload2/Board/202612/20261218/셰본쏜애플_상세페이지_KR-1-수정2.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261215/셰본쏜애플_상세페이지_KR-2.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:00.185Z",
+    "dataCollectedAt": "2026-12-29T09:58:45.076Z",
     "image": "/images/posters/concert/yes24_Chevon_pre_Yoshinani_GAIDEN_2027_in_Seoul.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261215/20261215-61610.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7558,7 +6899,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261216/61542_22.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:45:30.034Z",
+    "dataCollectedAt": "2026-12-29T10:00:19.987Z",
     "image": "/images/posters/exhibition/yes24_슈퍼_얼리버드_피카소_폴_스미스의_시선.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261216/20261216-61542.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7771,7 +7112,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261218/뉴%20공지사항%20(1)_1.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:13.466Z",
+    "dataCollectedAt": "2026-12-29T09:58:31.465Z",
     "image": "/images/posters/concert/yes24_2027_NEW_FAN_MEETING_NEW_Chapter_EP_1_Prologue.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261218/20261218-61646.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7808,7 +7149,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261223/01_상세페이지_960_예스24규격.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:02.602Z",
+    "dataCollectedAt": "2026-12-29T09:58:15.803Z",
     "image": "/images/posters/concert/yes24_777_Festival_vol_7.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261218/20261218-61657.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7845,7 +7186,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261218/AoiEir_상세페이지_960_최종수정_261217.jpeg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:07.811Z",
+    "dataCollectedAt": "2026-12-29T09:58:37.451Z",
     "image": "/images/posters/concert/yes24_AoiEir_LIVE_TOUR_2026_2027_UNBOUND_IN_SEOUL.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261218/20261218-61659.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -7876,10 +7217,10 @@
     "contact": "",
     "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 팬클럽 선예매 1인 1매 / 일반예매 1인 2매 (선예매 매수 포함)\n※ 일괄배송: 2027년 1월 8일(금)\n※ 본 공연의 일반예매/취소는 관람 전일 오전 11시까지 가능합니다. 예매/취소 마감 후에는 티켓의 취소, 환불이 불가합니다.\n※ 실물 티켓의 분실/훼손 시 재발권 및 관람이 절대 불가하니 보관에 유의해주시기 바랍니다.\n※ 본 공연은 원활한 예매 진행을 위해 무통장 입금이 제한됩니다. 예매 시 참고 부탁드립니다.\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
     "synopsisImages": [
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261219/미연_ko_01.jpg",
-      "https://tkfile.yes24.com/Upload2/Board/202612/20261219/미연_ko_02.jpg"
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261229/MIYEON_2027_KO_261228_960px_01.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261229/MIYEON_2027_KO_261228_960px_02.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:33.620Z",
+    "dataCollectedAt": "2026-12-29T09:58:28.572Z",
     "image": "/images/posters/concert/yes24_2027_MIYEON_FAN_CON_this_is_MY_scene.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261219/20261219-61661.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -8016,13 +7357,13 @@
     "host": "㈜아이엠컬처",
     "organizer": "",
     "contact": "번호: 오픈리뷰 1588-5212",
-    "description": "※ 회차별 1인2매\n※ 판매마감시간: 12/27(일) 23:59\n※ 취소마감시간: 12/27(일) 23:59",
+    "description": "※ 회차별 1인2매\n※ 판매마감시간: 12/27(일) 23:59\n※ 취소마감시간: 12/27(일) 23:59\n※ 당첨자발표시간: 12/29(화) 14:00",
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261222/61679_2.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261216/60484_20_01.jpg",
       "https://tkfile.yes24.com/Upload2/Board/202612/20261216/60484_20_02.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:38.198Z",
+    "dataCollectedAt": "2026-12-29T09:59:29.518Z",
     "image": "/images/posters/musical/yes24_그래럭키_식스_더_뮤지컬_SIX_THE_MUSICAL.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60484_2.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -8123,7 +7464,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261223/04.공연상세페이지_Westwood_마감수정.jpg"
     ],
-    "dataCollectedAt": "2026-12-24T09:43:09.427Z",
+    "dataCollectedAt": "2026-12-29T09:58:08.006Z",
     "image": "/images/posters/concert/yes24_baby_selects_Westwood_Live_in_Seoul_pt_2.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261223/20261223-61688.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -8164,7 +7505,7 @@
     "synopsisImages": [
       "https://tkfile.yes24.com/Upload2/Board/202612/20261223/LO%20상세페이지_국문.png"
     ],
-    "dataCollectedAt": "2026-12-24T09:44:14.612Z",
+    "dataCollectedAt": "2026-12-29T09:59:08.207Z",
     "image": "/images/posters/concert/yes24_Layone_JANG_Concert.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261223/20261223-61693.jpg/dims/quality/70/",
     "category": "독점공연"
@@ -8239,6 +7580,161 @@
     "dataCollectedAt": "2026-12-24T09:45:53.273Z",
     "image": "/images/posters/kids/yes24_대전_2027_매직키즈서커스쇼.webp",
     "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261224/20261224-61696.jpg/dims/quality/70/",
+    "category": "독점공연"
+  },
+  {
+    "id": "yes24_61702",
+    "title": "3호선 버터플라이 신년 공연 ‘WAKE YOU UP’",
+    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261224/20261224-61702.jpg/dims/quality/70/",
+    "date": "2027.01.16 ~ 2027.01.16",
+    "venue": "예스24 원더로크홀",
+    "link": "https://ticket.yes24.com/Perf/61702",
+    "genre": "concert",
+    "region": "서울",
+    "price": "스탠딩석 55,000원, 지정석 55,000원",
+    "priceList": [
+      {
+        "label": "스탠딩석",
+        "price": "55,000원"
+      },
+      {
+        "label": "지정석",
+        "price": "55,000원"
+      }
+    ],
+    "priceDetail": "",
+    "ageRating": "만 7세 이상",
+    "runningTime": "100분",
+    "performanceTime": "2027년 1월 16일(토) 오후 6시",
+    "reservationInfo": "현장 수령 또는 배송(등기우편)",
+    "host": "서대문구청 신촌청년창작랩 SYNC-X",
+    "organizer": "서대문구청 신촌청년창작랩 SYNC-X",
+    "contact": "",
+    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24 공연에서 진행하는 할인쿠폰 이벤트 대상에서 제외됩니다.\n※ 매수제한: 1인 4매\n※ 판매/취소마감: 공연 전일 오전 11시\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단 된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
+    "synopsisImages": [
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261224/3호선버터플라이.jpg"
+    ],
+    "dataCollectedAt": "2026-12-29T09:58:10.031Z",
+    "image": "/images/posters/concert/yes24_3호선_버터플라이_신년_공연_WAKE_YOU_UP.webp",
+    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261224/20261224-61702.jpg/dims/quality/70/",
+    "category": "독점공연"
+  },
+  {
+    "id": "yes24_61680",
+    "title": "YESUNG 10TH ANNIVERSARY TOUR ENCORE - ABOUT THE ORDINARY : I KEPT MY WORD, COULD YOU KEEP MY WORLD? IN SEOUL",
+    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261228/20261228-61680.jpg/dims/quality/70/",
+    "date": "2027.03.06 ~ 2027.03.07",
+    "venue": "YES24 LIVE HALL",
+    "link": "https://ticket.yes24.com/Perf/61680",
+    "genre": "concert",
+    "region": "서울",
+    "price": "EXTRAORDINARY석 220,000원, 일반석 165,000원",
+    "priceList": [
+      {
+        "label": "EXTRAORDINARY석",
+        "price": "220,000원"
+      },
+      {
+        "label": "일반석",
+        "price": "165,000원"
+      }
+    ],
+    "priceDetail": "",
+    "ageRating": "7세 이상",
+    "runningTime": "120분 예정",
+    "performanceTime": "2027년 3월 6일(토) 오후 6시\n2027년 3월 7일(일) 오후 4시",
+    "reservationInfo": "본 상품은 일괄배송 상품으로 2027년 02월 05일부터 순차 배송됩니다.",
+    "host": "SM ENTERTAINMENT",
+    "organizer": "DREAM MAKER ENTERTAINMENT LIMITED",
+    "contact": "",
+    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한\n팬클럽 선예매 : 회차 당 1인 1매\n일반 예매 : 회차당 1인 2매 (팬클럽 선예매 매수 포함)\n※ 일괄배송: 2월 5일(금)\n※ 공연 예매 전 반드시 팝업 차단을 해제해 주세요.\n※ 지원이 중단된 IE(Internet Explorer) 브라우저 또는 다수의 브라우저로 동시 예매 진행 시 원활하지 않을 수 있습니다.",
+    "synopsisImages": [
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/61680_01.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/61680_02.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/61680_03.jpg",
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261228/61680_04.jpg"
+    ],
+    "dataCollectedAt": "2026-12-29T09:59:15.500Z",
+    "image": "/images/posters/concert/yes24_YESUNG_10TH_ANNIVERSARY_TOUR_ENCORE_ABOUT_THE_ORDINARY_I_KEPT_MY_WORD_COULD_YOU_KEEP_MY_WORLD_.webp",
+    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261228/20261228-61680.jpg/dims/quality/70/",
+    "category": "독점공연"
+  },
+  {
+    "id": "yes24_61704",
+    "title": "[창원] 연극 〈아모르 파티〉",
+    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261229/20261229-61704.jpg/dims/quality/70/",
+    "date": "2027.02.27 ~ 2027.02.27",
+    "venue": "진해아트홀",
+    "link": "https://ticket.yes24.com/Perf/61704",
+    "genre": "play",
+    "region": "서울",
+    "price": "1층 30,000원, 2층 20,000원",
+    "priceList": [
+      {
+        "label": "1층",
+        "price": "30,000원"
+      },
+      {
+        "label": "2층",
+        "price": "20,000원"
+      }
+    ],
+    "priceDetail": "할인 적용 시 최저가 10,000원 ~ 최고가 28,500원",
+    "ageRating": "7세 이상",
+    "runningTime": "총 90분",
+    "performanceTime": "2027년 02월 27일(토) 14:00 / 17:00",
+    "reservationInfo": "현장 수령만 가능",
+    "host": "/주관: (재)창원문화재단",
+    "organizer": "",
+    "contact": "055-719-7800",
+    "description": "",
+    "synopsisImages": [
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261229/2026122903.jpg"
+    ],
+    "dataCollectedAt": "2026-12-29T09:59:46.765Z",
+    "image": "/images/posters/play/yes24_창원_연극_아모르_파티.webp",
+    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261229/20261229-61704.jpg/dims/quality/70/",
+    "category": "독점공연"
+  },
+  {
+    "id": "yes24_61705",
+    "title": "[전남광주통합특별시립교향악단] 414회 정기연주회 ‘신년음악회：Variety’",
+    "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261229/20261229-61705.jpg/dims/quality/70/",
+    "date": "2027.01.15 ~ 2027.01.15",
+    "venue": "전남광주통합특별시예술의전당 대극장",
+    "link": "https://ticket.yes24.com/Perf/61705",
+    "genre": "classic",
+    "region": "서울",
+    "price": "R석 30,000원, S석 20,000원, A석 10,000원",
+    "priceList": [
+      {
+        "label": "R석",
+        "price": "30,000원"
+      },
+      {
+        "label": "S석",
+        "price": "20,000원"
+      },
+      {
+        "label": "A석",
+        "price": "10,000원"
+      }
+    ],
+    "priceDetail": "할인 적용 시 최저가 5,000원 ~ 최고가 21,000원\n할인정보\n-전남광주통합특별시 명예시민(본인) 100%\n-학생/청소년할인(본인만) 50%\n-경로우대할인(본인만) 50%\n-국가유공자, 5.18민주유공자할인(동반1인) 50%\n-장애인(중증/동반 1인) 50%\n-장애인(경증/본인) 50%\n-예술인패스(본인만) 30%\n-단체(20인이상) 30%\n※ 할인증빙서류 미지참시 현장에서 정가대비 차액을 지불하셔야 합니다.\n[광주예술의전당 홈페이지에서 예매가능]\n-광주예술의전당 VIP 회원 40%\n-광주예술의전당 골드 회원 40%\n-광주예술의전당 그린 회원 40%\n-광주예술의전당 블루 회원 40%",
+    "ageRating": "7세 이상 (초등학생 이상)",
+    "runningTime": "총 110분 내외 (인터미션 15분)",
+    "performanceTime": "2027년 1월 15일(금) 오후 7시 30분",
+    "reservationInfo": "현장 수령만 가능",
+    "host": "전남광주통합특별시예술의전당",
+    "organizer": "전남광주통합특별시립교향악단",
+    "contact": "062-524-5086",
+    "description": "※ 본 상품은 네이버 쿠폰이 적용되지 않습니다.\n※ 본 공연은 YES24공연에서 진행하는 할인쿠폰이벤트 대상에서 제외됩니다.\n※ 매수제한: 회차별 1인 10매\n※ 선예매: ~12월 30일(수) 오후 4시 59분 / 일반예매: 12월 30일(수) 오후 5시~\n※ 유료회원 선예매 및 광주예술의전당 유료회원할인의 경우 광주예술의전당 홈페이지에서 예매 가능합니다.\n※ 유료회원 무료관람권(바우처)은 단독으로만 사용 가능합니다.\n※ 유료회원 할인 및 기타 할인권종은 무료관람권과 중복 사용이 불가하며, 해당 할인 선택 후 별도로 예매하셔야 합니다.",
+    "synopsisImages": [
+      "https://tkfile.yes24.com/Upload2/Board/202612/20261229/26122902.jpg"
+    ],
+    "dataCollectedAt": "2026-12-29T10:00:07.002Z",
+    "image": "/images/posters/classic/yes24_전남광주통합특별시립교향악단_414회_정기연주회_신년음악회_Variety.webp",
+    "backupPoster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261229/20261229-61705.jpg/dims/quality/70/",
     "category": "독점공연"
   }
 ]
