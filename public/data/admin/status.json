@@ -3,10 +3,10 @@
  "service_id": "culture",
  "service_name": "컬처플로우",
  "repo": "pyw31337/culture",
- "generated_at": "2026-12-29T01:54:41+00:00",
+ "generated_at": "2026-12-29T09:44:19+00:00",
  "build": {
-  "id": "culture-20261229T015441Z",
-  "built_at": "2026-12-29T01:54:41+00:00"
+  "id": "culture-20261229T094418Z",
+  "built_at": "2026-12-29T09:44:19+00:00"
  },
  "overall": {
   "level": "attn",
@@ -54,7 +54,7 @@
    "files": 1,
    "bytes": 12064755,
    "records": 7570,
-   "last_at": "2026-12-29T01:54:40.153574+00:00",
+   "last_at": "2026-12-29T09:44:18.085935+00:00",
    "stale": null
   },
   {
@@ -64,7 +64,7 @@
    "files": 1,
    "bytes": 11236,
    "records": 7570,
-   "last_at": "2026-12-29T01:54:40.418460+00:00",
+   "last_at": "2026-12-29T09:44:18.373037+00:00",
    "stale": null
   },
   {
@@ -72,9 +72,9 @@
    "label": "수집기 상태",
    "paths": "scraper-health.json",
    "files": 1,
-   "bytes": 33686,
+   "bytes": 33833,
    "records": 5,
-   "last_at": "2026-12-29T01:54:40.551578+00:00",
+   "last_at": "2026-12-29T09:44:18.527937+00:00",
    "stale": null
   },
   {
@@ -84,7 +84,7 @@
    "files": 1,
    "bytes": 2747213,
    "records": 4170,
-   "last_at": "2026-12-29T01:54:40.565578+00:00",
+   "last_at": "2026-12-29T09:44:18.543937+00:00",
    "stale": null
   }
  ],
@@ -111,7 +111,7 @@
    "id": "obs",
    "label": "관측 원장",
    "ok": true,
-   "detail": "run_id=culture-20261229T015441Z"
+   "detail": "run_id=culture-20261229T094418Z"
   }
  ],
  "coverage": [],
@@ -147,14 +147,14 @@
     "artifact": true
    }
   },
-  "last_success_at": "2026-12-29T01:54:41.294773+00:00",
-  "observed_at": "2026-12-29T01:54:41.294773+00:00",
-  "run_id": "culture-20261229T015441Z",
+  "last_success_at": "2026-12-29T09:44:18.842845+00:00",
+  "observed_at": "2026-12-29T09:44:18.842845+00:00",
+  "run_id": "culture-20261229T094418Z",
   "counts": {
    "records": 7570,
    "increment": 0,
-   "decline": 523,
-   "previous_records": 8093,
+   "decline": 0,
+   "previous_records": 7570,
    "undated": 3736,
    "ending_within_7d": 960,
    "duplicate_title_venue": 218,
@@ -221,7 +221,7 @@
  },
  "analysis": {
   "schema": "lets_culture_analysis_v1",
-  "generated_at": "2026-12-29T01:54:41.403641+00:00",
+  "generated_at": "2026-12-29T09:44:18.971002+00:00",
   "metrics_count": 4,
   "quality_issue_count": 6
  }
