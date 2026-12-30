@@ -9,6 +9,7 @@ import Portal from './ui/Portal';
 import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
 import SectionInfoPopover from './performance/SectionInfoPopover';
 import { getLdsMotion } from '@/lib/lds-motion';
+import { cleanDisplayText, formatAgeRatingDisplay, formatPriceDisplay, formatVenueDisplay } from '@/lib/display-normalize';
 
 interface PerformanceDetailModalProps {
     performance: Performance;
@@ -20,6 +21,12 @@ interface PerformanceDetailModalProps {
 
 export default function PerformanceDetailModal({ performance, isOpen, onClose, onShare, onBooking }: PerformanceDetailModalProps) {
     if (!isOpen) return null;
+
+    // 표시 계층 정규화 — 원본 데이터는 그대로, 화면 문구만 통일한다(lets docs/DATA_DISPLAY_STANDARD.md).
+    const venueDisplay = formatVenueDisplay(performance.venue) || performance.district || getDistrictFromAddress(performance.address) || '확인 필요';
+    const priceDisplay = formatPriceDisplay(performance.price) || '확인 필요';
+    const runningTimeDisplay = cleanDisplayText(performance.runningTime);
+    const ageRatingDisplay = formatAgeRatingDisplay(performance.ageRating);
 
 
 
@@ -168,7 +175,7 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         <div className="flex-1 flex items-center justify-between gap-4">
                                             <div>
                                                 <p className="text-xs text-gray-400 mb-0.5">장소</p>
-                                                <p className="text-sm text-gray-200 font-bold">{performance.venue}</p>
+                                                <p className="text-sm text-gray-200 font-bold">{venueDisplay}</p>
                                             </div>
                                             <span className="text-xs font-bold text-gray-500 shrink-0">
                                                 {performance.district || getDistrictFromAddress(performance.address)}
@@ -180,27 +187,27 @@ export default function PerformanceDetailModal({ performance, isOpen, onClose, o
                                         <Ticket className="w-5 h-5 text-amber-400 mt-0.5 shrink-0" />
                                         <div className="flex-1">
                                             <p className="text-xs text-gray-400 mb-0.5">가격</p>
-                                            <p className="max-w-full break-words text-sm font-bold text-gray-200 [overflow-wrap:anywhere] whitespace-pre-wrap">{performance.price || '가격 정보 없음'}</p>
+                                            <p className="max-w-full break-words text-sm font-bold text-gray-200 [overflow-wrap:anywhere]">{priceDisplay}</p>
                                         </div>
                                     </div>
 
-                                    {(performance.runningTime || performance.ageRating) && (
+                                    {(runningTimeDisplay || ageRatingDisplay) && (
                                         <div className="grid grid-cols-2 gap-4">
-                                            {performance.runningTime && (
+                                            {runningTimeDisplay && (
                                                 <div className="flex items-start gap-3 p-3 rounded-xl bg-white/5 border border-white/5">
                                                     <Clock className="w-5 h-5 text-purple-400 mt-0.5 shrink-0" />
                                                     <div>
                                                         <p className="text-xs text-gray-400 mb-0.5">관람시간</p>
-                                                        <p className="text-sm text-gray-200 font-bold">{performance.runningTime}</p>
+                                                        <p className="text-sm text-gray-200 font-bold">{runningTimeDisplay}</p>
                                                     </div>
                                                 </div>
                                             )}
-                                            {performance.ageRating && (
+                                            {ageRatingDisplay && (
                                                 <div className="flex items-start gap-3 p-3 rounded-xl bg-white/5 border border-white/5">
                                                     <Tag className="w-5 h-5 text-rose-400 mt-0.5 shrink-0" />
                                                     <div>
                                                         <p className="text-xs text-gray-400 mb-0.5">관람연령</p>
-                                                        <p className="text-sm text-gray-200 font-bold">{performance.ageRating}</p>
+                                                        <p className="text-sm text-gray-200 font-bold">{ageRatingDisplay}</p>
                                                     </div>
                                                 </div>
                                             )}

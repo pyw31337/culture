@@ -20,6 +20,7 @@ import { useUserPreferences } from '@/hooks/useUserPreferences';
 import SessionCalendar from './performance/SessionCalendar';
 import SectionInfoPopover from './performance/SectionInfoPopover'; import { cleanPersonName, normalizePersonName, resolveLetsPeopleLinks, splitPersonNames } from '@/lib/letspeople';
 import { getPerformanceDateDetailLabel, getPerformanceDateStatus } from '@/lib/event-dates';
+import { cleanDisplayText, formatAgeRatingDisplay, formatPriceDisplay, formatVenueAmenities, formatVenueDisplay } from '@/lib/display-normalize';
 
 
 interface ContentDetailViewProps {
@@ -66,7 +67,7 @@ const formatApproxEokValue = (value: string | number) => {
 const normalizeDetailText = (value: unknown) => String(value ?? '')
     .replace(/\r/g, '')
     .split('\n')
-    .map(line => line.replace(/[ \t]+/g, ' ').trim())
+    .map(line => cleanDisplayText(line))
     .filter(Boolean)
     .join('\n')
     .trim();
@@ -559,14 +560,16 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     }
 
                                     const infoItems: DetailInfoItem[] = [];
+                                    const venueDisplay = formatVenueDisplay(p.venue);
+                                    const priceDisplay = formatPriceDisplay(p.price);
 
                                     if (isMovie && movieRating) {
                                         infoItems.push({ icon: Film, label: '등급', text: movieRating, color: 'text-emerald-500' });
-                                    } else if (!isMovie && p.venue) {
+                                    } else if (!isMovie && venueDisplay) {
                                         infoItems.push({ 
                                             icon: Building2, 
                                             label: '장소', 
-                                            text: p.venue, 
+                                            text: venueDisplay, 
                                             color: 'text-emerald-500', 
                                             isLink: !!(p.lat && p.lng), 
                                             onClick: handleVenueClick 
@@ -678,7 +681,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     }
 
                                     if (!isMovie && (p.age || p.ageRating)) {
-                                        const ageText = p.age || p.ageRating || '';
+                                        const ageText = formatAgeRatingDisplay(p.age || p.ageRating || '');
                                         // Prevent showing the exact same text twice (e.g. if age and ageRating are same)
                                         infoItems.push({ icon: Tag, label: '연령', text: ageText, color: 'text-rose-500' });
                                     }
@@ -760,8 +763,8 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         });
                                     }
 
-                                     if (p.price && !p.priceList) {
-                                         infoItems.push({ icon: Ticket, label: '가격', text: p.price, color: 'text-orange-500' });
+                                     if (priceDisplay && !p.priceList) {
+                                         infoItems.push({ icon: Ticket, label: '가격', text: priceDisplay, color: 'text-orange-500' });
                                      } else if (sportsTicketingInfo?.ticketBay?.label) {
                                          infoItems.push({
                                              icon: Ticket,
@@ -814,7 +817,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     }
 
                                     if (p.venueAmenities && p.venueAmenities.length > 0) {
-                                        infoItems.push({ icon: Layers, label: '편의시설', text: p.venueAmenities.slice(0, 8).join(', '), color: 'text-teal-400' });
+                                        infoItems.push({ icon: Layers, label: '편의시설', text: formatVenueAmenities(p.venueAmenities), color: 'text-teal-400' });
                                     }
 
                                     if (p.restrooms) {
@@ -930,7 +933,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                 <span className="text-gray-500 dark:text-gray-400 font-medium">{item.label}</span>
                                                 <div className="flex items-center gap-2">
                                                     {item.discount && <span className="text-xs font-bold text-rose-500 bg-rose-500/10 px-2 py-0.5 rounded">{item.discount}</span>}
-                                                    <span className="text-gray-900 dark:text-white font-extrabold">{item.price}</span>
+                                                    <span className="text-gray-900 dark:text-white font-extrabold">{formatPriceDisplay(item.price)}</span>
                                                 </div>
                                             </div>
                                         ))}
