@@ -1,20 +1,469 @@
 {
-  "generatedAt": "2026-12-27T22:42:24.083Z",
-  "runId": "52177691398",
-  "commit": "fd32ce0e926ddfc6ad4871567911fb2c9f1f9ea8",
+  "generatedAt": "2026-12-30T00:37:50.930Z",
+  "runId": "52635135913",
+  "commit": "5e612eea1e8f4f318d5883bd771b0de2a0e34c65",
   "failures": [
     {
-      "source": "museum",
-      "kind": "timeout",
-      "action": "retained-last-good-data",
+      "source": "mommom",
+      "kind": "scraper-failure",
+      "action": "retry-and-retain-on-failure",
       "blocking": false
     }
   ],
   "repairs": {
     "attempted": true,
-    "changedRecords": 0,
-    "changedFields": 0,
-    "details": []
+    "changedRecords": 35,
+    "changedFields": 64,
+    "details": [
+      {
+        "id": "kopis_PF305666",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305755",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF305052",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF304179",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303942",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF303813",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF300667",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF306728",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307130",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF307988",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308680",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF308392",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309333",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309304",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309435",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309499",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309520",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309756",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309756",
+        "source": "kopis",
+        "field": "description",
+        "fromSource": "timeticket.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309736",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309686",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309683",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309624",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309604",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "kopis_PF309600",
+        "source": "kopis",
+        "field": "runningTime",
+        "fromSource": "interpark.json",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_헐리우드_인_크리스마스_2026",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_라라라_송년음악회",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서상기",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서상기",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서상기",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서상기",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서상기",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_엔리코_4세",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_엔리코_4세",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_엔리코_4세",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_엔리코_4세",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_엔리코_4세",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_파랑새",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_파랑새",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_파랑새",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_파랑새",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_파랑새",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서쪽나라_멋쟁이",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서쪽나라_멋쟁이",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서쪽나라_멋쟁이",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서쪽나라_멋쟁이",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_THE_BLACK_SHEEP_튜토리얼_프로젝트_서쪽나라_멋쟁이",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_악월_10주년_기념_단독_콘서트_NOVELTY",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_악월_10주년_기념_단독_콘서트_NOVELTY",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_악월_10주년_기념_단독_콘서트_NOVELTY",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_악월_10주년_기념_단독_콘서트_NOVELTY",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_악월_10주년_기념_단독_콘서트_NOVELTY",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연극_식당_쉿",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연극_식당_쉿",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연극_식당_쉿",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연극_식당_쉿",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_연극_식당_쉿",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_월드_애니메이션_OST_콘서트",
+        "source": "interpark.json",
+        "field": "age",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_월드_애니메이션_OST_콘서트",
+        "source": "interpark.json",
+        "field": "ageDetail",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_월드_애니메이션_OST_콘서트",
+        "source": "interpark.json",
+        "field": "runtime",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_월드_애니메이션_OST_콘서트",
+        "source": "interpark.json",
+        "field": "backupPoster",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_월드_애니메이션_OST_콘서트",
+        "source": "interpark.json",
+        "field": "bookingLinks",
+        "fromSource": "kopis",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_디즈니_인_콘서트_Beyond_the_Magic",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      },
+      {
+        "id": "perf_재패니메이션_OST_콘서트_2026",
+        "source": "interpark.json",
+        "field": "description",
+        "fromSource": "culture-portal",
+        "reason": "same-title-venue-overlapping-date"
+      }
+    ]
   },
   "detailCoverage": [
     {
@@ -27,10 +476,10 @@
     },
     {
       "source": "interpark",
-      "sample": 51,
-      "missingPrice": 16,
-      "missingAge": 3,
-      "missingRuntime": 9,
+      "sample": 53,
+      "missingPrice": 11,
+      "missingAge": 1,
+      "missingRuntime": 8,
       "policy": "warn-and-report"
     }
   ],

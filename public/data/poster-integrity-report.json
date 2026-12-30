@@ -1,13 +1,48 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-29T10:37:46.117Z",
+  "checkedAt": "2026-12-30T00:38:07.098Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7677,
-  "verified": 7545,
-  "unavailable": 132,
+  "total": 7622,
+  "verified": 7492,
+  "unavailable": 130,
   "pending": 0,
-  "recoveredFromAlternate": 150,
+  "recoveredFromAlternate": 133,
   "unavailableSamples": [
+    {
+      "id": "perf_장승포_신년해맞이_행사_경상남도_거제시_20270101",
+      "title": "장승포 신년해맞이 행사",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_감악산_해맞이_행사_경상남도_거창군_20270101",
+      "title": "감악산 해맞이 행사",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "museum_불복장_유물_특별전",
+      "title": "“ 불복장 유물” 특별전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_깨먹는_하트_티라미수_만들기",
+      "title": "깨먹는 하트 티라미수 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
+      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
     {
       "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
       "title": "구급 처방 컬러링",
@@ -30,34 +65,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "museum_불복장_유물_특별전",
-      "title": "“ 불복장 유물” 특별전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
-      "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_감악산_해맞이_행사_경상남도_거창군_20270101",
-      "title": "감악산 해맞이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_장승포_신년해맞이_행사_경상남도_거제시_20270101",
-      "title": "장승포 신년해맞이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_범죄도시5",
       "title": "범죄도시5",
       "source": "remote",
@@ -72,15 +79,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_사피엔스_가제",
-      "title": "사피엔스(가제)",
+      "id": "movie_본어게인코리아",
+      "title": "본어게인코리아",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_본어게인코리아",
-      "title": "본어게인코리아",
+      "id": "movie_사피엔스_가제",
+      "title": "사피엔스(가제)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -93,29 +100,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_고소한_아몬드가루_듬뿍_쌀다쿠아즈_크리스마스_리스_케이크_미니_1호",
-      "title": "고소한 아몬드가루 듬뿍! 쌀다쿠아즈 크리스마스 리스 케이크(미니/1호)",
+      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
+      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_카운트다운_부산_부산광역시_수영구_20261231",
-      "title": "카운트다운 부산",
+      "id": "class_내_얼굴에_딱맞는_1_1_메이크업클래스",
+      "title": "내 얼굴에 딱맞는 1:1 메이크업클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
-      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
-      "title": "폭닥폭닥 딸기 머랭롤 클래스",
+      "id": "class_차를_직접_우려_마시는_다도_원데이_클래스",
+      "title": "차를 직접 우려 마시는 다도 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -128,6 +128,20 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_카운트다운_부산_부산광역시_수영구_20261231",
+      "title": "카운트다운 부산",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_대표원장_pure_daily_makeup",
+      "title": "대표원장 pure daily makeup",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_피스타치오_가득_두쫀쿠_만들기_할인_이벤트",
       "title": "피스타치오 가득! 두쫀쿠 만들기(할인 이벤트)",
       "source": "remote",
@@ -135,8 +149,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
-      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
+      "id": "class_민서쌤_첫인상을_바꾸는_1_1_메이크업_클래스",
+      "title": "민서쌤, 첫인상을 바꾸는 1:1 메이크업 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_다양한_베이킹_원데이_클래스_모음전",
+      "title": "다양한 베이킹 원데이 클래스 모음전",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
+      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -163,6 +191,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_80가지_향으로_풍성하게_조향하는_퍼스널_향수_클래스",
+      "title": "80가지 향으로 풍성하게 조향하는 퍼스널 향수 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_8개_완성하는_마들렌_휘낭시에_만들기_클래스",
       "title": "8개 완성하는 마들렌/휘낭시에 만들기 클래스",
       "source": "remote",
@@ -177,22 +212,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_깨먹는_하트_티라미수_만들기",
-      "title": "깨먹는 하트 티라미수 만들기",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_꼬북꼬북_과일모양_거북이쿠키_만들기",
       "title": "꼬북꼬북~ 과일모양 거북이쿠키 만들기!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_나는솔로_메이크오버_담당_1_1_이미지_분석_메이크업_원데이클래스",
-      "title": "‘나는솔로’ 메이크오버 담당 1:1 이미지 분석 / 메이크업 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -205,13 +226,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
-      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
       "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
       "source": "remote",
@@ -219,22 +233,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_내_얼굴에_딱맞는_1_1_메이크업클래스",
-      "title": "내 얼굴에 딱맞는 1:1 메이크업클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_다양한_베이킹_원데이_클래스_모음전",
-      "title": "다양한 베이킹 원데이 클래스 모음전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_대표원장_pure_daily_makeup",
-      "title": "대표원장 pure daily makeup",
+      "id": "class_도자기_핸드빌딩_클래스_오직_손으로_내_손이_최고의_도구",
+      "title": "도자기 핸드빌딩 클래스_오직 손으로, 내 손이 최고의 도구!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -247,15 +247,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_민서쌤_첫인상을_바꾸는_1_1_메이크업_클래스",
-      "title": "민서쌤, 첫인상을 바꾸는 1:1 메이크업 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
-      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
+      "id": "class_물레_핸드빌딩으로_2작품_만들기_도자기_원데이_클래스",
+      "title": "물레+핸드빌딩으로 2작품 만들기! 도자기 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -263,13 +256,6 @@
     {
       "id": "class_언커무드_나만의_무드를_담은_향수_만들기_30ml",
       "title": "언커무드 나만의 무드를 담은 향수 만들기 (30ml)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
-      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -296,15 +282,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
-      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
+      "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
+      "title": "폭닥폭닥 딸기 머랭롤 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_행운의_꼬북이_행운_가득_귀여운_거북이_버터쿠키_초코_or_말차",
-      "title": "행운의 꼬북이! 행운 가득 귀여운 거북이 버터쿠키 (초코 or 말차)",
+      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
+      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -731,6 +717,20 @@
         "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
       ],
       "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_은애하는도적님아",
+      "title": "은애하는 도적님아",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     }
   ],
   "pendingSamples": []
