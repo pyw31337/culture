@@ -1,0 +1,39 @@
+{
+  "schema": "culture.people_links_report.v1",
+  "generatedAt": "2026-12-29T23:54:23.037Z",
+  "source": "https://pyw31337.github.io/people/data/search/exact",
+  "sourceMode": "live",
+  "inputItems": 7535,
+  "stats": {
+    "names": 4622,
+    "single": 1041,
+    "fallback": 3581,
+    "homonym": 1006,
+    "unmatched": 2575,
+    "cast": {
+      "names": 3851,
+      "single": 893,
+      "homonym": 860,
+      "unmatched": 2098,
+      "items": 1259,
+      "itemsWithSingleMatch": 698,
+      "itemsOnlySearchFallback": 561,
+      "nameItemLinks": 5251
+    },
+    "director": {
+      "names": 80,
+      "single": 14,
+      "homonym": 9,
+      "unmatched": 57
+    },
+    "crew": {
+      "names": 909,
+      "single": 167,
+      "homonym": 250,
+      "unmatched": 492
+    },
+    "buckets": 253,
+    "bucketsMissing": 0
+  },
+  "missingBuckets": []
+}

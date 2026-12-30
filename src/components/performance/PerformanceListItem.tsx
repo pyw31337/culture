@@ -7,6 +7,7 @@ import { extractFirstPrice, cleanTitle } from '@/lib/utils';
 import ImageWithFallback from '../ImageWithFallback';
 import { getExternalContentLink } from '@/lib/performance-links';
 import { useDdayLabel } from '@/lib/use-dday';
+import { getPerformanceDateShortLabel } from '@/lib/event-dates';
 import { getSportsTicketBaySummary } from '@/lib/sports-ticketing';
 import RecommendationReasonChips from './RecommendationReasonChips';
 import SportsTeamLogoOverlay from './SportsTeamLogoOverlay';
@@ -237,7 +238,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                 variant === 'yellow' ? "text-gray-400 light:text-black light:font-extrabold" : "text-gray-400 light:text-black"
                             )}>
                                 <Calendar className="w-3 h-3" />
-                                {perf.date ? perf.date.split('~')[0].trim() : '상시'}
+                                {getPerformanceDateShortLabel(perf)}
                             </span>
                         </div>
 
@@ -266,7 +267,7 @@ function PerformanceListItem({ perf, distLabel, venueInfo, onLocationClick, isLi
                                     ) : (
                                         <>
                                             <span className="inline-flex min-h-[18px] items-center justify-center rounded border border-cyan-400/30 px-1 text-xs font-extrabold leading-none text-cyan-400">등급</span>
-                                            {perf.grade || (typeof perf.venue === 'string' && perf.venue.split('|').find((s: string) => s.includes('관람'))?.trim()) || perf.venue}
+                                            {perf.grade || perf.ageRating || (typeof perf.venue === 'string' && perf.venue.split('|').find((s: string) => s.includes('관람'))?.trim()) || '등급 미정'}
                                         </>
                                     )}
                                 </div>

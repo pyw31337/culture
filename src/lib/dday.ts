@@ -1,4 +1,5 @@
 import type { Performance } from '@/types';
+import { classifyPerformanceDateStatus } from '@/lib/event-dates';
 
 function toDateParts(value: string) {
     const trimmed = value.trim();
@@ -64,11 +65,11 @@ function getScheduleFallback(performance: Pick<Performance, 'date' | 'dateRaw'>)
         ?.trim();
 
     if (!source) return null;
-    const normalized = source.toUpperCase();
 
-    if (normalized.includes('OPEN RUN') || source.includes('오픈런')) return '오픈런';
-    if (source.includes('상시')) return '상시';
-    if (source.includes('예약 확정') || source.includes('일정 조율') || source.includes('옵션에서 선택')) return '예약형';
+    const status = classifyPerformanceDateStatus(performance);
+    if (status === 'open_run') return '오픈런';
+    if (status === 'always_open') return '상시';
+    if (status === 'by_reservation') return '예약형';
 
     return null;
 }

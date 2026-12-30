@@ -32,6 +32,14 @@ import { buildSessionsPayload } from './utils/session-payload';
 import { deriveVenueFacilityType } from './utils/venue-facility-type';
 import { mergeCinemaRelayIds, type CinemaRelayMapping, type CinemaRow } from './utils/cinema-relay-ids';
 import { MAX_PERFORMANCE_ID_BYTES, normalizeIdList } from '../src/lib/performance-id';
+import { classifyPerformanceDateStatus } from '../src/lib/event-dates';
+import {
+    getRegionIdFromAddress,
+    hasDetailedAddress,
+    isGenericOrNonVenueText,
+    normalizeVenueIdentity,
+} from '../src/lib/venue-normalization';
+import { buildDateStatusReport } from './utils/date-status';
 
 type PrunablePerformance = Performance & {
     platforms?: string[];
@@ -122,42 +130,6 @@ function writePagedPayload(
 const WINTER_LEISURE_TERMS = ['리프트권', '스키장', '스노우파크', '눈썰매', '눈썰매장', '스키렌탈', '보드렌탈', '렌탈샵', '슬로프'];
 const WINTER_LEISURE_FALSE_POSITIVE_TERMS = ['차이콥스키', '마이스키', '위스키', '트바르코프스키', '패들보드', '플레이팅보드'];
 const PRICE_OPTIONAL_GENRES = new Set(['movie', 'baseball', 'basketball', 'volleyball', 'soccer', 'handball', 'tourism']);
-const NON_VENUE_TEXT_PATTERNS = [
-    /위치\s*정보/,
-    /상품\s*상세/,
-    /상세\s*페이지/,
-    /예약\s*후/,
-    /집합\s*장소/,
-    /사전\s*조율/,
-    /만남의\s*장소/,
-    /담당\s*강사/,
-    /프로그램마다/,
-    /장소가\s*상이/,
-    /모카\s*클래스/,
-    /단체\s*전시회/,
-    /전국\s*출강/,
-    /무료\s*각인/,
-    /커플\/?친구/,
-    /기초\s*마스터/,
-    /주\s*과정/,
-    /원데이\s*클래스/,
-    /정규\s*클래스/,
-];
-const GENERIC_VENUE_EXACTS = new Set([
-    '서울',
-    '서울특별시',
-    '경기도',
-    '서울/강남',
-    '홍대/신촌/이대',
-    '홍대/연남',
-    '서울/강서',
-    '서울/강서/마곡',
-    '강남/역삼',
-    '송파/잠실/강남',
-    '수원/동탄/오산/평택',
-    '홍대/단체/출강',
-    '성수/단체/출강',
-]);
 const GENERIC_OR_FALLBACK_COORDINATE_KEYS = new Set([
     '37.5237,126.8882', // Seoul/Yeongdeungpo fallback frequently attached to Mom-Mom products.
     '37.4138,127.5183', // Gyeonggi centroid fallback.
@@ -334,6 +306,7 @@ function buildMapPayloadItem(performance: PrunedPerformance) {
         id: performance.id,
         title: performance.title,
         date: performance.date,
+        dateStatus: performance.dateStatus,
         venue: performance.venue,
         venueKey: performance.venueKey,
         venueCanonicalId: performance.venueCanonicalId,
@@ -363,6 +336,7 @@ function buildCalendarPayloadItem(performance: PrunedPerformance) {
         id: performance.id,
         title: performance.title,
         date: performance.date,
+        dateStatus: performance.dateStatus,
         venue: performance.venue,
         venueKey: performance.venueKey,
         venueCanonicalId: performance.venueCanonicalId,
@@ -563,85 +537,6 @@ function coordinateKey(lat?: number, lng?: number) {
 
 function hasGenericFallbackCoordinate(performance: Performance) {
     return GENERIC_OR_FALLBACK_COORDINATE_KEYS.has(coordinateKey(performance.lat, performance.lng));
-}
-
-function hasDetailedAddress(value?: string) {
-    const address = compactText(value);
-    if (!address || address === '정보 없음' || address === '주소 정보 없음') return false;
-    if (/[·ㆍ]/.test(address) && !/\d/.test(address)) return false;
-    if (address.split(' ').filter(Boolean).length < 3) return false;
-    if (!/\d/.test(address) && /(시|군|구|동|읍|면)$/.test(address)) return false;
-    return /(서울|부산|대구|인천|광주|대전|울산|세종|경기|강원|충북|충남|전북|전남|경북|경남|제주|충청|전라|경상)/.test(address);
-}
-
-function normalizeAddressRegionWords(value?: string) {
-    return compactText(value)
-        // 2026 전남·광주 통합: KOPIS now writes "전남광주통합특별시 <구/시/군> ...". The former
-        // 광주광역시 districts stay 광주, everything else is 전남 -- without this the whole province
-        // fell through to region 'etc' (hidden under every region filter).
-        .replace(/전남광주통합특별시\s*(동구|서구|남구|북구|광산구)(?=\s|$)/g, '광주 $1')
-        .replace(/전남광주통합특별시/g, '전남')
-        .replace(/세종특별자치시|세종시/g, '세종')
-        .replace(/서울특별시|서울시/g, '서울')
-        .replace(/부산광역시|부산시/g, '부산')
-        .replace(/대구광역시|대구시/g, '대구')
-        .replace(/인천광역시|인천시/g, '인천')
-        .replace(/광주광역시|광주시/g, '광주')
-        .replace(/대전광역시|대전시/g, '대전')
-        .replace(/울산광역시|울산시/g, '울산')
-        .replace(/경기도/g, '경기')
-        .replace(/강원특별자치도|강원도/g, '강원')
-        .replace(/충청북도/g, '충북')
-        .replace(/충청남도/g, '충남')
-        .replace(/전북특별자치도|전라북도/g, '전북')
-        .replace(/전라남도/g, '전남')
-        .replace(/경상북도/g, '경북')
-        .replace(/경상남도/g, '경남')
-        .replace(/제주특별자치도|제주도/g, '제주');
-}
-
-function getAddressAreaLabel(value?: string) {
-    const parts = normalizeAddressRegionWords(value).split(' ').filter(Boolean);
-    if (parts.length >= 2 && /(서울|부산|대구|인천|광주|대전|울산|세종|경기|강원|충북|충남|전북|전남|경북|경남|제주)/.test(parts[0])) {
-        return `${parts[0]} ${parts[1]}`;
-    }
-    return '';
-}
-
-function getRegionIdFromAddress(value?: string) {
-    const region = normalizeAddressRegionWords(value).split(' ').filter(Boolean)[0];
-    if (!region) return '';
-    if (region === '서울') return 'seoul';
-    if (region === '부산') return 'busan';
-    if (region === '대구') return 'daegu';
-    if (region === '인천') return 'incheon';
-    if (region === '광주') return 'gwangju';
-    if (region === '대전') return 'daejeon';
-    if (region === '울산') return 'ulsan';
-    if (region === '세종') return 'sejong';
-    if (region === '경기') return 'gyeonggi';
-    if (region === '강원') return 'gangwon';
-    if (region === '충북') return 'chungbuk';
-    if (region === '충남') return 'chungnam';
-    if (region === '전북') return 'jeonbuk';
-    if (region === '전남') return 'jeonnam';
-    if (region === '경북') return 'gyeongbuk';
-    if (region === '경남') return 'gyeongnam';
-    if (region === '제주') return 'jeju';
-    return '';
-}
-
-function isGenericOrNonVenueText(value?: string) {
-    const text = compactText(value);
-    if (!text) return true;
-    if (GENERIC_VENUE_EXACTS.has(text)) return true;
-    if (text.includes('/')) return true;
-    if (/^[·ㆍ]\s*[가-힣]+[구군시읍면동]$/.test(text)) return true;
-    if (/^(서울|부산|대구|인천|광주|대전|울산|세종|경기|경기도|강원|충북|충남|전북|전남|경북|경남|제주)\s*[·ㆍ]/.test(text)) return true;
-    if (!/\d/.test(text) && /^(서울|부산|대구|인천|광주|대전|울산|세종|경기|경기도|강원|충북|충남|전북|전남|경북|경남|제주)\s+[가-힣]+[구군시]$/.test(text)) return true;
-    if (NON_VENUE_TEXT_PATTERNS.some((pattern) => pattern.test(text))) return true;
-    if (text.length > 24 && /(합니다|드립니다|주세요|예정|참고|안내|확인)/.test(text)) return true;
-    return false;
 }
 
 function applyVenueRecordToPerformance(performance: Performance, venueKey: string, record: VenueRecord) {
@@ -1466,34 +1361,39 @@ function sanitizeWeakVenueIdentities(items: Performance[]) {
     items.forEach((performance) => {
         const venue = compactText(performance.venue);
         const address = compactText(performance.address);
-        const shouldSanitize =
-            isGenericOrNonVenueText(venue) ||
-            (isGenericOrNonVenueText(address) && !hasDetailedAddress(address));
+        const result = normalizeVenueIdentity({
+            genre: performance.genre,
+            venue,
+            address,
+            district: performance.district,
+            hasFallbackCoordinate: hasGenericFallbackCoordinate(performance),
+        });
 
-        if (!shouldSanitize) return;
+        const venueChanged = result.venueChanged;
+        const addressChanged = result.address !== address;
+        if (!venueChanged && !addressChanged && !result.clearCoordinates) return;
 
-        const areaLabel = getAddressAreaLabel(address) || getAddressAreaLabel(venue);
-        const safeVenue = areaLabel || performance.district || '장소 확인 필요';
-
-        performance.venue = safeVenue;
-        performance.venueKey = undefined;
-        performance.locationKey = undefined;
-
-        if (!hasDetailedAddress(address)) {
-            performance.address = areaLabel || '';
-            performance.lat = undefined;
-            performance.lng = undefined;
-        } else if (hasGenericFallbackCoordinate(performance)) {
+        if (venueChanged) {
+            performance.venue = result.venue;
+            performance.venueKey = undefined;
+            performance.locationKey = undefined;
+        }
+        if (addressChanged) {
+            performance.address = result.address;
+        }
+        if (result.clearCoordinates) {
             performance.lat = undefined;
             performance.lng = undefined;
         }
 
-        const description = compactText(performance.description);
-        if (!description || isGenericOrNonVenueText(description)) {
-            performance.description = buildFallbackDescription(performance);
-        }
-        if (isLowValueGeneratedDescription(performance.description)) {
-            performance.description = '';
+        if (venueChanged) {
+            const description = compactText(performance.description);
+            if (!description || isGenericOrNonVenueText(description)) {
+                performance.description = buildFallbackDescription(performance);
+            }
+            if (isLowValueGeneratedDescription(performance.description)) {
+                performance.description = '';
+            }
         }
     });
 }
@@ -2125,6 +2025,11 @@ async function generate() {
         const TEXT_FIELDS = ['title', 'venue', 'address', 'description', 'synopsis', 'price', 'priceDetail', 'organizer', 'host', 'tagline'];
         for (const performance of sorted) decodeItemText(performance as unknown as Record<string, unknown>, TEXT_FIELDS);
 
+        // 일정 상태 분류: 날짜 없는 항목을 '상시 운영'과 '일정 미정'으로 데이터 단계에서부터 구분한다.
+        for (const performance of sorted) {
+            performance.dateStatus = classifyPerformanceDateStatus(performance);
+        }
+
         // [New: Data Pruning for payload optimization]
         const pruned: PrunedPerformance[] = sorted.map((p) => {
             const rest = { ...(p as PrunablePerformance) };
@@ -2265,6 +2170,7 @@ async function generate() {
         );
         const sourceFunnelReport = buildSourceFunnelReport(pruned as Performance[], new Date().toISOString());
         const sourceQualityOpportunitySummary = buildSourceQualityOpportunitySummary(pruned as Performance[], new Date().toISOString());
+        const dateStatusReport = buildDateStatusReport(pruned as Performance[], new Date().toISOString());
         const priceCoverageSummary = buildPriceCoverageSummary(pruned as Performance[], new Date().toISOString());
         const operationsSummary = buildOperationsSummary(new Date().toISOString());
         const venueCanonicalizationReport = buildVenueCanonicalizationReport(
@@ -2285,6 +2191,7 @@ async function generate() {
             sourceHealthSummary,
             sourceFunnelSummary: sourceFunnelReport.summary,
             sourceQualityOpportunitySummary,
+            dateStatusSummary: dateStatusReport.summary,
             venueCanonicalizationSummary: venueCanonicalizationReport.summary,
             venueMasterSummary: venueMasterBuild.report.summary,
             venuePlaceMatchingSummary: venuePlaceMatchingReport.summary,
@@ -2299,6 +2206,8 @@ async function generate() {
         console.log(`Updated source-funnel-report.json to ${path.join(dir, 'source-funnel-report.json')}`);
         fs.writeFileSync(path.join(dir, 'source-quality-opportunities.json'), JSON.stringify(sourceQualityOpportunitySummary, null, 2));
         console.log(`Updated source-quality-opportunities.json to ${path.join(dir, 'source-quality-opportunities.json')}`);
+        fs.writeFileSync(path.join(dir, 'date-status-report.json'), JSON.stringify(dateStatusReport));
+        console.log(`Updated date-status-report.json to ${path.join(dir, 'date-status-report.json')}`);
         fs.writeFileSync(path.join(dir, 'venue-canonicalization-report.json'), JSON.stringify(venueCanonicalizationReport));
         console.log(`Updated venue-canonicalization-report.json to ${path.join(dir, 'venue-canonicalization-report.json')}`);
         fs.writeFileSync(path.join(dir, 'venue-master.json'), JSON.stringify(venueMasterBuild.entries));

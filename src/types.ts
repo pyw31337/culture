@@ -5,6 +5,16 @@
 
 export type Genre = string;
 
+/**
+ * 일정 문자열의 실제 뜻.
+ * - scheduled: 날짜 범위를 해석할 수 있는 정기/기간 행사
+ * - open_run: OPEN RUN / 오픈런 (종료일 없는 상시 회차)
+ * - always_open: 상시 / 상시운영 / 연중무휴
+ * - by_reservation: 예약·상담 후 일정 확정 (시간표·옵션 선택형)
+ * - unknown: 일정 정보가 없거나 해석할 수 없음
+ */
+export type PerformanceDateStatus = 'scheduled' | 'open_run' | 'always_open' | 'by_reservation' | 'unknown';
+
 export type DiscoveryContextId =
   | 'all'
   | 'today'
@@ -126,6 +136,8 @@ export type PerformanceMedia = {
 /** Schedule / status */
 export type PerformanceSchedule = {
   dateRaw?: string;
+  /** date/dateRaw 문자열에서 파생한 일정 상태 (생성기와 UI 분류기가 같은 규칙을 쓴다). */
+  dateStatus?: PerformanceDateStatus;
   performanceTime?: string;
   runningTime?: string;
   ageRating?: string;
