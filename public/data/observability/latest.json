@@ -1,1 +1,397 @@
-{"schema":"lets_observability_v1","run_id":"culture-20261229T094418Z","observed_at":"2026-12-29T09:44:18.842845+00:00","service_id":"culture","source":"persisted_culture_calendar+analysis","stages":{"collect":{"status":"success","ok":7570,"artifact":true},"analyze":{"status":"success","ok":7570,"metrics":4,"quality_issue_count":6,"detail":"일정 구성·품질 리포트·수집기·파이프라인 분석"},"quality":{"status":"degraded","quality_issue_count":339,"blocking_issue_count":0,"warning_counts":{"bracketLocationMismatchCount":1,"unknownPriceCount":105,"invalidDateCount":6,"outOfSeasonCount":227},"checked_at":"2026-12-27T22:42:31.468Z","checked_item_count":7570},"publish":{"status":"success","artifact":true}},"counts":{"records":7570,"increment":0,"decline":0,"previous_records":7570,"undated":3736,"ending_within_7d":960,"duplicate_title_venue":218,"quality_warnings":339,"analysis_issues":6},"artifacts":{"calendar":"ee59d15c435169857e5a1a950a57556337c6973a0d3249be16b5bc09da3fcbc8"},"analysis":{"schema":"lets_culture_analysis_v1","generated_at":"2026-12-29T09:44:18.971002+00:00","metrics_count":4,"quality":{"issue_count":6,"issues":[{"severity":"low","key":"past","title":"종료일이 지난 일정이 게시되고 있어요","detail":"371건 — 생성 단계의 종료일 필터를 통과한 항목이에요.","count":371},{"severity":"medium","key":"dup","title":"같은 제목·장소가 두 번 이상 있어요","detail":"218건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.","count":218},{"severity":"medium","key":"coords","title":"좌표가 없어 지도에 못 놓는 일정","detail":"940건 — 위치 검색·지도 화면에서 빠집니다.","count":940},{"severity":"low","key":"undated","title":"날짜를 읽을 수 없는 일정","detail":"3736건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.","count":3736},{"severity":"medium","key":"quality","title":"품질 경고가 남아 있어요","detail":"outOfSeason 227, unknownPrice 105, invalidDate 6, bracketLocationMismatch 1","count":339},{"severity":"medium","key":"pipeline","title":"최근 파이프라인 실패가 기록돼 있어요","detail":"museum:timeout","count":1}]},"sections":{"inventory":{"records":7570,"dated":3834,"undated":3736,"ending_today":65,"ending_within_7d":960,"ending_within_30d":1821,"past_but_published":371,"open_run":90,"by_genre":[{"key":"class","count":1374},{"key":"museum","count":1316},{"key":"tourism","count":814},{"key":"activity","count":803},{"key":"exhibition","count":674},{"key":"classic_tradition","count":622},{"key":"musical","count":602},{"key":"concert","count":466},{"key":"play","count":316},{"key":"basketball","count":201},{"key":"handball","count":146},{"key":"volleyball","count":132}],"by_region":[{"key":"서울","count":2939},{"key":"경기","count":1492},{"key":"부산","count":429},{"key":"제주","count":328},{"key":"강원","count":256},{"key":"인천","count":254},{"key":"충남","count":238},{"key":"경남","count":232},{"key":"경북","count":215},{"key":"대구","count":184},{"key":"충북","count":172},{"key":"전남","count":171}],"duplicate_ids":0,"duplicate_title_venue":218,"missing_price":1567,"missing_image":13,"missing_coords":940,"missing_address":446},"quality_report":{"status":"warn","checked_at":"2026-12-27T22:42:31.468Z","item_count":7570,"blocking":0,"warnings":[{"key":"outOfSeasonCount","count":227,"meaning":"계절과 맞지 않는 시즌 키워드(겨울철 물놀이 등)","samples":[{"id":"perf_카운트다운_부산_부산광역시_수영구_20261231","title":"카운트다운 부산","genre":"exhibition","venue":"위치대한민국 부산광역시 수영구 민락동 광남로 271 1층","value":"2026.12.31 (목) ~ 2027.01.01 (금)","reason":"현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다.","posterSourceUrls":[],"posterStatus":"unavailable","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"","poster":"","posterUrl":"","backupPoster":""},{"id":"perf_군산_오션팔레트_입장권_해양체험_비누_연날리기_스쿠버_서핑_군산_오_6acd8f72","title":"군산 오션팔레트 입장권(해양체험/비누/연날리기/스쿠버/서핑)","genre":"exhibition","venue":"오션팔레트","value":"2026.11.23 (월) ~ 2026.12.31 (목)","reason":"현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다.","posterSourceUrls":["https://mom-mom.cdn-nhncommerce.com/Mall-No-Chsg/20260902/121559.577282570/맘맘_썸네일_800x800.jpg","https://mom-mom.cdn-nhncommerce.com/Mall-No-Chsg/20260902/121601.449068433/맘맘_썸네일_800x800.jpg"],"posterStatus":"verified","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"/images/posters/remote-cache/remote/perf_군산_오션팔레트_입장권_해양체험_비누_연날리기_스쿠버_서핑_군산_오_6acd8f72_502ab72fef323b3a.webp","poster":"/images/posters/remote-cache/remote/perf_군산_오션팔레트_입장권_해양체험_비누_연날리기_스쿠버_서핑_군산_오_6acd8f72_502ab72fef323b3a.webp","posterUrl":"/images/posters/remote-cache/remote/perf_군산_오션팔레트_입장권_해양체험_비누_연날리기_스쿠버_서핑_군산_오_6acd8f72_502ab72fef323b3a.webp","backupPoster":"https://mom-mom.cdn-nhncommerce.com/Mall-No-Chsg/20260902/121559.577282570/맘맘_썸네일_800x800.jpg"}]},{"key":"unknownPriceCount","count":105,"meaning":"가격 문자열에서 금액을 해석할 수 없음","samples":[{"id":"perf_카운트다운_판타지_2026_2027_킨텍스_전시홀_6C_전시홀_7_전시홀_8_전시홀_9_213361fe","title":"카운트다운 판타지 2026-2027","genre":"exhibition","venue":"킨텍스 전시홀 6C , 전시홀 7 , 전시홀 8 , 전시홀 9 , 전시홀 10A","value":"상세페이지 참고 / 상세페이지 참고","reason":"가격 노출 기준으로 해석할 수 있는 금액이 없습니다.","posterSourceUrls":[],"posterStatus":"verified","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"/images/posters/kintex/kintex_26121405.webp","poster":"/images/posters/kintex/kintex_26121405.webp","posterUrl":"/images/posters/kintex/kintex_26121405.webp","backupPoster":"/images/posters/kintex/kintex_26121405.webp"},{"id":"perf_2026_코리아_뮤직_위드_클래식_더_케이마스터_2026_27_엠씨더맥스_이수_콘_e107a00c","title":"2026 코리아 뮤직 위드 클래식 [더 케이마스터] - 2026-27 엠씨더맥스 이수 콘서트","genre":"exhibition","venue":"코엑스 Hall D","value":"상세페이지 참고 / 상세페이지 참고","reason":"가격 노출 기준으로 해석할 수 있는 금액이 없습니다.","posterSourceUrls":[],"posterStatus":"verified","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"/images/posters/coex/coex_4637b25b5d804db9.webp","poster":"/images/posters/coex/coex_4637b25b5d804db9.webp","posterUrl":"/images/posters/coex/coex_4637b25b5d804db9.webp","backupPoster":"/images/posters/coex/coex_4637b25b5d804db9.webp"}]},{"key":"invalidDateCount","count":6,"meaning":"일정 문자열에서 날짜를 추출할 수 없음","samples":[{"id":"perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲","title":"10월 이벤트 마녀의 숲체험 프라이빗","genre":"exhibition","venue":"장소 확인 필요","value":"마녀의숲 시간표 기준으로 예약가능","reason":"일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다.","posterSourceUrls":["https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/28/qToM/tgaVAHl8Tp.jpg?width=720&quality=80"],"posterStatus":"verified","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","poster":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","posterUrl":"/images/posters/remote-cache/remote/perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲_cc5d6f8c3c822d4b.webp","backupPoster":"https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/08/28/qToM/tgaVAHl8Tp.jpg?width=720&quality=80"},{"id":"perf_거제맥주축제_경상남도_거제시_~","title":"거제맥주축제","genre":"exhibition","venue":"경상남도 거제시 옥포중앙로 32 3층 더타미","value":"~","reason":"일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다.","posterSourceUrls":[],"posterStatus":"unavailable","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"","poster":"","posterUrl":"","backupPoster":""}]},{"key":"bracketLocationMismatchCount","count":1,"meaning":"제목의 지역 힌트와 장소·주소 불일치","samples":[{"id":"perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓","title":"키즈[경기/김포] 페리 마법의 방 마술공연&마술도구 선물 [5세~11세] 13:30티켓","genre":"activity","venue":"페리 마법의 방 & 청운타로","value":"경기/김포","reason":"제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다.","posterSourceUrls":["https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/Mr1k/roYcARrsUC.jpg?width=720&quality=80"],"posterStatus":"verified","posterCheckedAt":"2026-12-30T00:38:07.098Z","image":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","poster":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","posterUrl":"/images/posters/remote-cache/remote/perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓_1aa8828136a761d8.webp","backupPoster":"https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2025/07/04/Mr1k/roYcARrsUC.jpg?width=720&quality=80"}]}],"warning_total":339},"sources":{"generated_at":"2026-12-29T01:55:06.127Z","totals":{"sources":31,"ok":25,"stale":6,"warning":0,"failing":0,"fresh":25},"biggest":[{"key":"kopis","label":"KOPIS","count":3422,"age_hours":null},{"key":"baseball","label":"KBO","count":2328,"age_hours":null},{"key":"mochaclass","label":"모카클래스","count":1372,"age_hours":null},{"key":"mommom","label":"맘맘","count":1102,"age_hours":null},{"key":"interpark","label":"인터파크 티켓","count":1078,"age_hours":null},{"key":"museum","label":"맘맘 플레이스","count":892,"age_hours":null}],"stale_sources":["interpark","timeticket","festival","movie","culture-portal","kopis"]},"pipeline":{"generated_at":"2026-12-27T22:42:24.083Z","run_id":"52177691398","failures":[{"source":"museum","kind":"timeout","action":"retained-last-good-data","blocking":false}],"detail_coverage":[{"source":"kopis","sample":120,"missingPrice":0,"missingAge":0,"missingRuntime":1,"policy":"warn-and-report-in-github-fallback"},{"source":"interpark","sample":51,"missingPrice":16,"missingAge":3,"missingRuntime":9,"policy":"warn-and-report"}],"stability_status":"warn"}}},"note":"게시본은 종료된 일정을 거르므로 건수 변화가 곧 수집 손실은 아니다(decline 필드 참고)."}
+{
+  "schema": "lets_observability_v1",
+  "run_id": "culture-20261230T233819Z",
+  "observed_at": "2026-12-30T23:38:19.959304+00:00",
+  "service_id": "culture",
+  "source": "persisted_culture_calendar+analysis",
+  "stages": {
+    "collect": {
+      "status": "success",
+      "ok": 7480,
+      "artifact": true
+    },
+    "analyze": {
+      "status": "success",
+      "ok": 7480,
+      "metrics": 4,
+      "quality_issue_count": 6,
+      "detail": "일정 구성·품질 리포트·수집기·파이프라인 분석"
+    },
+    "quality": {
+      "status": "degraded",
+      "quality_issue_count": 358,
+      "blocking_issue_count": 0,
+      "warning_counts": {
+        "bracketLocationMismatchCount": 1,
+        "unknownPriceCount": 113,
+        "invalidDateCount": 5,
+        "outOfSeasonCount": 239
+      },
+      "checked_at": "2026-12-30T00:38:02.412Z",
+      "checked_item_count": 7480
+    },
+    "publish": {
+      "status": "success",
+      "artifact": true
+    }
+  },
+  "counts": {
+    "records": 7480,
+    "increment": 0,
+    "decline": 90,
+    "previous_records": 7570,
+    "undated": 3774,
+    "ending_within_7d": 813,
+    "duplicate_title_venue": 214,
+    "quality_warnings": 358,
+    "analysis_issues": 6
+  },
+  "artifacts": {
+    "calendar": "a7fde26a53ff2870307cbb2e827963a46340f74641099b9097b51ccc40723921"
+  },
+  "analysis": {
+    "schema": "lets_culture_analysis_v1",
+    "generated_at": "2026-12-30T23:38:20.075296+00:00",
+    "metrics_count": 4,
+    "quality": {
+      "issue_count": 6,
+      "issues": [
+        {
+          "severity": "low",
+          "key": "past",
+          "title": "종료일이 지난 일정이 게시되고 있어요",
+          "detail": "123건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+          "count": 123
+        },
+        {
+          "severity": "medium",
+          "key": "dup",
+          "title": "같은 제목·장소가 두 번 이상 있어요",
+          "detail": "214건 — 출처가 다른 같은 일정일 수 있어 화면에서 중복 노출됩니다.",
+          "count": 214
+        },
+        {
+          "severity": "medium",
+          "key": "coords",
+          "title": "좌표가 없어 지도에 못 놓는 일정",
+          "detail": "940건 — 위치 검색·지도 화면에서 빠집니다.",
+          "count": 940
+        },
+        {
+          "severity": "low",
+          "key": "undated",
+          "title": "날짜를 읽을 수 없는 일정",
+          "detail": "3774건 — 상시·기간 미정 항목. 일정 목록에서 날짜 없이 표시됩니다.",
+          "count": 3774
+        },
+        {
+          "severity": "medium",
+          "key": "quality",
+          "title": "품질 경고가 남아 있어요",
+          "detail": "outOfSeason 239, unknownPrice 113, invalidDate 5, bracketLocationMismatch 1",
+          "count": 358
+        },
+        {
+          "severity": "medium",
+          "key": "pipeline",
+          "title": "최근 파이프라인 실패가 기록돼 있어요",
+          "detail": "mommom:scraper-failure",
+          "count": 1
+        }
+      ]
+    },
+    "sections": {
+      "inventory": {
+        "records": 7480,
+        "dated": 3706,
+        "undated": 3774,
+        "ending_today": 572,
+        "ending_within_7d": 813,
+        "ending_within_30d": 1863,
+        "past_but_published": 123,
+        "open_run": 85,
+        "by_genre": [
+          {
+            "key": "class",
+            "count": 1375
+          },
+          {
+            "key": "museum",
+            "count": 1312
+          },
+          {
+            "key": "tourism",
+            "count": 848
+          },
+          {
+            "key": "activity",
+            "count": 798
+          },
+          {
+            "key": "exhibition",
+            "count": 637
+          },
+          {
+            "key": "classic_tradition",
+            "count": 600
+          },
+          {
+            "key": "musical",
+            "count": 532
+          },
+          {
+            "key": "concert",
+            "count": 435
+          },
+          {
+            "key": "play",
+            "count": 279
+          },
+          {
+            "key": "basketball",
+            "count": 199
+          },
+          {
+            "key": "handball",
+            "count": 146
+          },
+          {
+            "key": "volleyball",
+            "count": 131
+          }
+        ],
+        "by_region": [
+          {
+            "key": "서울",
+            "count": 2884
+          },
+          {
+            "key": "경기",
+            "count": 1496
+          },
+          {
+            "key": "부산",
+            "count": 425
+          },
+          {
+            "key": "제주",
+            "count": 327
+          },
+          {
+            "key": "강원",
+            "count": 254
+          },
+          {
+            "key": "인천",
+            "count": 243
+          },
+          {
+            "key": "충남",
+            "count": 234
+          },
+          {
+            "key": "경남",
+            "count": 228
+          },
+          {
+            "key": "경북",
+            "count": 222
+          },
+          {
+            "key": "대구",
+            "count": 175
+          },
+          {
+            "key": "충북",
+            "count": 172
+          },
+          {
+            "key": "전남",
+            "count": 171
+          }
+        ],
+        "duplicate_ids": 0,
+        "duplicate_title_venue": 214,
+        "missing_price": 1517,
+        "missing_image": 15,
+        "missing_coords": 940,
+        "missing_address": 424
+      },
+      "quality_report": {
+        "status": "warn",
+        "checked_at": "2026-12-30T00:38:02.412Z",
+        "item_count": 7480,
+        "blocking": 0,
+        "warnings": [
+          {
+            "key": "outOfSeasonCount",
+            "count": 239,
+            "meaning": "계절과 맞지 않는 시즌 키워드(겨울철 물놀이 등)",
+            "samples": [
+              {
+                "id": "perf_카운트다운_부산_부산광역시_수영구_20261231",
+                "title": "카운트다운 부산",
+                "genre": "exhibition",
+                "venue": "위치대한민국 부산광역시 수영구 민락동 광남로 271 1층",
+                "value": "2026.12.31 (목) ~ 2027.01.01 (금)",
+                "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+              },
+              {
+                "id": "perf_군산_오션팔레트_입장권_해양체험_비누_연날리기_스쿠버_서핑_군산_오_6acd8f72",
+                "title": "군산 오션팔레트 입장권(해양체험/비누/연날리기/스쿠버/서핑)",
+                "genre": "exhibition",
+                "venue": "오션팔레트",
+                "value": "2026.11.23 (월) ~ 2026.12.31 (목)",
+                "reason": "현재 계절과 맞지 않는 시즌 키워드가 포함되어 있습니다."
+              }
+            ]
+          },
+          {
+            "key": "unknownPriceCount",
+            "count": 113,
+            "meaning": "가격 문자열에서 금액을 해석할 수 없음",
+            "samples": [
+              {
+                "id": "perf_카운트다운_판타지_2026_2027_킨텍스_전시홀_6C_전시홀_7_전시홀_8_전시홀_9_213361fe",
+                "title": "카운트다운 판타지 2026-2027",
+                "genre": "exhibition",
+                "venue": "킨텍스 전시홀 6C , 전시홀 7 , 전시홀 8 , 전시홀 9 , 전시홀 10A",
+                "value": "상세페이지 참고 / 상세페이지 참고",
+                "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+              },
+              {
+                "id": "perf_2026_코리아_뮤직_위드_클래식_더_케이마스터_2026_27_엠씨더맥스_이수_콘_e107a00c",
+                "title": "2026 코리아 뮤직 위드 클래식 [더 케이마스터] - 2026-27 엠씨더맥스 이수 콘서트",
+                "genre": "exhibition",
+                "venue": "코엑스 Hall D",
+                "value": "상세페이지 참고 / 상세페이지 참고",
+                "reason": "가격 노출 기준으로 해석할 수 있는 금액이 없습니다."
+              }
+            ]
+          },
+          {
+            "key": "invalidDateCount",
+            "count": 5,
+            "meaning": "일정 문자열에서 날짜를 추출할 수 없음",
+            "samples": [
+              {
+                "id": "perf_10월_이벤트_마녀의_숲체험_프라이빗_예약_후_협의하여_결정됩니다_마녀의숲",
+                "title": "10월 이벤트 마녀의 숲체험 프라이빗",
+                "genre": "exhibition",
+                "venue": "장소 확인 필요",
+                "value": "마녀의숲 시간표 기준으로 예약가능",
+                "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+              },
+              {
+                "id": "perf_페리_마법의_방_마술공연_마술도구_선물_5세_11세_15_30티켓",
+                "title": "페리 마법의 방 마술공연&마술도구 선물 [5세~11세] 15:30티켓",
+                "genre": "activity",
+                "venue": "운양동, 에이스프라자",
+                "value": "매주 토요일",
+                "reason": "일정 문자열에서 표시 가능한 날짜를 추출하지 못했습니다."
+              }
+            ]
+          },
+          {
+            "key": "bracketLocationMismatchCount",
+            "count": 1,
+            "meaning": "제목의 지역 힌트와 장소·주소 불일치",
+            "samples": [
+              {
+                "id": "perf_키즈_경기_김포_페리_마법의_방_마술공연_마술도구_선물_5세_11세_13_30티켓",
+                "title": "키즈[경기/김포] 페리 마법의 방 마술공연&마술도구 선물 [5세~11세] 13:30티켓",
+                "genre": "activity",
+                "venue": "페리 마법의 방 & 청운타로",
+                "value": "경기/김포",
+                "reason": "제목의 지역 힌트가 표시 장소/주소와 맞지 않습니다."
+              }
+            ]
+          }
+        ],
+        "warning_total": 358
+      },
+      "sources": {
+        "generated_at": "2026-12-30T00:38:04.799Z",
+        "totals": {
+          "sources": 31,
+          "ok": 31,
+          "stale": 0,
+          "warning": 0,
+          "failing": 0,
+          "fresh": 31
+        },
+        "biggest": [
+          {
+            "key": "kopis",
+            "label": "KOPIS",
+            "count": 3319,
+            "age_hours": null
+          },
+          {
+            "key": "baseball",
+            "label": "KBO",
+            "count": 2328,
+            "age_hours": null
+          },
+          {
+            "key": "mochaclass",
+            "label": "모카클래스",
+            "count": 1370,
+            "age_hours": null
+          },
+          {
+            "key": "interpark",
+            "label": "인터파크 티켓",
+            "count": 1194,
+            "age_hours": null
+          },
+          {
+            "key": "mommom",
+            "label": "맘맘",
+            "count": 1101,
+            "age_hours": null
+          },
+          {
+            "key": "museum",
+            "label": "맘맘 플레이스",
+            "count": 901,
+            "age_hours": null
+          }
+        ],
+        "stale_sources": []
+      },
+      "pipeline": {
+        "generated_at": "2026-12-30T00:37:50.930Z",
+        "run_id": "52635135913",
+        "failures": [
+          {
+            "source": "mommom",
+            "kind": "scraper-failure",
+            "action": "retry-and-retain-on-failure",
+            "blocking": false
+          }
+        ],
+        "detail_coverage": [
+          {
+            "source": "kopis",
+            "sample": 120,
+            "missingPrice": 0,
+            "missingAge": 0,
+            "missingRuntime": 1,
+            "policy": "warn-and-report-in-github-fallback"
+          },
+          {
+            "source": "interpark",
+            "sample": 53,
+            "missingPrice": 11,
+            "missingAge": 1,
+            "missingRuntime": 8,
+            "policy": "warn-and-report"
+          }
+        ],
+        "stability_status": "warn"
+      }
+    }
+  },
+  "note": "게시본은 종료된 일정을 거르므로 건수 변화가 곧 수집 손실은 아니다(decline 필드 참고)."
+}
