@@ -138,6 +138,7 @@ export function safePerformance(data: any): Performance | null {
         // Ranking & Enhanced Date
         rank: (typeof data.rank === 'number') ? data.rank : (typeof data.rank === 'string' && !isNaN(parseInt(data.rank)) ? parseInt(data.rank) : undefined),
         dateRaw: typeof data.dateRaw === 'string' ? data.dateRaw : undefined,
+        dateStatus: data.dateStatus === 'scheduled' || data.dateStatus === 'open_run' || data.dateStatus === 'always_open' || data.dateStatus === 'by_reservation' || data.dateStatus === 'unknown' ? data.dateStatus : undefined,
 
         // Location
         lat: typeof data.lat === 'number' ? data.lat : undefined,

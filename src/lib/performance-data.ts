@@ -3,6 +3,7 @@ import { safeArray, safePerformanceList } from '@/lib/data-safety';
 import type {
     DataBuildInfo,
     DataQualitySummary,
+    DateStatusSummary,
     DataSourceFreshness,
     DataSourceHealthSummary,
     DataSourceSummary,
@@ -160,6 +161,23 @@ function normalizeDisplayIntegritySummary(value: unknown): DisplayIntegritySumma
         invalidDateCount: typeof candidate.invalidDateCount === 'number' ? candidate.invalidDateCount : 0,
         duplicateTimeCount: typeof candidate.duplicateTimeCount === 'number' ? candidate.duplicateTimeCount : 0,
         outOfSeasonCount: typeof candidate.outOfSeasonCount === 'number' ? candidate.outOfSeasonCount : 0,
+    };
+}
+
+function normalizeDateStatusSummary(value: unknown): DateStatusSummary | null {
+    if (!value || typeof value !== 'object') return null;
+    const candidate = value as Partial<DateStatusSummary>;
+    const num = (input: unknown) => (typeof input === 'number' && Number.isFinite(input) ? input : 0);
+    return {
+        total: num(candidate.total),
+        scheduled: num(candidate.scheduled),
+        openRun: num(candidate.openRun),
+        alwaysOpen: num(candidate.alwaysOpen),
+        byReservation: num(candidate.byReservation),
+        unknown: num(candidate.unknown),
+        scheduledSharePct: num(candidate.scheduledSharePct),
+        alwaysAvailableSharePct: num(candidate.alwaysAvailableSharePct),
+        unknownSharePct: num(candidate.unknownSharePct),
     };
 }
 
@@ -451,6 +469,7 @@ export function getDataBuildInfo(): DataBuildInfo | null {
         sourceHealthSummary: normalizeSourceHealthSummary(candidate.sourceHealthSummary),
         sourceFunnelSummary: normalizeSourceFunnelSummary(candidate.sourceFunnelSummary),
         sourceQualityOpportunitySummary: normalizeSourceQualityOpportunitySummary(candidate.sourceQualityOpportunitySummary),
+        dateStatusSummary: normalizeDateStatusSummary(candidate.dateStatusSummary),
         venueCanonicalizationSummary: normalizeVenueCanonicalizationSummary(candidate.venueCanonicalizationSummary),
         venueMasterSummary: normalizeVenueMasterSummary(candidate.venueMasterSummary),
         venuePlaceMatchingSummary: normalizeVenuePlaceMatchingSummary(candidate.venuePlaceMatchingSummary),

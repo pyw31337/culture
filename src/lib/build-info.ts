@@ -245,6 +245,18 @@ export interface OperationsSummary {
     schedulerConfigured: boolean;
 }
 
+export interface DateStatusSummary {
+    total: number;
+    scheduled: number;
+    openRun: number;
+    alwaysOpen: number;
+    byReservation: number;
+    unknown: number;
+    scheduledSharePct: number;
+    alwaysAvailableSharePct: number;
+    unknownSharePct: number;
+}
+
 export interface DataBuildInfo {
     generatedAt: string;
     version: string;
@@ -257,6 +269,7 @@ export interface DataBuildInfo {
     sourceHealthSummary: DataSourceHealthSummary | null;
     sourceFunnelSummary?: SourceFunnelSummary | null;
     sourceQualityOpportunitySummary?: SourceQualityOpportunitySummary | null;
+    dateStatusSummary?: DateStatusSummary | null;
     venueCanonicalizationSummary?: VenueCanonicalizationSummary | null;
     venueMasterSummary?: VenueMasterSummary | null;
     venuePlaceMatchingSummary?: VenuePlaceMatchingSummary | null;

@@ -1,8 +1,10 @@
 import { buildDisplayIntegrityReport, readPublicDisplayIntegrityInputs } from './utils/display-integrity';
+import { buildDateStatusReport } from './utils/date-status';
 
 function main() {
     const { performances, venues } = readPublicDisplayIntegrityInputs();
     const report = buildDisplayIntegrityReport(performances, venues);
+    const dateStatus = buildDateStatusReport(performances);
 
     console.log(`🔎 표시 정합성 검사: ${report.itemCount}건 점검`);
     console.log(`- 차단 이슈: ${report.blockingIssueCount}건`);
@@ -11,6 +13,9 @@ function main() {
     console.log(`- 무료 가격 의심: ${report.suspiciousFreePriceCount}건`);
     console.log(`- 가격 미상 참고: ${report.unknownPriceCount}건`);
     console.log(`- 날짜 해석 참고: ${report.invalidDateCount}건`);
+    console.log(
+        `- 일정 상태: 확정 ${dateStatus.counts.scheduled} · 상시/연중무휴 ${dateStatus.counts.alwaysOpen} · 오픈런 ${dateStatus.counts.openRun} · 예약 후 안내 ${dateStatus.counts.byReservation} · 미상 ${dateStatus.counts.unknown}`
+    );
     console.log(`- 시간 중복 참고: ${report.duplicateTimeCount}건`);
     console.log(`- 비시즌 참고: ${report.outOfSeasonCount}건`);
 

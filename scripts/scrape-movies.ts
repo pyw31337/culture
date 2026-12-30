@@ -293,7 +293,7 @@ async function scrapeMovies() {
 
         // Optimization: Only skip if we have EVERYTHING AND it is NOT a real-time update target (which requires fresh stats daily)
         if (!isRealTimeTarget && existing && existing.image && existing.cast && existing.director && 
-            existing.venue !== '등급 미정' && existing.budget && existing.budgetKRW && 
+            existing.ageRating !== '등급 미정' && existing.budget && existing.budgetKRW && 
             existing.reservationRate && existing.audienceCount && existing.roi &&
             existing.description && existing.link && !existing.posterFallback &&
             existing.platforms && existing.keywords && existing.stillImages &&
@@ -333,7 +333,7 @@ async function scrapeMovies() {
                 await page?.close();
             }
 
-            const rating = kobisDetail?.audits?.[0]?.watchGradeNm || existing?.venue || '등급 미정';
+            const rating = kobisDetail?.audits?.[0]?.watchGradeNm || existing?.ageRating || '등급 미정';
             const kobisGenres = kobisDetail?.genres?.map((g: any) => g.genreNm) || [];
             
             // Refined Filter: Rely on official rating grade, adult flags, and popularity indicators instead of title keywords.
@@ -417,7 +417,8 @@ async function scrapeMovies() {
                 rank: m.rank,
                 director: directorName,
                 cast: castNames,
-                venue: rating,
+                // venue 는 상영 장소가 아니라 상영등급을 담던 자리였다 — 등급은 ageRating 에만 저장한다.
+                venue: '',
                 ageRating: rating,
                 runningTime: tmdb?.runtime ? `${tmdb.runtime}분` : (existing?.runningTime || (kobisDetail?.showTm ? `${kobisDetail.showTm}분` : '')),
                 budget: finalBudget,

@@ -7,6 +7,7 @@ import { Performance, Genre } from '@/types';
 import { FUTURES_TEAM_LOGOS } from '@/lib/constants';
 import { getOptimizedUrl, cleanTitle, formatUnifiedDate } from '@/lib/utils';
 import { getSportsTicketBaySummary, getSportsTicketingInfo } from '@/lib/sports-ticketing';
+import { isMovieRatingText } from '@/lib/venue-normalization';
 
 // Genre-specific fallback images
 const _BP = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -616,7 +617,9 @@ function splitAddressLikeVenue(rawVenue: string, title: string) {
 export function transformPerformance(raw: RawPerformance, source?: string): Performance {
     // 1. Source-specific field normalization (Explicit String Casts for Runtime Safety)
     let title = String(raw.title || '');
-    let rawVenue = String(raw.venue || raw.place || raw.title || '');
+    // 영화는 장소(venue)가 없는 콘텐츠다. 빈 venue 를 제목으로 메우면 제목 속 '유럽' 같은 단어가 해외 콘텐츠 필터에 걸린다.
+    const isMovieSource = source === 'movie' || raw.genre === 'movie';
+    let rawVenue = String(raw.venue || raw.place || (isMovieSource ? '' : raw.title) || '');
     if (source === 'timeticket' || /timeticket\.co\.kr/i.test(String(raw.link || raw.website || ''))) {
         rawVenue = sanitizeTimeTicketVenue(rawVenue, String(raw.description || raw.feesAndPrograms || ''), String(raw.address || ''));
     }
@@ -734,6 +737,13 @@ export function transformPerformance(raw: RawPerformance, source?: string): Perf
         region = raw.region || '서울';
     } else if (source === 'movie') {
         genre = 'movie';
+        // 영화 venue 자리에는 상영등급이 들어 있었다(2026-12-30 이전 movies.json). 등급은 ageRating 으로 옮기고 venue 는 비운다.
+        if (isMovieRatingText(venue)) {
+            if (!age) age = venue;
+            venue = '';
+        } else if (venue === title) {
+            venue = '';
+        }
     } else if (source === 'kopis' && raw.genre) {
         // KOPIS specific normalization
         const kg = raw.genre;

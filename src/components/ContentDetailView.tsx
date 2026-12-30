@@ -19,6 +19,7 @@ import SportsTeamLogoOverlay from './performance/SportsTeamLogoOverlay';
 import { useUserPreferences } from '@/hooks/useUserPreferences';
 import SessionCalendar from './performance/SessionCalendar';
 import SectionInfoPopover from './performance/SectionInfoPopover'; import { cleanPersonName, normalizePersonName, resolveLetsPeopleLinks, splitPersonNames } from '@/lib/letspeople';
+import { getPerformanceDateDetailLabel, getPerformanceDateStatus } from '@/lib/event-dates';
 
 
 interface ContentDetailViewProps {
@@ -262,7 +263,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
             })
             .filter((cast): cast is { name: string } => Boolean(cast));
     }, [p.cast]);
-    const hasCast = castMembers.length > 0; const [personLinks, setPersonLinks] = useState<Map<string, string | null>>(new Map()); const directorNames = useMemo(() => splitPersonNames(p.director), [p.director]); const crewMembers = useMemo(() => (p.crew ?? []).slice(0, 5).map((label) => ({ label, name: cleanPersonName(label) })).filter(({ name }) => name), [p.crew]); useEffect(() => { let canceled = false; const names = [...castMembers.map(({ name }) => name), ...directorNames, ...(mode === 'standalone' ? crewMembers.map(({ name }) => name) : [])]; if (names.length) resolveLetsPeopleLinks(names).then((links) => { if (!canceled) setPersonLinks(links); }).catch(() => undefined); return () => { canceled = true; }; }, [castMembers, directorNames, crewMembers, mode]); const personLink = (name: string) => personLinks.get(normalizePersonName(cleanPersonName(name))) ?? null;
+    const hasCast = castMembers.length > 0; const [personLinks, setPersonLinks] = useState<Map<string, string | null>>(new Map()); const directorNames = useMemo(() => splitPersonNames(p.director), [p.director]); const crewMembers = useMemo(() => (p.crew ?? []).slice(0, 5).map((label) => ({ label, name: cleanPersonName(label) })).filter(({ name }) => name), [p.crew]); useEffect(() => { let canceled = false; const names = [...castMembers.map(({ name }) => name), ...directorNames, ...(mode === 'standalone' ? crewMembers.map(({ name }) => name) : [])]; if (names.length) resolveLetsPeopleLinks(names).then((links) => { if (!canceled) setPersonLinks(links); }).catch(() => undefined); return () => { canceled = true; }; }, [castMembers, directorNames, crewMembers, mode]); const personLink = (name: string) => personLinks.get(normalizePersonName(cleanPersonName(name))) ?? null; const personLinkKind = (url: string) => (url.includes('/person.html') ? '인물' : '검색');
     const rawImg = p.image || p.poster || p.backupPoster || p.posterUrl || '';
     const [imgSrc, setImgSrc] = useState(rawImg ? getDetailHeroImageUrl(rawImg) : '');
     useEffect(() => {
@@ -589,7 +590,10 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         });
                                     }
 
-                                    const dateText = formatUnifiedDate(p.date);
+                                    const dateStatus = getPerformanceDateStatus(p);
+                                    const dateText = dateStatus === 'scheduled'
+                                        ? formatUnifiedDate(p.date || p.dateRaw || '')
+                                        : getPerformanceDateDetailLabel(p);
                                     if (dateText && p.genre !== 'tourism') {
                                         infoItems.push({ icon: Calendar, label: isMovie ? '개봉' : '일정', text: dateText, color: 'text-blue-500' });
                                     }
@@ -872,7 +876,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                     <span className="text-xs font-bold text-gray-500 dark:text-gray-400 whitespace-nowrap leading-4">{item.label}</span>
                                                 </div>
                                                 <div className="flex flex-col gap-1 flex-1 min-w-0">
-                                                    {item.personNames?.length ? (<span className="flex flex-wrap items-center gap-x-1 text-base font-bold text-gray-700 dark:text-gray-300">{item.personNames.map((name, nameIdx) => { const url = personLink(name); return (<Fragment key={name}>{nameIdx > 0 && <span aria-hidden="true">, </span>}{url ? (<a href={url} target="_blank" rel="noopener noreferrer" title={`${name} 렛츠피플 인물`} aria-label={`${name} 렛츠피플 인물 새창열기`} className="font-extrabold text-emerald-600 hover:underline dark:text-emerald-400" onClick={(e) => e.stopPropagation()}>{name}</a>) : (<span>{name}</span>)}</Fragment>); })}</span>) : item.isLink ? (
+                                                    {item.personNames?.length ? (<span className="flex flex-wrap items-center gap-x-1 text-base font-bold text-gray-700 dark:text-gray-300">{item.personNames.map((name, nameIdx) => { const url = personLink(name); return (<Fragment key={name}>{nameIdx > 0 && <span aria-hidden="true">, </span>}{url ? (<a href={url} target="_blank" rel="noopener noreferrer" title={`${name} 렛츠피플 ${personLinkKind(url)}`} aria-label={`${name} 렛츠피플 ${personLinkKind(url)} 새창열기`} className="font-extrabold text-emerald-600 hover:underline dark:text-emerald-400" onClick={(e) => e.stopPropagation()}>{name}</a>) : (<span>{name}</span>)}</Fragment>); })}</span>) : item.isLink ? (
                                                         item.href ? (
                                                             <a
                                                                 href={item.href}
@@ -1109,8 +1113,8 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                                 href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
-                                                title={url ? `${name} 렛츠피플 인물` : undefined}
-                                                aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
+                                                title={url ? `${name} 렛츠피플 ${personLinkKind(url)}` : undefined}
+                                                aria-label={url ? `${name} 렛츠피플 ${personLinkKind(url)} 새창열기` : undefined}
                                                 className={url ? `${castClasses} text-emerald-600 hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-500/10` : `${castClasses} text-gray-400 dark:text-gray-500`}
                                                 onClick={(e) => e.stopPropagation()}
                                             >
@@ -1129,7 +1133,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         const castClasses = "inline-flex min-h-[22px] items-center justify-center rounded-md border border-black/5 bg-gray-50 px-3 py-1 text-xs font-bold leading-none transition-colors dark:border-white/5 dark:bg-white/5";
                                         return (
                                             <a 
-                                                key={idx} title={url ? `${name} 렛츠피플 인물` : undefined} aria-label={url ? `${name} 렛츠피플 인물 새창열기` : undefined}
+                                                key={idx} title={url ? `${name} 렛츠피플 ${personLinkKind(url)}` : undefined} aria-label={url ? `${name} 렛츠피플 ${personLinkKind(url)} 새창열기` : undefined}
                                                 href={url ?? undefined}
                                                 target="_blank" 
                                                 rel="noopener noreferrer" 
