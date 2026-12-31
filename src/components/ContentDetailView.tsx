@@ -20,6 +20,7 @@ import { useUserPreferences } from '@/hooks/useUserPreferences';
 import SessionCalendar from './performance/SessionCalendar';
 import SectionInfoPopover from './performance/SectionInfoPopover'; import { cleanPersonName, normalizePersonName, resolveLetsPeopleLinks, splitPersonNames } from '@/lib/letspeople';
 import { getPerformanceDateDetailLabel, getPerformanceDateStatus } from '@/lib/event-dates';
+import { LedgerPeopleLinks, LedgerStationRow, useLedgerLinks } from './performance/LedgerLinks';
 import { cleanDisplayText, formatAgeRatingDisplay, formatPriceDisplay, formatVenueAmenities, formatVenueDisplay } from '@/lib/display-normalize';
 
 
@@ -265,6 +266,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
             .filter((cast): cast is { name: string } => Boolean(cast));
     }, [p.cast]);
     const hasCast = castMembers.length > 0; const [personLinks, setPersonLinks] = useState<Map<string, string | null>>(new Map()); const directorNames = useMemo(() => splitPersonNames(p.director), [p.director]); const crewMembers = useMemo(() => (p.crew ?? []).slice(0, 5).map((label) => ({ label, name: cleanPersonName(label) })).filter(({ name }) => name), [p.crew]); useEffect(() => { let canceled = false; const names = [...castMembers.map(({ name }) => name), ...directorNames, ...(mode === 'standalone' ? crewMembers.map(({ name }) => name) : [])]; if (names.length) resolveLetsPeopleLinks(names).then((links) => { if (!canceled) setPersonLinks(links); }).catch(() => undefined); return () => { canceled = true; }; }, [castMembers, directorNames, crewMembers, mode]); const personLink = (name: string) => personLinks.get(normalizePersonName(cleanPersonName(name))) ?? null; const personLinkKind = (url: string) => (url.includes('/person.html') ? '인물' : '검색');
+    const ledgerLinks = useLedgerLinks(p);
     const rawImg = p.image || p.poster || p.backupPoster || p.posterUrl || '';
     const [imgSrc, setImgSrc] = useState(rawImg ? getDetailHeroImageUrl(rawImg) : '');
     useEffect(() => {
@@ -918,6 +920,7 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                         </div>
                                     ));
                                 })()}
+                                <LedgerStationRow stations={ledgerLinks.stations} />
                             </div>
 
                             {/* Enhanced Price List (Table style) */}
@@ -1149,6 +1152,8 @@ export default function ContentDetailView({ performance: p, allPerformances = []
                                     })}
                                 </div>
                             )}
+
+                            <LedgerPeopleLinks links={ledgerLinks} />
 
                             {/* Movie Synopsis Section - Dedicated below cast for movies */}
                             {hasMovieSynopsis && (

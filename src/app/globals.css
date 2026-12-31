@@ -955,3 +955,10 @@ html.lauth-lock nav { z-index: 120 !important; }
 .alarm-keyword-input {
   font-size: var(--lds-input-fs, 16px);
 }
+
+/* 원장 연결 링크(렛츠아트·렛츠뮤직·렛츠메트로): 터치 기기에서 탭 뒤 hover 밑줄 강조가 고착되지 않게 한다. */
+@media (hover: none) {
+  a.lds-entity:hover {
+    text-decoration-color: color-mix(in srgb, currentColor 30%, transparent);
+  }
+}
