@@ -177,7 +177,7 @@ async function main() {
         indexed_keys: indexedKeys,
         buckets: 256,
         shard_template: 'ledger/name-shards/item/{shard}.json',
-        id_pattern: '^[A-Za-z0-9가-힣_~][A-Za-z0-9가-힣_~.-]*$',
+        id_pattern: '^[A-Za-z0-9가-힣_~][A-Za-z0-9가-힣_~.:*-]*$',
         landing_template: 'culture/#p={id}',
         fallback_url: 'culture/',
       },
