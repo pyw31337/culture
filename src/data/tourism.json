@@ -11909,6 +11909,48 @@
     "lng": 127.7893
   },
   {
+    "id": "visitkorea_48ca3374-9ce9-4c31-ab65-8fc9460680ad",
+    "title": "근포땅굴",
+    "venue": "근포땅굴",
+    "region": "경남",
+    "date": "상시",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
+    "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=48ca3374-9ce9-4c31-ab65-8fc9460680ad",
+    "genre": "tourism",
+    "category": "관광/여행",
+    "description": "거제시 남부면 근포마을 뒤편 바닷가에 5개의 땅굴이 있는데 그중 일부이다. 일제 강점기 때 파 놓았던 것으로 1941년 일본군이 외지인 보급대를 동원하여 발파작업 등으로 포진지 용도로 굴착하다 1945년 해방이 되자 중단되었다고 한다. 땅굴 중 쌍굴이 있는데 내부가 H자형으로 서로 관통되어 있다. 최근 인생사진 촬영 명소로 입소문을 타면서 거제 여행 필수 코스로 알려져 있으며, 사진은 노을이 질 무렵에 찍는 것이 가장 좋은 사진이 나오는 곳이며, 해 질 무렵 동굴 밖으로 보이는 풍경과 역광으로 실루엣만 보이는 인물사진은 감탄을 일으킨다.",
+    "synopsisImages": [
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f3b57d6e-ba31-4cd0-bac5-b2038b091669",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a86b8f15-78a1-4c29-997b-4022e94b20cb",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=22aedf19-1239-4cb6-9f36-fb3f1c9d9c08",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=97efca86-e2ce-4b82-ab58-8db616f57f46",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=bce94350-933e-428f-b131-58a4c3035a9b",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1afbd62e-7ec7-42bd-8216-d05df3f0ddbf&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a"
+    ],
+    "price": "무료",
+    "priceDetail": "",
+    "operatingHours": "상시 개방",
+    "contact": "거제관광안내소 055-639-4178",
+    "address": "경상남도 거제시 남부면 근포3길 42-14",
+    "closedDays": "연중무휴",
+    "website": "",
+    "parking": "가능",
+    "parkingFee": "",
+    "status": "",
+    "ageDetail": "",
+    "facilities": "",
+    "restrooms": "있음",
+    "source": "tourism",
+    "dataCollectedAt": "2026-12-30T23:50:41.129Z",
+    "lat": 34.7229,
+    "lng": 128.5908
+  },
+  {
     "id": "visitkorea_0047b203-d422-492e-bbe1-1554de519405",
     "title": "서대문자연사박물관",
     "venue": "서대문자연사박물관",
@@ -11946,7 +11988,7 @@
     "facilities": "전시실 / 시청각실 / 북파크 / 뮤지엄숍 / 카페 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:44.851Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.248Z",
     "lat": 37.5766949504464,
     "lng": 126.93783623533
   },
@@ -11988,7 +12030,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.492Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.356Z",
     "lat": 35.18981203682584,
     "lng": 126.82013494121703
   },
@@ -12031,7 +12073,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.482Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.343Z",
     "lat": 36.76160346109916,
     "lng": 128.07698910808185
   },
@@ -12073,7 +12115,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.988Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.350Z",
     "lat": 37.1366135813994,
     "lng": 128.211258939365
   },
@@ -12116,7 +12158,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.975Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.363Z",
     "lat": 37.7871,
     "lng": 127.0837
   },
@@ -12159,7 +12201,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.182Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.370Z",
     "lat": 37.3259007615581,
     "lng": 129.020542184904
   },
@@ -12202,7 +12244,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.502Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.423Z",
     "lat": 38.1767958001438,
     "lng": 127.297938835311
   },
@@ -12245,7 +12287,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.946Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.433Z",
     "lat": 35.5465688723355,
     "lng": 128.716773147344
   },
@@ -12288,7 +12330,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.963Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.450Z",
     "lat": 37.543071581483325,
     "lng": 127.04179844597822
   },
@@ -12331,7 +12373,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:45.872Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.442Z",
     "lat": 35.1879887826811,
     "lng": 127.624066167195
   },
@@ -12374,7 +12416,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:46.180Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.456Z",
     "lat": 37.19824170448699,
     "lng": 127.44642927713905
   },
@@ -12417,7 +12459,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:46.261Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.494Z",
     "lat": 38.1828830781178,
     "lng": 128.609482918206
   },
@@ -12460,7 +12502,7 @@
     "facilities": "전시실 / 야외정원 / 상품관 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:46.274Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.505Z",
     "lat": 37.521116788705534,
     "lng": 126.97911242871115
   },
@@ -12503,7 +12545,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:46.321Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.514Z",
     "lat": 37.5514,
     "lng": 126.9005
   },
@@ -12546,7 +12588,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:46.303Z",
+    "dataCollectedAt": "2026-12-31T10:29:33.523Z",
     "lat": 37.3765557063061,
     "lng": 127.152412248043
   },
@@ -12588,7 +12630,7 @@
     "facilities": "골프장 / 프로샵 / 스타트하우스 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:47.851Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.720Z",
     "lat": 38.20987391492742,
     "lng": 128.4946808864959
   },
@@ -12630,7 +12672,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:47.873Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.731Z",
     "lat": 35.6890301946692,
     "lng": 129.471870546961
   },
@@ -12673,7 +12715,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:47.862Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.742Z",
     "lat": 36.2772741189966,
     "lng": 126.538553979218
   },
@@ -12715,7 +12757,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:47.840Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.715Z",
     "lat": 35.62043782195136,
     "lng": 126.46997145957262
   },
@@ -12758,7 +12800,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:47.883Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.726Z",
     "lat": 35.736487609412,
     "lng": 128.04105305151361
   },
@@ -12799,7 +12841,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.167Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.784Z",
     "lat": 33.4591976872661,
     "lng": 126.310597879465
   },
@@ -12842,7 +12884,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.204Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.796Z",
     "lat": 37.229801995579066,
     "lng": 129.34524318531115
   },
@@ -12883,7 +12925,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.184Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.803Z",
     "lat": 36.75731113909544,
     "lng": 127.2240957448181
   },
@@ -12924,7 +12966,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.194Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.810Z",
     "lat": 36.8007207383151,
     "lng": 127.149301397873
   },
@@ -12967,7 +13009,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.218Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.828Z",
     "lat": 34.720841,
     "lng": 127.988094
   },
@@ -13010,7 +13052,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.474Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.851Z",
     "lat": 34.8265982066443,
     "lng": 128.425076455095
   },
@@ -13053,7 +13095,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.497Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.890Z",
     "lat": 37.555923,
     "lng": 126.965159
   },
@@ -13096,7 +13138,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.506Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.876Z",
     "lat": 38.5147109302787,
     "lng": 128.417371686936
   },
@@ -13139,7 +13181,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.525Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.881Z",
     "lat": 36.60378976091961,
     "lng": 126.41140862077368
   },
@@ -13182,7 +13224,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:48.535Z",
+    "dataCollectedAt": "2026-12-31T10:29:34.895Z",
     "lat": 37.8276429519014,
     "lng": 127.883681152558
   },
@@ -13225,7 +13267,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.045Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.109Z",
     "lat": 38.19054873466671,
     "lng": 128.60193333073718
   },
@@ -13268,7 +13310,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.055Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.127Z",
     "lat": 35.327758323916,
     "lng": 126.985559013142
   },
@@ -13311,7 +13353,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.087Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.115Z",
     "lat": 34.7307586807684,
     "lng": 127.739306066093
   },
@@ -13354,7 +13396,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.077Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.122Z",
     "lat": 35.8363424335433,
     "lng": 129.282142397125
   },
@@ -13396,7 +13438,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.096Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.103Z",
     "lat": 37.5113096112036,
     "lng": 127.098141751177
   },
@@ -13439,7 +13481,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.349Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.171Z",
     "lat": 37.51782055627669,
     "lng": 126.97085116144625
   },
@@ -13481,7 +13523,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.368Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.177Z",
     "lat": 37.7413696460837,
     "lng": 126.492830673403
   },
@@ -13524,7 +13566,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.385Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.184Z",
     "lat": 37.8895364868545,
     "lng": 126.740185526631
   },
@@ -13565,7 +13607,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.398Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.190Z",
     "lat": 37.1208,
     "lng": 126.685
   },
@@ -13608,7 +13650,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.423Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.218Z",
     "lat": 36.8019154842592,
     "lng": 126.704274917428
   },
@@ -13618,24 +13660,24 @@
     "venue": "길상사(서울)",
     "region": "서울",
     "date": "상시",
-    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=3b36a47d-7736-4673-8d99-0f643f884054",
-    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=3b36a47d-7736-4673-8d99-0f643f884054",
-    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=3b36a47d-7736-4673-8d99-0f643f884054",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=03056c41-2d63-4eba-93b3-5f5dcdc763ae",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=03056c41-2d63-4eba-93b3-5f5dcdc763ae",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=03056c41-2d63-4eba-93b3-5f5dcdc763ae",
     "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1a007b60-c892-46c3-94dc-c7051ac9fa4f",
     "genre": "tourism",
     "category": "관광/여행",
-    "description": "길상사는 서울 성북구 성북동 삼각산 자락에 위치한 대한불교조계종 사찰이다. 1987년에 김영한 여사가 법정스님의 무소유 청빈 사상에 감동받아 7,000여 평의 대지와 40여 동의 부동산을 기증하며 길상사의 역사가 시작되었다. 법정스님은 1995년에 대법사로 등록하고, 1997년 12월 14일에 길상사로 개명하여 창건되었다. 길상사는 극락전, 설법전, 지장전, 범종각, 관세음보살상, 길상보탑, 길상화 공덕비, 법정스님 진영각 등 다양한 건축물과 시설을 자랑한다. 극락전에는 아미타부처님을 주불로 두고, 관세음보살과 지장보살을 협시보살로 봉안하고 있다. 2005년에 옛 건물을 재정비하여 지장전과 선열당(공양간)을, 2008년에는 설법전과 종각을 새로 지어 자연과 조화를 이룬 수행 공간으로 꾸몄다. 사찰 내에서는 불교와 가톨릭 신자인 최종태 조각가의 만남이 빚어낸 섬세하고 오묘한 관세음보살상이 많은 사람들을 온화하게 맞이하고 있다. 2013년에는 법정스님의 유품과 저서를 전시하는 진영각을 개원하였다. 설법전에서 불교대학, 불교입문, 요가, 사경, 선명상 등의 교육 프로그램을 운영하여 교육도량으로서의 신행을 실천하는 역할을 하고 있다.",
+    "description": "길상사는 서울특별시 성북구 성북동 삼각산 자락에 위치한 대한불교조계종 사찰이다. 1987년 김영한 여사가 법정스님의 무소유와 청빈 사상에 감동받아 7,000여 평의 대지와 40여 동의 건물을 기증하면서 길상사의 역사가 시작되었다. 1995년 ‘대법사’로 등록한 후 1997년 12월 14일 ‘길상사’로 이름을 변경하여 창건하였다. 길상사에는 극락전, 설법전, 지장전, 범종각, 관세음보살상, 길상보탑, 길상화 공덕비, 법정스님 진영각 등 다양한 전각과 조형물이 자리하고 있다. 극락전에는 아미타부처님을 주불로 모시고 관세음보살과 지장보살을 협시보살로 봉안하고 있다. 2005년에는 옛 건물을 재정비하여 지장전과 선열당(공양간)을 마련하였으며, 2008년에는 설법전과 종각을 새롭게 건립하여 자연과 조화를 이루는 수행 공간으로 조성하였다. 경내에는 가톨릭 신자인 조각가 최종태가 제작한 관세음보살상이 자리하고 있다. 불교와 가톨릭의 만남으로 탄생한 관세음보살상은 섬세하고 오묘한 아름다움과 온화한 표정이 인상적이다. 2013년에는 법정스님의 유품과 저서를 전시하는 진영각을 개원하였다. 법정스님은 1993년부터 ‘맑고 향기롭게 살아가기 운동’을 주창하며 시민운동을 이끌었다. ‘맑고 향기롭게’의 근본 도량인 길상사는 창건 이후 법정스님의 무소유 사상과 길상화 보살의 보시 공덕을 기리며 그 가르침을 이어가고 있다. ‘맑고 향기롭게’의 실천 덕목인 ‘마음을 향기롭게’를 실천하기 위해 재가자를 위한 길상선원을 개원하였으며, 설법전에서는 불교대학, 불교입문, 요가, 사경, 선명상 등 다양한 교육 프로그램을 운영하고 있다. 경내 곳곳에 피어나는 우리 꽃과 자연경관이 어우러지고 물소리, 바람 소리, 새소리가 울려 퍼지는 길상사는 도심 속에서 불자와 시민들이 마음의 평온을 찾을 수 있는 휴식처이다. (출처 : 길상사)",
     "synopsisImages": [
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=495ce094-539c-4587-b505-fea599621270",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=200bf0ef-468d-425e-aec1-6e92b00b1f91",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=ac03ffce-d323-4f7e-af6e-988aac1d9470",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c1f36631-6a78-4416-a3ef-735a9677973e",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=d2505b3e-3d67-4cc3-8cbd-54c0257968d2",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=eabf3213-dec9-4b36-a34c-74e83879b30f",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=793c2b90-6951-401a-bd46-e0b700bbfb7a",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c6e70aa0-4b71-4780-b338-3cef57192ead",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=452dc57c-e334-4ec6-a940-a3c1865ce655",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=19572ef5-0a34-4572-b920-f5767b2f60fa",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=05ef3e1b-43e7-4825-b6ad-72a3e10352b6",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=6752cad5-36bc-42e0-953a-2f68d5b1e961",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e509d1f1-a117-474a-8317-ca1070420a13",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f277d0b7-607b-482a-a4d6-ec9a6b73c7c2",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a"
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1afbd62e-7ec7-42bd-8216-d05df3f0ddbf&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a"
     ],
     "price": "무료",
     "priceDetail": "",
@@ -13651,7 +13693,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.656Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.235Z",
     "lat": 37.59854525571397,
     "lng": 126.99394300741284
   },
@@ -13694,7 +13736,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.681Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.266Z",
     "lat": 36.7969362957454,
     "lng": 127.061621074507
   },
@@ -13737,7 +13779,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.708Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.245Z",
     "lat": 36.9442659618774,
     "lng": 128.232030902103
   },
@@ -13779,7 +13821,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.698Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.261Z",
     "lat": 37.1839845674908,
     "lng": 126.651520924608
   },
@@ -13822,7 +13864,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:50.733Z",
+    "dataCollectedAt": "2026-12-31T10:29:36.286Z",
     "lat": 38.276603,
     "lng": 128.553266
   },
@@ -13864,7 +13906,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.217Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.584Z",
     "lat": 37.7539965365165,
     "lng": 128.898632282517
   },
@@ -13907,7 +13949,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.226Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.573Z",
     "lat": 37.435508818173126,
     "lng": 127.02382167828021
   },
@@ -13949,7 +13991,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.300Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.591Z",
     "lat": 35.1882428912293,
     "lng": 129.223530192843
   },
@@ -13992,7 +14034,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.269Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.566Z",
     "lat": 35.8688780818299,
     "lng": 128.580760261909
   },
@@ -14035,7 +14077,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.236Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.578Z",
     "lat": 37.5743038949563,
     "lng": 126.955534576211
   },
@@ -14076,7 +14118,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.558Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.633Z",
     "lat": 34.8433682265532,
     "lng": 128.702935353325
   },
@@ -14119,7 +14161,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.538Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.640Z",
     "lat": 37.4747340909924,
     "lng": 128.611150688854
   },
@@ -14160,7 +14202,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.548Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.646Z",
     "lat": 37.5701196320637,
     "lng": 126.999798964693
   },
@@ -14170,20 +14212,18 @@
     "venue": "북악스카이 팔각정",
     "region": "서울",
     "date": "상시",
-    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=ff0d24b6-3096-4479-aaac-d3e1f4a98fc0",
-    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=ff0d24b6-3096-4479-aaac-d3e1f4a98fc0",
-    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=ff0d24b6-3096-4479-aaac-d3e1f4a98fc0",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c24fbef0-a24f-4389-bd88-36a3cee1986a",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c24fbef0-a24f-4389-bd88-36a3cee1986a",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c24fbef0-a24f-4389-bd88-36a3cee1986a",
     "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=2444850e-b6da-4a0e-a2dd-0ed4347e5361",
     "genre": "tourism",
     "category": "관광/여행",
-    "description": "북악스카이 팔각정은 해발 342m 북악산 위에 한국 전통미를 살린 한옥형 정자로서 천혜의 입지조건을 갖춘 서울 도심 속의 관광 명소이다. 1968년 9월에 개통된 북악스카이웨이는 북악스카이 팔각정으로 오르는 드라이브 코스로 잘 알려진 명소로 서울의 주산인 북악산의 능선을 따라 동북으로 뻗친 관광도로의 길이가 약 19㎞에 이른다. 북악스카이 팔각정에서는 북한산 비봉과 문수봉이 이어지는 산세가 장관을 이루고, 다른 한쪽은 남산을 바라보고 앉은 서울시의 아름다운 경관이 보인다. 전 구간에 걸쳐 잘 가꾸어진 가로수와 약 10만 그루의 관상수들이 철 따라 꽃을 피워내며 남산의 순환도로와 함께 서울을 한눈에 내려다보는 진경을 만끽할 수 있다. 길의 중간쯤 능선길 정상에 잠시 길을 멈추고 서울의 진경을 다시 한번 재확인하며 휴식을 취할 수 있는 휴식 공간도 마련되어 있다. 먼 곳에서 서울을 찾는 내·외국인 방문객들에게 서울을 한눈에 보여주는 관광코스로 한몫하고 있다.",
+    "description": "북악스카이 팔각정은 서울특별시 종로구 북악산 해발 342m 지점에 위치한 한국 전통미를 살린 한옥형 정자이다. 북악스카이 팔각정에서는 북쪽으로 북한산 비봉과 문수봉이 이어지는 산세를 감상할 수 있으며, 남쪽으로는 남산과 서울 도심의 전경을 한눈에 조망할 수 있다. 북악스카이웨이를 따라 늘어선 가로수와 주변 숲이 계절마다 다채로운 풍경을 자아낸다. 낮에는 산과 도시가 어우러진 탁 트인 경관을, 밤에는 화려한 서울의 야경을 감상할 수 있어 드라이브와 함께 여유로운 휴식을 즐기기 좋은 곳이다.",
     "synopsisImages": [
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f3667edd-141c-4fc8-8454-f217ea4f0f4e",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=54ddd01b-8ff8-4e1b-88db-ad28b69135b6",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=11ae2ae9-f727-4765-9f2c-d0c10d638963",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1f2a2046-e080-4778-88d5-351f7ad9f20f",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=7fd1a5e0-e233-49a1-9710-0da92aed1ba4",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1c6ca276-9d6a-480c-bf21-29b0ba783e9d",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b3e5b25f-61e5-4d19-bf20-54c177effad3",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=2286b6d5-e46b-47a4-8503-83983b738ceb",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=32f50375-25b4-4ee2-9472-cd8f0fe78c20",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=4a2e19e2-ca86-446b-ac68-873e59decd6d",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
@@ -14192,8 +14232,8 @@
     "price": "무료",
     "priceDetail": "",
     "operatingHours": "상시 개방",
-    "contact": "02-725-6602",
-    "address": "서울특별시 종로구 북악산로 267 (평창동)",
+    "contact": "070-8676-1101",
+    "address": "서울특별시 종로구 평창동 산 6-17",
     "closedDays": "연중무휴",
     "website": "https://korean.visitseoul.net/attractions/%EB%B6%81%EC%95%85%EC%8A%A4%EC%B9%B4%EC%9D%B4%EC%9B%A8%EC%9D%B4-%ED%8C%94%EA%B0%81%EC%A0%95/KOP011117",
     "parking": "가능",
@@ -14203,9 +14243,9 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.578Z",
-    "lat": 37.60197566301518,
-    "lng": 126.98055044458755
+    "dataCollectedAt": "2026-12-31T10:29:37.652Z",
+    "lat": 37.601590273158,
+    "lng": 126.980658058024
   },
   {
     "id": "visitkorea_24993f58-d65a-4720-8250-c86da836c194",
@@ -14246,7 +14286,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.625Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.662Z",
     "lat": 37.6294199238155,
     "lng": 126.83091184496
   },
@@ -14289,7 +14329,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.883Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.705Z",
     "lat": 35.403321,
     "lng": 127.379445
   },
@@ -14299,18 +14339,18 @@
     "venue": "더메이호텔",
     "region": "전북",
     "date": "상시",
-    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=6d60fcd1-e56d-4f96-a0d7-1bd15639ffa3",
-    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=6d60fcd1-e56d-4f96-a0d7-1bd15639ffa3",
-    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=6d60fcd1-e56d-4f96-a0d7-1bd15639ffa3",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e83b217b-f34f-411f-b756-e2272c797506",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e83b217b-f34f-411f-b756-e2272c797506",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e83b217b-f34f-411f-b756-e2272c797506",
     "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=29884cb8-0c2a-4be0-93c6-c12ff4680bc9",
     "genre": "tourism",
     "category": "관광/여행",
-    "description": "‘더 메이 호텔“은 전주시 팔복동에 위치한 전북의 최초의 호텔로 전주의 전통미와 현대적 디자인을 적용해 웅장하고 고급스러우며 화려한 외관을 자랑한다. 다양한 규모의 다목적 연회장을 보유하고 있어 대규모 행사 및 기업행사 컨벤션에 적합하며, 전북을 대표하는 호텔답게 넓은 주차공간을 갖춰 주차 걱정이 없다. 초호화 결혼식을 연출할 수 있는 웅장하고 아름다운 3개의 웨딩홀과 뷔페도 마련되어 있다. 객실은 청결하고 쾌적한 환경으로 최고급 가구를 배치 고급스러우면서 아늑한 느낌을 준다.",
+    "description": "더 메이 호텔은 전주시에 위치한 전북의 최초의 호텔로 전주의 전통미와 현대적 디자인을 적용해 웅장하고 고급스러우며 화려한 외관을 자랑한다. 다양한 규모의 다목적 연회장을 보유하고 있어 대규모 행사 및 기업행사 컨벤션에 적합하며, 전북을 대표하는 호텔답게 넓은 주차공간을 갖춰 주차 걱정이 없다. 초호화 결혼식을 연출할 수 있는 웅장하고 아름다운 3개의 웨딩홀과 뷔페도 마련되어 있다. 객실은 청결하고 쾌적한 환경으로 최고급 가구를 배치 고급스러우면서 아늑한 느낌을 준다.",
     "synopsisImages": [
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=5669ddcd-b3b5-4814-a59a-3e4e62e4ee23",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=3dcff1e1-39fc-42d4-91af-be400f16e328",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c83431f3-6d3c-4dcc-ab79-b82e47271043",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=bec5f793-714a-446b-bbce-211b53c75dc4",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e12cf749-a81a-4831-9837-c6048985216e",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b772378a-903d-4e85-97e2-74d20046bd77",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=27b87530-9d5c-459b-bf64-a51c4f5e2f01",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=2a99c3c5-e8a7-4842-a800-3a2513630315",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
@@ -14330,7 +14370,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.855Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.710Z",
     "lat": 35.85984659005076,
     "lng": 127.09569246816037
   },
@@ -14372,7 +14412,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.875Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.717Z",
     "lat": 36.1166477662732,
     "lng": 127.329480756013
   },
@@ -14415,7 +14455,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.898Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.722Z",
     "lat": 37.507686231406566,
     "lng": 126.99275144012104
   },
@@ -14456,7 +14496,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:52.928Z",
+    "dataCollectedAt": "2026-12-31T10:29:37.726Z",
     "lat": 37.7802111473608,
     "lng": 126.28092817091
   },
@@ -14499,7 +14539,7 @@
     "facilities": "GROUND 안토니 곰리관 / 워터가든 / 청조갤러리 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.446Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.896Z",
     "lat": 37.4153325753682,
     "lng": 127.823409104346
   },
@@ -14542,7 +14582,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.482Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.890Z",
     "lat": 35.3239,
     "lng": 126.9858
   },
@@ -14585,7 +14625,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.462Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.916Z",
     "lat": 38.2101420550073,
     "lng": 128.52870694079317
   },
@@ -14628,7 +14668,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.455Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.902Z",
     "lat": 37.884728,
     "lng": 127.698461
   },
@@ -14671,7 +14711,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.474Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.909Z",
     "lat": 37.96121593238136,
     "lng": 128.7674540209556
   },
@@ -14714,7 +14754,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.757Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.965Z",
     "lat": 34.7993773365711,
     "lng": 126.370041538027
   },
@@ -14757,7 +14797,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.766Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.959Z",
     "lat": 35.1542469550128,
     "lng": 126.902226867035
   },
@@ -14800,7 +14840,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.775Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.973Z",
     "lat": 35.5478,
     "lng": 129.2962
   },
@@ -14843,7 +14883,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.784Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.980Z",
     "lat": 34.7518465910428,
     "lng": 127.982735524657
   },
@@ -14884,7 +14924,7 @@
     "facilities": "",
     "restrooms": "무료",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:54.792Z",
+    "dataCollectedAt": "2026-12-31T10:29:38.986Z",
     "lat": 38.2002,
     "lng": 127.2777
   },
@@ -14927,7 +14967,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:55.073Z",
+    "dataCollectedAt": "2026-12-31T10:29:39.029Z",
     "lat": 37.0002949215709,
     "lng": 128.344800756534
   },
@@ -14970,7 +15010,7 @@
     "facilities": "",
     "restrooms": "가능 (입구)",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:55.081Z",
+    "dataCollectedAt": "2026-12-31T10:29:39.035Z",
     "lat": 33.4539663202859,
     "lng": 126.7553511105
   },
@@ -15011,7 +15051,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:55.090Z",
+    "dataCollectedAt": "2026-12-31T10:29:39.043Z",
     "lat": 38.19071827012615,
     "lng": 128.60272286612613
   },
@@ -15054,7 +15094,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:55.106Z",
+    "dataCollectedAt": "2026-12-31T10:29:39.055Z",
     "lat": 35.1590840227225,
     "lng": 129.160278564827
   },
@@ -15097,7 +15137,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:55.124Z",
+    "dataCollectedAt": "2026-12-31T10:29:39.049Z",
     "lat": 35.1960278870537,
     "lng": 129.212969847948
   },
@@ -15140,7 +15180,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:56.722Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.201Z",
     "lat": 34.968213125994275,
     "lng": 128.705093383646
   },
@@ -15181,7 +15221,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:56.712Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.221Z",
     "lat": 37.62651505227453,
     "lng": 127.48353312897952
   },
@@ -15223,7 +15263,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:56.740Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.206Z",
     "lat": 36.9920882944177,
     "lng": 127.194405718721
   },
@@ -15264,7 +15304,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:56.749Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.212Z",
     "lat": 37.5805179476871,
     "lng": 127.006496092905
   },
@@ -15307,7 +15347,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:56.731Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.216Z",
     "lat": 37.6875878490799,
     "lng": 128.753301155634
   },
@@ -15350,7 +15390,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.026Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.267Z",
     "lat": 36.5506160344349,
     "lng": 128.52830335729
   },
@@ -15392,7 +15432,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.034Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.271Z",
     "lat": 35.0966111701483,
     "lng": 129.030575713818
   },
@@ -15433,7 +15473,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.083Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.276Z",
     "lat": 34.8453074399939,
     "lng": 128.42762207408
   },
@@ -15476,7 +15516,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.050Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.294Z",
     "lat": 35.8474709453804,
     "lng": 127.121852011414
   },
@@ -15519,7 +15559,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.074Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.281Z",
     "lat": 37.549966024352884,
     "lng": 127.12224856450837
   },
@@ -15562,7 +15602,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.333Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.338Z",
     "lat": 37.0012644431898,
     "lng": 128.166780941449
   },
@@ -15605,7 +15645,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.361Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.350Z",
     "lat": 37.576030700049394,
     "lng": 126.97672186606306
   },
@@ -15646,7 +15686,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.350Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.355Z",
     "lat": 36.178704376514,
     "lng": 127.171996737784
   },
@@ -15689,7 +15729,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.374Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.342Z",
     "lat": 37.6835162541018,
     "lng": 129.041981783225
   },
@@ -15732,7 +15772,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:57.399Z",
+    "dataCollectedAt": "2026-12-31T10:29:40.360Z",
     "lat": 34.8244086050393,
     "lng": 128.424156803554
   },
@@ -15775,7 +15815,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.075Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.547Z",
     "lat": 35.146522016929794,
     "lng": 126.91763641353911
   },
@@ -15818,7 +15858,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.126Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.560Z",
     "lat": 36.5410422034746,
     "lng": 127.832856858947
   },
@@ -15861,7 +15901,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.118Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.538Z",
     "lat": 35.9553560827142,
     "lng": 126.689054418032
   },
@@ -15902,7 +15942,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.100Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.532Z",
     "lat": 37.76935165471429,
     "lng": 126.6965102146704
   },
@@ -15945,7 +15985,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.109Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.527Z",
     "lat": 37.6226284422145,
     "lng": 128.739665790765
   },
@@ -15986,7 +16026,7 @@
     "facilities": "클럽하우스 / 레스토랑 / 프로샵 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.382Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.616Z",
     "lat": 37.063963857697956,
     "lng": 127.38480575059134
   },
@@ -16028,7 +16068,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.409Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.621Z",
     "lat": 33.4400466090007,
     "lng": 126.625202384701
   },
@@ -16071,7 +16111,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.418Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.626Z",
     "lat": 37.194832710852076,
     "lng": 127.44663848067805
   },
@@ -16114,7 +16154,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.427Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.637Z",
     "lat": 33.5428267548889,
     "lng": 126.670510321052
   },
@@ -16157,7 +16197,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.437Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.647Z",
     "lat": 35.617659,
     "lng": 126.587642
   },
@@ -16199,7 +16239,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.720Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.683Z",
     "lat": 36.78104627216301,
     "lng": 127.01577021875751
   },
@@ -16242,7 +16282,7 @@
     "facilities": "신라역사관 / 어린이박물관 / 특별전시관 / 신라미술관 / 옥외전시 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.732Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.693Z",
     "lat": 35.8304796951968,
     "lng": 129.2283703802744
   },
@@ -16284,7 +16324,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.741Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.702Z",
     "lat": 37.2223870658512,
     "lng": 128.346750938733
   },
@@ -16327,7 +16367,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.750Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.706Z",
     "lat": 36.6938027141362,
     "lng": 126.655824190986
   },
@@ -16370,7 +16410,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:49:59.799Z",
+    "dataCollectedAt": "2026-12-31T10:29:41.738Z",
     "lat": 37.5406869258858,
     "lng": 127.324171842205
   },
@@ -16413,7 +16453,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.426Z",
+    "dataCollectedAt": "2026-12-31T10:29:42.949Z",
     "lat": 38.1859684995014,
     "lng": 127.286903744238
   },
@@ -16456,7 +16496,7 @@
     "facilities": "모나무르 갤러리 / 카페 더 그린 / 레스토랑 더 레드 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.485Z",
+    "dataCollectedAt": "2026-12-31T10:29:42.966Z",
     "lat": 36.7507378677675,
     "lng": 126.992290147334
   },
@@ -16499,7 +16539,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.437Z",
+    "dataCollectedAt": "2026-12-31T10:29:42.944Z",
     "lat": 35.548453176636144,
     "lng": 128.07305627094257
   },
@@ -16542,7 +16582,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.446Z",
+    "dataCollectedAt": "2026-12-31T10:29:42.955Z",
     "lat": 35.7381,
     "lng": 129.4868
   },
@@ -16585,7 +16625,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.498Z",
+    "dataCollectedAt": "2026-12-31T10:29:42.960Z",
     "lat": 37.775713,
     "lng": 126.927864
   },
@@ -16628,7 +16668,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.735Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.008Z",
     "lat": 37.52936456605344,
     "lng": 127.07397818401365
   },
@@ -16671,7 +16711,7 @@
     "facilities": "전시시설 / 천체관측소 / 유아쉼터 / 기념품점 / 식당 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.745Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.013Z",
     "lat": 37.438119,
     "lng": 127.005777
   },
@@ -16714,7 +16754,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.780Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.039Z",
     "lat": 35.81827276488965,
     "lng": 127.15361261384473
   },
@@ -16755,7 +16795,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.806Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.035Z",
     "lat": 36.9824912462052,
     "lng": 128.369980826109
   },
@@ -16796,7 +16836,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:01.816Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.030Z",
     "lat": 35.147491111721,
     "lng": 126.838110884283
   },
@@ -16838,7 +16878,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:02.055Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.082Z",
     "lat": 36.7655314530224,
     "lng": 126.88793315194
   },
@@ -16881,7 +16921,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:02.065Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.078Z",
     "lat": 35.81703070279,
     "lng": 127.154066411076
   },
@@ -16924,7 +16964,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:02.101Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.099Z",
     "lat": 38.1882273230829,
     "lng": 127.295506161815
   },
@@ -16967,7 +17007,7 @@
     "facilities": "전시실 / 체험관 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:02.115Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.109Z",
     "lat": 36.7818719998049,
     "lng": 127.230398111736
   },
@@ -17010,7 +17050,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:02.150Z",
+    "dataCollectedAt": "2026-12-31T10:29:43.114Z",
     "lat": 33.55504614125214,
     "lng": 126.79822995772344
   },
@@ -17053,7 +17093,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:03.791Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.369Z",
     "lat": 35.8382,
     "lng": 129.2128
   },
@@ -17096,7 +17136,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:03.781Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.385Z",
     "lat": 37.424301751228086,
     "lng": 126.86487703309331
   },
@@ -17139,7 +17179,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:03.800Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.363Z",
     "lat": 34.8452907208991,
     "lng": 128.424611244332
   },
@@ -17182,7 +17222,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:03.754Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.354Z",
     "lat": 38.0797774400536,
     "lng": 127.216913767376
   },
@@ -17224,7 +17264,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:03.771Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.348Z",
     "lat": 37.277743413973305,
     "lng": 127.01848316582584
   },
@@ -17267,7 +17307,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.076Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.441Z",
     "lat": 35.53165662544364,
     "lng": 129.29351903251052
   },
@@ -17310,7 +17350,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.086Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.426Z",
     "lat": 35.05969491904282,
     "lng": 129.07980569117214
   },
@@ -17352,7 +17392,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.108Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.431Z",
     "lat": 37.7900340110625,
     "lng": 128.907874705396
   },
@@ -17395,7 +17435,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.099Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.436Z",
     "lat": 35.1591562500535,
     "lng": 129.161003495283
   },
@@ -17438,7 +17478,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.124Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.447Z",
     "lat": 35.84369802390392,
     "lng": 129.2869679882431
   },
@@ -17481,7 +17521,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.383Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.485Z",
     "lat": 34.8493409467926,
     "lng": 127.523703800491
   },
@@ -17524,7 +17564,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.399Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.498Z",
     "lat": 35.80052610287498,
     "lng": 128.09709841674342
   },
@@ -17567,7 +17607,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.411Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.504Z",
     "lat": 36.826,
     "lng": 127.4934
   },
@@ -17610,7 +17650,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.441Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.512Z",
     "lat": 37.5112974856134,
     "lng": 127.097883607669
   },
@@ -17653,7 +17693,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:04.432Z",
+    "dataCollectedAt": "2026-12-31T10:29:44.518Z",
     "lat": 35.48825016360765,
     "lng": 129.0647183609688
   },
@@ -17696,7 +17736,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.086Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.734Z",
     "lat": 35.2438,
     "lng": 129.2156
   },
@@ -17739,7 +17779,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.095Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.746Z",
     "lat": 36.6488739152644,
     "lng": 128.66276083758748
   },
@@ -17781,7 +17821,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.077Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.725Z",
     "lat": 36.352236536703685,
     "lng": 127.56369444132983
   },
@@ -17823,7 +17863,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.136Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.740Z",
     "lat": 37.3797862195568,
     "lng": 126.660954907389
   },
@@ -17864,7 +17904,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.069Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.751Z",
     "lat": 36.9775328723993,
     "lng": 128.362665754383
   },
@@ -17906,7 +17946,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.393Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.793Z",
     "lat": 33.3555,
     "lng": 126.3059
   },
@@ -17949,7 +17989,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.384Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.798Z",
     "lat": 36.7309920299126,
     "lng": 127.014430234036
   },
@@ -17991,7 +18031,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.411Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.804Z",
     "lat": 37.506154084713685,
     "lng": 127.0055699582595
   },
@@ -18034,7 +18074,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.419Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.811Z",
     "lat": 37.4756,
     "lng": 126.6179
   },
@@ -18075,7 +18115,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.450Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.816Z",
     "lat": 35.832,
     "lng": 129.2916
   },
@@ -18117,7 +18157,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.690Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.854Z",
     "lat": 37.36208004881256,
     "lng": 128.6354997291839
   },
@@ -18160,7 +18200,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.703Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.864Z",
     "lat": 37.254357255574035,
     "lng": 127.03069017829792
   },
@@ -18203,7 +18243,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.749Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.910Z",
     "lat": 37.7962650518221,
     "lng": 127.525489199882
   },
@@ -18246,7 +18286,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.740Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.889Z",
     "lat": 34.4664128998051,
     "lng": 126.308363669039
   },
@@ -18289,7 +18329,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:06.766Z",
+    "dataCollectedAt": "2026-12-31T10:29:45.884Z",
     "lat": 37.7880092899503,
     "lng": 126.69929799395
   },
@@ -18332,7 +18372,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.316Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.138Z",
     "lat": 36.4274,
     "lng": 129.4353
   },
@@ -18375,7 +18415,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.347Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.127Z",
     "lat": 36.663,
     "lng": 126.6226
   },
@@ -18418,7 +18458,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.356Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.148Z",
     "lat": 33.44337164886826,
     "lng": 126.77860501008234
   },
@@ -18461,7 +18501,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.364Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.143Z",
     "lat": 37.4766144656119,
     "lng": 127.18836745813
   },
@@ -18504,7 +18544,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.338Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.132Z",
     "lat": 37.52709722654832,
     "lng": 126.92730122817203
   },
@@ -18547,7 +18587,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.641Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.212Z",
     "lat": 34.7477966357342,
     "lng": 127.64160367018
   },
@@ -18590,7 +18630,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.652Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.225Z",
     "lat": 35.101319053986096,
     "lng": 129.02818525258604
   },
@@ -18631,7 +18671,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.663Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.236Z",
     "lat": 36.3038262420245,
     "lng": 126.900658283382
   },
@@ -18674,7 +18714,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.686Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.230Z",
     "lat": 36.2697027713353,
     "lng": 126.912310853356
   },
@@ -18717,7 +18757,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.675Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.241Z",
     "lat": 36.32645561137,
     "lng": 126.508853690981
   },
@@ -18760,7 +18800,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.986Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.279Z",
     "lat": 35.3219,
     "lng": 127.003
   },
@@ -18803,7 +18843,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.975Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.297Z",
     "lat": 37.3929,
     "lng": 126.6383
   },
@@ -18846,7 +18886,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:08.998Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.308Z",
     "lat": 36.3685826106998,
     "lng": 127.386251630496
   },
@@ -18889,7 +18929,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:09.011Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.304Z",
     "lat": 35.8127838738218,
     "lng": 127.147536589552
   },
@@ -18932,7 +18972,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:09.021Z",
+    "dataCollectedAt": "2026-12-31T10:29:47.317Z",
     "lat": 37.8644403914612,
     "lng": 127.691359890435
   },
@@ -18975,7 +19015,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.534Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.564Z",
     "lat": 37.1838961522568,
     "lng": 126.650045948095
   },
@@ -19018,7 +19058,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.585Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.547Z",
     "lat": 35.239,
     "lng": 127.704
   },
@@ -19061,7 +19101,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.563Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.559Z",
     "lat": 37.1306926887514,
     "lng": 128.535352978354
   },
@@ -19104,7 +19144,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.554Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.554Z",
     "lat": 33.25015006260236,
     "lng": 126.56323157639459
   },
@@ -19147,7 +19187,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.525Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.569Z",
     "lat": 34.744045830449,
     "lng": 128.663311147444
   },
@@ -19190,7 +19230,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.837Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.613Z",
     "lat": 37.650944467525484,
     "lng": 128.70555684303434
   },
@@ -19233,7 +19273,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.847Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.620Z",
     "lat": 35.8916,
     "lng": 127.7336
   },
@@ -19274,7 +19314,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.857Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.625Z",
     "lat": 37.53362264940988,
     "lng": 127.31747150388415
   },
@@ -19317,7 +19357,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.866Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.629Z",
     "lat": 35.795241178893,
     "lng": 129.350471726857
   },
@@ -19360,7 +19400,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:10.888Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.634Z",
     "lat": 33.4322819347547,
     "lng": 126.692804616653
   },
@@ -19403,7 +19443,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:11.159Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.674Z",
     "lat": 36.1878660301882,
     "lng": 129.379108982736
   },
@@ -19446,7 +19486,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:11.180Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.700Z",
     "lat": 37.242,
     "lng": 127.6128
   },
@@ -19487,7 +19527,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:11.169Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.691Z",
     "lat": 35.9939850540084,
     "lng": 126.704740799612
   },
@@ -19530,7 +19570,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:11.189Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.704Z",
     "lat": 36.565480346250595,
     "lng": 128.72833245104653
   },
@@ -19573,7 +19613,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:11.198Z",
+    "dataCollectedAt": "2026-12-31T10:29:48.721Z",
     "lat": 35.6714,
     "lng": 126.5314
   },
@@ -19616,7 +19656,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:12.732Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.922Z",
     "lat": 35.80264601206144,
     "lng": 128.52063030613988
   },
@@ -19659,7 +19699,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:12.697Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.939Z",
     "lat": 37.707118136804,
     "lng": 128.718812213026
   },
@@ -19702,7 +19742,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:12.716Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.916Z",
     "lat": 37.6882869942662,
     "lng": 126.320957357326
   },
@@ -19744,7 +19784,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:12.706Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.934Z",
     "lat": 37.1778193256997,
     "lng": 126.621929896104
   },
@@ -19787,7 +19827,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:12.724Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.928Z",
     "lat": 35.1531932736837,
     "lng": 129.118976093583
   },
@@ -19830,7 +19870,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.016Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.986Z",
     "lat": 36.8476041329536,
     "lng": 127.128447425037
   },
@@ -19873,7 +19913,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.026Z",
+    "dataCollectedAt": "2026-12-31T10:29:49.992Z",
     "lat": 35.832,
     "lng": 129.2895
   },
@@ -19916,7 +19956,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.035Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.017Z",
     "lat": 35.1565836935941,
     "lng": 129.152069321105
   },
@@ -19959,7 +19999,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.047Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.012Z",
     "lat": 37.7464467121048,
     "lng": 126.487731030865
   },
@@ -20002,7 +20042,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.057Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.023Z",
     "lat": 35.8343303426799,
     "lng": 129.218534537847
   },
@@ -20045,7 +20085,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.335Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.072Z",
     "lat": 33.2895163027292,
     "lng": 126.588825857798
   },
@@ -20088,7 +20128,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.355Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.067Z",
     "lat": 35.49041878951657,
     "lng": 129.43524565996637
   },
@@ -20131,7 +20171,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.345Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.082Z",
     "lat": 35.1576790506242,
     "lng": 129.182540419138
   },
@@ -20174,7 +20214,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.363Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.087Z",
     "lat": 35.9908870574806,
     "lng": 128.694835226286
   },
@@ -20217,7 +20257,7 @@
     "facilities": "짚와이어 / 알파인코스터 / 모노레일 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:13.372Z",
+    "dataCollectedAt": "2026-12-31T10:29:50.092Z",
     "lat": 36.9776052803288,
     "lng": 128.337097105685
   },
@@ -20260,7 +20300,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:14.958Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.269Z",
     "lat": 37.8014263556541,
     "lng": 126.874055378163
   },
@@ -20302,7 +20342,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:14.918Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.288Z",
     "lat": 35.1015591974157,
     "lng": 129.02602057301
   },
@@ -20343,7 +20383,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:14.927Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.284Z",
     "lat": 37.380531136091456,
     "lng": 128.66479107984796
   },
@@ -20386,7 +20426,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:14.907Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.279Z",
     "lat": 33.4399,
     "lng": 126.8996
   },
@@ -20429,7 +20469,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:14.937Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.297Z",
     "lat": 35.6319,
     "lng": 127.1465
   },
@@ -20472,7 +20512,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.209Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.341Z",
     "lat": 35.83740829748873,
     "lng": 129.20995370588062
   },
@@ -20515,7 +20555,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.223Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.356Z",
     "lat": 36.9884649179884,
     "lng": 128.381597501912
   },
@@ -20558,7 +20598,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.232Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.361Z",
     "lat": 35.41248772440115,
     "lng": 127.23885679299987
   },
@@ -20601,7 +20641,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.255Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.366Z",
     "lat": 37.651158098953125,
     "lng": 127.10152553358246
   },
@@ -20642,7 +20682,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.263Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.372Z",
     "lat": 36.8604329951768,
     "lng": 127.15101068857
   },
@@ -20685,7 +20725,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.523Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.409Z",
     "lat": 37.7239204647298,
     "lng": 128.719663270792
   },
@@ -20728,7 +20768,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.533Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.420Z",
     "lat": 37.51762767968084,
     "lng": 127.08673654260474
   },
@@ -20771,7 +20811,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.553Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.438Z",
     "lat": 37.465656935719224,
     "lng": 126.38933787369898
   },
@@ -20814,7 +20854,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.562Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.433Z",
     "lat": 35.073885802491,
     "lng": 129.01643043617
   },
@@ -20857,7 +20897,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:15.588Z",
+    "dataCollectedAt": "2026-12-31T10:29:51.443Z",
     "lat": 36.4628,
     "lng": 127.4918
   },
@@ -20900,7 +20940,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.244Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.641Z",
     "lat": 37.445948,
     "lng": 126.372722
   },
@@ -20943,7 +20983,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.151Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.653Z",
     "lat": 37.645726,
     "lng": 127.680361
   },
@@ -20984,7 +21024,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.110Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.648Z",
     "lat": 37.0444338513265,
     "lng": 126.526128505133
   },
@@ -21027,7 +21067,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.143Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.626Z",
     "lat": 37.5503337810844,
     "lng": 129.112479173545
   },
@@ -21070,7 +21110,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.120Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.632Z",
     "lat": 36.076781,
     "lng": 129.56797
   },
@@ -21113,7 +21153,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.427Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.710Z",
     "lat": 37.5510545366352,
     "lng": 126.987882083295
   },
@@ -21156,7 +21196,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.438Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.717Z",
     "lat": 36.6395229490074,
     "lng": 126.802322618329
   },
@@ -21199,7 +21239,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.477Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.726Z",
     "lat": 35.155594,
     "lng": 127.68809
   },
@@ -21242,7 +21282,7 @@
     "facilities": "회의실 / 공연장 / 전시장 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.465Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.732Z",
     "lat": 37.5116911792902,
     "lng": 127.059137371294
   },
@@ -21284,7 +21324,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.554Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.739Z",
     "lat": 37.5693,
     "lng": 127.0068
   },
@@ -21327,7 +21367,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.767Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.778Z",
     "lat": 35.178728,
     "lng": 129.199722
   },
@@ -21370,7 +21410,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.759Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.803Z",
     "lat": 35.8351582099638,
     "lng": 129.228344703918
   },
@@ -21412,7 +21452,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.777Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.791Z",
     "lat": 36.8557916243408,
     "lng": 126.980607833088
   },
@@ -21453,7 +21493,7 @@
     "facilities": "편의점 / 음식점 / 분식점 / 물품보관대 / 수유실 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.789Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.798Z",
     "lat": 35.8411289243023,
     "lng": 128.681236372268
   },
@@ -21496,7 +21536,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:17.865Z",
+    "dataCollectedAt": "2026-12-31T10:29:52.807Z",
     "lat": 37.7064767296551,
     "lng": 129.010203568499
   },
@@ -21539,7 +21579,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.476Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.025Z",
     "lat": 33.2489330795627,
     "lng": 126.298837026576
   },
@@ -21582,7 +21622,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.448Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.034Z",
     "lat": 35.8161291405963,
     "lng": 126.411051280947
   },
@@ -21622,7 +21662,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.464Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.050Z",
     "lat": 37.2933258792146,
     "lng": 127.201321432738
   },
@@ -21665,7 +21705,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.485Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.039Z",
     "lat": 37.720106348098476,
     "lng": 126.7601234068087
   },
@@ -21706,7 +21746,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.440Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.044Z",
     "lat": 37.0030726965868,
     "lng": 128.13393695837
   },
@@ -21749,7 +21789,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.755Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.096Z",
     "lat": 35.14604657885313,
     "lng": 126.91927941307853
   },
@@ -21792,7 +21832,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.765Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.101Z",
     "lat": 37.256714672682186,
     "lng": 127.11458055748689
   },
@@ -21833,7 +21873,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.786Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.108Z",
     "lat": 38.0092100743973,
     "lng": 128.194281511284
   },
@@ -21876,7 +21916,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:19.793Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.113Z",
     "lat": 37.7315710351878,
     "lng": 128.592523659518
   },
@@ -21919,7 +21959,7 @@
     "facilities": "수유실 / 단체실 / 의무실 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.447Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.118Z",
     "lat": 33.3900344062931,
     "lng": 126.366508125377
   },
@@ -21962,7 +22002,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.076Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.166Z",
     "lat": 33.4236334564484,
     "lng": 126.929731242321
   },
@@ -22004,7 +22044,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.086Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.206Z",
     "lat": 37.5760179589004,
     "lng": 126.976788008924
   },
@@ -22047,7 +22087,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.096Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.182Z",
     "lat": 36.5767,
     "lng": 128.7609
   },
@@ -22090,7 +22130,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.106Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.175Z",
     "lat": 38.4464534613551,
     "lng": 128.459789156608
   },
@@ -22131,7 +22171,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:20.379Z",
+    "dataCollectedAt": "2026-12-31T10:29:54.188Z",
     "lat": 34.933811084681,
     "lng": 128.053267335483
   },
@@ -22172,7 +22212,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.058Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.380Z",
     "lat": 37.5690977266628,
     "lng": 126.886344255597
   },
@@ -22182,19 +22222,19 @@
     "venue": "영남알프스 얼음골케이블카",
     "region": "경남",
     "date": "상시",
-    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a5a0f0ef-b644-47e3-b586-82ce4c0954a2",
-    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a5a0f0ef-b644-47e3-b586-82ce4c0954a2",
-    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a5a0f0ef-b644-47e3-b586-82ce4c0954a2",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1df84b31-279f-40f9-ace4-0f8a13008d23",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1df84b31-279f-40f9-ace4-0f8a13008d23",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1df84b31-279f-40f9-ace4-0f8a13008d23",
     "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ca212214-4cd5-41a6-9d14-c96593ded08d",
     "genre": "tourism",
     "category": "관광/여행",
     "description": "영남알프스라 불리는 산악지대를 둘러볼 수 있는 케이블카로서, 하부승강장에서 해발 1,020m의 상부승강장까지 50인승 대형 케이블카를 타고서 약 1.8㎞를 약 10분 만에 올라간다. 케이블카는 20분 간격으로 운행한다. 상부승강장에서 내리면 약 250m의 하늘사랑길이라고 불리는 완만한 데크길을 10여 분 올라가면 녹산대라는 전망대가 나온다. 여기서 영남알프스 가지산, 백운산과 밀양 시내 방향의 얼음골 계곡 등을 조망할 수 있다. 상부승강장에서 재약산 사자봉까지 편도 1시간, 재약산 수미봉까지 편도 1시간 40분, 능동산까지는 편도 1시간, 사자평 억새까지 편도 2시간 정도 소요되니, 트레킹을 좋아하는 사람들이 많이 이용하고 있으며, 사자평 억새밭을 거쳐 고사리분교-표충사 코스를 이용하는 등산객도 있다.",
     "synopsisImages": [
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b0e6823a-7389-41e9-9f71-403d628089b1",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=dba7f451-2f1d-464e-b952-baa86696019c",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=90b0501d-4547-470e-ba20-f41d6c980a45",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=b1b730a3-b7b9-48e1-a15f-8c1af7fe296f",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=cd62bb68-86d5-496f-8fec-fe5d0bb9c2b4",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=302c4f34-752e-4cf5-aeda-536e201d3df3",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=24d84bf4-4bf9-410f-9a80-4a571144dfaa",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=aa565d7f-e521-4bc0-b3b6-efdb492b51c2",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=660118eb-b3ca-4af8-9c99-e82d0ea230b1",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c198015a-8263-4226-a98a-ea682224f1b2",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
       "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
@@ -22214,7 +22254,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.045Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.369Z",
     "lat": 35.5827390921712,
     "lng": 128.986969000505
   },
@@ -22257,7 +22297,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.068Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.455Z",
     "lat": 36.5574032133249,
     "lng": 127.011599119484
   },
@@ -22300,7 +22340,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.005Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.430Z",
     "lat": 37.6316384449525,
     "lng": 126.482901392044
   },
@@ -22343,7 +22383,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.036Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.385Z",
     "lat": 36.9984,
     "lng": 128.6871
   },
@@ -22385,7 +22425,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.961Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.481Z",
     "lat": 37.56872339074792,
     "lng": 127.0008053125189
   },
@@ -22426,7 +22466,7 @@
     "facilities": "항공역사관 / 천문우주관 / 테마관 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.344Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.443Z",
     "lat": 33.3043497029219,
     "lng": 126.299794042459
   },
@@ -22469,7 +22509,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.979Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.450Z",
     "lat": 37.1940337783784,
     "lng": 127.278444552619
   },
@@ -22512,7 +22552,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:23.191Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.497Z",
     "lat": 38.2039356903525,
     "lng": 128.590522986422
   },
@@ -22555,7 +22595,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.396Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.550Z",
     "lat": 36.49895345303314,
     "lng": 127.27018405937929
   },
@@ -22598,7 +22638,7 @@
     "facilities": "전시실 / 아트존 / 미술도서관 / 열린교육공간 / 멤버십라운지 / 미술연구센터 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:23.354Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.526Z",
     "lat": 37.5785954802057,
     "lng": 126.979987623142
   },
@@ -22641,7 +22681,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:22.724Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.521Z",
     "lat": 37.82086770299424,
     "lng": 127.52085760205225
   },
@@ -22684,7 +22724,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:23.064Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.563Z",
     "lat": 35.232869,
     "lng": 127.649858
   },
@@ -22727,7 +22767,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:23.266Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.592Z",
     "lat": 36.9855155157649,
     "lng": 128.37086877498
   },
@@ -22770,7 +22810,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:23.308Z",
+    "dataCollectedAt": "2026-12-31T10:29:55.601Z",
     "lat": 34.8000474598227,
     "lng": 128.038340182584
   },
@@ -22813,7 +22853,7 @@
     "facilities": "전시실 / 어린이미술관 / 쉼터 / 카페 / 뮤지엄샵 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:24.958Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.806Z",
     "lat": 37.430974653451955,
     "lng": 127.01997399600617
   },
@@ -22856,7 +22896,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:24.947Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.821Z",
     "lat": 37.3407647182545,
     "lng": 127.289422510268
   },
@@ -22899,7 +22939,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:24.968Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.811Z",
     "lat": 35.6279387670407,
     "lng": 126.47001709024
   },
@@ -22942,7 +22982,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:24.991Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.816Z",
     "lat": 33.4862219608152,
     "lng": 126.807476059357
   },
@@ -22985,7 +23025,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.000Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.799Z",
     "lat": 37.4794,
     "lng": 129.1601
   },
@@ -23028,7 +23068,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.292Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.866Z",
     "lat": 33.4328023538438,
     "lng": 126.927843906471
   },
@@ -23069,7 +23109,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.272Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.871Z",
     "lat": 37.691360328107315,
     "lng": 129.0325745067553
   },
@@ -23112,7 +23152,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.282Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.877Z",
     "lat": 38.1247988501364,
     "lng": 128.627327461074
   },
@@ -23155,7 +23195,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.303Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.882Z",
     "lat": 33.2898683072143,
     "lng": 126.368254661009
   },
@@ -23198,7 +23238,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.317Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.888Z",
     "lat": 37.287537337631925,
     "lng": 127.01809988873133
   },
@@ -23241,7 +23281,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.581Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.931Z",
     "lat": 37.7439580438201,
     "lng": 127.352538487483
   },
@@ -23282,7 +23322,7 @@
     "facilities": "슬로프 / 리프트 / 스키샵 / 눈썰매장 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.589Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.936Z",
     "lat": 37.33661178149641,
     "lng": 127.30314511305166
   },
@@ -23325,7 +23365,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.614Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.947Z",
     "lat": 35.2775309761644,
     "lng": 127.308279754564
   },
@@ -23368,7 +23408,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.623Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.952Z",
     "lat": 37.715,
     "lng": 127.4906
   },
@@ -23411,7 +23451,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:25.633Z",
+    "dataCollectedAt": "2026-12-31T10:29:56.956Z",
     "lat": 36.4629499677019,
     "lng": 127.126790610397
   },
@@ -23453,7 +23493,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.249Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.176Z",
     "lat": 37.514861,
     "lng": 127.057317
   },
@@ -23496,7 +23536,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.258Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.181Z",
     "lat": 36.2159112482284,
     "lng": 127.341257320067
   },
@@ -23537,7 +23577,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.267Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.159Z",
     "lat": 36.3627196963373,
     "lng": 129.189821809624
   },
@@ -23580,7 +23620,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.238Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.199Z",
     "lat": 37.5636758699882,
     "lng": 126.986775823267
   },
@@ -23623,7 +23663,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.321Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.186Z",
     "lat": 35.8101604338838,
     "lng": 126.412392971253
   },
@@ -23666,7 +23706,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.539Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.222Z",
     "lat": 37.5568697885574,
     "lng": 126.80887237703001
   },
@@ -23709,7 +23749,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.602Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.238Z",
     "lat": 37.281816323685725,
     "lng": 127.01637323526143
   },
@@ -23752,7 +23792,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.582Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.243Z",
     "lat": 37.384642,
     "lng": 126.409268
   },
@@ -23795,7 +23835,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.610Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.249Z",
     "lat": 34.59163334096751,
     "lng": 127.80364451033967
   },
@@ -23838,7 +23878,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.628Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.265Z",
     "lat": 37.175274,
     "lng": 128.44461
   },
@@ -23881,7 +23921,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.866Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.287Z",
     "lat": 33.2447166743583,
     "lng": 126.55955084495261
   },
@@ -23924,7 +23964,7 @@
     "facilities": "해양도서관 / 기획전시실 / 미디어전시실 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.888Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.303Z",
     "lat": 35.0785003395095,
     "lng": 129.080291027424
   },
@@ -23965,7 +24005,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.910Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.311Z",
     "lat": 38.053926,
     "lng": 128.662263
   },
@@ -24008,7 +24048,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.919Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.315Z",
     "lat": 38.173095965486056,
     "lng": 128.48914057335256
   },
@@ -24051,7 +24091,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:27.939Z",
+    "dataCollectedAt": "2026-12-31T10:29:58.328Z",
     "lat": 36.1817,
     "lng": 127.1589
   },
@@ -24094,7 +24134,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.490Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.532Z",
     "lat": 33.5115311377898,
     "lng": 126.526046080257
   },
@@ -24137,7 +24177,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.465Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.515Z",
     "lat": 33.4580801942424,
     "lng": 126.941500386507
   },
@@ -24180,7 +24220,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.500Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.526Z",
     "lat": 36.3103,
     "lng": 126.5136
   },
@@ -24223,7 +24263,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.518Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.544Z",
     "lat": 35.9908197098455,
     "lng": 126.712123155593
   },
@@ -24266,7 +24306,7 @@
     "facilities": "전시실 / 카페 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.456Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.539Z",
     "lat": 37.259459647274646,
     "lng": 127.66276932100804
   },
@@ -24309,7 +24349,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.765Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.583Z",
     "lat": 37.923769404150434,
     "lng": 127.23897521635979
   },
@@ -24352,7 +24392,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.774Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.589Z",
     "lat": 36.7468562625341,
     "lng": 126.590134671428
   },
@@ -24395,7 +24435,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.800Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.594Z",
     "lat": 36.8065474284046,
     "lng": 127.031198834901
   },
@@ -24438,7 +24478,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.811Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.610Z",
     "lat": 35.25541933990802,
     "lng": 127.49723307855737
   },
@@ -24481,7 +24521,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:29.821Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.605Z",
     "lat": 37.6933453082,
     "lng": 126.3670844661
   },
@@ -24522,7 +24562,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:30.073Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.648Z",
     "lat": 37.7722617595376,
     "lng": 128.948275405137
   },
@@ -24565,7 +24605,7 @@
     "facilities": "전시장 / 다목적홀 / 컨벤션홀 / 중소회의실 / 김대중홀 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:30.082Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.653Z",
     "lat": 35.14667484889311,
     "lng": 126.8405440921586
   },
@@ -24608,7 +24648,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:30.109Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.661Z",
     "lat": 38.21184578872692,
     "lng": 128.60143822855463
   },
@@ -24651,7 +24691,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:30.117Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.666Z",
     "lat": 37.494892120669,
     "lng": 126.919491108563
   },
@@ -24694,7 +24734,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:30.126Z",
+    "dataCollectedAt": "2026-12-31T10:29:59.671Z",
     "lat": 36.0661,
     "lng": 129.3941
   },
@@ -24735,7 +24775,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.665Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.877Z",
     "lat": 37.0167,
     "lng": 127.8664
   },
@@ -24778,7 +24818,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.619Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.891Z",
     "lat": 35.84678935287825,
     "lng": 129.28170148914364
   },
@@ -24821,7 +24861,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.674Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.884Z",
     "lat": 35.78731542091695,
     "lng": 129.32270642590848
   },
@@ -24862,7 +24902,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.652Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.955Z",
     "lat": 37.4784005833754,
     "lng": 126.425002990472
   },
@@ -24905,7 +24945,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.642Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.930Z",
     "lat": 36.7606,
     "lng": 127.2984
   },
@@ -24948,7 +24988,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.932Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.973Z",
     "lat": 35.3717,
     "lng": 128.7124
   },
@@ -24989,7 +25029,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.944Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.967Z",
     "lat": 38.1831549914995,
     "lng": 128.608928817606
   },
@@ -25029,7 +25069,7 @@
     "facilities": "프로숍 / 대식당 / 스타트하우스 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.953Z",
+    "dataCollectedAt": "2026-12-31T10:30:00.961Z",
     "lat": 37.417675896599704,
     "lng": 127.6442433766019
   },
@@ -25070,7 +25110,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.975Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.014Z",
     "lat": 37.5028813541774,
     "lng": 127.041356540268
   },
@@ -25111,7 +25151,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:31.985Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.019Z",
     "lat": 33.2335128811774,
     "lng": 126.489000273124
   },
@@ -25152,7 +25192,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:32.256Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.039Z",
     "lat": 38.0229326197419,
     "lng": 128.724237930067
   },
@@ -25194,7 +25234,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:32.246Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.044Z",
     "lat": 37.525914859408,
     "lng": 126.928310831612
   },
@@ -25237,7 +25277,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:32.265Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.034Z",
     "lat": 35.02756731433195,
     "lng": 126.72628559729526
   },
@@ -25280,7 +25320,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:32.282Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.086Z",
     "lat": 33.2285,
     "lng": 126.3088
   },
@@ -25323,7 +25363,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:32.291Z",
+    "dataCollectedAt": "2026-12-31T10:30:01.093Z",
     "lat": 37.65945118673475,
     "lng": 128.7179367953377
   },
@@ -25365,7 +25405,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:33.804Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.294Z",
     "lat": 37.2262634986245,
     "lng": 127.294805939958
   },
@@ -25408,7 +25448,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:33.824Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.261Z",
     "lat": 37.5551673746427,
     "lng": 127.110772761736
   },
@@ -25449,7 +25489,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:33.853Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.277Z",
     "lat": 35.686356,
     "lng": 129.4743
   },
@@ -25492,9 +25532,52 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:33.815Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.269Z",
     "lat": 35.5374088955004,
     "lng": 129.329147681081
+  },
+  {
+    "id": "visitkorea_cc8f7094-3c80-44c3-9a9d-ae8bc7d795c0",
+    "title": "그린힐 컨트리클럽",
+    "venue": "그린힐 컨트리클럽",
+    "region": "경기",
+    "date": "상시",
+    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a07acf3a-78ca-40f4-99dd-2c9d94a848a5",
+    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a07acf3a-78ca-40f4-99dd-2c9d94a848a5",
+    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a07acf3a-78ca-40f4-99dd-2c9d94a848a5",
+    "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=cc8f7094-3c80-44c3-9a9d-ae8bc7d795c0",
+    "genre": "tourism",
+    "category": "관광/여행",
+    "description": "그린힐 컨트리클럽은 소백산맥의 지류인 천덕봉 중턱에 자리잡고 있으며 약 86만㎡의 광활한 삼나무 숲으로 둘러싸인 천혜비경속의 골프장으로서 사계절의 모습이 전혀 다른 자연 친화적 명문코스이다. 서울에서 약 26㎞(40분 거리)거리의 편리한 교통의 골프장 그린힐CC는 세계 유명코스와 견줄만한 코스레이아웃과 넓은 훼어웨이는 국제규격에 따라 조성된 명문 골프장이다.",
+    "synopsisImages": [
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c3240d05-244d-44c1-bb87-fd10006cae4e",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=fce7b759-4731-4e8d-8260-3d2cc2a0ef7e",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=94472d36-45b5-4641-885d-cfb060b00b7d",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=87272f34-4a56-4af7-948e-b5bd4cacbbbc",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=51e34c68-5847-4582-89f6-b22f97813d17",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=de0cc078-70bf-4587-97aa-0e2fb17d3c59",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
+      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1afbd62e-7ec7-42bd-8216-d05df3f0ddbf&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a"
+    ],
+    "price": "무료",
+    "priceDetail": "",
+    "operatingHours": "",
+    "contact": "031-799-8500",
+    "address": "경기도 광주시 곤지암읍 내선길 176",
+    "closedDays": "연중무휴",
+    "website": "https://www.shinangolf.com/club/greenhillcc",
+    "parking": "가능",
+    "parkingFee": "",
+    "status": "",
+    "ageDetail": "",
+    "facilities": "클럽하우스 / VVIP락커룸 / 레스토랑 등",
+    "restrooms": "",
+    "source": "tourism",
+    "dataCollectedAt": "2026-12-31T10:30:02.288Z",
+    "lat": 37.3595246931111,
+    "lng": 127.424706195656
   },
   {
     "id": "visitkorea_d4467c35-2be6-43ba-8426-6f64f03e1df2",
@@ -25535,7 +25618,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:33.791Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.365Z",
     "lat": 35.8495714410711,
     "lng": 129.27859107367368
   },
@@ -25576,7 +25659,7 @@
     "facilities": "대극장 / 소극장 / 야외극장 / 열린무대 / 국악당 / 컨벤션홀 / 갤러리 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.101Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.360Z",
     "lat": 37.26179820301944,
     "lng": 127.03735954715725
   },
@@ -25618,7 +25701,7 @@
     "facilities": "클럽하우스 / 대식당 / VIP룸 / 스타트하우스 / 무인그늘집 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.127Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.347Z",
     "lat": 37.41892442526008,
     "lng": 127.20651514981192
   },
@@ -25660,7 +25743,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.117Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.371Z",
     "lat": 37.53828194886588,
     "lng": 126.90236588097608
   },
@@ -25703,7 +25786,7 @@
     "facilities": "클럽하우스 / 레스토랑 / 스타트하우스 등",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.152Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.377Z",
     "lat": 37.0332178089052,
     "lng": 127.466919778836
   },
@@ -25746,7 +25829,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.161Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.425Z",
     "lat": 36.2022812228564,
     "lng": 129.371020560821
   },
@@ -25789,7 +25872,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.429Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.435Z",
     "lat": 35.8399132683983,
     "lng": 129.285947654449
   },
@@ -25831,7 +25914,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.439Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.430Z",
     "lat": 37.52075383481676,
     "lng": 127.01227464007395
   },
@@ -25874,7 +25957,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.447Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.440Z",
     "lat": 35.8219,
     "lng": 127.1774
   },
@@ -25917,7 +26000,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.480Z",
+    "dataCollectedAt": "2026-12-31T10:30:02.445Z",
     "lat": 36.086110373202,
     "lng": 128.485044164054
   },
@@ -25959,7 +26042,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:34.515Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.659Z",
     "lat": 37.1611637644948,
     "lng": 128.083770487214
   },
@@ -26001,7 +26084,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.069Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.636Z",
     "lat": 38.0802229864404,
     "lng": 128.447485231707
   },
@@ -26044,7 +26127,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.061Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.653Z",
     "lat": 36.222918293654395,
     "lng": 127.48307388818445
   },
@@ -26087,7 +26170,7 @@
     "facilities": "젊은달미술관 / 바람의 길 / 붉은 파빌리온 / 플레이 스페이스",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.036Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.623Z",
     "lat": 37.273961958413,
     "lng": 128.269115966933
   },
@@ -26130,7 +26213,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.044Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.647Z",
     "lat": 37.198366,
     "lng": 128.486777
   },
@@ -26171,7 +26254,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.052Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.702Z",
     "lat": 37.07940887257336,
     "lng": 129.28164311985068
   },
@@ -26214,7 +26297,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.344Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.707Z",
     "lat": 35.1843,
     "lng": 127.0012
   },
@@ -26257,7 +26340,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.383Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.712Z",
     "lat": 35.9807734270371,
     "lng": 127.996929067738
   },
@@ -26300,7 +26383,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.363Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.723Z",
     "lat": 37.47420237466497,
     "lng": 128.60972723020333
   },
@@ -26343,7 +26426,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.374Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.728Z",
     "lat": 34.8420612857626,
     "lng": 128.428478318831
   },
@@ -26386,7 +26469,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.391Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.783Z",
     "lat": 33.29915276484855,
     "lng": 126.37078169480472
   },
@@ -26429,7 +26512,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.661Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.774Z",
     "lat": 35.11339094915113,
     "lng": 129.0385345717149
   },
@@ -26472,7 +26555,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.683Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.779Z",
     "lat": 37.3236447767538,
     "lng": 129.266363155237
   },
@@ -26515,7 +26598,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.675Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.787Z",
     "lat": 36.6555277330817,
     "lng": 127.490217057965
   },
@@ -26558,7 +26641,7 @@
     "facilities": "전시실 / 도서관 / 하늘광장 / 강당 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.692Z",
+    "dataCollectedAt": "2026-12-31T10:30:03.792Z",
     "lat": 37.55963301906956,
     "lng": 126.96934778235895
   },
@@ -26601,7 +26684,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:36.706Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.044Z",
     "lat": 35.188459237672646,
     "lng": 129.21448407686384
   },
@@ -26643,7 +26726,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.252Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.055Z",
     "lat": 36.960551015325,
     "lng": 128.332521922124
   },
@@ -26686,7 +26769,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.282Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.050Z",
     "lat": 37.5569,
     "lng": 126.6048
   },
@@ -26729,7 +26812,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.262Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.085Z",
     "lat": 37.1870993834287,
     "lng": 126.984152259603
   },
@@ -26772,7 +26855,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.239Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.080Z",
     "lat": 36.6774,
     "lng": 126.1362
   },
@@ -26813,7 +26896,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.272Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.121Z",
     "lat": 37.7089357164782,
     "lng": 126.704324749021
   },
@@ -26856,7 +26939,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.546Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.126Z",
     "lat": 36.3532287122659,
     "lng": 127.22004019899
   },
@@ -26899,7 +26982,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.554Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.141Z",
     "lat": 37.4317,
     "lng": 126.4163
   },
@@ -26940,7 +27023,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.568Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.167Z",
     "lat": 35.2156749574638,
     "lng": 127.498063436476
   },
@@ -26983,7 +27066,7 @@
     "facilities": "전시관 / 기프트샵 / 카페 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.576Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.154Z",
     "lat": 33.2900541414255,
     "lng": 126.352122822338
   },
@@ -27026,7 +27109,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.606Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.193Z",
     "lat": 36.4010670451689,
     "lng": 127.510147206568
   },
@@ -27069,7 +27152,7 @@
     "facilities": "보존과학동 / 어린이박물관 / 사비정 / 진입광장 / 옥외유물전시 / 전시동 / 사비마루(공연장) 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.868Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.200Z",
     "lat": 36.2763354234101,
     "lng": 126.918948928223
   },
@@ -27112,7 +27195,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.859Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.205Z",
     "lat": 36.72860711300174,
     "lng": 127.0919442601789
   },
@@ -27155,7 +27238,7 @@
     "facilities": "전시실 / 학습실 / 강당 / 시청각실 / 뮤지업숍 등",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.898Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.222Z",
     "lat": 37.569844067521714,
     "lng": 126.97076213359372
   },
@@ -27198,7 +27281,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.889Z",
+    "dataCollectedAt": "2026-12-31T10:30:05.241Z",
     "lat": 35.1560437549757,
     "lng": 127.686440164096
   },
@@ -27241,7 +27324,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:38.925Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.467Z",
     "lat": 36.8002,
     "lng": 127.0193
   },
@@ -27284,7 +27367,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.465Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.484Z",
     "lat": 36.0122449953335,
     "lng": 127.761484337329
   },
@@ -27327,7 +27410,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.474Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.462Z",
     "lat": 37.3988547472195,
     "lng": 126.74004666263
   },
@@ -27370,7 +27453,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.483Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.479Z",
     "lat": 37.4068,
     "lng": 128.5116
   },
@@ -27413,7 +27496,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.491Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.452Z",
     "lat": 35.1943337788808,
     "lng": 129.220235885049
   },
@@ -27456,7 +27539,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.499Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.520Z",
     "lat": 35.4548821331118,
     "lng": 128.846080238311
   },
@@ -27499,7 +27582,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.774Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.524Z",
     "lat": 36.46303837520446,
     "lng": 127.11438780551102
   },
@@ -27542,7 +27625,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.783Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.543Z",
     "lat": 33.5362933351702,
     "lng": 126.77202541573
   },
@@ -27585,7 +27668,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.820Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.538Z",
     "lat": 38.1312868919095,
     "lng": 127.017156861322
   },
@@ -27628,7 +27711,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.812Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.547Z",
     "lat": 34.2947116612289,
     "lng": 126.52502236569
   },
@@ -27671,7 +27754,7 @@
     "facilities": "",
     "restrooms": "",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:40.804Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.591Z",
     "lat": 35.9649198971375,
     "lng": 127.697516279684
   },
@@ -27712,7 +27795,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:41.087Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.584Z",
     "lat": 35.30679050335044,
     "lng": 127.51057940241681
   },
@@ -27755,7 +27838,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:41.100Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.600Z",
     "lat": 37.57309049314356,
     "lng": 126.64811305670366
   },
@@ -27797,7 +27880,7 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:41.110Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.605Z",
     "lat": 33.3886353693838,
     "lng": 126.241544784749
   },
@@ -27840,50 +27923,8 @@
     "facilities": "",
     "restrooms": "있음",
     "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:41.118Z",
+    "dataCollectedAt": "2026-12-31T10:30:06.609Z",
     "lat": 37.3211736204431,
     "lng": 127.110115610261
-  },
-  {
-    "id": "visitkorea_48ca3374-9ce9-4c31-ab65-8fc9460680ad",
-    "title": "근포땅굴",
-    "venue": "근포땅굴",
-    "region": "경남",
-    "date": "상시",
-    "image": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
-    "poster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
-    "backupPoster": "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=c84ec5e8-b716-4a9e-81d4-cf3d0544bef0",
-    "link": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=48ca3374-9ce9-4c31-ab65-8fc9460680ad",
-    "genre": "tourism",
-    "category": "관광/여행",
-    "description": "거제시 남부면 근포마을 뒤편 바닷가에 5개의 땅굴이 있는데 그중 일부이다. 일제 강점기 때 파 놓았던 것으로 1941년 일본군이 외지인 보급대를 동원하여 발파작업 등으로 포진지 용도로 굴착하다 1945년 해방이 되자 중단되었다고 한다. 땅굴 중 쌍굴이 있는데 내부가 H자형으로 서로 관통되어 있다. 최근 인생사진 촬영 명소로 입소문을 타면서 거제 여행 필수 코스로 알려져 있으며, 사진은 노을이 질 무렵에 찍는 것이 가장 좋은 사진이 나오는 곳이며, 해 질 무렵 동굴 밖으로 보이는 풍경과 역광으로 실루엣만 보이는 인물사진은 감탄을 일으킨다.",
-    "synopsisImages": [
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f3b57d6e-ba31-4cd0-bac5-b2038b091669",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=a86b8f15-78a1-4c29-997b-4022e94b20cb",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=22aedf19-1239-4cb6-9f36-fb3f1c9d9c08",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=97efca86-e2ce-4b82-ab58-8db616f57f46",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=bce94350-933e-428f-b131-58a4c3035a9b",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=e7763fb0-e043-4ced-9d08-8757e29fafd0&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=705212e5-9c07-4c85-b605-8db23bd54853&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=f4690e5c-30f0-46fd-b608-613f143e2549&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a",
-      "https://cdn.visitkorea.or.kr/img/call?cmd=VIEW&id=1afbd62e-7ec7-42bd-8216-d05df3f0ddbf&uuid=58bb3eea-6087-4dc4-80c8-3f942a569e1a"
-    ],
-    "price": "무료",
-    "priceDetail": "",
-    "operatingHours": "상시 개방",
-    "contact": "거제관광안내소 055-639-4178",
-    "address": "경상남도 거제시 남부면 근포3길 42-14",
-    "closedDays": "연중무휴",
-    "website": "",
-    "parking": "가능",
-    "parkingFee": "",
-    "status": "",
-    "ageDetail": "",
-    "facilities": "",
-    "restrooms": "있음",
-    "source": "tourism",
-    "dataCollectedAt": "2026-12-30T23:50:41.129Z",
-    "lat": 34.7229,
-    "lng": 128.5908
   }
 ]

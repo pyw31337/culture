@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T00:41:27.749Z",
+  "checkedAt": "2026-12-31T10:35:23.488Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7605,
-  "verified": 7478,
-  "unavailable": 127,
+  "total": 7718,
+  "verified": 7582,
+  "unavailable": 136,
   "pending": 0,
-  "recoveredFromAlternate": 131,
+  "recoveredFromAlternate": 87,
   "unavailableSamples": [
     {
       "id": "perf_장승포_신년해맞이_행사_경상남도_거제시_20270101",
@@ -30,36 +30,15 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "movie_지오디_아이코닉_박스_언박싱",
+      "title": "지오디 아이코닉 박스: 언박싱",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_바다_탐험대_옥토넛_어보브_앤_비욘드_똘똘_뭉쳐_대작전",
       "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_아이스_트랩_북극_생존",
-      "title": "아이스 트랩: 북극 생존",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
-      "title": "구급! 퀴즈 미션!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
-      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -79,6 +58,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
       "source": "remote",
@@ -93,8 +79,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_92_만족_198",
-      "title": "92% 만족(198)",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
+      "title": "구급! 퀴즈 미션!",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
+      "title": "빛, 생명을 처방하다",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -102,6 +95,13 @@
     {
       "id": "movie_비스트헌터_배틀정글",
       "title": "비스트헌터: 배틀정글",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
+      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -142,6 +142,29 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "perf_대전시립연정국악단_제202회_정기공연_신년음악회_대전_대전시립연정국_4f6e9614",
+      "title": "대전시립연정국악단 제202회 정기공연［신년음악회］- 대전",
+      "source": "remote",
+      "candidates": [
+        "https://ticketimage.interpark.com/Play/image/large/26/26017960_p.gif"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "class_맛_비주얼_잡은_귀염뽀짝_버터쿠키_베이킹_원데이_클래스_15_20개완성",
+      "title": "맛&비주얼 잡은 귀염뽀짝 버터쿠키 베이킹 원데이 클래스(15~20개완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_친절한_쁨댄스와_함께하는_원데이_댄스클래스_K_POP_걸스힙합",
+      "title": "친절한 쁨댄스와 함께하는 원데이 댄스클래스 / K-POP / 걸스힙합",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
       "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
       "source": "remote",
@@ -163,8 +186,31 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
-      "title": "허선구 고가에서 나누는 특별한 하루",
+      "id": "class_양식_마스터_클래스_기본_파스타부터_다이닝까지",
+      "title": "양식 마스터 클래스-기본 파스타부터 다이닝까지",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "perf_햄릿_GO_BACK_창작공간BBB_20270205",
+      "title": "햄릿:GO,BACK",
+      "source": "remote",
+      "candidates": [
+        "https://ticketimage.interpark.com/Play/image/large/26/26018256_p.gif"
+      ],
+      "failure": "http-404"
+    },
+    {
+      "id": "class_100_만족_127",
+      "title": "100% 만족(127)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_TCI_기질성격검사로_발견하는_나와_너의_마음_MBTI를_넘어서",
+      "title": "TCI 기질성격검사로 발견하는 나와 너의 마음 - MBTI를 넘어서",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -179,6 +225,13 @@
     {
       "id": "class_깨먹는_하트_티라미수_만들기",
       "title": "깨먹는 하트 티라미수 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나는솔로_메이크오버_담당_1_1_이미지_분석_메이크업_원데이클래스",
+      "title": "‘나는솔로’ 메이크오버 담당 1:1 이미지 분석 / 메이크업 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -219,6 +272,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_바삭_쫀득_티그레_휘낭시에_클래스_8개_6개",
+      "title": "바삭 쫀득 티그레 + 휘낭시에 클래스 (8개+6개)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
       "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
       "source": "remote",
@@ -228,6 +288,13 @@
     {
       "id": "class_언커무드_나만의_무드를_담은_향수_만들기_30ml",
       "title": "언커무드 나만의 무드를 담은 향수 만들기 (30ml)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_원데이_음성_발성_검사_클래스",
+      "title": "원데이 음성(발성)검사 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -254,13 +321,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_피스타치오_가득_두쫀쿠_만들기_할인_이벤트",
-      "title": "피스타치오 가득! 두쫀쿠 만들기(할인 이벤트)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_후기600_대표원장_1_1_퍼스널메이크업",
       "title": "후기600+ 대표원장 1:1 퍼스널메이크업",
       "source": "remote",
@@ -275,15 +335,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_아이스트랩_북극생존",
-      "title": "아이스 트랩: 북극 생존",
+      "id": "movie_엄마가이제이세계에없다해도",
+      "title": "엄마가 이제 이 세계에 없다 해도",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_엄마가이제이세계에없다해도",
-      "title": "엄마가 이제 이 세계에 없다 해도",
+      "id": "movie_지오디아이코닉박스_언박싱",
+      "title": "지오디 아이코닉 박스: 언박싱",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -673,66 +733,6 @@
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_우주를줄게",
-      "title": "우주를 줄게",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_운명전쟁49",
-      "title": "운명전쟁49",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_원경",
-      "title": "원경",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
-      ],
-      "failure": "http-404"
-    },
-    {
-      "id": "ott_naver_유퀴즈온더블럭",
-      "title": "유 퀴즈 온 더 블럭",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_은애하는도적님아",
-      "title": "은애하는 도적님아",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이사랑통역되나요?",
-      "title": "이 사랑 통역 되나요?",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_이재,곧죽습니다",
-      "title": "이재, 곧 죽습니다",
-      "source": "naver",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "ott_naver_잠입:클라라와도둑들",
-      "title": "잠입: 클라라와 도둑들",
-      "source": "naver",
-      "candidates": [
-        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20251118_126%2F1763432812777OtAM4_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
-      ],
-      "failure": "http-404"
     }
   ],
   "pendingSamples": []
