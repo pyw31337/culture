@@ -2,7 +2,7 @@
  * LDS §32 마이크로인터랙션 공용 SDK(window.LDSMotion)에 대한 타입 있는 접근자.
  *
  * 애니메이션 CSS/JS 는 서비스 저장소에 복제하지 않고, lets 저장소의 공용 SDK
- * (https://pyw31337.github.io/lets/sdk/lds-motion.js)만 호출한다(§29 계약).
+ * (https://pyw31337.github.io/lets-sdk/sdk/lds-motion.js)만 호출한다(§29 계약).
  * React 컴포넌트에서는 SDK 자동 훅(data-lds-heart 등) 대신 이 API 를 직접 부른다.
  *   - 좋아요 버튼은 React 가 클릭 직후 aria-pressed 를 먼저 갱신하므로 SDK 의
  *     자동 훅이 "끄는 클릭"으로 오인할 수 있어, 켜는 클릭에서 직접 heartBurst 를 호출한다.
