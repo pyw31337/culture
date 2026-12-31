@@ -13,7 +13,7 @@
     "generate:brand-assets": "node scripts/generate-brand-assets.mjs",
     "prune:posters": "npx tsx scripts/prune-unused-posters.ts",
     "normalize:ids": "npx tsx scripts/normalize-performance-ids.ts",
-    "build:site": "npm run normalize:ids && node scripts/build-taste-index.mjs && node scripts/build-search-index.mjs && (node -e \"if(process.env.SKIP_PRUNE==='1'){process.exit(0)}else{process.exit(1)}\" || npm run prune:posters) && next build --webpack",
+    "build:site": "npm run normalize:ids && node scripts/build-taste-index.mjs && node scripts/build-search-index.mjs && (node -e \"if(process.env.SKIP_PRUNE==='1'){process.exit(0)}else{process.exit(1)}\" || npm run prune:posters) && (node scripts/build-ledger.mjs || echo \"[ledger] 원장 파일 갱신 실패 — 저장소에 있는 파일을 그대로 씁니다\") && next build --webpack",
     "build": "npm run generate-data && node scripts/build-taste-index.mjs && node scripts/build-search-index.mjs && POSTER_CACHE_INCLUDE_ALL_REMOTE=1 POSTER_CACHE_MAX_NEW_DOWNLOADS=8000 npm run cache:posters && npm run validate:posters && npm run generate:thumbs && npm run validate:content && npm run validate:location-search && npm run validate:locations && npm run validate:display && npm run audit:stability && next build --webpack",
     "start": "next start",
     "lint": "NODE_OPTIONS=--max-old-space-size=4096 eslint",
@@ -57,7 +57,8 @@
     "fix:regions": "npx tsx scripts/fix-region-mismatches.ts",
     "fix:regions:write": "npx tsx scripts/fix-region-mismatches.ts --write",
     "cleanup:junk": "bash scripts/cleanup-repo-junk.sh",
-    "build:site:ci": "npm run normalize:ids && node scripts/build-taste-index.mjs && node scripts/build-search-index.mjs && next build --webpack"
+    "build:site:ci": "npm run normalize:ids && node scripts/build-taste-index.mjs && node scripts/build-search-index.mjs && (node scripts/build-ledger.mjs || echo \"[ledger] 원장 파일 갱신 실패 — 저장소에 있는 파일을 그대로 씁니다\") && next build --webpack",
+    "ledger:build": "node scripts/build-ledger.mjs"
   },
   "dependencies": {
     "@types/sharp": "^0.31.1",

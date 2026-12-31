@@ -1,0 +1,22 @@
+{
+  "schema": "lets.ledger_index.v1",
+  "owner": "culture",
+  "updated_at": "2026-12-31T11:17:13+09:00",
+  "hash_rule": "NFKC -> lowercase -> collapse whitespace; h = (h * 31 + codePoint) % 256; 2-digit lowercase hex",
+  "source": {
+    "path": "data/performances.json",
+    "generated_at": "2026-12-31T00:41:24.666Z",
+    "item_count": 7462
+  },
+  "kinds": {
+    "culture_item": {
+      "count": 7462,
+      "indexed_keys": 7114,
+      "buckets": 256,
+      "shard_template": "ledger/name-shards/item/{shard}.json",
+      "id_pattern": "^[A-Za-z0-9가-힣_~][A-Za-z0-9가-힣_~.-]*$",
+      "landing_template": "culture/#p={id}",
+      "fallback_url": "culture/"
+    }
+  }
+}
