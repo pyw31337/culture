@@ -1,13 +1,20 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T13:38:08.499Z",
+  "checkedAt": "2026-12-31T16:25:34.617Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7725,
-  "verified": 7592,
-  "unavailable": 133,
+  "total": 7239,
+  "verified": 7108,
+  "unavailable": 131,
   "pending": 0,
-  "recoveredFromAlternate": 87,
+  "recoveredFromAlternate": 88,
   "unavailableSamples": [
+    {
+      "id": "class_물레체험_도자기_l_2_3작품선택_14세이상",
+      "title": "물레체험 도자기 l 2~3작품선택(14세이상)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
     {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
@@ -30,27 +37,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_엄마가_이제_이_세계에_없다_해도",
-      "title": "엄마가 이제 이 세계에 없다 해도",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "movie_범죄도시5",
-      "title": "범죄도시5",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "movie_사피엔스_가제",
       "title": "사피엔스(가제)",
       "source": "remote",
@@ -58,8 +44,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
-      "title": "구급! 퀴즈 미션!",
+      "id": "class_딸기_머랭롤_요거트_초코_당근케이크클래스",
+      "title": "딸기 머랭롤, 요거트, 초코, 당근케이크클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_언커무드_나만의_무드를_담은_향수_만들기_30ml",
+      "title": "언커무드 나만의 무드를 담은 향수 만들기 (30ml)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -72,8 +65,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_빛_생명을_처방하다_충청북도_음성군_20261229",
-      "title": "빛, 생명을 처방하다",
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "movie_엄마가_이제_이_세계에_없다_해도",
+      "title": "엄마가 이제 이 세계에 없다 해도",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -86,36 +86,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
-      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
-      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_마블_도자기_만들기_접시_요거트볼_소주잔2개_잔_중_택1_키즈불가",
       "title": "마블 도자기 만들기 [ 접시 / 요거트볼 / 소주잔2개 / 잔 중 택1,키즈불가]",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레로_나만의_도자기_만들기",
-      "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레로 나만의 도자기 만들기!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
-      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -130,43 +102,8 @@
       "failure": "http-404"
     },
     {
-      "id": "class_맛_비주얼_잡은_귀염뽀짝_버터쿠키_베이킹_원데이_클래스_15_20개완성",
-      "title": "맛&비주얼 잡은 귀염뽀짝 버터쿠키 베이킹 원데이 클래스(15~20개완성)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_친절한_쁨댄스와_함께하는_원데이_댄스클래스_K_POP_걸스힙합",
-      "title": "친절한 쁨댄스와 함께하는 원데이 댄스클래스 / K-POP / 걸스힙합",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
-      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_컬러_힐링_마블_물레_도자기_원데이_클래스_성인_only",
-      "title": "컬러 힐링 마블 물레 도자기 원데이 클래스 *성인 only*",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_다양한_베이킹_원데이_클래스_모음전",
-      "title": "다양한 베이킹 원데이 클래스 모음전",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_양식_마스터_클래스_기본_파스타부터_다이닝까지",
-      "title": "양식 마스터 클래스-기본 파스타부터 다이닝까지",
+      "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
+      "title": "허선구 고가에서 나누는 특별한 하루",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -188,6 +125,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_2_1_진행_친구와_함께_배워보는_퍼스널메이크업_스타일링_클래스",
+      "title": "2:1 진행! 친구와 함께 배워보는 퍼스널메이크업/스타일링 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
       "source": "remote",
@@ -202,15 +146,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_나는솔로_메이크오버_담당_1_1_이미지_분석_메이크업_원데이클래스",
-      "title": "‘나는솔로’ 메이크오버 담당 1:1 이미지 분석 / 메이크업 원데이클래스",
+      "id": "class_나만의_작은_정원_테라리움_원데이클래스",
+      "title": "나만의 작은 정원, 테라리움 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_나만의_작은_정원_테라리움_원데이클래스",
-      "title": "나만의 작은 정원, 테라리움 원데이클래스",
+      "id": "class_나만의_커플링_우정링_은반지_만들기_원데이클래스",
+      "title": "나만의 커플링 우정링 은반지 만들기 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -230,8 +174,22 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_나이프화_아크릴화_힐링_드로잉_원데이_클래스",
+      "title": "나이프화, 아크릴화 힐링 드로잉 원데이 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_내_얼굴에_딱맞는_1_1_메이크업클래스",
       "title": "내 얼굴에 딱맞는 1:1 메이크업클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_다양한_베이킹_원데이_클래스_모음전",
+      "title": "다양한 베이킹 원데이 클래스 모음전",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -244,8 +202,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_딸기_머랭롤_요거트_초코_당근케이크클래스",
-      "title": "딸기 머랭롤, 요거트, 초코, 당근케이크클래스",
+      "id": "class_맛_비주얼_잡은_귀염뽀짝_버터쿠키_베이킹_원데이_클래스_15_20개완성",
+      "title": "맛&비주얼 잡은 귀염뽀짝 버터쿠키 베이킹 원데이 클래스(15~20개완성)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레로_나만의_도자기_만들기",
+      "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레로 나만의 도자기 만들기!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -258,15 +223,22 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_쌈지길_자개공예_원데이클래스",
-      "title": "쌈지길 자개공예 원데이클래스✨",
+      "id": "class_부들부들_꾸덕꾸덕_오일파스텔_매력에_푹_빠져보기_원데이클래스",
+      "title": "부들부들, 꾸덕꾸덕 오일파스텔 매력에 푹 빠져보기! 원데이클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_언커무드_나만의_무드를_담은_향수_만들기_30ml",
-      "title": "언커무드 나만의 무드를 담은 향수 만들기 (30ml)",
+      "id": "class_양식_마스터_클래스_기본_파스타부터_다이닝까지",
+      "title": "양식 마스터 클래스-기본 파스타부터 다이닝까지",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_엠유비유티샵_1_1_꼼꼼_메이크업_클래스",
+      "title": "엠유비유티샵 1:1 꼼꼼 메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -293,6 +265,20 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_친절한_쁨댄스와_함께하는_원데이_댄스클래스_K_POP_걸스힙합",
+      "title": "친절한 쁨댄스와 함께하는 원데이 댄스클래스 / K-POP / 걸스힙합",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_컬러_힐링_마블_물레_도자기_원데이_클래스_성인_only",
+      "title": "컬러 힐링 마블 물레 도자기 원데이 클래스 *성인 only*",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
       "title": "폭닥폭닥 딸기 머랭롤 클래스",
       "source": "remote",
@@ -300,8 +286,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_후기600_대표원장_1_1_퍼스널메이크업",
-      "title": "후기600+ 대표원장 1:1 퍼스널메이크업",
+      "id": "class_피스타치오_가득_두쫀쿠_만들기_할인_이벤트",
+      "title": "피스타치오 가득! 두쫀쿠 만들기(할인 이벤트)",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
+      "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -735,6 +728,13 @@
         "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
       ],
       "failure": "http-404"
+    },
+    {
+      "id": "ott_naver_유퀴즈온더블럭",
+      "title": "유 퀴즈 온 더 블럭",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
     }
   ],
   "pendingSamples": []
