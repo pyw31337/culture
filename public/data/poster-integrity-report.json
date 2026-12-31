@@ -1,27 +1,13 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T10:35:23.488Z",
+  "checkedAt": "2026-12-31T13:38:08.499Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7718,
-  "verified": 7582,
-  "unavailable": 136,
+  "total": 7725,
+  "verified": 7592,
+  "unavailable": 133,
   "pending": 0,
   "recoveredFromAlternate": 87,
   "unavailableSamples": [
-    {
-      "id": "perf_장승포_신년해맞이_행사_경상남도_거제시_20270101",
-      "title": "장승포 신년해맞이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_감악산_해맞이_행사_경상남도_거창군_20270101",
-      "title": "감악산 해맞이 행사",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
     {
       "id": "museum_불복장_유물_특별전",
       "title": "“ 불복장 유물” 특별전",
@@ -51,15 +37,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_범죄도시5",
-      "title": "범죄도시5",
+      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
+      "title": "구급 처방 컬러링",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_처방_컬러링_충청북도_음성군_20261229",
-      "title": "구급 처방 컬러링",
+      "id": "movie_범죄도시5",
+      "title": "범죄도시5",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -72,15 +58,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "movie_본어게인코리아",
-      "title": "본어게인코리아",
+      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
+      "title": "구급! 퀴즈 미션!",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "perf_구급_퀴즈_미션_충청북도_음성군_20261229",
-      "title": "구급! 퀴즈 미션!",
+      "id": "movie_본어게인코리아",
+      "title": "본어게인코리아",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -102,13 +88,6 @@
     {
       "id": "class_피쵸_가_득_두바이_쫀득쿠키_클래스_230g",
       "title": "피쵸 가~득 두바이 쫀득쿠키 클래스(230g)",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "perf_카운트다운_부산_부산광역시_수영구_20261231",
-      "title": "카운트다운 부산",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -209,13 +188,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_TCI_기질성격검사로_발견하는_나와_너의_마음_MBTI를_넘어서",
-      "title": "TCI 기질성격검사로 발견하는 나와 너의 마음 - MBTI를 넘어서",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_고디바_요거트_과일모찌_클래스",
       "title": "고디바&요거트 과일모찌 클래스",
       "source": "remote",
@@ -272,6 +244,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_딸기_머랭롤_요거트_초코_당근케이크클래스",
+      "title": "딸기 머랭롤, 요거트, 초코, 당근케이크클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_바삭_쫀득_티그레_휘낭시에_클래스_8개_6개",
       "title": "바삭 쫀득 티그레 + 휘낭시에 클래스 (8개+6개)",
       "source": "remote",
@@ -279,8 +258,8 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_시즌한정_생딸기_케이크_만들기_원데이클래스_1인_1케이크_1호",
-      "title": "시즌한정 : 생딸기 케이크 만들기 원데이클래스 (1인 1케이크 1호)",
+      "id": "class_쌈지길_자개공예_원데이클래스",
+      "title": "쌈지길 자개공예 원데이클래스✨",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -733,6 +712,29 @@
       "source": "naver",
       "candidates": [],
       "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_우주를줄게",
+      "title": "우주를 줄게",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_운명전쟁49",
+      "title": "운명전쟁49",
+      "source": "naver",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "ott_naver_원경",
+      "title": "원경",
+      "source": "naver",
+      "candidates": [
+        "https://search.pstatic.net/common?type=o&quality=75&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20241218_234%2F1734481601487r2Cu2_JPEG%2F4dd0a255dad78bfc832b6453af4e685d.jpg"
+      ],
+      "failure": "http-404"
     }
   ],
   "pendingSamples": []
