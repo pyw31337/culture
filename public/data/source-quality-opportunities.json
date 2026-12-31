@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T16:25:32.640Z",
+  "checkedAt": "2026-12-31T20:25:50.987Z",
   "status": "pass",
   "itemCount": 7094,
   "sourceCount": 25,
@@ -239,7 +239,7 @@
   "missingImageCount": 7,
   "weakImageCount": 17,
   "missingDetailImageCount": 3311,
-  "missingCoordinateCount": 882,
+  "missingCoordinateCount": 881,
   "missingAddressCount": 380,
   "unknownPriceCount": 876,
   "weakDescriptionCount": 1873,

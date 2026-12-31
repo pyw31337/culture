@@ -1,52 +1,19 @@
 {
-  "checkedAt": "2026-12-31T16:25:31.414Z",
+  "checkedAt": "2026-12-31T20:25:49.739Z",
   "status": "warn",
   "venueCount": 3974,
-  "matchedCount": 2381,
-  "highConfidenceMatchCount": 1779,
+  "matchedCount": 2409,
+  "highConfidenceMatchCount": 1800,
   "needsReviewCount": 20,
-  "notFoundCount": 676,
-  "pendingLookupCount": 43,
-  "insufficientIdentityCount": 307,
+  "notFoundCount": 685,
+  "pendingLookupCount": 2,
+  "insufficientIdentityCount": 306,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
     "naver"
   ],
   "queue": [
-    {
-      "venueId": "venue_하나딸기체험_iskda1",
-      "officialName": "하나딸기체험",
-      "address": "하나딸기체험",
-      "query": "하나딸기체험 하나딸기체험",
-      "priority": 908,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "missing_detailed_address",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "하나 딸기수확체험(1/23~5/9)"
-      ]
-    },
-    {
-      "venueId": "venue_창원성산아트홀제1_4전시실_11eyszk",
-      "officialName": "창원성산아트홀 제1~4전시실",
-      "address": "seoul 창원성산아트홀 제1~4전시실",
-      "query": "창원성산아트홀 제1~4전시실 seoul 창원성산아트홀",
-      "priority": 596,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "꽃을 사랑한 화가， 미셸 앙리 (1.8~2.28 기간 내 자유관람)",
-        "꽃을 사랑한 화가， 미셸 앙리 (1.8~4.18 기간 내 자유관람)"
-      ]
-    },
     {
       "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
       "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
@@ -63,36 +30,6 @@
       ]
     },
     {
-      "venueId": "venue_스타릿홀_1mjtari",
-      "officialName": "스타릿홀",
-      "address": "etc 스타릿홀 2관",
-      "query": "스타릿홀 etc 스타릿홀",
-      "priority": 588,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "대학로1등 타임슬립코믹연극 〈타임〉"
-      ]
-    },
-    {
-      "venueId": "venue_인천강화군화도면흥왕리산145번지_bpscy8",
-      "officialName": "인천 강화군 화도면 흥왕리 산145번지",
-      "address": "인천 강화군 화도면 흥왕리 산145번지",
-      "query": "인천 강화군 화도면 흥왕리 산145번지 인천 강화군",
-      "priority": 588,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "invalid_coordinate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "톰아저씨 트리하우스 숲체험&공방체험 (4인 기준)"
-      ]
-    },
-    {
       "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
       "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
       "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -105,555 +42,6 @@
       ],
       "sampleTitles": [
         "스테인드글라스 썬캐쳐 만들기"
-      ]
-    },
-    {
-      "venueId": "venue_마포구립서강도서관4층어린이자료실해봄_xtgdah",
-      "officialName": "마포구립서강도서관 4층 어린이자료실 해봄",
-      "address": "서울특별시 마포구 독막로 165",
-      "query": "마포구립서강도서관 4층 어린이자료실 해봄 서울 마포구",
-      "priority": 24,
-      "performanceCount": 3,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "1월/어린이메이킹 [행복맘껏time] 두 번째 일요일은 해봄공간 오픈데이",
-        "1-2월 / 어린이 읽는 인간 호모부커스 [시튼 동물기]",
-        "1월/어린이메이킹 [해봄아 노올자! 해봄맘껏Time]"
-      ]
-    },
-    {
-      "venueId": "venue_도토리씨어터_1mju09d",
-      "officialName": "도토리씨어터",
-      "address": "서울특별시 종로구 대학로12길 63(동숭동)",
-      "query": "도토리씨어터 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "미친듯이 웃긴 힐링코미디연극〈너의 목소리가 들려〉",
-        "핫식스"
-      ]
-    },
-    {
-      "venueId": "venue_봄날아트홀구아리랑소극장_1kogf28",
-      "officialName": "봄날아트홀 구. 아리랑소극장",
-      "address": "서울 종로구 동숭길 39",
-      "query": "봄날아트홀 구. 아리랑소극장 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "크리미널 시즌4 [대학로]",
-        "동상이몽 [대학로]"
-      ]
-    },
-    {
-      "venueId": "venue_서울역사박물관_gwxoyp",
-      "officialName": "서울역사박물관",
-      "address": "서울특별시 종로구 새문안로 55 (신문로2가)",
-      "query": "서울역사박물관 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "서울역사박물관",
-        "기증유물 특별전 《사대부본색 정원용》"
-      ]
-    },
-    {
-      "venueId": "venue_서울특별시청서울갤러리_1h64lkt",
-      "officialName": "서울특별시청 서울갤러리",
-      "address": "서울특별시 중구 세종대로 110 서울특별시청 지하1,2층",
-      "query": "서울특별시청 서울갤러리 서울 중구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "서울특별시청 서울갤러리",
-        "내친구서울관 기획전시 《서울탐험대》"
-      ]
-    },
-    {
-      "venueId": "venue_시윤아트홀_1oi4e8j",
-      "officialName": "시윤아트홀",
-      "address": "서울특별시 종로구 대학로 116 (동숭동)",
-      "query": "시윤아트홀 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "졸탄쇼",
-        "꿈 복사 버그"
-      ]
-    },
-    {
-      "venueId": "venue_아라아트홀_26vix0",
-      "officialName": "아라아트홀",
-      "address": "서울특별시 종로구 대학로8가길 30 (동숭동)",
-      "query": "아라아트홀 서울 종로구",
-      "priority": 16,
-      "performanceCount": 2,
-      "reviewFlags": [
-        "high_confidence_similarity_merge",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "코믹추리극 ［마피아게임］",
-        "사춘기메들리 [대학로]"
-      ]
-    },
-    {
-      "venueId": "venue_고창고인돌박물관_1qdv4vi",
-      "officialName": "고창고인돌박물관",
-      "address": "전라북도 고창군 고창읍 고인돌공원길 74 고인돌박물관",
-      "query": "고창고인돌박물관 전북 고창군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "고창고인돌박물관"
-      ]
-    },
-    {
-      "venueId": "venue_대전오월드_nx6mjn",
-      "officialName": "대전 오월드",
-      "address": "대전광역시 중구 사정공원로 70",
-      "query": "대전 오월드 대전 중구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "오월드 동절기 할인입장권(12/1~2/28)"
-      ]
-    },
-    {
-      "venueId": "venue_대학로봄날아트홀_1226h1",
-      "officialName": "대학로 봄날아트홀",
-      "address": "서울 종로구 동숭길 39 , 지하2층",
-      "query": "대학로 봄날아트홀 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "크리미널 시즌5"
-      ]
-    },
-    {
-      "venueId": "venue_대학로틴틴홀_x0qnjc",
-      "officialName": "대학로 틴틴홀",
-      "address": "서울 종로구 대학로10길 24",
-      "query": "대학로 틴틴홀 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "뮤지컬 〈김종욱 찾기〉"
-      ]
-    },
-    {
-      "venueId": "venue_댕로홀_1cf1int",
-      "officialName": "댕로홀",
-      "address": "서울특별시 종로구 대학로12길 50 , 지하1층",
-      "query": "댕로홀 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "조각 : 사라진 기억"
-      ]
-    },
-    {
-      "venueId": "venue_도토리씨어터_1isi5m4",
-      "officialName": "도토리씨어터",
-      "address": "서울특별시 종로구 대학로12길 63 지하2층",
-      "query": "도토리씨어터 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "너의 목소리가 들려"
-      ]
-    },
-    {
-      "venueId": "venue_뚝섬한강공원청담대교하부광화문광장감사의정원인근_1w3wa8u",
-      "officialName": "뚝섬한강공원 청담대교 하부, 광화문광장 감사의 정원 인근",
-      "address": "서울 광진구 자양동 97-5",
-      "query": "뚝섬한강공원 청담대교 하부, 광화문광장 감사의 정원 인근 서울 광진구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "2026 서울윈터페스티벌 [윈터 스테이지]"
-      ]
-    },
-    {
-      "venueId": "venue_라온씨어터_1ywpa47",
-      "officialName": "라온씨어터",
-      "address": "서울특별시 종로구 대학로10길 12 , 3층",
-      "query": "라온씨어터 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "플러팅"
-      ]
-    },
-    {
-      "venueId": "venue_마포구립서강도서관3층bookc_xtgdah",
-      "officialName": "마포구립서강도서관 3층 Book C",
-      "address": "서울특별시 마포구 독막로 165",
-      "query": "마포구립서강도서관 3층 Book C 서울 마포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "독서토론회 [2027년 목, 수다]"
-      ]
-    },
-    {
-      "venueId": "venue_무주머루와인동굴_12mbvoi",
-      "officialName": "무주머루와인동굴",
-      "address": "전북특별자치도 무주군 적상면 산성로 359",
-      "query": "무주머루와인동굴 전북 무주군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "무주머루와인동굴"
-      ]
-    },
-    {
-      "venueId": "venue_쁘띠프랑스_1en207n",
-      "officialName": "쁘띠프랑스",
-      "address": "경기도 가평군 청평면 호반로 1063",
-      "query": "쁘띠프랑스 경기 가평군",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "쁘띠프랑스"
-      ]
-    },
-    {
-      "venueId": "venue_섬진강별빛스카이짚와이어_5n0ve4",
-      "officialName": "섬진강 별빛 스카이 짚와이어",
-      "address": "전라남도 광양시 진월면 망덕길 159",
-      "query": "섬진강 별빛 스카이 짚와이어 전남 광양시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "섬진강 별빛 스카이 짚와이어"
-      ]
-    },
-    {
-      "venueId": "venue_송도컨벤시아_1i6sek7",
-      "officialName": "송도컨벤시아",
-      "address": "인천 연수구 센트럴로 123",
-      "query": "송도컨벤시아 인천 연수구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "조용필 & 위대한탄생 콘서트"
-      ]
-    },
-    {
-      "venueId": "venue_송파청년아티스트센터1층_6cjarn",
-      "officialName": "송파 청년아티스트센터 1층",
-      "address": "서울특별시 송파구 풍성로10길 6-1",
-      "query": "송파 청년아티스트센터 1층 서울 송파구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "예술가와 함께하는 풍납탐구생활 1월 프로그램"
-      ]
-    },
-    {
-      "venueId": "venue_아라아트홀_1rpum7n",
-      "officialName": "아라아트홀",
-      "address": "서울특별시 종로구 대학로8가길 30 , 4층",
-      "query": "아라아트홀 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "마피아 게임"
-      ]
-    },
-    {
-      "venueId": "venue_아쿠아플라넷광교_17of4gb",
-      "officialName": "아쿠아플라넷 광교",
-      "address": "경기 수원시 영통구 광교호수공원로 300",
-      "query": "아쿠아플라넷 광교 경기 수원시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "아쿠아플라넷 입장권(1/1~1/31)"
-      ]
-    },
-    {
-      "venueId": "venue_오설록티뮤지엄_1xngf9h",
-      "officialName": "오설록 티 뮤지엄",
-      "address": "제주특별자치도 서귀포시 안덕면 신화역사로 15 오설록 오설록",
-      "query": "오설록 티 뮤지엄 제주 서귀포시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "오설록 티 뮤지엄"
-      ]
-    },
-    {
-      "venueId": "venue_옵신스페이스구서촌공간서로_1rcoo47",
-      "officialName": "옵신 스페이스 구. 서촌공간 서로",
-      "address": "서울특별시 종로구 필운대로7길 12 (옥인동)",
-      "query": "옵신 스페이스 구. 서촌공간 서로 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "박강수 소극장콘서트: 7 days"
-      ]
-    },
-    {
-      "venueId": "venue_정극장_1x0e2sb",
-      "officialName": "정극장",
-      "address": "서울 종로구 대학로12길 69 , 3층",
-      "query": "정극장 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "행오버"
-      ]
-    },
-    {
-      "venueId": "venue_정극장_1yh3ncx",
-      "officialName": "정극장",
-      "address": "서울 종로구 대학로12길 69",
-      "query": "정극장 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "코믹추리스릴러 연극 〈행오버〉 - 12년째 공연 중"
-      ]
-    },
-    {
-      "venueId": "venue_제주산방산탄산온천_1vn6oq0",
-      "officialName": "제주 산방산탄산온천",
-      "address": "제주특별자치도 서귀포시 안덕면 사계북로41번길 192",
-      "query": "제주 산방산탄산온천 제주 서귀포시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "제주 산방산탄산온천"
-      ]
-    },
-    {
-      "venueId": "venue_제주소인국테마파크_16xnclf",
-      "officialName": "제주 소인국 테마파크",
-      "address": "제주특별자치도 서귀포시 안덕면 화순서동로 347",
-      "query": "제주 소인국 테마파크 제주 서귀포시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "소인국테마파크"
-      ]
-    },
-    {
-      "venueId": "venue_제주스누피가든_jrswkz",
-      "officialName": "제주 스누피가든",
-      "address": "제주시 구좌읍 금백조로 930",
-      "query": "제주 스누피가든 제주시 구좌읍",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "스누피가든, 자연속에서 즐기는 스누피와의 힐링타임"
-      ]
-    },
-    {
-      "venueId": "venue_조계사서울_zof5es",
-      "officialName": "조계사 서울",
-      "address": "서울특별시 종로구 우정국로 55 (견지동)",
-      "query": "조계사 서울 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "조계사(서울)"
-      ]
-    },
-    {
-      "venueId": "venue_콘텐츠박스_1qorbx4",
-      "officialName": "콘텐츠박스",
-      "address": "서울 종로구 동숭길 55 , 지하1층",
-      "query": "콘텐츠박스 서울 종로구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "쉬어매드니스"
-      ]
-    },
-    {
-      "venueId": "venue_콘텐츠박스_xzwjmn",
-      "officialName": "콘텐츠박스",
-      "address": "서울 강남구 영동대로 513",
-      "query": "콘텐츠박스 서울 강남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "연극 〈쉬어매드니스〉- 연말,새해맞이 공연 추천! 대학로 대표 코믹수사추리극!"
-      ]
-    },
-    {
-      "venueId": "venue_킨텍스제2전시장678910홀_k79ipw",
-      "officialName": "킨텍스 제2전시장 6,7,8,9,10홀",
-      "address": "킨텍스 제2전시장 6,7,8,9,10홀",
-      "query": "킨텍스 제2전시장 6,7,8,9,10홀 킨텍스 제2전시장",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "COUNTDOWN FANTASY 2026-2027"
-      ]
-    },
-    {
-      "venueId": "venue_홍삼스파참숯가마사우나_6jqzch",
-      "officialName": "파주 홍삼스파",
-      "address": "경기 파주시 탄현면 장릉로 5",
-      "query": "파주 홍삼스파 경기 파주시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "홍삼스파 참숯가마사우나"
-      ]
-    },
-    {
-      "venueId": "venue_해바라기소극장_v47ehf",
-      "officialName": "해바라기소극장",
-      "address": "부산 남구 용소로13번길 30",
-      "query": "해바라기소극장 부산 남구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "alias_merge_candidate",
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "택시안에서(부산)"
-      ]
-    },
-    {
-      "venueId": "venue_홍대난타극장_1clyzef",
-      "officialName": "홍대난타극장",
-      "address": "서울특별시 마포구 양화로16길 29 ,옐로우다이아몬드 지하2층 , 지하3층",
-      "query": "홍대난타극장 서울 마포구",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup"
-      ],
-      "sampleTitles": [
-        "난타(NANTA) - 홍대"
       ]
     }
   ],
@@ -2651,7 +2039,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-31T16:25:13.632Z",
+      "checkedAt": "2026-12-31T20:25:11.777Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2660,7 +2048,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-31T16:25:13.632Z",
+      "checkedAt": "2026-12-31T20:25:11.777Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2996,15 +2384,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-31T16:25:31.414Z",
+    "checkedAt": "2026-12-31T20:25:49.739Z",
     "status": "warn",
     "venueCount": 3974,
-    "matchedCount": 2381,
-    "highConfidenceMatchCount": 1779,
+    "matchedCount": 2409,
+    "highConfidenceMatchCount": 1800,
     "needsReviewCount": 20,
-    "notFoundCount": 676,
-    "pendingLookupCount": 43,
-    "insufficientIdentityCount": 307,
+    "notFoundCount": 685,
+    "pendingLookupCount": 2,
+    "insufficientIdentityCount": 306,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
@@ -3012,39 +2400,6 @@
     ],
     "staleCacheCount": 0,
     "topQueue": [
-      {
-        "venueId": "venue_하나딸기체험_iskda1",
-        "officialName": "하나딸기체험",
-        "address": "하나딸기체험",
-        "query": "하나딸기체험 하나딸기체험",
-        "priority": 908,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "missing_detailed_address",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "하나 딸기수확체험(1/23~5/9)"
-        ]
-      },
-      {
-        "venueId": "venue_창원성산아트홀제1_4전시실_11eyszk",
-        "officialName": "창원성산아트홀 제1~4전시실",
-        "address": "seoul 창원성산아트홀 제1~4전시실",
-        "query": "창원성산아트홀 제1~4전시실 seoul 창원성산아트홀",
-        "priority": 596,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "invalid_coordinate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "꽃을 사랑한 화가， 미셸 앙리 (1.8~2.28 기간 내 자유관람)",
-          "꽃을 사랑한 화가， 미셸 앙리 (1.8~4.18 기간 내 자유관람)"
-        ]
-      },
       {
         "venueId": "venue_남부의부산조용한서쪽동네에자리잡은고양이두마리강아지한마리예술쟁_02m1dm",
         "officialName": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다.",
@@ -3061,36 +2416,6 @@
         ]
       },
       {
-        "venueId": "venue_스타릿홀_1mjtari",
-        "officialName": "스타릿홀",
-        "address": "etc 스타릿홀 2관",
-        "query": "스타릿홀 etc 스타릿홀",
-        "priority": 588,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "대학로1등 타임슬립코믹연극 〈타임〉"
-        ]
-      },
-      {
-        "venueId": "venue_인천강화군화도면흥왕리산145번지_bpscy8",
-        "officialName": "인천 강화군 화도면 흥왕리 산145번지",
-        "address": "인천 강화군 화도면 흥왕리 산145번지",
-        "query": "인천 강화군 화도면 흥왕리 산145번지 인천 강화군",
-        "priority": 588,
-        "performanceCount": 1,
-        "reviewFlags": [
-          "invalid_coordinate",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "톰아저씨 트리하우스 숲체험&공방체험 (4인 기준)"
-        ]
-      },
-      {
         "venueId": "venue_혹시원하시는도안이있으신가요_선캐쳐는본인이생각하는가장예쁜디자_f4krtj",
         "officialName": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
         "address": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요",
@@ -3103,74 +2428,6 @@
         ],
         "sampleTitles": [
           "스테인드글라스 썬캐쳐 만들기"
-        ]
-      },
-      {
-        "venueId": "venue_마포구립서강도서관4층어린이자료실해봄_xtgdah",
-        "officialName": "마포구립서강도서관 4층 어린이자료실 해봄",
-        "address": "서울특별시 마포구 독막로 165",
-        "query": "마포구립서강도서관 4층 어린이자료실 해봄 서울 마포구",
-        "priority": 24,
-        "performanceCount": 3,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "1월/어린이메이킹 [행복맘껏time] 두 번째 일요일은 해봄공간 오픈데이",
-          "1-2월 / 어린이 읽는 인간 호모부커스 [시튼 동물기]",
-          "1월/어린이메이킹 [해봄아 노올자! 해봄맘껏Time]"
-        ]
-      },
-      {
-        "venueId": "venue_도토리씨어터_1mju09d",
-        "officialName": "도토리씨어터",
-        "address": "서울특별시 종로구 대학로12길 63(동숭동)",
-        "query": "도토리씨어터 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "미친듯이 웃긴 힐링코미디연극〈너의 목소리가 들려〉",
-          "핫식스"
-        ]
-      },
-      {
-        "venueId": "venue_봄날아트홀구아리랑소극장_1kogf28",
-        "officialName": "봄날아트홀 구. 아리랑소극장",
-        "address": "서울 종로구 동숭길 39",
-        "query": "봄날아트홀 구. 아리랑소극장 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "크리미널 시즌4 [대학로]",
-          "동상이몽 [대학로]"
-        ]
-      },
-      {
-        "venueId": "venue_서울역사박물관_gwxoyp",
-        "officialName": "서울역사박물관",
-        "address": "서울특별시 종로구 새문안로 55 (신문로2가)",
-        "query": "서울역사박물관 서울 종로구",
-        "priority": 16,
-        "performanceCount": 2,
-        "reviewFlags": [
-          "alias_merge_candidate",
-          "high_confidence_similarity_merge",
-          "needs_official_place_lookup"
-        ],
-        "sampleTitles": [
-          "서울역사박물관",
-          "기증유물 특별전 《사대부본색 정원용》"
         ]
       }
     ],
