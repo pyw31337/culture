@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-31T20:25:52.943Z",
+  "checkedAt": "2027-01-01T09:47:20.263Z",
   "policy": "verified-local-poster-or-exclude",
-  "total": 7239,
+  "total": 7238,
   "verified": 7108,
-  "unavailable": 131,
+  "unavailable": 130,
   "pending": 0,
   "recoveredFromAlternate": 88,
   "unavailableSamples": [
@@ -86,6 +86,13 @@
       "failure": "no-poster-candidate"
     },
     {
+      "id": "class_고급진_은반지_만들기_반지공방_데이트_나만의_반지_만들기_클래스",
+      "title": "고급진 은반지 만들기 | 반지공방 데이트, 나만의 반지 만들기 클래스",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
       "id": "class_마블_도자기_만들기_접시_요거트볼_소주잔2개_잔_중_택1_키즈불가",
       "title": "마블 도자기 만들기 [ 접시 / 요거트볼 / 소주잔2개 / 잔 중 택1,키즈불가]",
       "source": "remote",
@@ -104,6 +111,13 @@
     {
       "id": "perf_허선구_고가에서_나누는_특별한_하루_허선구고가_20260829",
       "title": "허선구 고가에서 나누는 특별한 하루",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_후기600_대표원장_1_1_퍼스널메이크업",
+      "title": "후기600+ 대표원장 1:1 퍼스널메이크업",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -141,6 +155,13 @@
     {
       "id": "class_깨먹는_하트_티라미수_만들기",
       "title": "깨먹는 하트 티라미수 만들기",
+      "source": "remote",
+      "candidates": [],
+      "failure": "no-poster-candidate"
+    },
+    {
+      "id": "class_나만의_매력을_깨우는_1_1_퀵포인트_메이크업_컨설팅",
+      "title": "나만의 매력을 깨우는 1:1 퀵포인트 메이크업 컨설팅",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -195,13 +216,6 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_대표원장_pure_daily_makeup",
-      "title": "대표원장 pure daily makeup",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
       "id": "class_맛_비주얼_잡은_귀염뽀짝_버터쿠키_베이킹_원데이_클래스_15_20개완성",
       "title": "맛&비주얼 잡은 귀염뽀짝 버터쿠키 베이킹 원데이 클래스(15~20개완성)",
       "source": "remote",
@@ -211,13 +225,6 @@
     {
       "id": "class_물레_원데이클래스_빙글빙글_돌아가는_물레로_나만의_도자기_만들기",
       "title": "물레 원데이클래스 / 빙글빙글 돌아가는 물레로 나만의 도자기 만들기!",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_바삭_쫀득_티그레_휘낭시에_클래스_8개_6개",
-      "title": "바삭 쫀득 티그레 + 휘낭시에 클래스 (8개+6개)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -258,15 +265,15 @@
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
-      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
+      "id": "class_차를_직접_우려_마시는_다도_원데이_클래스",
+      "title": "차를 직접 우려 마시는 다도 원데이 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
     },
     {
-      "id": "class_친절한_쁨댄스와_함께하는_원데이_댄스클래스_K_POP_걸스힙합",
-      "title": "친절한 쁨댄스와 함께하는 원데이 댄스클래스 / K-POP / 걸스힙합",
+      "id": "class_채이쌤의_두배_더_예뻐지는_데일리메이크업_클래스",
+      "title": "채이쌤의 두배 더 예뻐지는 데일리메이크업 클래스",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"
@@ -281,13 +288,6 @@
     {
       "id": "class_폭닥폭닥_딸기_머랭롤_클래스",
       "title": "폭닥폭닥 딸기 머랭롤 클래스",
-      "source": "remote",
-      "candidates": [],
-      "failure": "no-poster-candidate"
-    },
-    {
-      "id": "class_피스타치오_가득_두쫀쿠_만들기_할인_이벤트",
-      "title": "피스타치오 가득! 두쫀쿠 만들기(할인 이벤트)",
       "source": "remote",
       "candidates": [],
       "failure": "no-poster-candidate"

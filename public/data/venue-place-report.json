@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-31T20:25:49.739Z",
+  "checkedAt": "2027-01-01T09:47:15.622Z",
   "status": "warn",
-  "venueCount": 3974,
-  "matchedCount": 2409,
-  "highConfidenceMatchCount": 1800,
+  "venueCount": 3972,
+  "matchedCount": 2408,
+  "highConfidenceMatchCount": 1799,
   "needsReviewCount": 20,
   "notFoundCount": 685,
   "pendingLookupCount": 2,
-  "insufficientIdentityCount": 306,
+  "insufficientIdentityCount": 305,
   "lookupReady": true,
   "providersConfigured": [
     "kakao",
@@ -967,6 +967,23 @@
       "sampleTitles": [
         "<팝업> 2026 더현대 서울 크리스마스 빌리지(26/11/10 ~ 12/31)",
         "<팝업> 치이카와 클리닉 팝업 (26/11/27 ~ 27/01/10)"
+      ]
+    },
+    {
+      "venueId": "venue_서울종로구_wiu72w",
+      "officialName": "서울 종로구",
+      "address": "서울 종로구",
+      "query": "서울 종로구 서울 종로구",
+      "priority": 16,
+      "performanceCount": 2,
+      "reviewFlags": [
+        "missing_detailed_address",
+        "needs_official_place_lookup",
+        "insufficient_place_identity"
+      ],
+      "sampleTitles": [
+        "후기600+ 대표원장 1:1 퍼스널메이크업",
+        "나만의 작은 정원, 테라리움 원데이클래스"
       ]
     },
     {
@@ -2015,21 +2032,6 @@
       "sampleTitles": [
         "레터링 케이크 창업 클래스"
       ]
-    },
-    {
-      "venueId": "venue_경기의정부시_1hhwpyi",
-      "officialName": "경기 의정부시",
-      "address": "경기도 의정부시 의정로 1 (의정부동 323)",
-      "query": "경기 의정부시 경기 의정부시",
-      "priority": 8,
-      "performanceCount": 1,
-      "reviewFlags": [
-        "needs_official_place_lookup",
-        "insufficient_place_identity"
-      ],
-      "sampleTitles": [
-        "<뮤지컬> 카봇크루가 되어줘! - 의정부 (27/01/30 ~ 27/01/31)"
-      ]
     }
   ],
   "staleCacheCount": 0,
@@ -2039,7 +2041,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-31T20:25:11.777Z",
+      "checkedAt": "2027-01-01T09:47:00.461Z",
       "query": "남부의 부산, 조용한 서쪽동네에 자리 잡은 고양이 두마리, 강아지 한마리, 예술쟁이 한명. 그리고 예술을 즐기는 사람들이 오고 가며 다르고 소소한 이야기들로 일상을 가득 채우는, 작고 따뜻한 예술작업실 온다름입니다. 틀리다- 없이 따뜻한 다름으로 가득한 온다름에서의 시간이 여러분의 삶 작은 변화가 시작되는 계기가 되기를 바랍니다. 남부의 부산,",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2048,7 +2050,7 @@
       "status": "needs_review",
       "confidence": 0,
       "matchedAt": "",
-      "checkedAt": "2026-12-31T20:25:11.777Z",
+      "checkedAt": "2027-01-01T09:47:00.461Z",
       "query": "혹시 원하시는 도안이 있으신가요? 선캐쳐는 본인이 생각하는 가장 예쁜 디자인을 집의 곳곳에 장식으로 걸어두는 것이기 때문에 취향에 맞는 디자인을 선택하는 것 또한 중요하다고 할 수 있습니다. 완성되어 있는 여러가지 시안을 보고 자신이 가장 예쁘게 만들 수 있을 것 같다고 생각되는 디자인으로 작품을 완성시켜 보세요 혹시 원하시는",
       "reason": "Kakao local search failed: 400 Bad Request"
     },
@@ -2384,15 +2386,15 @@
     }
   ],
   "summary": {
-    "checkedAt": "2026-12-31T20:25:49.739Z",
+    "checkedAt": "2027-01-01T09:47:15.622Z",
     "status": "warn",
-    "venueCount": 3974,
-    "matchedCount": 2409,
-    "highConfidenceMatchCount": 1800,
+    "venueCount": 3972,
+    "matchedCount": 2408,
+    "highConfidenceMatchCount": 1799,
     "needsReviewCount": 20,
     "notFoundCount": 685,
     "pendingLookupCount": 2,
-    "insufficientIdentityCount": 306,
+    "insufficientIdentityCount": 305,
     "lookupReady": true,
     "providersConfigured": [
       "kakao",
