@@ -3,10 +3,10 @@
  "service_id": "culture",
  "service_name": "컬처플로우",
  "repo": "pyw31337/culture",
- "generated_at": "2026-12-31T23:37:24+00:00",
+ "generated_at": "2027-01-01T23:38:05+00:00",
  "build": {
-  "id": "culture-20261231T233724Z",
-  "built_at": "2026-12-31T23:37:24+00:00"
+  "id": "culture-20270101T233805Z",
+  "built_at": "2027-01-01T23:38:05+00:00"
  },
  "overall": {
   "level": "attn",
@@ -18,19 +18,19 @@
   {
    "key": "records",
    "label": "게시 일정",
-   "value": 7094,
+   "value": 7095,
    "unit": "건"
   },
   {
    "key": "week",
    "label": "7일 내 종료",
-   "value": 267,
+   "value": 329,
    "unit": "건"
   },
   {
    "key": "month",
    "label": "30일 내 종료",
-   "value": 1653,
+   "value": 1622,
    "unit": "건"
   },
   {
@@ -52,9 +52,9 @@
    "label": "문화 일정(게시본)",
    "paths": "calendar-items.json",
    "files": 1,
-   "bytes": 10630324,
-   "records": 7094,
-   "last_at": "2026-12-31T23:37:23.593265+00:00",
+   "bytes": 10631216,
+   "records": 7095,
+   "last_at": "2027-01-01T23:38:04.418040+00:00",
    "stale": null
   },
   {
@@ -63,8 +63,8 @@
    "paths": "data-integrity-report.json",
    "files": 1,
    "bytes": 10555,
-   "records": 7094,
-   "last_at": "2026-12-31T23:37:23.778497+00:00",
+   "records": 7095,
+   "last_at": "2027-01-01T23:38:04.698572+00:00",
    "stale": null
   },
   {
@@ -72,9 +72,9 @@
    "label": "수집기 상태",
    "paths": "scraper-health.json",
    "files": 1,
-   "bytes": 33698,
+   "bytes": 33676,
    "records": 5,
-   "last_at": "2026-12-31T23:37:23.919271+00:00",
+   "last_at": "2027-01-01T23:38:04.885017+00:00",
    "stale": null
   },
   {
@@ -82,9 +82,9 @@
    "label": "장소 원장",
    "paths": "venue-master.json",
    "files": 1,
-   "bytes": 2614750,
-   "records": 3974,
-   "last_at": "2026-12-31T23:37:23.930271+00:00",
+   "bytes": 2613441,
+   "records": 3972,
+   "last_at": "2027-01-01T23:38:04.901016+00:00",
    "stale": null
   }
  ],
@@ -93,7 +93,7 @@
    "id": "calendar",
    "label": "게시 일정을 열어 셈",
    "ok": true,
-   "detail": "7094건 · 날짜 없음 3807 · 종료 지난 39"
+   "detail": "7095건 · 날짜 없음 3807 · 종료 지난 76"
   },
   {
    "id": "quality",
@@ -111,7 +111,7 @@
    "id": "obs",
    "label": "관측 원장",
    "ok": true,
-   "detail": "run_id=culture-20261231T233724Z"
+   "detail": "run_id=culture-20270101T233805Z"
   }
  ],
  "coverage": [],
@@ -119,12 +119,12 @@
   "stages": {
    "collect": {
     "status": "success",
-    "ok": 7094,
+    "ok": 7095,
     "artifact": true
    },
    "analyze": {
     "status": "success",
-    "ok": 7094,
+    "ok": 7095,
     "metrics": 4,
     "quality_issue_count": 5,
     "detail": "일정 구성·품질 리포트·수집기·파이프라인 분석"
@@ -139,24 +139,24 @@
      "invalidDateCount": 5,
      "outOfSeasonCount": 228
     },
-    "checked_at": "2026-12-31T20:25:50.645Z",
-    "checked_item_count": 7094
+    "checked_at": "2027-01-01T09:47:16.880Z",
+    "checked_item_count": 7095
    },
    "publish": {
     "status": "success",
     "artifact": true
    }
   },
-  "last_success_at": "2026-12-31T23:37:24.180471+00:00",
-  "observed_at": "2026-12-31T23:37:24.180471+00:00",
-  "run_id": "culture-20261231T233724Z",
+  "last_success_at": "2027-01-01T23:38:05.234412+00:00",
+  "observed_at": "2027-01-01T23:38:05.234412+00:00",
+  "run_id": "culture-20270101T233805Z",
   "counts": {
-   "records": 7094,
-   "increment": 0,
-   "decline": 476,
-   "previous_records": 7570,
+   "records": 7095,
+   "increment": 1,
+   "decline": 0,
+   "previous_records": 7094,
    "undated": 3807,
-   "ending_within_7d": 267,
+   "ending_within_7d": 329,
    "duplicate_title_venue": 204,
    "quality_warnings": 307,
    "analysis_issues": 5
@@ -168,8 +168,8 @@
    "severity": "low",
    "key": "past",
    "title": "종료일이 지난 일정이 게시되고 있어요",
-   "detail": "39건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
-   "count": 39
+   "detail": "76건 — 생성 단계의 종료일 필터를 통과한 항목이에요.",
+   "count": 76
   },
   {
    "severity": "medium",
@@ -182,8 +182,8 @@
    "severity": "medium",
    "key": "coords",
    "title": "좌표가 없어 지도에 못 놓는 일정",
-   "detail": "967건 — 위치 검색·지도 화면에서 빠집니다.",
-   "count": 967
+   "detail": "968건 — 위치 검색·지도 화면에서 빠집니다.",
+   "count": 968
   },
   {
    "severity": "low",
@@ -214,7 +214,7 @@
  },
  "analysis": {
   "schema": "lets_culture_analysis_v1",
-  "generated_at": "2026-12-31T23:37:24.271097+00:00",
+  "generated_at": "2027-01-01T23:38:05.348274+00:00",
   "metrics_count": 4,
   "quality_issue_count": 5
  }
